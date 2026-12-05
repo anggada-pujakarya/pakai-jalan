@@ -74,6 +74,22 @@ To approve a quarantined brand after checking that it really is Indonesian-owned
 
 Use `platform_hint: "shopify"` with `"crawl_endpoints": ["https://shop.example/products.json?limit=15"]` when the brand has a store. Foreign, foreign-owned, bankrupt or unverified brands go in `crawler/config/blocklist.json`. Commit the change and a crawl starts automatically.
 
+## Manual logos and photo fixes
+
+- **Logos:** `crawler/config/brand_logos.json` maps brand ids to Google Drive files (shared *Anyone with the link*). The **Import manual assets** workflow downloads them, flattens them onto white, makes them square (512 px) and stores them in `data/logos/`. Manual logos always win over crawled ones. Crawled logos are also copied there as square white PNGs, so every logo looks consistent.
+- **Wrong photos or names:** add the card's ID (shown at the bottom of its detail screen, tap to copy) to `crawler/config/manual_overrides.json`:
+
+```json
+"items": {
+  "ardiles-x-2timestoo-2026": { "images": ["https://example.com/right-photo.jpg", "drive:<file id>"] },
+  "some-card-id": { "hide_images": true },
+  "another-card-id": { "hidden": true, "model_name": "Correct Name" }
+},
+"blocked_images": ["https://exact/url/of/a/wrong/photo.jpg"]
+```
+
+Committing that file runs the import workflow, which patches the live feed within a couple of minutes. Overrides are re-applied on every crawl.
+
 ## Galaxy Z Fold8 layout
 
 | Screen / posture | Layout |

@@ -1,0 +1,60 @@
+name: Import manual assets
+
+# Downloads manual brand logos / product photos from Google Drive (see crawler/config/brand_logos.json
+# and crawler/config/manual_overrides.json), processes them and patches data/*.json right away.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-download every manual logo'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'crawler/config/brand_logos.json'
+      - 'crawler/config/manual_overrides.json'
+      - 'crawler/config/brands_top100.json'
+      - 'crawler/assets.py'
+      - 'crawler/import_assets.py'
+      - '.github/workflows/import-assets.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl-footwear   # never overlaps a crawl commit
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: crawler/requirements.txt
+
+      - run: pip install -r crawler/requirements.txt
+
+      - name: Import logos & photos, patch feeds
+        run: python crawler/import_assets.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+
+      - name: Validate feeds
+        run: python crawler/validate.py
+
+      - name: Commit
+        run: |
+          git config user.name "pakai-jalan-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "assets: import manual logos/photos $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && break
+            sleep 5
+          done

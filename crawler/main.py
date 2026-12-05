@@ -34,6 +34,7 @@ from sources.google_news_rss import (  # noqa: E402
     build_brand_batches,
 )
 from textmine import GENERIC_DESCRIPTORS, ID_STOPWORDS  # noqa: E402
+import assets  # noqa: E402
 from sources.searchability import SuggestClient, headline_density  # noqa: E402
 from textmine import TextMiner  # noqa: E402
 
@@ -130,6 +131,7 @@ class Crawler:
                         self._reject(verdict.reason)
         self.pool = crawler.pool
         save_json(LOGO_CACHE, logo_cache)
+        self.host_crawled_logos()
         self.health.inc("brand_logo.found", len(self.logos))
         log.info("brand sites: %d candidates from %d brands, %d logos", len(out), len(targets), len(self.logos))
         return out
@@ -270,6 +272,26 @@ class Crawler:
                     self.health.inc("enrich.articles")
         self.health.inc("enrich.queries", len(done))
         return extra
+
+    def host_crawled_logos(self) -> None:
+        """Copy crawled logos into data/logos as square white PNGs (manual logos are never touched)."""
+        manifest = assets.load_logo_manifest()
+        manual = assets.manual_logo_ids()
+        changed = False
+        for bid, url in sorted(self.logos.items()):
+            if bid in manual or self.deadline.expired(reserve=420):
+                continue
+            entry = manifest.get(bid) or {}
+            if entry.get("source") == url and os.path.exists(os.path.join(assets.LOGO_DIR, f"{bid}.png")):
+                continue
+            resp = self.http.request("GET", url, "brand_logo_host", check_robots=False)
+            png = assets.to_square_png(resp.content, assets.CRAWLED_LOGO_SIZE, trim=True, margin=0.12) if resp else None
+            if png:
+                assets.save_logo(bid, png, url, manual=False, manifest=manifest)
+                changed = True
+                self.health.inc("brand_logo.hosted")
+        if changed:
+            assets.save_manifest(assets.LOGO_MANIFEST, manifest)
 
     def backfill_from_stores(self, cands: list[Candidate]) -> None:
         """Give news cards the official product photos when the store sells that model."""
@@ -517,6 +539,7 @@ class Crawler:
         degraded = (not self.args.skip_news and len(rss_items) == 0) or len(items) == 0
         carried = builder.carry_over(items, prev_items + prev_other, degraded, self.seen_urls)
         items += carried
+        items = assets.apply_overrides(items)
         generated = now_utc_iso()
         feed = builder.build_feed(items, generated)
         other = builder.build_other_local(items, generated)

@@ -5,7 +5,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -25,14 +25,15 @@ import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 import net.pujakarya.pakaijalan.ui.theme.MonoFamily
 
-/** Round brand logo on a light chip (logos are designed for light backgrounds in both themes);
- *  falls back to a monogram when there is no logo or it fails to load. */
+/** Rounded-square brand logo on white. Repo-hosted logos (data/logos/, already square on white)
+ *  fill the whole frame; any other URL is fitted with a small margin. Monogram if missing/failed. */
 @Composable
 fun BrandLogo(name: String, logoUrl: String?, size: Dp, modifier: Modifier = Modifier) {
     var failed by remember(logoUrl) { mutableStateOf(logoUrl == null) }
+    val squareAsset = logoUrl?.contains("/data/logos/") == true
     Surface(
-        shape = CircleShape,
-        color = Color(0xFFF4F6F9),
+        shape = RoundedCornerShape(size * 0.22f),
+        color = Color.White,
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
         modifier = modifier.size(size),
     ) {
@@ -49,9 +50,9 @@ fun BrandLogo(name: String, logoUrl: String?, size: Dp, modifier: Modifier = Mod
                 AsyncImage(
                     model = logoUrl,
                     contentDescription = "$name logo",
-                    contentScale = ContentScale.Fit,
+                    contentScale = if (squareAsset) ContentScale.Crop else ContentScale.Fit,
                     onError = { failed = true },
-                    modifier = Modifier.fillMaxSize().padding(size * 0.16f),
+                    modifier = if (squareAsset) Modifier.fillMaxSize() else Modifier.fillMaxSize().padding(size * 0.12f),
                 )
             }
         }

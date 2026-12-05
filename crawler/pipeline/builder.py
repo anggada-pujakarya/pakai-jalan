@@ -197,7 +197,10 @@ def instagram_url(handle: str | None) -> str | None:
 
 
 def build_brands_index(registry, items: list[dict], generated_at: str, logos: dict[str, str] | None = None) -> dict:
+    from assets import load_logo_manifest, logo_url_for
+
     logos = logos or {}
+    manifest = load_logo_manifest()
     prev = load_json(os.path.join(DATA_DIR, "brands_index.json"), {}) or {}
     prev_logos = {b.get("id"): b.get("logo_url") for b in prev.get("brands", []) if b.get("logo_url")}
     counts: dict[str, dict[str, int]] = {}
@@ -218,7 +221,8 @@ def build_brands_index(registry, items: list[dict], generated_at: str, logos: di
             "status": b.status,
             "official_url": b.official_url,
             "instagram_url": instagram_url(b.social_handles[0] if b.social_handles else None),
-            "logo_url": logos.get(b.id) or prev_logos.get(b.id),
+            # repo-hosted square logo (manual first, then normalised crawled) → crawled URL → previous
+            "logo_url": logo_url_for(b.id, manifest) or logos.get(b.id) or prev_logos.get(b.id),
             "social_handles": b.social_handles,
             "tracked_releases": c["releases"],
             "tracked_rumors": c["rumors"],

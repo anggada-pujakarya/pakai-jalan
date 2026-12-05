@@ -1,7 +1,12 @@
 {
   "schema_version": "1.0.0",
   "generated_at": "2026-12-05",
-  "supported_platforms": ["shopify", "wordpress", "sitemap", "news_only"],
+  "supported_platforms": [
+    "shopify",
+    "wordpress",
+    "sitemap",
+    "news_only"
+  ],
   "brands": [
     {
       "rank": 1,
@@ -16,8 +21,18 @@
         "https://www.eigeradventure.com/sitemap.xml",
         "https://www.eigeradventure.com/blog/"
       ],
-      "social_handles": ["@eigeradventure", "@eiger.east"],
-      "alias_keywords": ["EIGER Adventure", "Sepatu EIGER", "Eiger Footwear", "Sandal EIGER", "Eiger Pollock", "Eiger Shikra"],
+      "social_handles": [
+        "@eigeradventure",
+        "@eiger.east"
+      ],
+      "alias_keywords": [
+        "EIGER Adventure",
+        "Sepatu EIGER",
+        "Eiger Footwear",
+        "Sandal EIGER",
+        "Eiger Pollock",
+        "Eiger Shikra"
+      ],
       "rss_locale": "id"
     },
     {
@@ -33,8 +48,17 @@
         "https://sepatucompass.com/sitemap.xml",
         "https://sepatucompass.com/collections"
       ],
-      "social_handles": ["@sepatucompass"],
-      "alias_keywords": ["Sepatu Compass", "Compass Gazelle", "Compass Velocity", "Compass Retrograde", "Compass Legasi", "sepatucompass"],
+      "social_handles": [
+        "@sepatucompass"
+      ],
+      "alias_keywords": [
+        "Sepatu Compass",
+        "Compass Gazelle",
+        "Compass Velocity",
+        "Compass Retrograde",
+        "Compass Legasi",
+        "sepatucompass"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -51,8 +75,17 @@
         "https://www.ortuseight.com/id/futsal/shoes",
         "https://www.ortuseight.com/id/running/shoes"
       ],
-      "social_handles": ["@ortuseight"],
-      "alias_keywords": ["Ortuseight", "Sepatu Ortuseight", "Ortuseight Jogosala", "Ortuseight Catalyst", "Ortuseight Hyperblast", "Ortuseight Hypersonic"],
+      "social_handles": [
+        "@ortuseight"
+      ],
+      "alias_keywords": [
+        "Ortuseight",
+        "Sepatu Ortuseight",
+        "Ortuseight Jogosala",
+        "Ortuseight Catalyst",
+        "Ortuseight Hyperblast",
+        "Ortuseight Hypersonic"
+      ],
       "rss_locale": "id"
     },
     {
@@ -68,8 +101,15 @@
         "https://carvilshop.com/products.json?limit=15",
         "https://www.carvil.co.id/wp-json/wp/v2/posts?per_page=10"
       ],
-      "social_handles": ["@carvilofficial"],
-      "alias_keywords": ["Carvil", "Sandal Carvil", "Sepatu Carvil", "Carvil Indonesia"],
+      "social_handles": [
+        "@carvilofficial"
+      ],
+      "alias_keywords": [
+        "Carvil",
+        "Sandal Carvil",
+        "Sepatu Carvil",
+        "Carvil Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -84,8 +124,14 @@
       "crawl_endpoints": [
         "https://buccheri.com/sitemap.xml"
       ],
-      "social_handles": ["@buccheri_id"],
-      "alias_keywords": ["Buccheri", "Sepatu Buccheri", "Buccheri Indonesia"],
+      "social_handles": [
+        "@buccheri_id"
+      ],
+      "alias_keywords": [
+        "Buccheri",
+        "Sepatu Buccheri",
+        "Buccheri Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -101,8 +147,18 @@
         "https://www.ardiles.co.id/sitemap.xml",
         "https://www.ardiles.co.id/categories/39041/basketball's"
       ],
-      "social_handles": ["@ardilesindonesia", "@ardilesbasketball"],
-      "alias_keywords": ["Ardiles", "Sepatu Ardiles", "Ardiles Basket", "Ardiles AD1", "Ardiles Thunderspeed", "Ardiles Running"],
+      "social_handles": [
+        "@ardilesindonesia",
+        "@ardilesbasketball"
+      ],
+      "alias_keywords": [
+        "Ardiles",
+        "Sepatu Ardiles",
+        "Ardiles Basket",
+        "Ardiles AD1",
+        "Ardiles Thunderspeed",
+        "Ardiles Running"
+      ],
       "rss_locale": "id"
     },
     {
@@ -117,8 +173,17 @@
       "crawl_endpoints": [
         "https://www.specs.id/sitemap.xml"
       ],
-      "social_handles": ["@specs_indonesia"],
-      "alias_keywords": ["Specs Indonesia", "Sepatu Specs", "Specs Futsal", "Specs Lightspeed", "Specs Metasala", "Specs Accelerator"],
+      "social_handles": [
+        "@specs_indonesia"
+      ],
+      "alias_keywords": [
+        "Specs Indonesia",
+        "Sepatu Specs",
+        "Specs Futsal",
+        "Specs Lightspeed",
+        "Specs Metasala",
+        "Specs Accelerator"
+      ],
       "rss_locale": "id"
     },
     {
@@ -134,8 +199,18 @@
         "https://www.ventela.com/wp-json/wp/v2/posts?per_page=10",
         "https://www.ventela.com/sitemap_index.xml"
       ],
-      "social_handles": ["@ventelashoes", "@ventela.media"],
-      "alias_keywords": ["Ventela", "Sepatu Ventela", "Ventela Shoes", "Ventela Public", "Ventela Ethnic", "Ventela Back to 70s"],
+      "social_handles": [
+        "@ventelashoes",
+        "@ventela.media"
+      ],
+      "alias_keywords": [
+        "Ventela",
+        "Sepatu Ventela",
+        "Ventela Shoes",
+        "Ventela Public",
+        "Ventela Ethnic",
+        "Ventela Back to 70s"
+      ],
       "rss_locale": "id"
     },
     {
@@ -150,8 +225,16 @@
       "crawl_endpoints": [
         "https://aerostreet.co.id/sitemap.xml"
       ],
-      "social_handles": ["@aerostreet"],
-      "alias_keywords": ["Aerostreet", "Sepatu Aerostreet", "Aero Street", "Aerostreet Hoops", "Aerostreet Massive"],
+      "social_handles": [
+        "@aerostreet"
+      ],
+      "alias_keywords": [
+        "Aerostreet",
+        "Sepatu Aerostreet",
+        "Aero Street",
+        "Aerostreet Hoops",
+        "Aerostreet Massive"
+      ],
       "rss_locale": "id"
     },
     {
@@ -167,8 +250,18 @@
         "https://910.id/products.json?limit=15",
         "https://910.id/sitemap_products_1.xml"
       ],
-      "social_handles": ["@910shoes"],
-      "alias_keywords": ["910 Nineten", "910 Shoes", "Sepatu 910", "Nineten Running", "910 Geist", "910 Haze", "910 Trancetopia"],
+      "social_handles": [
+        "@910shoes"
+      ],
+      "alias_keywords": [
+        "910 Nineten",
+        "910 Shoes",
+        "Sepatu 910",
+        "Nineten Running",
+        "910 Geist",
+        "910 Haze",
+        "910 Trancetopia"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -184,8 +277,17 @@
         "https://bro.do/products.json?limit=15",
         "https://bro.do/collections/new-arrivals/products.json?limit=15"
       ],
-      "social_handles": ["@bro.do"],
-      "alias_keywords": ["Brodo", "Sepatu Brodo", "Brodo Footwear", "Brodo Signore", "Brodo Vantage", "Brodo Active"],
+      "social_handles": [
+        "@bro.do"
+      ],
+      "alias_keywords": [
+        "Brodo",
+        "Sepatu Brodo",
+        "Brodo Footwear",
+        "Brodo Signore",
+        "Brodo Vantage",
+        "Brodo Active"
+      ],
       "rss_locale": "id"
     },
     {
@@ -200,8 +302,16 @@
       "crawl_endpoints": [
         "https://www.swallowfootwear.com/sitemap.xml"
       ],
-      "social_handles": ["@swallowfootwear", "@sandalswallowid"],
-      "alias_keywords": ["Sandal Swallow", "Sendal Swallow", "Swallow Footwear", "Swallow Indonesia"],
+      "social_handles": [
+        "@swallowfootwear",
+        "@sandalswallowid"
+      ],
+      "alias_keywords": [
+        "Sandal Swallow",
+        "Sendal Swallow",
+        "Swallow Footwear",
+        "Swallow Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -217,8 +327,17 @@
         "https://mills.co.id/products.json?limit=15",
         "https://mills.co.id/collections/futsal-in/products.json?limit=15"
       ],
-      "social_handles": ["@millssportid"],
-      "alias_keywords": ["Sepatu MILLS", "MILLS Sport", "MILLS Indonesia", "MILLS Voltasala", "MILLS Enercharge", "MILLS Xyclops"],
+      "social_handles": [
+        "@millssportid"
+      ],
+      "alias_keywords": [
+        "Sepatu MILLS",
+        "MILLS Sport",
+        "MILLS Indonesia",
+        "MILLS Voltasala",
+        "MILLS Enercharge",
+        "MILLS Xyclops"
+      ],
       "rss_locale": "id"
     },
     {
@@ -233,8 +352,15 @@
       "crawl_endpoints": [
         "https://www.apboots.id/sitemap.xml"
       ],
-      "social_handles": ["@apboots_id"],
-      "alias_keywords": ["AP Boots", "Sepatu AP Boots", "AP Boots Safety", "AP Moto"],
+      "social_handles": [
+        "@apboots_id"
+      ],
+      "alias_keywords": [
+        "AP Boots",
+        "Sepatu AP Boots",
+        "AP Boots Safety",
+        "AP Moto"
+      ],
       "rss_locale": "id"
     },
     {
@@ -249,8 +375,16 @@
       "crawl_endpoints": [
         "https://www.gmt-tokyo.com/collections/jalan-sriwijaya/products.json?limit=15"
       ],
-      "social_handles": ["@fortuna_shoes_indonesia", "@jalansriwijaya_japan"],
-      "alias_keywords": ["Jalan Sriwijaya", "Fortuna Shoes", "Fortuna Shoes Bandung", "Jalan Sriwijaya Shoes"],
+      "social_handles": [
+        "@fortuna_shoes_indonesia",
+        "@jalansriwijaya_japan"
+      ],
+      "alias_keywords": [
+        "Jalan Sriwijaya",
+        "Fortuna Shoes",
+        "Fortuna Shoes Bandung",
+        "Jalan Sriwijaya Shoes"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -266,8 +400,16 @@
         "https://sagarabootmaker.com/products.json?limit=15",
         "https://sagarabootmaker.com/sitemap_products_1.xml"
       ],
-      "social_handles": ["@sagarabootmaker"],
-      "alias_keywords": ["Sagara Bootmaker", "Sagara Boots", "Sagara Bandung", "Sagara Cordmaster", "Sagara Legacy"],
+      "social_handles": [
+        "@sagarabootmaker"
+      ],
+      "alias_keywords": [
+        "Sagara Bootmaker",
+        "Sagara Boots",
+        "Sagara Bandung",
+        "Sagara Cordmaster",
+        "Sagara Legacy"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -283,8 +425,17 @@
         "https://www.kanky.com/sitemap.xml",
         "https://www.kanky.com/categories/34195/sepatu-kanky"
       ],
-      "social_handles": ["@sepatukanky"],
-      "alias_keywords": ["Kanky", "Sepatu Kanky", "Kanky Sportstyle", "Kanky NXT", "Kanky Story", "Kanky Klasik"],
+      "social_handles": [
+        "@sepatukanky"
+      ],
+      "alias_keywords": [
+        "Kanky",
+        "Sepatu Kanky",
+        "Kanky Sportstyle",
+        "Kanky NXT",
+        "Kanky Story",
+        "Kanky Klasik"
+      ],
       "rss_locale": "id"
     },
     {
@@ -300,8 +451,14 @@
         "https://mariominardi.com/products.json?limit=15",
         "https://mariominardi.com/collections"
       ],
-      "social_handles": ["@mariominardi_official"],
-      "alias_keywords": ["Mario Minardi", "Sepatu Mario Minardi", "Mario Minardi Indonesia"],
+      "social_handles": [
+        "@mariominardi_official"
+      ],
+      "alias_keywords": [
+        "Mario Minardi",
+        "Sepatu Mario Minardi",
+        "Mario Minardi Indonesia"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -317,8 +474,15 @@
         "https://fladeo.co.id/products.json?limit=15",
         "https://fladeo.co.id/sitemap_products_1.xml"
       ],
-      "social_handles": ["@fladeoshoes"],
-      "alias_keywords": ["Fladeo", "Sepatu Fladeo", "Sandal Fladeo", "Fladeo Indonesia"],
+      "social_handles": [
+        "@fladeoshoes"
+      ],
+      "alias_keywords": [
+        "Fladeo",
+        "Sepatu Fladeo",
+        "Sandal Fladeo",
+        "Fladeo Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -334,8 +498,15 @@
         "https://cheetahsafety.com/wp-json/wp/v2/posts?per_page=10",
         "https://cheetahsafety.com/sitemap_index.xml"
       ],
-      "social_handles": ["@cheetahsafety"],
-      "alias_keywords": ["Cheetah Safety", "Sepatu Safety Cheetah", "Cheetah Safety Shoes", "PT Forta Larese"],
+      "social_handles": [
+        "@cheetahsafety"
+      ],
+      "alias_keywords": [
+        "Cheetah Safety",
+        "Sepatu Safety Cheetah",
+        "Cheetah Safety Shoes",
+        "PT Forta Larese"
+      ],
       "rss_locale": "id"
     },
     {
@@ -351,8 +522,17 @@
         "https://www.consina.com/wp-json/wc/store/v1/products?per_page=15",
         "https://www.consina.com/wp-json/wp/v2/posts?per_page=10"
       ],
-      "social_handles": ["@consinaofficial"],
-      "alias_keywords": ["Consina", "Sepatu Consina", "Sepatu Gunung Consina", "Consina Askole", "Consina Terra", "Consina Tibet"],
+      "social_handles": [
+        "@consinaofficial"
+      ],
+      "alias_keywords": [
+        "Consina",
+        "Sepatu Consina",
+        "Sepatu Gunung Consina",
+        "Consina Askole",
+        "Consina Terra",
+        "Consina Tibet"
+      ],
       "rss_locale": "id"
     },
     {
@@ -367,8 +547,15 @@
       "crawl_endpoints": [
         "https://areioutdoorgear.co.id/sitemap.xml"
       ],
-      "social_handles": ["@areioutdoorgear"],
-      "alias_keywords": ["Arei Outdoor Gear", "Sepatu Arei", "Sepatu Gunung Arei", "Arei Outdoor"],
+      "social_handles": [
+        "@areioutdoorgear"
+      ],
+      "alias_keywords": [
+        "Arei Outdoor Gear",
+        "Sepatu Arei",
+        "Sepatu Gunung Arei",
+        "Arei Outdoor"
+      ],
       "rss_locale": "id"
     },
     {
@@ -384,8 +571,17 @@
         "https://azawear.com/products.json?limit=15",
         "https://azawear.com/collections/sepatu-basket/products.json?limit=15"
       ],
-      "social_handles": ["@azawear"],
-      "alias_keywords": ["AZA Wear", "Sepatu Basket AZA", "AZA by Jackson", "AZA DBL", "AZA Run", "AZA AD3"],
+      "social_handles": [
+        "@azawear"
+      ],
+      "alias_keywords": [
+        "AZA Wear",
+        "Sepatu Basket AZA",
+        "AZA by Jackson",
+        "AZA DBL",
+        "AZA Run",
+        "AZA AD3"
+      ],
       "rss_locale": "id"
     },
     {
@@ -398,8 +594,16 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@onderhoud.handmade"],
-      "alias_keywords": ["Onderhoud Handmade", "Onderhoud Boots", "Onderhoud Bandung", "Onderhoud Boondocker", "Onderhoud SVC"],
+      "social_handles": [
+        "@onderhoud.handmade"
+      ],
+      "alias_keywords": [
+        "Onderhoud Handmade",
+        "Onderhoud Boots",
+        "Onderhoud Bandung",
+        "Onderhoud Boondocker",
+        "Onderhoud SVC"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -415,8 +619,15 @@
         "https://www.briselblack.com/products.json?limit=15",
         "https://www.briselblack.com/sitemap_products_1.xml"
       ],
-      "social_handles": ["@briselblack"],
-      "alias_keywords": ["Briselblack", "Briselblack Bootmakers", "Briselblack Boots", "Benzein Boots"],
+      "social_handles": [
+        "@briselblack"
+      ],
+      "alias_keywords": [
+        "Briselblack",
+        "Briselblack Bootmakers",
+        "Briselblack Boots",
+        "Benzein Boots"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -429,8 +640,16 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@winsonshoemaker", "@midasbootmaker"],
-      "alias_keywords": ["Winson Shoemaker", "Midas Bootmaker", "Winson Bandung", "Midas x Skolyx"],
+      "social_handles": [
+        "@winsonshoemaker",
+        "@midasbootmaker"
+      ],
+      "alias_keywords": [
+        "Winson Shoemaker",
+        "Midas Bootmaker",
+        "Winson Bandung",
+        "Midas x Skolyx"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -446,8 +665,15 @@
         "https://txtureboots.com/wp-json/wc/store/v1/products?per_page=15",
         "https://txtureboots.com/wp-json/wp/v2/posts?per_page=10"
       ],
-      "social_handles": ["@txture"],
-      "alias_keywords": ["TXTURE Boots", "Txture Shoes", "TXTURE Bandung", "Txture Tanka Boot"],
+      "social_handles": [
+        "@txture"
+      ],
+      "alias_keywords": [
+        "TXTURE Boots",
+        "Txture Shoes",
+        "TXTURE Bandung",
+        "Txture Tanka Boot"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -462,8 +688,14 @@
       "crawl_endpoints": [
         "https://hijacksandals.com/sitemap.xml"
       ],
-      "social_handles": ["@hijacksandals"],
-      "alias_keywords": ["Hijack Sandals", "Sandal Hijack", "Hijack Bandung"],
+      "social_handles": [
+        "@hijacksandals"
+      ],
+      "alias_keywords": [
+        "Hijack Sandals",
+        "Sandal Hijack",
+        "Hijack Bandung"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -479,8 +711,16 @@
         "https://pijakbumi.com/products.json?limit=15",
         "https://pijakbumi.com/collections/all/products.json?limit=15"
       ],
-      "social_handles": ["@pijakbumi"],
-      "alias_keywords": ["Pijakbumi", "Sepatu Pijakbumi", "Pijakbumi Kotta", "Pijakbumi Atlas", "Pijakbumi Bandung"],
+      "social_handles": [
+        "@pijakbumi"
+      ],
+      "alias_keywords": [
+        "Pijakbumi",
+        "Sepatu Pijakbumi",
+        "Pijakbumi Kotta",
+        "Pijakbumi Atlas",
+        "Pijakbumi Bandung"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -496,8 +736,14 @@
         "https://www.niluhdjelantik.com/products.json?limit=15",
         "https://www.niluhdjelantik.com/sitemap_products_1.xml"
       ],
-      "social_handles": ["@niluhdjelantik"],
-      "alias_keywords": ["Niluh Djelantik", "Sepatu Niluh Djelantik", "Niluh Djelantik Shoes"],
+      "social_handles": [
+        "@niluhdjelantik"
+      ],
+      "alias_keywords": [
+        "Niluh Djelantik",
+        "Sepatu Niluh Djelantik",
+        "Niluh Djelantik Shoes"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -512,8 +758,16 @@
       "crawl_endpoints": [
         "https://pvra.co.id/sitemap.xml"
       ],
-      "social_handles": ["@pvra.official", "@pvra.officials"],
-      "alias_keywords": ["PVRA", "Sepatu PVRA", "Sandal PVRA", "Pvraland"],
+      "social_handles": [
+        "@pvra.official",
+        "@pvra.officials"
+      ],
+      "alias_keywords": [
+        "PVRA",
+        "Sepatu PVRA",
+        "Sandal PVRA",
+        "Pvraland"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -528,8 +782,16 @@
       "crawl_endpoints": [
         "https://www.unerd.co.id/sitemap.xml"
       ],
-      "social_handles": ["@unerdfootwear"],
-      "alias_keywords": ["Unerd", "Unerd Footwear", "Sepatu Unerd", "Unerd Quantum", "Unerd Sneakers"],
+      "social_handles": [
+        "@unerdfootwear"
+      ],
+      "alias_keywords": [
+        "Unerd",
+        "Unerd Footwear",
+        "Sepatu Unerd",
+        "Unerd Quantum",
+        "Unerd Sneakers"
+      ],
       "rss_locale": "id"
     },
     {
@@ -545,8 +807,16 @@
         "https://www.patrobas.id/wp-json/wc/store/v1/products?per_page=15",
         "https://www.patrobas.id/wp-json/wp/v2/posts?per_page=10"
       ],
-      "social_handles": ["@patrobas.id"],
-      "alias_keywords": ["Patrobas", "Sepatu Patrobas", "Patrobas Ivan", "Patrobas Hawk", "Patrobas Nomad"],
+      "social_handles": [
+        "@patrobas.id"
+      ],
+      "alias_keywords": [
+        "Patrobas",
+        "Sepatu Patrobas",
+        "Patrobas Ivan",
+        "Patrobas Hawk",
+        "Patrobas Nomad"
+      ],
       "rss_locale": "id"
     },
     {
@@ -559,8 +829,14 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@homyped"],
-      "alias_keywords": ["Homyped", "Sandal Homyped", "Sepatu Homyped"],
+      "social_handles": [
+        "@homyped"
+      ],
+      "alias_keywords": [
+        "Homyped",
+        "Sandal Homyped",
+        "Sepatu Homyped"
+      ],
       "rss_locale": "id"
     },
     {
@@ -576,8 +852,17 @@
         "https://portoxofficial.com/sitemap.xml",
         "https://porto.co.id/sitemap.xml"
       ],
-      "social_handles": ["@porto_footwear", "@portoxofficial"],
-      "alias_keywords": ["Porto X", "Porto Footwear", "Sandal Porto", "Porto Recovery Sandal", "Porto Kyro"],
+      "social_handles": [
+        "@porto_footwear",
+        "@portoxofficial"
+      ],
+      "alias_keywords": [
+        "Porto X",
+        "Porto Footwear",
+        "Sandal Porto",
+        "Porto Recovery Sandal",
+        "Porto Kyro"
+      ],
       "rss_locale": "id"
     },
     {
@@ -593,8 +878,16 @@
         "https://league-world.com/products.json?limit=15",
         "https://league-world.com/sitemap_products_1.xml"
       ],
-      "social_handles": ["@league_world"],
-      "alias_keywords": ["Sepatu League", "League World", "League Running", "League Kumo", "League Volans"],
+      "social_handles": [
+        "@league_world"
+      ],
+      "alias_keywords": [
+        "Sepatu League",
+        "League World",
+        "League Running",
+        "League Kumo",
+        "League Volans"
+      ],
       "rss_locale": "id"
     },
     {
@@ -607,8 +900,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@wakaiindonesia"],
-      "alias_keywords": ["Sepatu Wakai", "Wakai Indonesia", "Wakai GYOU", "Wakai Shoes"],
+      "social_handles": [
+        "@wakaiindonesia"
+      ],
+      "alias_keywords": [
+        "Sepatu Wakai",
+        "Wakai Indonesia",
+        "Wakai GYOU",
+        "Wakai Shoes"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -621,8 +921,16 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@geoff_max", "@geoffmax_bandung"],
-      "alias_keywords": ["Geoff Max", "Sepatu Geoff Max", "GMX Footwear", "Geoff Max Bandung"],
+      "social_handles": [
+        "@geoff_max",
+        "@geoffmax_bandung"
+      ],
+      "alias_keywords": [
+        "Geoff Max",
+        "Sepatu Geoff Max",
+        "GMX Footwear",
+        "Geoff Max Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -635,8 +943,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@pieroindonesia"],
-      "alias_keywords": ["Sepatu Piero", "Piero Indonesia", "Piero Jogger", "Piero Sneakers"],
+      "social_handles": [
+        "@pieroindonesia"
+      ],
+      "alias_keywords": [
+        "Sepatu Piero",
+        "Piero Indonesia",
+        "Piero Jogger",
+        "Piero Sneakers"
+      ],
       "rss_locale": "id"
     },
     {
@@ -652,8 +967,15 @@
         "https://jimjoker.co.id/products.json?limit=15",
         "https://jimjoker.co.id/blogs/news.atom"
       ],
-      "social_handles": ["@jimjoker.official"],
-      "alias_keywords": ["Jim Joker", "Sepatu Jim Joker", "Sandal Jim Joker", "Jim Joker Indonesia"],
+      "social_handles": [
+        "@jimjoker.official"
+      ],
+      "alias_keywords": [
+        "Jim Joker",
+        "Sepatu Jim Joker",
+        "Sandal Jim Joker",
+        "Jim Joker Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -669,8 +991,15 @@
         "https://www.prabu.id/products.json?limit=15",
         "https://www.prabu.id/blogs/event.atom"
       ],
-      "social_handles": ["@prabu.indonesia"],
-      "alias_keywords": ["Prabu Indonesia", "Sepatu Prabu", "Prabu For Her", "Prabu Footwear"],
+      "social_handles": [
+        "@prabu.indonesia"
+      ],
+      "alias_keywords": [
+        "Prabu Indonesia",
+        "Sepatu Prabu",
+        "Prabu For Her",
+        "Prabu Footwear"
+      ],
       "rss_locale": "id"
     },
     {
@@ -685,8 +1014,14 @@
       "crawl_endpoints": [
         "https://www.krisbow.com/sitemap.xml"
       ],
-      "social_handles": ["@krisbowindonesia"],
-      "alias_keywords": ["Sepatu Safety Krisbow", "Krisbow Safety Shoes", "Krisbow Safety Boots"],
+      "social_handles": [
+        "@krisbowindonesia"
+      ],
+      "alias_keywords": [
+        "Sepatu Safety Krisbow",
+        "Krisbow Safety Shoes",
+        "Krisbow Safety Boots"
+      ],
       "rss_locale": "id"
     },
     {
@@ -702,8 +1037,15 @@
         "https://www.safetyshoe.com/wp-json/wp/v2/posts?per_page=10",
         "https://www.safetyshoe.com/sitemap_index.xml"
       ],
-      "social_handles": ["@droshasafetyshoes"],
-      "alias_keywords": ["Dr. OSHA", "Dr OSHA Safety Shoes", "Sepatu Safety Dr OSHA", "PT OSHA Asia"],
+      "social_handles": [
+        "@droshasafetyshoes"
+      ],
+      "alias_keywords": [
+        "Dr. OSHA",
+        "Dr OSHA Safety Shoes",
+        "Sepatu Safety Dr OSHA",
+        "PT OSHA Asia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -716,8 +1058,16 @@
       "platform_hint": "news_only",
       "official_url": "https://www.sportsstation.id/astec.html",
       "crawl_endpoints": [],
-      "social_handles": ["@astec.official"],
-      "alias_keywords": ["Sepatu Astec", "Astec Basket", "Astec Lundgren", "Astec Shoes", "Alan Susy Technology"],
+      "social_handles": [
+        "@astec.official"
+      ],
+      "alias_keywords": [
+        "Sepatu Astec",
+        "Astec Basket",
+        "Astec Lundgren",
+        "Astec Shoes",
+        "Alan Susy Technology"
+      ],
       "rss_locale": "id"
     },
     {
@@ -732,8 +1082,16 @@
       "crawl_endpoints": [
         "https://www.ballerbro.com/sitemap.xml"
       ],
-      "social_handles": ["@ballerbro_id"],
-      "alias_keywords": ["Ballerbro", "Sepatu Basket Ballerbro", "Ballerbro BB4", "Ballerbro BB5", "Ballerbro Strongz"],
+      "social_handles": [
+        "@ballerbro_id"
+      ],
+      "alias_keywords": [
+        "Ballerbro",
+        "Sepatu Basket Ballerbro",
+        "Ballerbro BB4",
+        "Ballerbro BB5",
+        "Ballerbro Strongz"
+      ],
       "rss_locale": "id"
     },
     {
@@ -749,8 +1107,15 @@
         "https://shopatblow.com/products.json?limit=15",
         "https://shopatblow.com/collections"
       ],
-      "social_handles": ["@shopatblow"],
-      "alias_keywords": ["Shop at Blow", "Shopatblow", "Sepatu Blow", "BLOW Footwear"],
+      "social_handles": [
+        "@shopatblow"
+      ],
+      "alias_keywords": [
+        "Shop at Blow",
+        "Shopatblow",
+        "Sepatu Blow",
+        "BLOW Footwear"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -766,8 +1131,15 @@
         "https://elizabeth.co.id/wp-json/wc/store/v1/products?per_page=15",
         "https://elizabeth.co.id/product-category/collections/"
       ],
-      "social_handles": ["@elizabeth_ez"],
-      "alias_keywords": ["Sepatu Elizabeth", "Elizabeth Shoes", "Sandal Elizabeth", "Elizabeth Bandung"],
+      "social_handles": [
+        "@elizabeth_ez"
+      ],
+      "alias_keywords": [
+        "Sepatu Elizabeth",
+        "Elizabeth Shoes",
+        "Sandal Elizabeth",
+        "Elizabeth Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -783,8 +1155,15 @@
         "https://adorableprojects.store/wp-json/wc/store/v1/products?per_page=15",
         "https://adorableprojects.store/product-category/footwear/"
       ],
-      "social_handles": ["@adorableprojects.official", "@adorableprojectsofficial"],
-      "alias_keywords": ["Adorable Projects", "Sepatu Adorable Projects", "Adorable Projects Bandung"],
+      "social_handles": [
+        "@adorableprojects.official",
+        "@adorableprojectsofficial"
+      ],
+      "alias_keywords": [
+        "Adorable Projects",
+        "Sepatu Adorable Projects",
+        "Adorable Projects Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -800,8 +1179,14 @@
         "https://mksshoes.com/sitemap.xml",
         "https://mksshoes.com/shop"
       ],
-      "social_handles": ["@mksshoes"],
-      "alias_keywords": ["MKS Shoes", "Sepatu MKS", "MKS Bandung"],
+      "social_handles": [
+        "@mksshoes"
+      ],
+      "alias_keywords": [
+        "MKS Shoes",
+        "Sepatu MKS",
+        "MKS Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -817,8 +1202,15 @@
         "https://www.mdrstore.com/sitemap.xml",
         "https://www.mdrstore.com/61-shoes"
       ],
-      "social_handles": ["@maderofficial"],
-      "alias_keywords": ["MADER Shoes", "Sepatu MADER", "MADER Jakarta", "mdrstore"],
+      "social_handles": [
+        "@maderofficial"
+      ],
+      "alias_keywords": [
+        "MADER Shoes",
+        "Sepatu MADER",
+        "MADER Jakarta",
+        "mdrstore"
+      ],
       "rss_locale": "id"
     },
     {
@@ -834,8 +1226,14 @@
         "https://nappamilano.id/products.json?limit=15",
         "https://nappamilano.id/sitemap_products_1.xml"
       ],
-      "social_handles": ["@nappamilano"],
-      "alias_keywords": ["Nappa Milano", "Sepatu Nappa Milano", "Nappa Milano Shoes"],
+      "social_handles": [
+        "@nappamilano"
+      ],
+      "alias_keywords": [
+        "Nappa Milano",
+        "Sepatu Nappa Milano",
+        "Nappa Milano Shoes"
+      ],
       "rss_locale": "id"
     },
     {
@@ -851,8 +1249,14 @@
         "https://www.porteegoods.com/sitemap.xml",
         "https://www.porteegoods.com/products"
       ],
-      "social_handles": ["@porteegoods"],
-      "alias_keywords": ["Portee Goods", "Sepatu Portee Goods", "Portee Goods Bandung"],
+      "social_handles": [
+        "@porteegoods"
+      ],
+      "alias_keywords": [
+        "Portee Goods",
+        "Sepatu Portee Goods",
+        "Portee Goods Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -865,8 +1269,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@donatelloshoes"],
-      "alias_keywords": ["Sepatu Donatello", "House of Donatello", "Donatello Shoes", "Donatello Bandung"],
+      "social_handles": [
+        "@donatelloshoes"
+      ],
+      "alias_keywords": [
+        "Sepatu Donatello",
+        "House of Donatello",
+        "Donatello Shoes",
+        "Donatello Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -879,8 +1290,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@ando.indonesia"],
-      "alias_keywords": ["Sepatu Ando", "Sandal Ando", "Ando Indonesia", "Ando Footwear"],
+      "social_handles": [
+        "@ando.indonesia"
+      ],
+      "alias_keywords": [
+        "Sepatu Ando",
+        "Sandal Ando",
+        "Ando Indonesia",
+        "Ando Footwear"
+      ],
       "rss_locale": "id"
     },
     {
@@ -895,8 +1313,14 @@
       "crawl_endpoints": [
         "https://tomkins.id/sitemap.xml"
       ],
-      "social_handles": ["@tomkinsshoes"],
-      "alias_keywords": ["Sepatu Tomkins", "Tomkins Shoes", "Tomkins Indonesia"],
+      "social_handles": [
+        "@tomkinsshoes"
+      ],
+      "alias_keywords": [
+        "Sepatu Tomkins",
+        "Tomkins Shoes",
+        "Tomkins Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -911,8 +1335,14 @@
       "crawl_endpoints": [
         "https://yongkikomaladiofficial.com/sitemap.xml"
       ],
-      "social_handles": ["@yongkikomaladi_official"],
-      "alias_keywords": ["Yongki Komaladi", "Sepatu Yongki Komaladi", "Sandal Yongki Komaladi"],
+      "social_handles": [
+        "@yongkikomaladi_official"
+      ],
+      "alias_keywords": [
+        "Yongki Komaladi",
+        "Sepatu Yongki Komaladi",
+        "Sandal Yongki Komaladi"
+      ],
       "rss_locale": "id"
     },
     {
@@ -925,8 +1355,14 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@ginomariani"],
-      "alias_keywords": ["Gino Mariani", "Sepatu Gino Mariani", "Gino Mariani Indonesia"],
+      "social_handles": [
+        "@ginomariani"
+      ],
+      "alias_keywords": [
+        "Gino Mariani",
+        "Sepatu Gino Mariani",
+        "Gino Mariani Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -942,8 +1378,15 @@
         "https://www.heiden.id/products.json?limit=15",
         "https://www.heiden.id/collections"
       ],
-      "social_handles": ["@heidenheritage"],
-      "alias_keywords": ["Heiden Heritage", "Sepatu Heiden Heritage", "HRTG Sneakers", "Heiden Aegis"],
+      "social_handles": [
+        "@heidenheritage"
+      ],
+      "alias_keywords": [
+        "Heiden Heritage",
+        "Sepatu Heiden Heritage",
+        "HRTG Sneakers",
+        "Heiden Aegis"
+      ],
       "rss_locale": "id"
     },
     {
@@ -959,8 +1402,15 @@
         "https://jacksonshoes.id/products.json?limit=15",
         "https://jacksonshoes.id/sitemap_products_1.xml"
       ],
-      "social_handles": ["@jacksonshoes.id"],
-      "alias_keywords": ["Jackson Shoes", "Sepatu Jackson", "Jackson Footwear", "Jackson Active"],
+      "social_handles": [
+        "@jacksonshoes.id"
+      ],
+      "alias_keywords": [
+        "Jackson Shoes",
+        "Sepatu Jackson",
+        "Jackson Footwear",
+        "Jackson Active"
+      ],
       "rss_locale": "id"
     },
     {
@@ -974,7 +1424,12 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Sepatu Kodachi", "Kodachi 8111", "Kodachi Shoes", "Kodachi Bandung"],
+      "alias_keywords": [
+        "Sepatu Kodachi",
+        "Kodachi 8111",
+        "Kodachi Shoes",
+        "Kodachi Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -990,8 +1445,15 @@
         "https://www.johnson.id/sitemap.xml",
         "https://www.johnson.id/products"
       ],
-      "social_handles": ["@sepatujohnson"],
-      "alias_keywords": ["Sepatu Johnson", "Johnson Indonesia", "Johnson Sneakers", "Johnson Galaxy Pro"],
+      "social_handles": [
+        "@sepatujohnson"
+      ],
+      "alias_keywords": [
+        "Sepatu Johnson",
+        "Johnson Indonesia",
+        "Johnson Sneakers",
+        "Johnson Galaxy Pro"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1007,8 +1469,16 @@
         "https://www.spotec.co.id/products.json?limit=15",
         "https://www.spotec.co.id/collections/new-arrival/products.json?limit=15"
       ],
-      "social_handles": ["@spotec.id"],
-      "alias_keywords": ["Spotec", "Sepatu Spotec", "Spotec Indonesia", "Spotec Comfort Wave", "Spotec Basketball"],
+      "social_handles": [
+        "@spotec.id"
+      ],
+      "alias_keywords": [
+        "Spotec",
+        "Sepatu Spotec",
+        "Spotec Indonesia",
+        "Spotec Comfort Wave",
+        "Spotec Basketball"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1021,8 +1491,16 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@calci_indonesia"],
-      "alias_keywords": ["Sepatu Calci", "Calci Indonesia", "Calci Futsal", "Calci Voltrix", "Calci Bomsala"],
+      "social_handles": [
+        "@calci_indonesia"
+      ],
+      "alias_keywords": [
+        "Sepatu Calci",
+        "Calci Indonesia",
+        "Calci Futsal",
+        "Calci Voltrix",
+        "Calci Bomsala"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1038,8 +1516,15 @@
         "https://enkai.id/wp-json/wp/v2/posts?per_page=10",
         "https://enkai.id/sitemap_index.xml"
       ],
-      "social_handles": ["@enkai.id"],
-      "alias_keywords": ["Sepatu Enkai", "Enkai Indonesia", "Enkai Futsal", "Enkai Lightning Copa"],
+      "social_handles": [
+        "@enkai.id"
+      ],
+      "alias_keywords": [
+        "Sepatu Enkai",
+        "Enkai Indonesia",
+        "Enkai Futsal",
+        "Enkai Lightning Copa"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1054,8 +1539,15 @@
       "crawl_endpoints": [
         "https://www.safetyranger.co.id/sitemap.xml"
       ],
-      "social_handles": ["@safetyranger.id"],
-      "alias_keywords": ["Safety Ranger", "Sepatu Safety Ranger", "Safety Ranger Bima", "Safety Ranger Hanoman"],
+      "social_handles": [
+        "@safetyranger.id"
+      ],
+      "alias_keywords": [
+        "Safety Ranger",
+        "Sepatu Safety Ranger",
+        "Safety Ranger Bima",
+        "Safety Ranger Hanoman"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1069,7 +1561,12 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Kent Safety Shoes", "Sepatu Safety Kent", "Kent Safety Java", "Kent Safety Borneo"],
+      "alias_keywords": [
+        "Kent Safety Shoes",
+        "Sepatu Safety Kent",
+        "Kent Safety Java",
+        "Kent Safety Borneo"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1085,8 +1582,14 @@
         "https://petrova.co.id/wp-json/wp/v2/posts?per_page=10",
         "https://petrova.co.id/sitemap_index.xml"
       ],
-      "social_handles": ["@petrovasafetyboots"],
-      "alias_keywords": ["Petrova Safety", "Sepatu Safety Petrova", "Petrova Safety Boots"],
+      "social_handles": [
+        "@petrovasafetyboots"
+      ],
+      "alias_keywords": [
+        "Petrova Safety",
+        "Sepatu Safety Petrova",
+        "Petrova Safety Boots"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1101,8 +1604,14 @@
       "crawl_endpoints": [
         "https://www.zandilac.com/sitemap.xml"
       ],
-      "social_handles": ["@zandilac"],
-      "alias_keywords": ["Zandilac", "Sandal Zandilac", "Sepatu Zandilac"],
+      "social_handles": [
+        "@zandilac"
+      ],
+      "alias_keywords": [
+        "Zandilac",
+        "Sandal Zandilac",
+        "Sepatu Zandilac"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1118,8 +1627,15 @@
         "https://yumeida.co.id/wp-json/wp/v2/posts?per_page=10",
         "https://yumeida.co.id/sitemap_index.xml"
       ],
-      "social_handles": ["@yumeida.official"],
-      "alias_keywords": ["Yumeida", "Sandal Yumeida", "Sepatu Yumeida", "PT Yumeida Utama"],
+      "social_handles": [
+        "@yumeida.official"
+      ],
+      "alias_keywords": [
+        "Yumeida",
+        "Sandal Yumeida",
+        "Sepatu Yumeida",
+        "PT Yumeida Utama"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1135,8 +1651,15 @@
         "https://www.neckermann.co.id/sitemap.xml",
         "https://www.neckermann.co.id/collection/man"
       ],
-      "social_handles": ["@neckermann_id"],
-      "alias_keywords": ["Neckermann", "Sandal Neckermann", "Sepatu Neckermann", "Neckermann Indonesia"],
+      "social_handles": [
+        "@neckermann_id"
+      ],
+      "alias_keywords": [
+        "Neckermann",
+        "Sandal Neckermann",
+        "Sepatu Neckermann",
+        "Neckermann Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1150,7 +1673,12 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Weidenmann", "Sepatu Weidenmann", "Sepatu Gunung Weidenmann", "Sandal Weidenmann"],
+      "alias_keywords": [
+        "Weidenmann",
+        "Sepatu Weidenmann",
+        "Sepatu Gunung Weidenmann",
+        "Sandal Weidenmann"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1163,8 +1691,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@outdoorpro"],
-      "alias_keywords": ["Outdoor Pro", "Sepatu Outdoor Pro", "Sandal Outdoor Pro", "Outdoor Pro Enduro"],
+      "social_handles": [
+        "@outdoorpro"
+      ],
+      "alias_keywords": [
+        "Outdoor Pro",
+        "Sepatu Outdoor Pro",
+        "Sandal Outdoor Pro",
+        "Outdoor Pro Enduro"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1179,8 +1714,16 @@
       "crawl_endpoints": [
         "https://rubtrack.co.id/sitemap.xml"
       ],
-      "social_handles": ["@rubtrack.id"],
-      "alias_keywords": ["Rubtrack", "Sepatu Rubtrack", "Sepatu Gunung Rubtrack", "Rubtrack Papandayan", "Rubtrack Nova"],
+      "social_handles": [
+        "@rubtrack.id"
+      ],
+      "alias_keywords": [
+        "Rubtrack",
+        "Sepatu Rubtrack",
+        "Sepatu Gunung Rubtrack",
+        "Rubtrack Papandayan",
+        "Rubtrack Nova"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1196,8 +1739,14 @@
         "https://junkardcompany.com/wp-json/wc/store/v1/products?per_page=15",
         "https://junkardcompany.com/wp-json/wp/v2/posts?per_page=10"
       ],
-      "social_handles": ["@junkardcompany"],
-      "alias_keywords": ["Junkard Company", "Junkard Boots", "Junkard Bandung"],
+      "social_handles": [
+        "@junkardcompany"
+      ],
+      "alias_keywords": [
+        "Junkard Company",
+        "Junkard Boots",
+        "Junkard Bandung"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -1210,8 +1759,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@renavgoodsco"],
-      "alias_keywords": ["Renav Goods", "Renav Goods Co", "Renav Boots", "Renav Footwear"],
+      "social_handles": [
+        "@renavgoodsco"
+      ],
+      "alias_keywords": [
+        "Renav Goods",
+        "Renav Goods Co",
+        "Renav Boots",
+        "Renav Footwear"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -1227,8 +1783,15 @@
         "https://faytofficial.com/products.json?limit=15",
         "https://faytofficial.com/sitemap_products_1.xml"
       ],
-      "social_handles": ["@fayt.official"],
-      "alias_keywords": ["FAYT Official", "Sepatu FAYT", "Sandal FAYT", "FAYT Shoes"],
+      "social_handles": [
+        "@fayt.official"
+      ],
+      "alias_keywords": [
+        "FAYT Official",
+        "Sepatu FAYT",
+        "Sandal FAYT",
+        "FAYT Shoes"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1241,8 +1804,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@sovella.id"],
-      "alias_keywords": ["Sovella", "Sepatu Sovella", "Sandal Sovella", "Sovella Indonesia"],
+      "social_handles": [
+        "@sovella.id"
+      ],
+      "alias_keywords": [
+        "Sovella",
+        "Sepatu Sovella",
+        "Sandal Sovella",
+        "Sovella Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1257,8 +1827,15 @@
       "crawl_endpoints": [
         "https://vivinici.com/sitemap.xml"
       ],
-      "social_handles": ["@vivinici.official.shop"],
-      "alias_keywords": ["VIVI NICI", "Sepatu VIVI NICI", "Sandal VIVI NICI", "Vivinici"],
+      "social_handles": [
+        "@vivinici.official.shop"
+      ],
+      "alias_keywords": [
+        "VIVI NICI",
+        "Sepatu VIVI NICI",
+        "Sandal VIVI NICI",
+        "Vivinici"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1271,8 +1848,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@urbancopakuwonsby"],
-      "alias_keywords": ["Urban&Co Shoes", "Sepatu Urban&Co", "Urban and Co Sepatu", "Sandal Urban&Co"],
+      "social_handles": [
+        "@urbancopakuwonsby"
+      ],
+      "alias_keywords": [
+        "Urban&Co Shoes",
+        "Sepatu Urban&Co",
+        "Urban and Co Sepatu",
+        "Sandal Urban&Co"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1288,14 +1872,21 @@
         "https://tltsn.com/wp-json/wp/v2/posts?per_page=10",
         "https://tltsn.com/sitemap_index.xml"
       ],
-      "social_handles": ["@tltsnid"],
-      "alias_keywords": ["The Little Things She Needs", "TLTSN Shoes", "Sepatu TLTSN", "TLTSN Indonesia"],
+      "social_handles": [
+        "@tltsnid"
+      ],
+      "alias_keywords": [
+        "The Little Things She Needs",
+        "TLTSN Shoes",
+        "Sepatu TLTSN",
+        "TLTSN Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
       "rank": 81,
       "id": "gats",
-      "name": "Gats",
+      "name": "GATS",
       "category": "Formal/Dress",
       "city": "Bandung",
       "status": "active",
@@ -1303,7 +1894,12 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Sepatu Gats", "Sandal Gats", "Gats Leather", "Gats Bandung"],
+      "alias_keywords": [
+        "Sepatu GATS",
+        "Sandal GATS",
+        "GATS Leather",
+        "GATS Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1319,8 +1915,15 @@
         "https://pakalolo.id/products.json?limit=15",
         "https://pakalolo.id/collections/sepatu/products.json?limit=15"
       ],
-      "social_handles": ["@pakaloloboots"],
-      "alias_keywords": ["Pakalolo Boots", "Sepatu Pakalolo", "Sandal Pakalolo", "Pakalolo Indonesia"],
+      "social_handles": [
+        "@pakaloloboots"
+      ],
+      "alias_keywords": [
+        "Pakalolo Boots",
+        "Sepatu Pakalolo",
+        "Sandal Pakalolo",
+        "Pakalolo Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1336,8 +1939,15 @@
         "https://fycfootwear.com/products.json?limit=15",
         "https://fycfootwear.com/sitemap_products_1.xml"
       ],
-      "social_handles": ["@fycfootwear"],
-      "alias_keywords": ["FYC Footwear", "Forever Young Crew", "Sepatu FYC", "FYC Bandung"],
+      "social_handles": [
+        "@fycfootwear"
+      ],
+      "alias_keywords": [
+        "FYC Footwear",
+        "Forever Young Crew",
+        "Sepatu FYC",
+        "FYC Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1352,8 +1962,16 @@
       "crawl_endpoints": [
         "https://saintbarkleyshoes.com/sitemap.xml"
       ],
-      "social_handles": ["@saintbarkley", "@sbcatalogue"],
-      "alias_keywords": ["Saint Barkley", "Sepatu Saint Barkley", "Saint Barkley Shoes", "Saint Barkley Bandung"],
+      "social_handles": [
+        "@saintbarkley",
+        "@sbcatalogue"
+      ],
+      "alias_keywords": [
+        "Saint Barkley",
+        "Sepatu Saint Barkley",
+        "Saint Barkley Shoes",
+        "Saint Barkley Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1366,8 +1984,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@exodos57"],
-      "alias_keywords": ["Exodos57", "Sepatu Exodos57", "Exodos 57", "Exodos57 Bandung"],
+      "social_handles": [
+        "@exodos57"
+      ],
+      "alias_keywords": [
+        "Exodos57",
+        "Sepatu Exodos57",
+        "Exodos 57",
+        "Exodos57 Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1383,8 +2008,14 @@
         "https://finecounsel.id/products.json?limit=15",
         "https://finecounsel.id/sitemap_products_1.xml"
       ],
-      "social_handles": ["@finecounsel.id"],
-      "alias_keywords": ["Fine Counsel", "Sepatu Fine Counsel", "Fine Counsel Indonesia"],
+      "social_handles": [
+        "@finecounsel.id"
+      ],
+      "alias_keywords": [
+        "Fine Counsel",
+        "Sepatu Fine Counsel",
+        "Fine Counsel Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1397,8 +2028,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@loggo.id"],
-      "alias_keywords": ["Sepatu Loggo", "Loggo Shoes", "Loggo Indonesia", "PT Violatama Inti Sejati"],
+      "social_handles": [
+        "@loggo.id"
+      ],
+      "alias_keywords": [
+        "Sepatu Loggo",
+        "Loggo Shoes",
+        "Loggo Indonesia",
+        "PT Violatama Inti Sejati"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1412,7 +2050,11 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Sepatu Kasogi", "Kasogi Shoes", "Kasogi Indonesia"],
+      "alias_keywords": [
+        "Sepatu Kasogi",
+        "Kasogi Shoes",
+        "Kasogi Indonesia"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1426,7 +2068,13 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Larocking", "Sepatu Larocking", "Larocking Arkas", "Larocking Artemis", "Larocking Vortex"],
+      "alias_keywords": [
+        "Larocking",
+        "Sepatu Larocking",
+        "Larocking Arkas",
+        "Larocking Artemis",
+        "Larocking Vortex"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1439,8 +2087,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@declan.id"],
-      "alias_keywords": ["Declan Studios", "Sepatu Declan", "Declan Summit", "Declan Boots"],
+      "social_handles": [
+        "@declan.id"
+      ],
+      "alias_keywords": [
+        "Declan Studios",
+        "Sepatu Declan",
+        "Declan Summit",
+        "Declan Boots"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1455,8 +2110,15 @@
       "crawl_endpoints": [
         "https://elfsactive.co.id/sitemap.xml"
       ],
-      "social_handles": ["@elfsactive"],
-      "alias_keywords": ["Elfs Active", "Sepatu Elfs Active", "Elfs Active Atlas", "Elfs Active Trailblazer"],
+      "social_handles": [
+        "@elfsactive"
+      ],
+      "alias_keywords": [
+        "Elfs Active",
+        "Sepatu Elfs Active",
+        "Elfs Active Atlas",
+        "Elfs Active Trailblazer"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1470,7 +2132,12 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Hipzo", "Sepatu Hipzo", "Sepatu Gunung Hipzo", "Sandal Hipzo"],
+      "alias_keywords": [
+        "Hipzo",
+        "Sepatu Hipzo",
+        "Sepatu Gunung Hipzo",
+        "Sandal Hipzo"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1486,8 +2153,15 @@
         "https://www.lavio.id/sitemap.xml",
         "https://www.lavio.id/product/category/lavio-footwear"
       ],
-      "social_handles": ["@laviofootwear"],
-      "alias_keywords": ["Lavio Footwear", "Sepatu Lavio", "Lavio Safety", "Lavio Boots"],
+      "social_handles": [
+        "@laviofootwear"
+      ],
+      "alias_keywords": [
+        "Lavio Footwear",
+        "Sepatu Lavio",
+        "Lavio Safety",
+        "Lavio Boots"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1500,8 +2174,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@zethrosports"],
-      "alias_keywords": ["Zethro Sports", "Sepatu Futsal Zethro", "Zethro Futsal", "Zethro MVP"],
+      "social_handles": [
+        "@zethrosports"
+      ],
+      "alias_keywords": [
+        "Zethro Sports",
+        "Sepatu Futsal Zethro",
+        "Zethro Futsal",
+        "Zethro MVP"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1515,7 +2196,13 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Sepatu APHA", "Sepatu Bola APHA", "APHA Icarus", "APHA Genesis", "APHA Futsal"],
+      "alias_keywords": [
+        "Sepatu APHA",
+        "Sepatu Bola APHA",
+        "APHA Icarus",
+        "APHA Genesis",
+        "APHA Futsal"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1530,8 +2217,15 @@
       "crawl_endpoints": [
         "https://camou.id/sitemap.xml"
       ],
-      "social_handles": ["@camousandal.sg"],
-      "alias_keywords": ["Sandal Camou", "Camou Footwear", "Camou Indonesia", "Camou Bandung"],
+      "social_handles": [
+        "@camousandal.sg"
+      ],
+      "alias_keywords": [
+        "Sandal Camou",
+        "Camou Footwear",
+        "Camou Indonesia",
+        "Camou Bandung"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -1544,8 +2238,15 @@
       "platform_hint": "news_only",
       "official_url": null,
       "crawl_endpoints": [],
-      "social_handles": ["@nah.project"],
-      "alias_keywords": ["NAH Project", "Sepatu NAH Project", "NAH Project FlexKnit", "NAH Project Bandung"],
+      "social_handles": [
+        "@nah.project"
+      ],
+      "alias_keywords": [
+        "NAH Project",
+        "Sepatu NAH Project",
+        "NAH Project FlexKnit",
+        "NAH Project Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1559,7 +2260,11 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Edward Forrer", "Sepatu Edward Forrer", "Edward Forrer Bandung"],
+      "alias_keywords": [
+        "Edward Forrer",
+        "Sepatu Edward Forrer",
+        "Edward Forrer Bandung"
+      ],
       "rss_locale": "id"
     },
     {
@@ -1573,7 +2278,11 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Chevalier Boots", "Chevalier Bandung", "Chevalier Shoes Indonesia"],
+      "alias_keywords": [
+        "Chevalier Boots",
+        "Chevalier Bandung",
+        "Chevalier Shoes Indonesia"
+      ],
       "rss_locale": "id+en"
     },
     {
@@ -1587,7 +2296,11 @@
       "official_url": null,
       "crawl_endpoints": [],
       "social_handles": [],
-      "alias_keywords": ["Sepatu Dragonfly", "Sepatu Capung", "Dragonfly Shoes Indonesia"],
+      "alias_keywords": [
+        "Sepatu Dragonfly",
+        "Sepatu Capung",
+        "Dragonfly Shoes Indonesia"
+      ],
       "rss_locale": "id"
     }
   ]

@@ -1,0 +1,12 @@
+{
+  "note": "Manual corrections applied on every crawl and by the 'Import manual assets' workflow. Key = card ID (shown at the bottom of each card's detail screen in the app).",
+  "how_to": {
+    "images": "Replace a card's photos (max 3): https URLs or 'drive:<Google Drive file id>' (file shared 'Anyone with the link').",
+    "hide_images": "true = remove all photos (the card shows the brand logo instead).",
+    "hidden": "true = remove the card from the app entirely.",
+    "model_name / summary / sizes_available / price_idr / official_url / category / materials": "Correct those fields.",
+    "blocked_images": "Exact image URLs that must never be shown on any card."
+  },
+  "items": {},
+  "blocked_images": []
+}

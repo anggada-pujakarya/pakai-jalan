@@ -1,5 +1,6 @@
 package net.pujakarya.pakaijalan.ui.screens
 
+import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -55,7 +56,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -223,6 +226,23 @@ private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?) {
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
+    CardIdRow(item.id)
+}
+
+/** Card ID (tap to copy) — quote it when asking for a manual fix (wrong photo, name, etc.). */
+@Composable
+private fun CardIdRow(id: String) {
+    val clipboard = LocalClipboardManager.current
+    val context = LocalContext.current
+    Text(
+        text = "Card ID: $id  ·  tap to copy",
+        style = MonoSmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.clickable {
+            clipboard.setText(AnnotatedString(id))
+            Toast.makeText(context, "Card ID copied", Toast.LENGTH_SHORT).show()
+        },
+    )
 }
 
 @Composable
