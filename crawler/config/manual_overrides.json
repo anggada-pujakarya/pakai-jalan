@@ -7,6 +7,16 @@
     "model_name / summary / sizes_available / price_idr / official_url / category / materials": "Correct those fields.",
     "blocked_images": "Exact image URLs that must never be shown on any card."
   },
-  "items": {},
-  "blocked_images": []
+  "items": {
+    "ardiles-x-2timestoo-2026": {
+      "images": [
+        "https://2timestoo.com/products/conventry-2-timestoo-sneakers-2timestoo-x-ardiles-1?variant=50541343146221"
+      ]
+    }
+  },
+  "blocked_images": [
+    "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/coventry-2-PTH_1_1787047316447.webp",
+    "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/coventry-2-PTH_2_1787047316521.webp",
+    "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/coventry-2-PTH_4_1787047316562.webp"
+  ]
 }
