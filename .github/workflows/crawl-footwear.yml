@@ -33,6 +33,8 @@ jobs:
       HAS_DATA_TOKEN: ${{ secrets.DATA_REPO_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main   # latest main (not the triggering commit), so commits from the other data job never conflict
 
       - uses: actions/setup-python@v5
         with:
@@ -108,9 +110,11 @@ jobs:
           fi
           git commit -m "data: crawl $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do
-            git pull --rebase --autostash origin main && git push origin HEAD:main && break
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done
+          echo "::error::could not push data commit"; exit 1
 
       - name: Mirror data to public data repo (optional)
         if: env.DATA_REPO != '' && env.HAS_DATA_TOKEN == 'true'
