@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0.0",
   "crawl_count_date": "2026-12-05",
-  "crawl_count_today": 2,
+  "crawl_count_today": 3,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-05T08:45:47Z",
+  "last_crawl_at": "2026-12-05T10:49:14Z",
   "last_crawl_date_local": "2026-12-05",
-  "duration_seconds": 191.1,
+  "duration_seconds": 183.9,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 34,
-    "rss_items": 89,
-    "brand_site_candidates": 214,
+    "rss_items": 87,
+    "brand_site_candidates": 213,
     "news_candidates": 20,
     "feed_items": 99,
     "other_local_recent": 3,
@@ -21,38 +21,38 @@
     "pending_review": 0,
     "rejections": {
       "no identifiable brand": 22,
-      "no footwear context": 19,
-      "no release/model signal": 14,
-      "listicle / roundup": 11,
+      "no footwear context": 18,
+      "no release/model signal": 13,
+      "listicle / roundup": 10,
       "blocklisted primary brand": 4,
-      "blocklisted brand in product title": 1,
-      "brand not in headline": 1
+      "brand not in headline": 2,
+      "blocklisted brand in product title": 1
     },
     "validation_errors": []
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 65,
+      "article_extractor.cache_hit": 67,
       "article_extractor.errors": 18,
-      "article_extractor.ok": 4,
-      "article_extractor.requests": 24,
+      "article_extractor.ok": 2,
+      "article_extractor.requests": 20,
       "article_extractor.title_mismatch": 2,
       "article_extractor_retry.errors": 18,
-      "article_extractor_retry.requests": 20,
-      "brand_crawler.candidates": 215,
+      "article_extractor_retry.requests": 18,
+      "brand_crawler.candidates": 214,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
       "brand_page.requests": 109,
       "brand_shopify.errors": 29,
-      "brand_shopify.non_footwear": 56,
+      "brand_shopify.non_footwear": 55,
       "brand_shopify.not_json": 6,
       "brand_shopify.probe_miss": 30,
-      "brand_shopify.products": 244,
-      "brand_shopify.requests": 62,
+      "brand_shopify.products": 245,
+      "brand_shopify.requests": 63,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 80,
-      "brand_sitemap.requests": 81,
+      "brand_sitemap.pages": 79,
+      "brand_sitemap.requests": 82,
       "brand_woo.products": 57,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
@@ -61,16 +61,14 @@
       "brand_wp.requests": 12,
       "enrich.articles": 2,
       "enrich.queries": 7,
-      "enrich.store_photos": 3,
-      "gnews_decoder.cache_hit": 85,
-      "gnews_decoder.library_ok": 4,
+      "gnews_decoder.cache_hit": 87,
       "google_news_rss.dropped_duplicate": 32,
-      "google_news_rss.dropped_old": 937,
-      "google_news_rss.items": 1104,
+      "google_news_rss.dropped_old": 942,
+      "google_news_rss.items": 1106,
       "google_news_rss.queries": 50,
       "google_news_rss.requests": 57,
-      "pipeline.clusters": 167,
-      "suggest.requests": 178
+      "pipeline.clusters": 165,
+      "suggest.requests": 180
     },
     "top_errors": {
       "article_extractor": [
@@ -113,11 +111,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 403 www.genpi.co",
+          "message": "HTTP 403 palpos.disway.id",
           "count": 1
         },
         {
-          "message": "HTTP 403 palpos.disway.id",
+          "message": "HTTP 403 www.genpi.co",
           "count": 1
         },
         {
@@ -169,7 +167,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 400 sagarabootmaker.com",
+          "message": "HTTP 404 aerostreet.co.id",
           "count": 1
         },
         {
