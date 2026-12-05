@@ -110,6 +110,9 @@ def test_model_name_from_headline(miner):
     assert miner.extract_model_name("Ardiles Semakin Diminati Anak Muda", a.display_prefix, [a.name, a.short_name]) is None
     body = "Ardiles merilis Speedy Weedy, sneakers lari baru. Model ini, Speedy Weedy, hadir dalam tiga warna."
     assert miner.extract_model_name("Ardiles Luncurkan Speedy Weedy", a.display_prefix, [a.name, a.short_name], body=body) == "Ardiles Speedy Weedy"
+    js = reg.get("jalan-sriwijaya")
+    assert miner.extract_model_name("Produk Lokal Indonesia: Sepatu Jalan Sriwijaya Laris di Jepang", js.display_prefix,
+                                    [js.name, js.short_name], body="Dijual di Jepang. Pembeli di Jepang suka.") is None
     v2 = reg.get("ventela")
     assert miner.extract_model_name("Ventela Rekomendasi Sepatu Lokal Terbaik", v2.display_prefix, [v2.name, v2.short_name]) is None
 

@@ -49,7 +49,11 @@ GENERIC_DESCRIPTORS = {
     "pelari", "pendaki", "pemain", "atlet", "timnas", "persib", "persija", "hadiah", "promo", "diskon",
     "jalan", "toko", "lokasi", "store", "flagship", "gerai", "outlet", "mall", "plaza", "butik", "showroom",
     "mulai", "ribu", "ribuan", "juta", "jutaan", "persen", "harga", "ukuran", "nomor", "halaman", "all",
+    "jepang", "korea", "china", "tiongkok", "amerika", "eropa", "singapura", "malaysia", "thailand", "vietnam",
+    "australia", "inggris", "prancis", "jerman", "italia", "belanda", "asia", "dunia", "global", "internasional",
+    "nasional", "teknologi", "inovasi", "performa", "performance", "kualitas", "produk", "pasar",
 }
+PLACE_PREPOSITIONS = {"di", "ke", "dari", "in", "at", "from", "to"}
 
 # Non-footwear items not covered by keywords.json (bags, accessories, etc.)
 EXTRA_NON_FOOTWEAR = [
@@ -372,6 +376,12 @@ class TextMiner:
                 cur = []
         if cur:
             runs.append((len(tokens) - len(cur), list(cur)))
+        # A capitalised run right after "di/ke/dari" is a place ("laris di Jepang", "di Pacific Place")
+        runs = [
+            r for r in runs
+            if not (r[0] > 0 and low_tokens[r[0] - 1] in PLACE_PREPOSITIONS
+                    and not any(ev[r[0] + k] == "strong" for k in range(len(r[1]))))
+        ]
         if not runs:
             return None
 

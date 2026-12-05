@@ -114,3 +114,10 @@ Android: open `android/` in Android Studio (JDK 17) or run `./gradlew :app:testD
 - The image filter in `keywords.json` is applied per URL token, so `ads` no longer rejects every `/wp-content/uploads/` image and `icon` no longer rejects `silicone`. Keyword, material and size patterns match whole words only, so `cap` doesn't hit *capung*, `eva` doesn't hit *evaluasi*, and `eu` only matches as a standalone size prefix.
 - *Santalum* (in the brief's #101+ list but missing from the attached JSON) was added to `brands_verified_extra.json` as a Jakarta brand.
 - Crawl caches (decoded URLs, extracted articles) persist between runs via `actions/cache` instead of being committed, which keeps the repo small. `discovered_at` and the earliest `rumor_date` carry over from the previous `feed.json`.
+- **Other Local** keeps the brief's caps and ordering, plus a diversity rule: at most one card per brand in *3 Most Recent* and two in *5 Most Anticipated*, when enough brands are available. When fewer than five real rumors exist, the remaining slots are filled with the highest-buzz items, labelled *Buzz pick (no rumor yet)*.
+- Every decoded Google News link must belong to the RSS item's publisher, and an article whose page title doesn't match the headline is used for its RSS fields only. This guards against attaching one article's images or sources to another headline.
+- Listicles ("7 Rekomendasi Sepatu …") are skipped, because they are roundups rather than single releases. Headline words only become a model name when they look like one (codes such as *R26* or *SS27*, collabs such as *Ardiles x Speedy Weedy*, or proper nouns the article repeats). Otherwise the card uses the headline itself.
+
+## GitHub Actions usage
+
+A crawl takes about 4–7 minutes and an APK build about 3–4 minutes. Three crawls a day comes to roughly 400–650 minutes a month, which fits the 2,000 free minutes a private repo gets on GitHub Free. On a public repo, standard runners are free and unlimited. To crawl less often, edit the `cron` line in `crawl-footwear.yml` (e.g. `'0 */12 * * *'`).

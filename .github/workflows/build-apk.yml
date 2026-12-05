@@ -60,7 +60,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: build-diagnostics
+          name: build-errors
           path: build-errors.txt
           if-no-files-found: ignore
 
@@ -116,26 +116,3 @@ jobs:
         with:
           files: dist/*.apk
           generate_release_notes: true
-
-  # TEMP (bootstrap only): copy failure details to the ci-diagnostics branch for remote debugging.
-  diagnostics:
-    needs: build
-    if: failure()
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: build-diagnostics
-          path: diag
-        continue-on-error: true
-      - name: Push to ci-diagnostics branch
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          mkdir -p out && cp diag/build-errors.txt "out/build-${GITHUB_RUN_NUMBER}.txt" 2>/dev/null || echo "no details" > "out/build-${GITHUB_RUN_NUMBER}.txt"
-          cd out
-          git init -q -b ci-diagnostics
-          git config user.name "pakai-jalan-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add . && git commit -q -m "diagnostics: build ${GITHUB_RUN_NUMBER}"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ci-diagnostics
