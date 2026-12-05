@@ -94,10 +94,13 @@ class FeedParserTest {
     fun parsesBrandsIndex() {
         val brands = FeedParser.parseBrands(
             """{"brands":[{"rank":2,"id":"sepatu-compass","name":"Compass (Sepatu Compass)","short_name":"Compass","city":"Bandung","status":"active"},
-                         {"rank":1,"tier":1,"id":"eiger-adventure","name":"EIGER Adventure","category":"Outdoor & Mountain"}]}"""
+                         {"rank":1,"tier":1,"id":"eiger-adventure","name":"EIGER Adventure","category":"Outdoor & Mountain",
+                          "logo_url":"https://www.eigeradventure.com/logo.svg"}]}"""
         )
         assertEquals(listOf("eiger-adventure", "sepatu-compass"), brands.map { it.id })
         assertEquals(1, brands[1].tier)
         assertEquals("Compass", brands[1].shortName)
+        assertEquals("https://www.eigeradventure.com/logo.svg", brands[0].logoUrl)
+        assertNull(brands[1].logoUrl)
     }
 }

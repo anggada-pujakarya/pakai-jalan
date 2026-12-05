@@ -6,7 +6,7 @@ import os
 from dataclasses import asdict, dataclass, field
 from urllib.parse import urlparse
 
-from common import CACHE_DIR, Health, HttpClient, clean_ws, days_ago, load_json, norm, save_json, to_iso_date, today_jakarta
+from common import BROWSER_UA, CACHE_DIR, Health, HttpClient, clean_ws, days_ago, load_json, norm, save_json, to_iso_date, today_jakarta
 from sources.htmlmeta import (
     content_container, inline_images, jsonld_objects, ld_images, ld_types, meta_content,
     og_image_candidates, published_time, soup_of,
@@ -96,6 +96,13 @@ class ArticleExtractor:
 
     def _fetch(self, url: str, keywords: list[str]) -> ArticleData:
         html = self.http.get_text(url, "article_extractor")
+        if not html:
+            # Some publishers (e.g. disway.id network) answer 403 to bot user agents; retry once as a browser
+            resp = self.http.request("GET", url, "article_extractor_retry", headers={"User-Agent": BROWSER_UA})
+            if resp is not None:
+                if not resp.encoding or resp.encoding.lower() == "iso-8859-1":
+                    resp.encoding = resp.apparent_encoding or "utf-8"
+                html = resp.text
         art = ArticleData(url=url)
         if not html:
             return art

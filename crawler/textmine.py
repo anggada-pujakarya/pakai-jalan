@@ -475,7 +475,11 @@ class TextMiner:
             return False
         # Token-level matching: 'ads' must not reject '/uploads/', 'icon' must not reject 'silicone'
         hay = f"{parsed.netloc.lower()}{path}"
-        tokens = set(re.split(r"[^a-z0-9]+", hay))
+        raw_tokens = set(re.split(r"[^a-z0-9]+", hay))
+        # plural forms count too ("banners", "logos"), plus Indonesian ad/promo markers
+        tokens = raw_tokens | {t[:-1] for t in raw_tokens if t.endswith("s") and len(t) > 3}
+        if tokens & {"iklan", "advertorial", "inject", "sponsored", "thumbnail_default", "promo_banner"}:
+            return False
         for bad in self.img_reject:
             if re.search(r"[^a-z0-9]", bad):
                 if bad in hay:

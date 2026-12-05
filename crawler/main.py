@@ -18,12 +18,12 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from common import (  # noqa: E402
-    Deadline, Health, HttpClient, clean_ws, contains_term, days_ago, norm, now_utc_iso, sentences, slugify,
-    today_jakarta,
+    CACHE_DIR, DATA_DIR, Deadline, Health, HttpClient, clean_ws, contains_term, days_ago, load_json, norm,
+    now_utc_iso, save_json, sentences, slugify, today_jakarta,
 )
 from models import Candidate, Source  # noqa: E402
 from pipeline import builder  # noqa: E402
-from pipeline.deduplicator import cluster_candidates  # noqa: E402
+from pipeline.deduplicator import COLOR_WORDS, cluster_candidates, normalize_model, token_set_ratio  # noqa: E402
 from pipeline.scorer import best_reference_date, composite, mention_velocity, searchability, share_of_voice  # noqa: E402
 from pipeline.verifier import Verifier  # noqa: E402
 from registry import Brand, BrandMatcher, Registry  # noqa: E402
@@ -33,12 +33,16 @@ from sources.google_news_rss import (  # noqa: E402
     DISCOVERY_QUERIES, EN_TOPIC_TERMS, GLOBAL_ARTISAN_IDS, GoogleNewsClient, GoogleNewsDecoder, RssItem,
     build_brand_batches,
 )
+from textmine import GENERIC_DESCRIPTORS, ID_STOPWORDS  # noqa: E402
 from sources.searchability import SuggestClient, headline_density  # noqa: E402
 from textmine import TextMiner  # noqa: E402
 
 log = logging.getLogger("pakai-jalan")
 CRAWLER_VERSION = "1.0.0"
 MAX_ARTICLE_AGE_DAYS = 60
+LOGO_CACHE = os.path.join(CACHE_DIR, "logos.json")
+LOGO_MAX_AGE_DAYS = 14
+ENRICH_QUERIES = 10
 DECODE_BUDGET = 220
 EXTRACT_BUDGET = 200
 
@@ -69,6 +73,8 @@ class Crawler:
         self.pending: list[dict] = []
         self.rejections: dict[str, int] = {}
         self.seen_urls: set[str] = set()
+        self.pool: dict[str, list[dict]] = {}
+        self.logos: dict[str, str] = {}
 
     # ------------------------------------------------------------------ brands
     def selected_brands(self) -> list[Brand]:
@@ -82,8 +88,33 @@ class Crawler:
         crawler = BrandCrawler(self.http, self.miner, self.health, self.deadline)
         out: list[Candidate] = []
         targets = [b for b in brands if b.crawl_endpoints or (b.official_url and b.platform_hint != "news_only")]
+        logo_cache = load_json(LOGO_CACHE, {}) or {}
+        prev_index = load_json(os.path.join(DATA_DIR, "brands_index.json"), {}) or {}
+        prev_logos = {b.get("id"): b.get("logo_url") for b in prev_index.get("brands", []) if b.get("logo_url")}
+
+        def job(b: Brand) -> list[Candidate]:
+            cands = crawler.crawl(b) if b in targets else []
+            if b.is_top_100:
+                hit = logo_cache.get(b.id) or {}
+                age = days_ago(hit.get("ts"))
+                if hit.get("url") and age is not None and age <= LOGO_MAX_AGE_DAYS:
+                    logo = hit["url"]
+                else:
+                    try:
+                        logo = crawler.fetch_logo(b)
+                    except Exception as exc:
+                        self.health.error("brand_logo", f"{type(exc).__name__} {b.id}")
+                        logo = None
+                    logo = logo or prev_logos.get(b.id)
+                    if logo:
+                        logo_cache[b.id] = {"url": logo, "ts": today_jakarta().isoformat()}
+                if logo:
+                    self.logos[b.id] = logo
+            return cands
+
+        jobs = [b for b in brands if b in targets or b.is_top_100]
         with ThreadPoolExecutor(max_workers=6) as pool:
-            futs = {pool.submit(crawler.crawl, b): b for b in targets}
+            futs = {pool.submit(job, b): b for b in jobs}
             for fut in as_completed(futs):
                 b = futs[fut]
                 try:
@@ -97,7 +128,10 @@ class Crawler:
                         out.append(c)
                     else:
                         self._reject(verdict.reason)
-        log.info("brand sites: %d candidates from %d brands", len(out), len(targets))
+        self.pool = crawler.pool
+        save_json(LOGO_CACHE, logo_cache)
+        self.health.inc("brand_logo.found", len(self.logos))
+        log.info("brand sites: %d candidates from %d brands, %d logos", len(out), len(targets), len(self.logos))
         return out
 
     # ------------------------------------------------------------------ news
@@ -194,8 +228,78 @@ class Crawler:
             c = self.article_to_candidate(it, url, art)
             if c is not None:
                 cands.append(c)
+        cands += self.enrich_coverage(cands, decoder, extractor, {i.gn_url for i in ordered})
+        decoder.save()
+        extractor.save()
         log.info("news: %d decoded, %d candidates", len(decoded), len(cands))
         return cands
+
+    # ------------------------------------------------------------------ photo enrichment
+    def enrich_coverage(self, cands: list[Candidate], decoder, extractor, seen_gn: set[str]) -> list[Candidate]:
+        """News cards without photos: search Google News for the exact model name and add other
+        publishers' articles about it (more coverage, and usually an og:image)."""
+        gn = GoogleNewsClient(self.http, self.health)
+        extra: list[Candidate] = []
+        done: set[str] = set()
+        lacking = [c for c in cands if len(c.images) < 2 and c.model_from in ("headline_model", "product")]
+        for c in lacking[:ENRICH_QUERIES]:
+            key = norm(c.model_name)
+            if key in done or self.deadline.expired(reserve=300):
+                continue
+            done.add(key)
+            toks = distinctive_tokens(c.model_name, c.brand_name)
+            if not toks:
+                continue
+            hits = [it for it in gn.search(f'"{c.model_name}" when:60d', "enrich", "id", [c.brand_id])
+                    if it.gn_url not in seen_gn and all(t in norm(it.clean_title) for t in toks)][:3]
+            if not hits:
+                continue
+            for it in hits:
+                seen_gn.add(it.gn_url)
+            urls = decoder.verified(decoder.decode_many([h.gn_url for h in hits], budget=3, deadline=self.deadline),
+                                    {h.gn_url: h.publisher_url for h in hits})
+            for it in hits:
+                url = urls.get(it.gn_url)
+                if not url or url in self.seen_urls:
+                    continue
+                self.seen_urls.add(url)
+                art = extractor.extract(url, [c.brand_name] + toks)
+                nc = self.article_to_candidate(it, url, art)
+                if nc is not None:
+                    extra.append(nc)
+                    self.health.inc("enrich.articles")
+        self.health.inc("enrich.queries", len(done))
+        return extra
+
+    def backfill_from_stores(self, cands: list[Candidate]) -> None:
+        """Give news cards the official product photos when the store sells that model."""
+        for c in cands:
+            if c.from_brand_site or len(c.images) >= 2:
+                continue
+            products = self.pool.get(c.brand_id) or []
+            if not products:
+                continue
+            hay = norm(f"{c.headline} {c.summary}")
+            mkey = normalize_model(c.model_name, set(norm(c.brand_name).split()))
+            best = None
+            for p in products:
+                pkey = normalize_model(p["title"], set(norm(c.brand_name).split()))
+                ptoks = [t for t in pkey.split() if len(t) >= 3 and t not in COLOR_WORDS and t not in GENERIC_DESCRIPTORS]
+                if not ptoks:
+                    continue
+                score = token_set_ratio(mkey, pkey) if mkey else 0
+                named = all(t in hay for t in ptoks)
+                if score >= 85 or named:
+                    best = p
+                    break
+            if best:
+                imgs = list(c.images) + [u for u in best["images"] if u not in c.images]
+                c.images = self.miner.pick_images(imgs)
+                if best.get("url") and not any(s.url == best["url"] for s in c.sources):
+                    c.sources.append(Source(title=best["title"][:160], publisher=c.brand_name, url=best["url"],
+                                            published_at=None, kind="official"))
+                    c.official_url = best["url"]
+                self.health.inc("enrich.store_photos")
 
     @staticmethod
     def _titles_match(rss_title: str, page_title: str) -> bool:
@@ -407,6 +511,7 @@ class Crawler:
                 rss_items = self.fetch_rss(brands)
                 news_cands = self.news_candidates(rss_items)
             brand_cands = brand_future.result() if brand_future is not None else []
+        self.backfill_from_stores(news_cands)
         all_cands = brand_cands + news_cands
         items = self.score(all_cands, prev_items + prev_other)
         degraded = (not self.args.skip_news and len(rss_items) == 0) or len(items) == 0
@@ -415,7 +520,7 @@ class Crawler:
         generated = now_utc_iso()
         feed = builder.build_feed(items, generated)
         other = builder.build_other_local(items, generated)
-        brands_index = builder.build_brands_index(self.registry, items, generated)
+        brands_index = builder.build_brands_index(self.registry, items, generated, self.logos)
         pending = {
             "schema_version": builder.SCHEMA_VERSION,
             "generated_at": generated,
@@ -482,6 +587,13 @@ class Crawler:
             ld("brands_index.json", {"brands": []}),
             ld("pending_review.json", {"items": []}),
         )
+
+
+def distinctive_tokens(model_name: str, brand_name: str) -> list[str]:
+    brand = set(norm(brand_name).split())
+    toks = [t for t in re.findall(r"[a-z0-9][a-z0-9\-]*", norm(model_name))
+            if t not in brand and t not in ID_STOPWORDS and t not in GENERIC_DESCRIPTORS and t != "x" and len(t) >= 2]
+    return toks[:3]
 
 
 def main(argv: list[str] | None = None) -> int:

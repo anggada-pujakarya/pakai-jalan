@@ -48,6 +48,7 @@ import net.pujakarya.pakaijalan.domain.BrandEntry
 import net.pujakarya.pakaijalan.domain.Categories
 import net.pujakarya.pakaijalan.ui.MainViewModel
 import net.pujakarya.pakaijalan.ui.UiState
+import net.pujakarya.pakaijalan.ui.components.BrandLogo
 import net.pujakarya.pakaijalan.ui.components.EmptyState
 import net.pujakarya.pakaijalan.ui.components.PakaiTopBar
 import net.pujakarya.pakaijalan.ui.components.Pill
@@ -150,11 +151,7 @@ private fun BrandCard(brand: BrandEntry, onOpen: () -> Unit) {
     val scheme = MaterialTheme.colorScheme
     OutlinedCard(onClick = onOpen, shape = RoundedCornerShape(18.dp), modifier = Modifier.fillMaxWidth()) {
         Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-            Surface(shape = CircleShape, color = scheme.primary, contentColor = scheme.onPrimary, modifier = Modifier.size(46.dp)) {
-                Box(contentAlignment = Alignment.Center) {
-                    Text("#${brand.rank}", style = MonoBadge)
-                }
-            }
+            BrandLogo(name = brand.shortName, logoUrl = brand.logoUrl, size = 52.dp)
             Column(
                 Modifier
                     .weight(1f)
@@ -170,6 +167,7 @@ private fun BrandCard(brand: BrandEntry, onOpen: () -> Unit) {
                     overflow = TextOverflow.Ellipsis,
                 )
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Pill("#${brand.rank}", scheme.primary, scheme.onPrimary)
                     Pill("TIER ${brand.tier}", scheme.surfaceVariant, scheme.onSurfaceVariant)
                     if (brand.isLegacy) {
                         Pill("LEGACY", scheme.surfaceVariant, scheme.onSurfaceVariant)

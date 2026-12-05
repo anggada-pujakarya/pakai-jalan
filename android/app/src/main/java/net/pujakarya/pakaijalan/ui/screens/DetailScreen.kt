@@ -66,6 +66,7 @@ import net.pujakarya.pakaijalan.domain.FeedItem
 import net.pujakarya.pakaijalan.domain.ReleaseStatus
 import net.pujakarya.pakaijalan.domain.SourceLink
 import net.pujakarya.pakaijalan.ui.components.BrandBadge
+import net.pujakarya.pakaijalan.ui.components.BrandLogo
 import net.pujakarya.pakaijalan.ui.components.ImagePager
 import net.pujakarya.pakaijalan.ui.components.LabelPill
 import net.pujakarya.pakaijalan.ui.components.MaterialChip
@@ -94,6 +95,7 @@ fun DetailScreen(
     bottomPadding: Dp,
     onClose: () -> Unit,
     onToggleBookmark: () -> Unit,
+    logoUrl: String? = null,
 ) {
     val context = LocalContext.current
     var galleryIndex by remember(item.id) { mutableStateOf<Int?>(null) }
@@ -138,6 +140,8 @@ fun DetailScreen(
                             .padding(start = 16.dp, top = 4.dp, bottom = 16.dp + bottomPadding),
                         shape = RoundedCornerShape(24.dp),
                         onImageClick = { galleryIndex = it },
+                        brandName = item.brandName,
+                        logoUrl = logoUrl,
                     )
                     Column(
                         Modifier
@@ -146,7 +150,7 @@ fun DetailScreen(
                             .verticalScroll(rememberScrollState())
                             .padding(start = 20.dp, end = 20.dp, top = 4.dp, bottom = endPadding),
                         verticalArrangement = Arrangement.spacedBy(16.dp),
-                    ) { DetailBody(item, today) }
+                    ) { DetailBody(item, today, logoUrl) }
                 }
             } else {
                 Column(
@@ -167,11 +171,13 @@ fun DetailScreen(
                         modifier = galleryModifier,
                         contentScale = ContentScale.Crop,
                         onImageClick = { galleryIndex = it },
+                        brandName = item.brandName,
+                        logoUrl = logoUrl,
                     )
                     Column(
                         Modifier.padding(horizontal = 16.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp),
-                    ) { DetailBody(item, today) }
+                    ) { DetailBody(item, today, logoUrl) }
                 }
             }
         }
@@ -184,9 +190,13 @@ fun DetailScreen(
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun DetailBody(item: FeedItem, today: LocalDate) {
+private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?) {
     val context = LocalContext.current
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        BrandLogo(name = item.brandName, logoUrl = logoUrl, size = 36.dp)
         BrandBadge(item)
         VerifiedBadge(item.verifiedOrigin)
         item.anticipationLabel?.let { LabelPill(it) }

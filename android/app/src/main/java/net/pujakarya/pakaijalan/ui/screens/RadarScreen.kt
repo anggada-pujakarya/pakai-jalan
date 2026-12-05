@@ -151,6 +151,7 @@ fun FeedGrid(
                 today = today,
                 onClick = { onOpen(item.id) },
                 onToggleBookmark = { onBookmark(item.id) },
+                logoUrl = state.snapshot.logoFor(item.brandId),
             )
         }
     }
@@ -217,5 +218,6 @@ fun ItemDetail(
         bottomPadding = bottomPadding,
         onClose = vm::closeDetail,
         onToggleBookmark = { vm.toggleBookmark(item.id) },
+        logoUrl = state.snapshot.logoFor(item.brandId),
     )
 }

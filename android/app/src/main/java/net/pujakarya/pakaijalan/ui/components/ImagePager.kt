@@ -57,16 +57,18 @@ fun ImagePager(
     shape: Shape = RoundedCornerShape(0.dp),
     contentScale: ContentScale = ContentScale.Crop,
     onImageClick: ((Int) -> Unit)? = null,
+    brandName: String? = null,
+    logoUrl: String? = null,
 ) {
     Box(modifier.clip(shape).background(MaterialTheme.colorScheme.surfaceVariant)) {
         if (images.isEmpty()) {
-            PlaceholderArt(Modifier.fillMaxSize())
+            PlaceholderArt(Modifier.fillMaxSize(), brandName, logoUrl)
         } else {
             val pagerState = rememberPagerState(pageCount = { images.size })
             HorizontalPager(state = pagerState, modifier = Modifier.fillMaxSize()) { page ->
                 val clickMod = if (onImageClick != null) Modifier.clickable { onImageClick(page) } else Modifier
                 Box(Modifier.fillMaxSize().then(clickMod)) {
-                    PlaceholderArt(Modifier.fillMaxSize())
+                    PlaceholderArt(Modifier.fillMaxSize(), brandName, logoUrl)
                     AsyncImage(
                         model = images[page],
                         contentDescription = "$contentDescription, photo ${page + 1} of ${images.size}",
@@ -106,19 +108,25 @@ fun PagerDots(count: Int, current: Int, modifier: Modifier = Modifier) {
     }
 }
 
+/** Shown behind every photo (visible while loading or if it fails) and when a card has no photo:
+ *  the brand's logo if known, otherwise a neutral image icon. */
 @Composable
-fun PlaceholderArt(modifier: Modifier = Modifier) {
+fun PlaceholderArt(modifier: Modifier = Modifier, brandName: String? = null, logoUrl: String? = null) {
     val c = MaterialTheme.colorScheme
     Box(
         modifier = modifier.background(Brush.linearGradient(listOf(c.surfaceVariant, c.surfaceContainerHigh))),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(
-            imageVector = Icons.Outlined.Image,
-            contentDescription = null,
-            tint = c.onSurfaceVariant.copy(alpha = 0.35f),
-            modifier = Modifier.size(40.dp),
-        )
+        if (brandName != null) {
+            BrandLogo(name = brandName, logoUrl = logoUrl, size = 72.dp)
+        } else {
+            Icon(
+                imageVector = Icons.Outlined.Image,
+                contentDescription = null,
+                tint = c.onSurfaceVariant.copy(alpha = 0.35f),
+                modifier = Modifier.size(40.dp),
+            )
+        }
     }
 }
 

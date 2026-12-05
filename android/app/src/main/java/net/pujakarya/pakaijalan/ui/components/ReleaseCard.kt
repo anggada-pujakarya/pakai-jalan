@@ -40,6 +40,7 @@ fun ReleaseCard(
     onClick: () -> Unit,
     onToggleBookmark: () -> Unit,
     modifier: Modifier = Modifier,
+    logoUrl: String? = null,
 ) {
     val scheme = MaterialTheme.colorScheme
     val accents = LocalAccents.current
@@ -58,6 +59,8 @@ fun ReleaseCard(
                 images = item.images,
                 contentDescription = item.modelName,
                 modifier = Modifier.fillMaxWidth().aspectRatio(4f / 3f),
+                brandName = item.brandName,
+                logoUrl = logoUrl,
             )
             Row(
                 modifier = Modifier.align(Alignment.TopStart).padding(10.dp),
@@ -83,7 +86,10 @@ fun ReleaseCard(
             modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            BrandBadge(item)
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                BrandLogo(name = item.brandName, logoUrl = logoUrl, size = 28.dp)
+                BrandBadge(item)
+            }
             Text(
                 text = item.modelName,
                 style = MaterialTheme.typography.titleMedium,

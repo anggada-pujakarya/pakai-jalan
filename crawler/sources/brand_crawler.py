@@ -4,6 +4,7 @@ Each adapter fails gracefully (returns []) so one broken site never stops the ru
 from __future__ import annotations
 
 import re
+import threading
 import xml.etree.ElementTree as ET
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
@@ -35,12 +36,89 @@ def _with_params(url: str, **params) -> str:
     return urlunparse(p._replace(query=urlencode(q)))
 
 
+GOOGLE_FAVICON = "https://www.google.com/s2/favicons?domain={host}&sz=128"
+
+
+def _has_rel(rel, needle: str) -> bool:
+    """BeautifulSoup passes multi-valued rel either as one string or a list."""
+    if not rel:
+        return False
+    text = rel if isinstance(rel, str) else " ".join(rel)
+    return needle in text.lower()
+
+
 class BrandCrawler:
     def __init__(self, http: HttpClient, miner: TextMiner, health: Health, deadline: Deadline | None = None):
         self.http = http
         self.miner = miner
         self.health = health
         self.deadline = deadline
+        # Every footwear product seen in a store (any age): used to give news cards real product photos
+        self.pool: dict[str, list[dict]] = {}
+        self._pool_lock = threading.Lock()
+
+    def _remember(self, brand: Brand, title: str, url: str | None, images: list[str]) -> None:
+        if not images:
+            return
+        with self._pool_lock:
+            self.pool.setdefault(brand.id, []).append({"title": title, "url": url, "images": images[:3]})
+
+    # ------------------------------------------------------------------ logos
+    def fetch_logo(self, brand: Brand) -> str | None:
+        """Brand logo from its own homepage: apple-touch-icon → JSON-LD logo → header logo image →
+        large icon → Google's favicon service. Skipped when the official URL is a sub-page of
+        another site (e.g. a retailer page), so a reseller's logo is never shown."""
+        if not brand.official_url:
+            return None
+        parsed = urlparse(brand.official_url)
+        if parsed.path not in ("", "/"):
+            return None
+        host = parsed.netloc
+        base = f"{parsed.scheme or 'https'}://{host}"
+        html = self.http.get_text(base + "/", "brand_logo")
+        fallback = GOOGLE_FAVICON.format(host=host.replace("www.", ""))
+        if not html:
+            return fallback
+        soup = soup_of(html)
+
+        def norm_url(u: str | None) -> str | None:
+            if not u or str(u).startswith("data:"):
+                return None
+            u = self.miner.normalize_image_url(str(u), base)
+            return u if u.startswith("https://") else None
+
+        def icon_size(tag) -> int:
+            m = re.match(r"(\d+)x\d+", str(tag.get("sizes") or ""))
+            return int(m.group(1)) if m else 0
+
+        touch = sorted(soup.find_all("link", rel=lambda r: _has_rel(r, "apple-touch-icon")),
+                       key=icon_size, reverse=True)
+        for t in touch:
+            u = norm_url(t.get("href"))
+            if u:
+                return u
+        for obj in jsonld_objects(soup):
+            if ld_types(obj) & {"organization", "brand", "store", "onlinestore", "corporation", "localbusiness"}:
+                logo = obj.get("logo")
+                if isinstance(logo, dict):
+                    logo = logo.get("url") or logo.get("contentUrl")
+                u = norm_url(logo if isinstance(logo, str) else None)
+                if u:
+                    return u
+        for img in soup.select("header img, nav img, .header img, #header img, [class*=logo] img, img[class*=logo]"):
+            hay = " ".join([str(img.get("class") or ""), str(img.get("id") or ""), str(img.get("alt") or ""),
+                            str(img.get("src") or "")]).lower()
+            if "logo" in hay or brand.short_name.lower() in hay:
+                u = norm_url(img.get("src") or img.get("data-src"))
+                if u:
+                    return u
+        icons = sorted(soup.find_all("link", rel=lambda r: _has_rel(r, "icon")), key=icon_size, reverse=True)
+        for t in icons:
+            if icon_size(t) >= 96:
+                u = norm_url(t.get("href"))
+                if u:
+                    return u
+        return fallback
 
     # ------------------------------------------------------------------ entry point
     def crawl(self, brand: Brand) -> list[Candidate]:
@@ -193,9 +271,6 @@ class BrandCrawler:
                 self.health.inc("brand_shopify.non_footwear")
                 continue
             published = to_iso_date(p.get("published_at") or p.get("created_at"))
-            if not self._recent(published):
-                continue
-            body = strip_html(p.get("body_html"))
             imgs = []
             for im in p.get("images") or []:
                 if isinstance(im, dict):
@@ -204,6 +279,10 @@ class BrandCrawler:
                         imgs.append(u)
             handle = p.get("handle")
             purl = f"{base}/products/{handle}" if handle else brand.official_url
+            self._remember(brand, title, purl, imgs)
+            if not self._recent(published):
+                continue
+            body = strip_html(p.get("body_html"))
             out.append(self._make(
                 brand, title=title, url=purl, published=published, text=f"{body} {ptype} {tags_s}",
                 images=imgs, sizes=self._shopify_sizes(p), price=self._shopify_price(p, host),
@@ -238,10 +317,11 @@ class BrandCrawler:
             if not title or self.miner.is_non_footwear_product(title, cats):
                 continue
             published = dates.get(str(p.get("id")))
+            imgs = [u for u in (self._img(i.get("src"), base) for i in p.get("images") or [] if isinstance(i, dict)) if u]
+            self._remember(brand, title, p.get("permalink"), imgs)
             if not self._recent(published):
                 continue  # no trustworthy date → skip rather than guess
             desc = strip_html(f"{p.get('short_description') or ''} {p.get('description') or ''}")
-            imgs = [u for u in (self._img(i.get("src"), base) for i in p.get("images") or [] if isinstance(i, dict)) if u]
             sizes_vals: list[str] = []
             for attr in p.get("attributes") or []:
                 if isinstance(attr, dict) and re.search(r"size|ukuran", str(attr.get("name", "")), re.I):
@@ -463,6 +543,7 @@ class BrandCrawler:
             if ok:
                 imgs.append(ok)
         published = release or lastmod
+        self._remember(brand, title, url, imgs)
         return self._make(
             brand, title=title, url=url, published=published, text=desc, images=imgs, sizes=sizes, price=price,
             release_date=release,

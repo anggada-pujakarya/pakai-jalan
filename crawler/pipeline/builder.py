@@ -196,7 +196,10 @@ def instagram_url(handle: str | None) -> str | None:
     return f"https://www.instagram.com/{h}" if h and " " not in h else None
 
 
-def build_brands_index(registry, items: list[dict], generated_at: str) -> dict:
+def build_brands_index(registry, items: list[dict], generated_at: str, logos: dict[str, str] | None = None) -> dict:
+    logos = logos or {}
+    prev = load_json(os.path.join(DATA_DIR, "brands_index.json"), {}) or {}
+    prev_logos = {b.get("id"): b.get("logo_url") for b in prev.get("brands", []) if b.get("logo_url")}
     counts: dict[str, dict[str, int]] = {}
     for it in items:
         c = counts.setdefault(it["brand_id"], {"releases": 0, "rumors": 0})
@@ -215,6 +218,7 @@ def build_brands_index(registry, items: list[dict], generated_at: str) -> dict:
             "status": b.status,
             "official_url": b.official_url,
             "instagram_url": instagram_url(b.social_handles[0] if b.social_handles else None),
+            "logo_url": logos.get(b.id) or prev_logos.get(b.id),
             "social_handles": b.social_handles,
             "tracked_releases": c["releases"],
             "tracked_rumors": c["rumors"],

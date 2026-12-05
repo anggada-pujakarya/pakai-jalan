@@ -69,6 +69,7 @@ object FeedParser {
                 socialHandles = o.strList("social_handles"),
                 trackedReleases = o.int("tracked_releases") ?: 0,
                 trackedRumors = o.int("tracked_rumors") ?: 0,
+                logoUrl = o.str("logo_url")?.takeIf { it.startsWith("https://") },
             )
         }?.sortedBy { it.rank }.orEmpty()
 

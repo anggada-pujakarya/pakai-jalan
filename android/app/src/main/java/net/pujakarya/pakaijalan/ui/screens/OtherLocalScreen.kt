@@ -127,6 +127,7 @@ private fun OtherCard(item: FeedItem, state: UiState, vm: MainViewModel, today: 
         today = today,
         onClick = { vm.select(item.id) },
         onToggleBookmark = { vm.toggleBookmark(item.id) },
+        logoUrl = state.snapshot.logoFor(item.brandId),
     )
 }
 

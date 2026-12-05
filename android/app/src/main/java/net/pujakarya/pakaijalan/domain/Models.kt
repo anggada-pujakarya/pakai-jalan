@@ -89,6 +89,7 @@ data class BrandEntry(
     val socialHandles: List<String>,
     val trackedReleases: Int,
     val trackedRumors: Int,
+    val logoUrl: String? = null,
 ) {
     val isLegacy: Boolean get() = status.equals("legacy", ignoreCase = true)
     val searchText: String by lazy {
@@ -120,6 +121,13 @@ data class FeedSnapshot(
     fun findItem(id: String?): FeedItem? = if (id == null) null else allItems.firstOrNull { it.id == id }
 
     fun brandName(id: String?): String? = brands.firstOrNull { it.id == id }?.shortName
+
+    private val logos: Map<String, String> by lazy {
+        brands.mapNotNull { b -> b.logoUrl?.let { b.id to it } }.toMap()
+    }
+
+    /** Logo for a Top 100 brand (from brands_index.json), or null → monogram. */
+    fun logoFor(brandId: String?): String? = brandId?.let { logos[it] }
 
     companion object {
         val EMPTY = FeedSnapshot(emptyList(), emptyList(), emptyList(), emptyList(), null, SnapshotOrigin.EMPTY, null)
