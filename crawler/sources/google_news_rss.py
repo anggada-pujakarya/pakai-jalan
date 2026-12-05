@@ -164,7 +164,8 @@ class GoogleNewsDecoder:
     → built-in batchexecute fallback (same protocol, batched). Every resolved URL is cached
     across runs so a link is never decoded twice."""
 
-    CACHE_FILE = os.path.join(CACHE_DIR, "decoded_urls.json")
+    # v2: entries from the old multi-article batch fallback could be misaligned, so they are discarded
+    CACHE_FILE = os.path.join(CACHE_DIR, "decoded_urls_v2.json")
     BATCH_URL = "https://news.google.com/_/DotsSplashUi/data/batchexecute"
 
     def __init__(self, http: HttpClient, health: Health, interval: float = 0.5, timeout: float = 10.0):
@@ -308,6 +309,34 @@ class GoogleNewsDecoder:
             self.health.error("gnews_decoder", f"batch parse {type(exc).__name__}")
         return out
 
+    @staticmethod
+    def _site(host: str) -> str:
+        parts = [p for p in host.lower().split(".") if p and p != "www"]
+        if len(parts) >= 3 and parts[-2] in ("co", "ac", "or", "go", "com", "net", "web", "my", "sch"):
+            return ".".join(parts[-3:])
+        return ".".join(parts[-2:])
+
+    @classmethod
+    def same_site(cls, url: str, publisher_url: str | None) -> bool:
+        """Decoded URL must belong to the RSS item's publisher (guards against misaligned decodes)."""
+        if not publisher_url:
+            return True
+        a, b = urlparse(url).netloc, urlparse(publisher_url).netloc
+        if not a or not b:
+            return True
+        return cls._site(a) == cls._site(b)
+
+    def verified(self, decoded: dict[str, str], publishers: dict[str, str]) -> dict[str, str]:
+        """Drop (and un-cache) decodes whose domain doesn't match the publisher's site."""
+        out = {}
+        for gn, url in decoded.items():
+            if self.same_site(url, publishers.get(gn)):
+                out[gn] = url
+            else:
+                self.health.inc("gnews_decoder.publisher_mismatch")
+                self.cache.pop(self.article_id(gn) or gn, None)
+        return out
+
     def decode_many(self, gn_urls: list[str], budget: int = 200, deadline=None) -> dict[str, str]:
         """Returns {gn_url: publisher_url} for everything resolvable within budget."""
         result: dict[str, str] = {}
@@ -355,7 +384,9 @@ class GoogleNewsDecoder:
             if prm:
                 pending.append(prm)
                 id_to_url[aid] = u
-            if len(pending) >= 10:
+            # One article per batchexecute call: response rows aren't guaranteed to follow request
+            # order, and a misaligned row would attach the wrong publisher URL to a headline.
+            if len(pending) >= 1:
                 for aid2, url in self._batch_execute(pending).items():
                     result[id_to_url[aid2]] = url
                     self._remember(id_to_url[aid2], url)

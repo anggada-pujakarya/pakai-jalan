@@ -167,6 +167,7 @@ class Crawler:
         extractor = ArticleExtractor(self.http, self.miner, self.health)
         ordered = self.prioritise(items)
         decoded = decoder.decode_many([i.gn_url for i in ordered], budget=DECODE_BUDGET, deadline=self.deadline)
+        decoded = decoder.verified(decoded, {i.gn_url: i.publisher_url for i in ordered})
         decoder.save()
         work = [(it, decoded.get(it.gn_url)) for it in ordered[:EXTRACT_BUDGET]]
         results: list[tuple[RssItem, str | None, object]] = []
@@ -196,8 +197,19 @@ class Crawler:
         log.info("news: %d decoded, %d candidates", len(decoded), len(cands))
         return cands
 
+    @staticmethod
+    def _titles_match(rss_title: str, page_title: str) -> bool:
+        a = set(re.findall(r"[a-z0-9]{3,}", norm(rss_title)))
+        b = set(re.findall(r"[a-z0-9]{3,}", norm(page_title)))
+        if not a or not b:
+            return True
+        return len(a & b) / max(1, min(len(a), len(b))) >= 0.35
+
     def article_to_candidate(self, it: RssItem, url: str | None, art) -> Candidate | None:
         title = it.clean_title
+        if art is not None and getattr(art, "ok", False) and not self._titles_match(title, getattr(art, "title", "")):
+            self.health.inc("article_extractor.title_mismatch")
+            art = None  # page doesn't match the headline: trust only the RSS fields
         body = (getattr(art, "body", "") or "") if art is not None and getattr(art, "ok", False) else ""
         desc = (getattr(art, "description", "") or "") if art is not None else ""
         if not body:

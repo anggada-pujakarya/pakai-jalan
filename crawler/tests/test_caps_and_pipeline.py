@@ -77,6 +77,16 @@ def test_carry_over_skips_refound_and_reprocessed_items():
     assert [c["id"] for c in carried] == ["item-3"]
 
 
+def test_decoder_publisher_guard():
+    from sources.google_news_rss import GoogleNewsDecoder as D
+    assert D.same_site("https://www.suara.com/lifestyle/x", "https://www.suara.com")
+    assert D.same_site("https://lifestyle.kompas.com/read/x", "https://www.kompas.com")
+    assert D.same_site("https://jabar.tribunnews.com/x", "https://www.tribunnews.com")
+    assert D.same_site("https://www.unpad.ac.id/x", "https://unpad.ac.id")
+    assert not D.same_site("https://okinews.disway.id/read/1", "https://www.suara.com")
+    assert not D.same_site("https://a.co.id/x", "https://b.co.id")
+
+
 def test_decoder_accepts_library_result_shapes():
     from sources.google_news_rss import GoogleNewsDecoder as D
     assert D._library_url({"status": True, "decoded_url": "https://pub.id/a"}) == "https://pub.id/a"

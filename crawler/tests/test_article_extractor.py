@@ -77,7 +77,9 @@ def test_status_classification(miner):
     future = (today_jakarta() + timedelta(days=30)).isoformat()
     assert miner.classify_status("Compass Gazelle Baru", "", future) == "RUMOR"
     assert miner.classify_status("Compass hadir di Jakarta", "Teaser dan bocoran desain beredar, rumor rilis.") == "RUMOR"
-    assert miner.classify_status("Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya", "") == "CONFIRMED_RELEASE"
+    t = "Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya"
+    assert miner.classify_status(t, "") == "CONFIRMED_RELEASE"
+    assert miner.classify_status(t, t + " Suara.com") == "CONFIRMED_RELEASE"
 
 
 def test_release_date_extraction(miner):

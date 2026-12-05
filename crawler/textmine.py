@@ -142,7 +142,8 @@ class TextMiner:
         if t_release:
             return "CONFIRMED_RELEASE"
         lead = body[:1500]
-        b_rumor = len(find_terms(lead, self.rumor_signals))
+        available = bool(find_terms(f"{title} {lead}", AVAILABILITY_HINTS))
+        b_rumor = len([r for r in find_terms(lead, self.rumor_signals) if not (available and r.lower() in WEAK_RUMOR)])
         b_release = len(find_terms(lead, self.release_signals))
         if b_rumor > b_release:
             return "RUMOR"
