@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0.0",
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-05T02:41:53Z",
+  "last_crawl_at": "2026-12-05T02:46:37Z",
   "last_crawl_date_local": "2026-12-05",
-  "duration_seconds": 213.8,
+  "duration_seconds": 184.0,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 34,
-    "rss_items": 90,
+    "rss_items": 91,
     "brand_site_candidates": 215,
-    "news_candidates": 19,
-    "feed_items": 115,
+    "news_candidates": 18,
+    "feed_items": 101,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 25,
+    "carried_over": 0,
     "pending_review": 0,
     "rejections": {
-      "no identifiable brand": 26,
-      "listicle / roundup": 15,
+      "no identifiable brand": 25,
+      "listicle / roundup": 18,
       "no footwear context": 13,
       "no release/model signal": 9,
       "blocklisted primary brand": 5,
@@ -28,10 +28,10 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 63,
-      "article_extractor.errors": 21,
-      "article_extractor.ok": 2,
-      "article_extractor.requests": 23,
+      "article_extractor.cache_hit": 65,
+      "article_extractor.errors": 19,
+      "article_extractor.ok": 3,
+      "article_extractor.requests": 24,
       "brand_crawler.candidates": 215,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
@@ -41,25 +41,29 @@
       "brand_shopify.not_json": 6,
       "brand_shopify.probe_miss": 30,
       "brand_shopify.products": 244,
-      "brand_shopify.requests": 62,
+      "brand_shopify.requests": 63,
       "brand_sitemap.errors": 28,
       "brand_sitemap.pages": 80,
-      "brand_sitemap.requests": 81,
+      "brand_sitemap.requests": 82,
       "brand_woo.products": 57,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
       "brand_wp.not_json": 1,
       "brand_wp.posts": 0,
-      "brand_wp.requests": 11,
-      "gnews_decoder.cache_hit": 82,
-      "gnews_decoder.library_ok": 6,
-      "google_news_rss.dropped_duplicate": 31,
-      "google_news_rss.dropped_old": 950,
-      "google_news_rss.items": 1071,
-      "google_news_rss.queries": 50,
-      "google_news_rss.requests": 50,
-      "pipeline.clusters": 167,
-      "suggest.requests": 172
+      "brand_wp.requests": 12,
+      "gnews_decoder.cache_hit": 88,
+      "gnews_decoder.library_ok": 1,
+      "google_news_rss.dropped_duplicate": 116,
+      "google_news_rss.dropped_old": 949,
+      "google_news_rss.items": 1156,
+      "google_news_rss.queries": 52,
+      "google_news_rss.requests": 52,
+      "pipeline.clusters": 166,
+      "probe.after.recent": 34,
+      "probe.after.total": 87,
+      "probe.when.recent": 34,
+      "probe.when.total": 86,
+      "suggest.requests": 171
     },
     "top_errors": {
       "article_extractor": [
@@ -72,10 +76,6 @@
           "count": 5
         },
         {
-          "message": "ConnectionError sumateraekspres.bacakoran.co",
-          "count": 2
-        },
-        {
           "message": "HTTP 403 palpos.disway.id",
           "count": 1
         },
@@ -85,6 +85,10 @@
         },
         {
           "message": "HTTP 403 www.genpi.co",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 shopping.tribunnews.com",
           "count": 1
         }
       ],
@@ -102,15 +106,15 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 bro.do",
-          "count": 1
-        },
-        {
           "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
-          "message": "HTTP 418 bro.do",
+          "message": "HTTP 404 bro.do",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 aerostreet.co.id",
           "count": 1
         }
       ],
@@ -136,7 +140,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.apboots.id",
+          "message": "HTTP 400 sagarabootmaker.com",
           "count": 1
         }
       ],
@@ -150,7 +154,7 @@
           "count": 1
         },
         {
-          "message": "ConnectionError petrova.co.id",
+          "message": "HTTP 404 petrova.co.id",
           "count": 1
         }
       ]
