@@ -1,7 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T10:49:14Z",
+  "generated_at": "2026-12-05T12:50:49Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+    {
+      "name": "Warung Pantura",
+      "reason": "ownership not stated explicitly",
+      "evidence": "Aktivasi tersebut digelar di kawasan Gelora Bung Karno (GBK) melalui kolaborasi bersama jenama lokal Warung Pantura dan Unerd Sepatu, serta di Cloud Court Padel TB Simatupang bersama Eco Social Tech.",
+      "title": "Bisnis Tidak Harus Selalu Naik Kelas, Edric Chandra: Jadi Terbaik di Kelasnya",
+      "publisher": "MetroTVNews.com",
+      "url": "https://www.metrotvnews.com/read/bw6CAxZP-bisnis-tidak-harus-selalu-naik-kelas-edric-chandra-jadi-terbaik-di-kelasnya",
+      "published_at": "2026-11-22",
+      "spotted_at": "2026-12-05"
+    }
+  ]
 }
