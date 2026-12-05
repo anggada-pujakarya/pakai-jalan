@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T02:46:37Z",
+  "generated_at": "2026-12-05T03:02:15Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5
@@ -52,58 +52,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-05T02:45:22Z"
-    },
-    {
-      "id": "paulmay-sepatu-sneakers-mono-series-2026",
-      "brand_id": "paulmay",
-      "brand_name": "Paulmay",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "PAULMAY - Sepatu Sneakers Mono Series",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-05",
-      "rumor_date": null,
-      "sort_date": "2026-12-05",
-      "discovered_at": "2026-12-05",
-      "summary": "PAULMAY - Sepatu Sneakers Mono Series | PAULMAY - Sepatu Sneakers Mono SeriesMOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok..silahkan checkout product tambahan bubblewrap di lapak kami ..* Upper : Premium Mesh PU Leather Good Grade",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite01_1769404557286.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite02_1763625770213.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite03_1769404557365.jpeg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 259.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.paulmay.co.id/products/808678/paulmay-__-sepatu-sneakers-mono-series",
-      "sources": [
-        {
-          "title": "PAULMAY - Sepatu Sneakers Mono Series",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/808678/paulmay-__-sepatu-sneakers-mono-series",
-          "published_at": "2026-12-05",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-05T02:45:22Z"
+      "last_updated": "2026-12-05T03:01:00Z"
     },
     {
       "id": "shaddy-giada-black-2026",
@@ -158,12 +107,63 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-05T02:45:22Z"
+      "last_updated": "2026-12-05T03:01:00Z"
+    },
+    {
+      "id": "paulmay-mono-series-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Mono Series",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-05",
+      "rumor_date": null,
+      "sort_date": "2026-12-05",
+      "discovered_at": "2026-12-05",
+      "summary": "PAULMAY - Sepatu Sneakers Mono Series | PAULMAY - Sepatu Sneakers Mono SeriesMOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok..silahkan checkout product tambahan bubblewrap di lapak kami ..* Upper : Premium Mesh PU Leather Good Grade",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite01_1769404557286.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite02_1763625770213.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite03_1769404557365.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 259.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/808678/paulmay-__-sepatu-sneakers-mono-series",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Sneakers Mono Series",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/808678/paulmay-__-sepatu-sneakers-mono-series",
+          "published_at": "2026-12-05",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-05T03:01:00Z"
     }
   ],
   "most_anticipated": [
     {
-      "id": "paulmay-sepatu-slip-on-pria-modena-33-2026",
+      "id": "paulmay-modena-33-2026",
       "brand_id": "paulmay",
       "brand_name": "Paulmay",
       "brand_rank": "Other Local",
@@ -171,7 +171,7 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "PAULMAY Sepatu Slip On Pria Modena 33",
+      "model_name": "Paulmay Modena 33",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-04",
       "rumor_date": null,
@@ -218,11 +218,11 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-05T02:45:22Z",
+      "last_updated": "2026-12-05T03:01:00Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
-      "id": "paulmay-sepatu-sneakers-uno-series-2026",
+      "id": "paulmay-lisbon-high-grey-red-2026",
       "brand_id": "paulmay",
       "brand_name": "Paulmay",
       "brand_rank": "Other Local",
@@ -230,23 +230,23 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Sneakers & Running",
-      "model_name": "PAULMAY - Sepatu Sneakers Uno Series",
+      "model_name": "Paulmay Lisbon High - Grey Red",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-04",
       "rumor_date": null,
       "sort_date": "2026-12-04",
       "discovered_at": "2026-12-05",
-      "summary": "PAULMAY - Sepatu Sneakers Uno Series | LIGHTWEIGHT SERIESPAULMAY - Sepatu Sneakers Uno SeriesMOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok..silahkan checkout product tambahan bubblewrap di lapak kami ..* Upper : Premium Duraleathe",
+      "summary": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High - Grey Red | PAULMAY - Sepatu Sneakers Pria Lisbon High MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU ",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/unonavy01_1769403539858.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/unonavy02_1766390482533.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/unonavy03_1769403539941.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbongreyred01_1770356640908.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbongreyred02_1770356640984.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbongreyred03_1770356641019.jpeg"
       ],
       "materials": [
-        "EVA / Phylon"
+        "Synthetic / Vegan Leather"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 329.000",
+      "price_idr": "Rp 299.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -259,17 +259,17 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.paulmay.co.id/products/827599/paulmay-__-sepatu-sneakers-uno-series",
+      "official_url": "https://www.paulmay.co.id/products/745158/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-__-grey-red",
       "sources": [
         {
-          "title": "PAULMAY - Sepatu Sneakers Uno Series",
+          "title": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High - Grey Red",
           "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/827599/paulmay-__-sepatu-sneakers-uno-series",
+          "url": "https://www.paulmay.co.id/products/745158/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-__-grey-red",
           "published_at": "2026-12-04",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-05T02:45:22Z",
+      "last_updated": "2026-12-05T03:01:00Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
@@ -318,7 +318,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-05T02:45:22Z",
+      "last_updated": "2026-12-05T03:01:00Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
@@ -371,7 +371,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-05T02:45:22Z",
+      "last_updated": "2026-12-05T03:01:00Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
@@ -431,7 +431,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-05T02:45:22Z",
+      "last_updated": "2026-12-05T03:01:00Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     }
   ]
