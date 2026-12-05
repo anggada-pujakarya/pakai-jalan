@@ -14,7 +14,6 @@ import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -120,22 +119,12 @@ class Crawler:
         if not self.args.brands:
             for q, tag in DISCOVERY_QUERIES:
                 queries.append((q, tag, "id", []))
-            # Freshness probe: compare `when:30d` with `after:YYYY-MM-DD` on the same two batches
-            after = (today_jakarta() - timedelta(days=30)).isoformat()
-            for q, ids in build_brand_batches(top)[:2]:
-                queries.append((q.replace("when:30d", f"after:{after}"), "probe_after", "id", ids))
         self.health.inc("google_news_rss.queries", len(queries))
-        for idx, (q, tag, loc, ids) in enumerate(queries):
+        for q, tag, loc, ids in queries:
             if self.deadline.expired(reserve=600):
                 self.health.inc("google_news_rss.skipped_deadline")
                 break
-            got = gn.search(q, tag, loc, ids)
-            if idx < 2 or tag == "probe_after":
-                variant = "after" if tag == "probe_after" else "when"
-                recent = sum(1 for g in got if (days_ago(g.published) or 0) <= 31)
-                self.health.inc(f"probe.{variant}.total", len(got))
-                self.health.inc(f"probe.{variant}.recent", recent)
-            items.extend(got)
+            items.extend(gn.search(q, tag, loc, ids))
         # de-duplicate by link, keep recent
         seen: set[str] = set()
         out = []
@@ -258,7 +247,7 @@ class Crawler:
             if not has_signal:
                 self._reject("no release/model signal")
                 return None
-            model = self.miner.clean_product_title(title, prefix)[:80]
+            model = self.miner.headline_name(title, prefix)
         keys = [prefix] + aliases[:3] + model.split()[1:3]
         rel = relevant_text(body, keys)
         images = list(getattr(art, "images", []) or []) if art is not None else []

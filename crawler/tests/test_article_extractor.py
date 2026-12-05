@@ -77,6 +77,7 @@ def test_status_classification(miner):
     future = (today_jakarta() + timedelta(days=30)).isoformat()
     assert miner.classify_status("Compass Gazelle Baru", "", future) == "RUMOR"
     assert miner.classify_status("Compass hadir di Jakarta", "Teaser dan bocoran desain beredar, rumor rilis.") == "RUMOR"
+    assert miner.classify_status("Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya", "") == "CONFIRMED_RELEASE"
 
 
 def test_release_date_extraction(miner):
@@ -105,7 +106,7 @@ def test_model_name_from_headline(miner):
                                     known_models=d.alias_keywords) == "Declan Summit"
     a = reg.get("ardiles")
     assert miner.extract_model_name("Ardiles Semakin Diminati Anak Muda", a.display_prefix, [a.name, a.short_name]) is None
-    body = "Ardiles merilis Speedy Weedy, sneakers lari baru. Speedy Weedy hadir dalam tiga warna."
+    body = "Ardiles merilis Speedy Weedy, sneakers lari baru. Model ini, Speedy Weedy, hadir dalam tiga warna."
     assert miner.extract_model_name("Ardiles Luncurkan Speedy Weedy", a.display_prefix, [a.name, a.short_name], body=body) == "Ardiles Speedy Weedy"
     v2 = reg.get("ventela")
     assert miner.extract_model_name("Ventela Rekomendasi Sepatu Lokal Terbaik", v2.display_prefix, [v2.name, v2.short_name]) is None
@@ -133,6 +134,10 @@ def test_product_title_cleanup(miner):
     assert miner.clean_product_title("Sepatu Basket Ballerbro BB PRO 2", "Ballerbro") == "Ballerbro BB PRO 2"
     assert miner.clean_product_title("Ilona Flat Shoes - Dianable", "Dianable") == "Dianable Ilona Flat Shoes"
     assert miner.clean_product_title("Signore Black", "Brodo") == "Brodo Signore Black"
+    assert miner.clean_product_title("PAULMAY - Sepatu Sneakers Mono Series", "Paulmay") == "Paulmay Mono Series"
+    assert miner.clean_product_title("PAULMAY Sepatu Slip On Pria Modena 33", "Paulmay") == "Paulmay Modena 33"
+    assert miner.headline_name("Beda Aktivitas, Ini Pengembangan Terbaru Ardiles - Media", "Ardiles") == "Beda Aktivitas, Ini Pengembangan Terbaru Ardiles"
+    assert miner.headline_name("Sepatu Lari Baru Hadir di Jakarta", "Kanky") == "Kanky: Sepatu Lari Baru Hadir di Jakarta"
     assert miner.is_non_footwear_product("Lyla Series Handbag Wanita")
     assert miner.is_listicle("7 Sepatu Hitam Merek Lokal untuk Acara Kantoran")
     assert miner.is_listicle("Rekomendasi Sepatu Lari Lokal 2026")

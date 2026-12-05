@@ -287,7 +287,7 @@ class BrandCrawler:
         return self._make(
             brand, title=title, url=link, published=published, text=text, images=imgs,
             model_from="headline_model" if model else "headline",
-            model_name=model or self.miner.clean_product_title(title, brand.display_prefix),
+            model_name=model or self.miner.headline_name(title, brand.display_prefix),
             release_date=iso, release_display=display,
         )
 

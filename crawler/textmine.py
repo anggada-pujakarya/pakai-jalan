@@ -73,6 +73,10 @@ LISTICLE = re.compile(
     re.IGNORECASE,
 )
 
+WEAK_RUMOR = {"intip", "dinantikan", "antisipasi", "sample", "sampel awal", "prototype", "first look"}
+AVAILABILITY_HINTS = ["harga", "review", "ulasan", "spesifikasi", "dijual", "beli", "tersedia", "cocok untuk",
+                      "unboxing", "first impression", "price", "where to buy"]
+
 MODEL_TOKEN = re.compile(r"^(?:[A-Z0-9][\w\-\.'’+/]*|[a-z]+[A-Z0-9][\w\-]*)$")
 
 
@@ -124,6 +128,9 @@ class TextMiner:
     def classify_status(self, title: str, body: str = "", release_date: str | None = None) -> str:
         t_rumor = find_terms(title, self.rumor_signals)
         t_release = find_terms(title, self.release_signals)
+        # "Intip Teknologi, Harga dan Ulasannya" is a review of a shoe on sale, not a rumor
+        if t_rumor and all(r.lower() in WEAK_RUMOR for r in t_rumor) and find_terms(title, AVAILABILITY_HINTS):
+            t_rumor = []
         if release_date and len(release_date) == 10:
             try:
                 if date.fromisoformat(release_date) > today_jakarta():
@@ -279,7 +286,7 @@ class TextMiner:
             return False
         caps = len(re.findall(r"(?<=[a-z,;:] )" + re.escape(tok) + r"(?![\w])", body))
         lower = len(re.findall(r"(?<![\w])" + re.escape(tok.lower()) + r"(?![\w])", body))
-        return caps >= 1 and caps >= lower
+        return caps >= 2 and caps > lower  # a real model name is repeated, capitalised, in the article
 
     def _token_evidence(self, tok: str, title_case: bool, body: str, known: set[str]) -> str:
         """'strong' (code/digits/ALL-CAPS/known model word), 'weak' (proper noun), 'cap' (capitalised
@@ -401,7 +408,10 @@ class TextMiner:
 
     @staticmethod
     def clean_product_title(title: str, brand_prefix: str) -> str:
-        """'Sepatu Basket Ballerbro BB PRO 2' -> 'Ballerbro BB PRO 2'; 'Ilona Flat Shoes - Dianable' -> 'Dianable Ilona Flat Shoes'."""
+        """Store titles → '<Brand> <model>':
+        'Sepatu Basket Ballerbro BB PRO 2' → 'Ballerbro BB PRO 2'
+        'PAULMAY - Sepatu Sneakers Mono Series' → 'Paulmay Mono Series'
+        'Ilona Flat Shoes - Dianable' → 'Dianable Ilona Flat Shoes'"""
         t = clean_ws(re.sub(r"\s*[\|–—]\s*.*$", "", title or ""))
         m = re.match(r"^(.*\S)\s+-\s+(.{1,40})$", t)
         if m and brand_prefix and brand_prefix.lower() in m.group(2).lower():
@@ -409,15 +419,22 @@ class TextMiner:
         low = t.lower()
         p = (brand_prefix or "").lower()
         idx = low.find(p) if p else -1
-        if idx > 0 and all(w in LEADING_GENERIC for w in re.findall(r"[a-z]+", low[:idx])):
-            t = t[idx:]
+        if idx >= 0 and all(w in LEADING_GENERIC for w in re.findall(r"[a-z]+", low[:idx])):
+            rest = t[idx + len(p):]
         else:
-            words = t.split()
-            while len(words) > 1 and words[0].lower() in ("sepatu", "sandal", "sendal"):
-                words = words[1:]
-            t = " ".join(words)
-        if p and not t.lower().startswith(p):
-            t = f"{brand_prefix} {t}"
+            rest = t
+        words = rest.strip(" -–—:|,").split()
+        while len(words) > 1 and words[0].lower().strip(",") in LEADING_GENERIC:
+            words = words[1:]
+        body = " ".join(words)
+        return (f"{brand_prefix} {body}".strip() if brand_prefix else body)[:90]
+
+    @staticmethod
+    def headline_name(title: str, brand_prefix: str) -> str:
+        """Fallback card title from a headline (no model found): keep the headline readable."""
+        t = clean_ws(re.split(r"\s+[\-–—|]\s+(?=[^\-–—|]+$)", title or "")[0])
+        if brand_prefix and brand_prefix.lower() not in t.lower():
+            t = f"{brand_prefix}: {t}"
         return t[:90]
 
     # ------------------------------------------------------------------ origin signals
