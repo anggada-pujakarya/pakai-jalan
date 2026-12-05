@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-05T04:01:48Z",
+  "last_crawl_at": "2026-12-05T06:44:49Z",
   "last_crawl_date_local": "2026-12-05",
-  "duration_seconds": 213.9,
+  "duration_seconds": 210.3,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 34,
-    "rss_items": 87,
-    "brand_site_candidates": 217,
-    "news_candidates": 15,
+    "rss_items": 86,
+    "brand_site_candidates": 216,
+    "news_candidates": 16,
     "feed_items": 97,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
@@ -19,28 +19,28 @@
     "rejections": {
       "no identifiable brand": 22,
       "no footwear context": 17,
-      "no release/model signal": 14,
       "listicle / roundup": 14,
+      "no release/model signal": 12,
       "blocklisted primary brand": 4,
+      "blocklisted brand in product title": 1,
       "brand not in headline": 1
     },
     "validation_errors": []
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 66,
+      "article_extractor.cache_hit": 67,
       "article_extractor.errors": 17,
-      "article_extractor.ok": 1,
-      "article_extractor.requests": 20,
-      "article_extractor.title_mismatch": 2,
+      "article_extractor.requests": 18,
+      "article_extractor.title_mismatch": 1,
       "article_extractor_retry.errors": 17,
-      "article_extractor_retry.requests": 19,
+      "article_extractor_retry.requests": 18,
       "brand_crawler.candidates": 217,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
-      "brand_logo.errors": 1,
-      "brand_logo.found": 68,
-      "brand_logo.requests": 67,
+      "brand_logo.found": 100,
+      "brand_logo.hosted": 46,
+      "brand_logo_host.requests": 46,
       "brand_page.requests": 109,
       "brand_shopify.errors": 29,
       "brand_shopify.non_footwear": 56,
@@ -59,26 +59,25 @@
       "brand_wp.requests": 12,
       "enrich.articles": 1,
       "enrich.queries": 5,
-      "enrich.store_photos": 3,
-      "gnews_decoder.cache_hit": 84,
-      "gnews_decoder.library_ok": 2,
-      "google_news_rss.dropped_duplicate": 31,
-      "google_news_rss.dropped_old": 951,
-      "google_news_rss.items": 1109,
+      "enrich.store_photos": 4,
+      "gnews_decoder.cache_hit": 85,
+      "google_news_rss.dropped_duplicate": 28,
+      "google_news_rss.dropped_old": 949,
+      "google_news_rss.items": 1104,
       "google_news_rss.queries": 50,
       "google_news_rss.requests": 55,
-      "pipeline.clusters": 164,
-      "suggest.requests": 180
+      "pipeline.clusters": 159,
+      "suggest.requests": 175
     },
     "top_errors": {
       "article_extractor": [
         {
           "message": "HTTP 403 okinews.disway.id",
-          "count": 8
+          "count": 9
         },
         {
           "message": "HTTP 403 sumeksradio.disway.id",
-          "count": 5
+          "count": 4
         },
         {
           "message": "HTTP 403 www.unpad.ac.id",
@@ -100,11 +99,11 @@
       "article_extractor_retry": [
         {
           "message": "HTTP 403 okinews.disway.id",
-          "count": 8
+          "count": 9
         },
         {
           "message": "HTTP 403 sumeksradio.disway.id",
-          "count": 5
+          "count": 4
         },
         {
           "message": "HTTP 403 www.unpad.ac.id",
@@ -123,13 +122,11 @@
           "count": 1
         }
       ],
-      "brand_logo": [
-        {
-          "message": "ConnectionError camou.id",
-          "count": 1
-        }
-      ],
       "brand_shopify": [
+        {
+          "message": "HTTP 404 www.ortuseight.com",
+          "count": 1
+        },
         {
           "message": "HTTP 404 buccheri.com",
           "count": 1
@@ -139,7 +136,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ortuseight.com",
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
@@ -147,11 +144,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 sepatucompass.com",
-          "count": 1
-        },
-        {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 418 bro.do",
           "count": 1
         }
       ],
@@ -177,7 +170,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.apboots.id",
+          "message": "HTTP 400 sagarabootmaker.com",
           "count": 1
         }
       ],
