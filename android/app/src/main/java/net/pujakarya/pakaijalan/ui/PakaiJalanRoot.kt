@@ -52,6 +52,7 @@ import net.pujakarya.pakaijalan.ui.screens.DirectoryScreen
 import net.pujakarya.pakaijalan.ui.screens.OtherLocalScreen
 import net.pujakarya.pakaijalan.ui.screens.RadarScreen
 import net.pujakarya.pakaijalan.ui.screens.SearchScreen
+import net.pujakarya.pakaijalan.ui.components.SyncToast
 import net.pujakarya.pakaijalan.ui.theme.LocalAccents
 import net.pujakarya.pakaijalan.ui.theme.MonoBadge
 
@@ -105,6 +106,11 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
                 }
             }
         }
+        SyncToast(
+            report = state.controls.report,
+            onDone = viewModel::consumeReport,
+            modifier = Modifier.align(Alignment.TopCenter),
+        )
     }
 }
 

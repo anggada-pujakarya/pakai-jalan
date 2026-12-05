@@ -5,6 +5,8 @@ import java.io.File
 import java.util.concurrent.TimeUnit
 import net.pujakarya.pakaijalan.data.FeedRepository
 import net.pujakarya.pakaijalan.data.local.JsonCache
+import net.pujakarya.pakaijalan.data.local.LocalFixStore
+import net.pujakarya.pakaijalan.data.local.SyncLogStore
 import net.pujakarya.pakaijalan.data.local.WatchlistStore
 import net.pujakarya.pakaijalan.data.remote.FeedApi
 import okhttp3.Cache
@@ -55,4 +57,6 @@ class AppContainer(context: Context) {
     val cache = JsonCache(appContext)
     val repository = FeedRepository(api, cache)
     val watchlist = WatchlistStore(appContext)
+    val fixes = LocalFixStore(appContext)
+    val syncLog = SyncLogStore(appContext)
 }

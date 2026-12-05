@@ -17,10 +17,12 @@ import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.SearchOff
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.InputChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SegmentedButton
@@ -29,7 +31,10 @@ import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Text
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.Dp
@@ -49,6 +54,7 @@ import net.pujakarya.pakaijalan.ui.components.PakaiTopBar
 import net.pujakarya.pakaijalan.ui.components.RefreshAction
 import net.pujakarya.pakaijalan.ui.components.ReleaseCard
 import net.pujakarya.pakaijalan.ui.components.SortMenu
+import net.pujakarya.pakaijalan.ui.components.SyncLogDialog
 import net.pujakarya.pakaijalan.ui.components.syncSubtitle
 import net.pujakarya.pakaijalan.ui.theme.MonoSmall
 
@@ -65,6 +71,8 @@ fun RadarScreen(
     val items = remember(state.snapshot.items, filters) { FeedFilters.apply(state.snapshot.items, filters) }
     val gridState = rememberLazyGridState()
     val selected = state.snapshot.findItem(state.controls.selectedItemId)
+    var showLog by remember { mutableStateOf(false) }
+    if (showLog) SyncLogDialog(entries = state.controls.syncLog, onDismiss = { showLog = false })
     ListDetailLayout(
         layout = layout,
         hasSelection = selected != null,
@@ -73,7 +81,10 @@ fun RadarScreen(
                 PakaiTopBar(
                     title = "Radar",
                     subtitle = syncSubtitle(state.snapshot),
-                    actions = { RefreshAction(state.controls.isRefreshing) { vm.refresh() } },
+                    actions = {
+                        IconButton(onClick = { showLog = true }) { Icon(Icons.Filled.History, contentDescription = "Sync log") }
+                        RefreshAction(state.controls.isRefreshing) { vm.refresh() }
+                    },
                 )
                 PullToRefreshBox(
                     isRefreshing = state.controls.isRefreshing,
@@ -219,5 +230,7 @@ fun ItemDetail(
         onClose = vm::closeDetail,
         onToggleBookmark = { vm.toggleBookmark(item.id) },
         logoUrl = state.snapshot.logoFor(item.brandId),
+        hasLocalFix = item.id in state.fixes,
+        onSaveFix = { fix -> vm.saveFix(item.id, fix) },
     )
 }

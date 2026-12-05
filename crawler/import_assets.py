@@ -41,6 +41,62 @@ def download_drive(file_id: str) -> bytes | None:
     return None
 
 
+def parse_folder_listing(html: str) -> list[tuple[str, str]]:
+    """(file_id, title) pairs from Google Drive's public embedded folder view."""
+    import html as htmllib
+    import re
+
+    out = []
+    for m in re.finditer(r'id="entry-([\w-]{20,})".*?class="flip-entry-title">(.*?)</div>', html, re.S):
+        out.append((m.group(1), htmllib.unescape(m.group(2)).strip()))
+    return out
+
+
+def scan_drive_folder() -> list[str]:
+    """Picks up logos dropped into the shared Drive folder (no config edit needed). A file named
+    after a Top 100 brand becomes that brand's logo; a file not seen before replaces the old one."""
+    import re
+
+    cfg = load_json(BRAND_LOGOS_FILE, {}) or {}
+    m = re.search(r"folders/([\w-]+)", cfg.get("source_folder") or "")
+    if not m:
+        return []
+    try:
+        r = requests.get(f"https://drive.google.com/embeddedfolderview?id={m.group(1)}", timeout=30,
+                         headers={"User-Agent": "Mozilla/5.0"})
+    except requests.RequestException:
+        return []
+    if r.status_code != 200:
+        return []
+    files = parse_folder_listing(r.text)
+    if not files:
+        return []
+    reg = Registry()
+
+    def key(s: str) -> str:
+        return re.sub(r"[^a-z0-9]", "", s.lower())
+
+    by_name = {}
+    for b in reg.top100:
+        for k in (b.name, b.short_name, b.id):
+            by_name[key(k)] = b.id
+    logos = cfg.setdefault("logos", {})
+    history = set(cfg.get("seen_file_ids") or []) | {v["drive_file_id"] for v in logos.values()}
+    changes = []
+    for fid, title in files:
+        stem = re.sub(r"\.(png|jpe?g|webp|svg|gif)$", "", title, flags=re.I)
+        bid = by_name.get(key(stem))
+        if not bid or fid in history:
+            continue
+        logos[bid] = {"drive_file_id": fid, "file_name": title}
+        changes.append(f"{bid} <- {title}")
+        history.add(fid)
+    cfg["seen_file_ids"] = sorted(history)
+    cfg["logos"] = dict(sorted(logos.items()))
+    save_json(BRAND_LOGOS_FILE, cfg)
+    return changes
+
+
 def import_logos(force: bool) -> tuple[int, list[str]]:
     cfg = load_json(BRAND_LOGOS_FILE, {}) or {}
     manifest = load_logo_manifest()
@@ -122,10 +178,66 @@ def patch_feeds() -> None:
         save_json(other_path, other)
 
 
+def apply_photo_fix_issue(title: str, body: str) -> str:
+    """Issue opened from the app: 'photo-fix: <card id>' with image links (or 'hide photos').
+    Writes the fix into manual_overrides.json. Returns a short summary for the issue comment."""
+    import re
+
+    from assets import OVERRIDES_FILE
+
+    m = re.search(r"photo-fix:\s*([a-z0-9][a-z0-9\-]+)", title or "", re.I)
+    card = m.group(1).lower() if m else None
+    m2 = re.search(r"card[_ ]id:\s*([a-z0-9][a-z0-9\-]+)", body or "", re.I)
+    card = card or (m2.group(1).lower() if m2 else None)
+    if not card:
+        return "No card ID found."
+    refs = []
+    for line in (body or "").splitlines():
+        line = line.strip().strip("<>")
+        d = re.search(r"drive\.google\.com/(?:file/d/|open\?id=|uc\?(?:.*&)?id=|thumbnail\?id=)([\w-]{20,})", line)
+        if line.startswith("drive:"):
+            refs.append(line)
+        elif d:
+            refs.append(f"drive:{d.group(1)}")
+        elif re.match(r"^https://\S+$", line):
+            refs.append(line)
+    ov = load_json(OVERRIDES_FILE, {}) or {}
+    items = ov.setdefault("items", {})
+    entry = items.setdefault(card, {})
+    if re.search(r"(?im)^\s*action:\s*hide[_ ]photos", body or ""):
+        entry.pop("images", None)
+        entry["hide_images"] = True
+        summary = f"Photos hidden for `{card}`."
+    elif refs:
+        entry.pop("hide_images", None)
+        entry["images"] = refs[:3]
+        summary = f"`{card}` now uses {len(refs[:3])} photo(s)."
+    else:
+        return "No image links found in the issue."
+    for line in (body or "").splitlines():
+        b = re.match(r"^\s*block:\s*(https://\S+)", line)
+        if b:
+            ov.setdefault("blocked_images", [])
+            if b.group(1) not in ov["blocked_images"]:
+                ov["blocked_images"].append(b.group(1))
+    save_json(OVERRIDES_FILE, ov)
+    return summary
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--force", action="store_true", help="re-download every manual logo")
+    p.add_argument("--no-scan", action="store_true", help="don't scan the Drive folder for new logos")
+    p.add_argument("--issue", action="store_true", help="apply a photo-fix issue from ISSUE_TITLE / ISSUE_BODY env")
     args = p.parse_args()
+    if args.issue:
+        summary = apply_photo_fix_issue(os.environ.get("ISSUE_TITLE", ""), os.environ.get("ISSUE_BODY", ""))
+        print(summary)
+        with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as fh:
+            fh.write(f"summary={summary}\n")
+    if not args.no_scan:
+        for c in scan_drive_folder():
+            print(f"new logo from Drive folder: {c}")
     n_logos, bad_logos = import_logos(args.force)
     n_photos, bad_photos = import_product_photos()
     patch_feeds()

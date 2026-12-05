@@ -15,8 +15,15 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import net.pujakarya.pakaijalan.PakaiJalanApplication
 import net.pujakarya.pakaijalan.data.FeedRepository
+import net.pujakarya.pakaijalan.data.local.LocalFixStore
+import net.pujakarya.pakaijalan.data.local.SyncLogEntry
+import net.pujakarya.pakaijalan.data.local.SyncLogStore
 import net.pujakarya.pakaijalan.data.local.WatchlistStore
 import net.pujakarya.pakaijalan.domain.FeedSnapshot
+import net.pujakarya.pakaijalan.domain.LocalFix
+import net.pujakarya.pakaijalan.domain.PhotoLinks
+import net.pujakarya.pakaijalan.domain.SyncDiff
+import net.pujakarya.pakaijalan.domain.SyncReport
 import net.pujakarya.pakaijalan.domain.RadarFilters
 import net.pujakarya.pakaijalan.domain.SortOrder
 import net.pujakarya.pakaijalan.domain.StatusFilter
@@ -40,24 +47,31 @@ data class UiControls(
     val selectedItemId: String? = null,
     val isRefreshing: Boolean = false,
     val message: String? = null,
+    /** Latest refresh log, shown as a pop-up that fades after a second. */
+    val report: SyncReport? = null,
+    val syncLog: List<SyncLogEntry> = emptyList(),
 )
 
 data class UiState(
     val snapshot: FeedSnapshot = FeedSnapshot.EMPTY,
     val controls: UiControls = UiControls(),
     val watchlist: Set<String> = emptySet(),
+    val fixes: Map<String, LocalFix> = emptyMap(),
 )
 
 class MainViewModel(
     private val repository: FeedRepository,
     private val watchlistStore: WatchlistStore,
+    private val fixStore: LocalFixStore,
+    private val syncLogStore: SyncLogStore,
 ) : ViewModel() {
 
-    private val controls = MutableStateFlow(UiControls())
+    private val controls = MutableStateFlow(UiControls(syncLog = syncLogStore.load()))
 
-    val state: StateFlow<UiState> = combine(repository.snapshot, controls, watchlistStore.ids) { snap, c, w ->
-        UiState(snapshot = snap, controls = c, watchlist = w)
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState())
+    val state: StateFlow<UiState> =
+        combine(repository.snapshot, controls, watchlistStore.ids, fixStore.fixes) { snap, c, w, f ->
+            UiState(snapshot = PhotoLinks.applyFixes(snap, f), controls = c, watchlist = w, fixes = f)
+        }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState())
 
     init {
         viewModelScope.launch {
@@ -70,13 +84,21 @@ class MainViewModel(
         if (controls.value.isRefreshing) return
         controls.update { it.copy(isRefreshing = true) }
         viewModelScope.launch {
+            val before = repository.snapshot.value
             val result = repository.refresh()
             val error = result.exceptionOrNull()
+            val after = result.getOrNull()
+            if (after != null) {
+                val report = SyncDiff.compute(before, after, System.currentTimeMillis())
+                val log = syncLogStore.add(SyncLogEntry(report.atMillis, report.lines()))
+                controls.update { it.copy(isRefreshing = false, report = report, syncLog = log, message = null) }
+                return@launch
+            }
             controls.update {
                 it.copy(
                     isRefreshing = false,
                     message = when {
-                        error == null -> if (auto) null else "Feed updated"
+                        error == null -> null
                         error is HttpException && error.code() == 404 ->
                             "Live feed not reachable (is the repo private?) — showing saved data"
                         error is IOException -> "Offline — showing saved data"
@@ -88,6 +110,13 @@ class MainViewModel(
     }
 
     fun consumeMessage() = controls.update { it.copy(message = null) }
+
+    fun consumeReport() = controls.update { it.copy(report = null) }
+
+    /** Save a photo correction on this phone (instant). Null clears it (back to feed photos). */
+    fun saveFix(itemId: String, fix: LocalFix?) {
+        viewModelScope.launch { fixStore.put(itemId, fix) }
+    }
 
     fun selectTab(tab: AppTab) = controls.update {
         if (it.tab == tab) it.copy(selectedItemId = null) else it.copy(tab = tab, selectedItemId = null)
@@ -132,7 +161,7 @@ class MainViewModel(
         val Factory: ViewModelProvider.Factory = viewModelFactory {
             initializer {
                 val app = this[ViewModelProvider.AndroidViewModelFactory.APPLICATION_KEY] as PakaiJalanApplication
-                MainViewModel(app.container.repository, app.container.watchlist)
+                MainViewModel(app.container.repository, app.container.watchlist, app.container.fixes, app.container.syncLog)
             }
         }
     }

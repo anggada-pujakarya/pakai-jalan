@@ -52,5 +52,60 @@ def test_overrides_replace_hide_and_block():
 def test_drive_refs_and_logo_mapping():
     refs = assets.drive_refs_in_overrides({"items": {"a": {"images": ["drive:abc_1", "https://x"]}}})
     assert refs == [("a", "drive:abc_1", 0)]
-    assert len(assets.manual_logo_ids()) == 54
+    assert len(assets.manual_logo_ids()) >= 61
     assert "gats" in assets.manual_logo_ids()
+
+
+def test_drive_folder_listing_parse():
+    import import_assets
+    html = ('<div class="flip-entry" id="entry-1-DTpuDPe3VBeXQoz7QpCFn1-wCi5Fy-6" tabindex="0"><a href="x">'
+            '<div class="flip-entry-title">Elizabeth.jpg</div></a></div>'
+            '<div class="flip-entry" id="entry-1cug2XI2ePPZ0tBY7lAozAu8s_gbCm2-h"><div class="flip-entry-title">Ballerbro.webp</div></div>')
+    assert import_assets.parse_folder_listing(html) == [
+        ("1-DTpuDPe3VBeXQoz7QpCFn1-wCi5Fy-6", "Elizabeth.jpg"),
+        ("1cug2XI2ePPZ0tBY7lAozAu8s_gbCm2-h", "Ballerbro.webp"),
+    ]
+
+
+def test_photo_fix_issue_writes_override(tmp_path, monkeypatch):
+    import json
+
+    import import_assets
+    f = tmp_path / "ov.json"
+    f.write_text('{"items": {}, "blocked_images": []}')
+    monkeypatch.setattr(assets, "OVERRIDES_FILE", str(f))
+    body = ("card_id: ardiles-x-2timestoo-2026\nimages:\nhttps://cdn.example.com/a.jpg\n"
+            "https://drive.google.com/file/d/1AbCdEfGhIjKlMnOpQrStUvWxYz012345/view?usp=sharing\n"
+            "block: https://bad.example.com/x.jpg\n")
+    msg = import_assets.apply_photo_fix_issue("photo-fix: ardiles-x-2timestoo-2026", body)
+    data = json.loads(f.read_text())
+    assert "2 photo" in msg
+    assert data["items"]["ardiles-x-2timestoo-2026"]["images"] == [
+        "https://cdn.example.com/a.jpg", "drive:1AbCdEfGhIjKlMnOpQrStUvWxYz012345"]
+    assert data["blocked_images"] == ["https://bad.example.com/x.jpg"]
+    import_assets.apply_photo_fix_issue("photo-fix: some-card-2026", "action: hide photos")
+    assert json.loads(f.read_text())["items"]["some-card-2026"] == {"hide_images": True}
+
+
+def test_photo_fix_issue_from_app_format(tmp_path, monkeypatch):
+    import assets
+    import import_assets
+
+    target = tmp_path / "manual_overrides.json"
+    target.write_text('{"items": {}, "blocked_images": []}')
+    monkeypatch.setattr(assets, "OVERRIDES_FILE", target)
+    body = (
+        "card_id: kanky-nxt-2026\nmodel: Kanky NXT\nimages:\nhttps://cdn.example.id/nxt.jpg\n"
+        "drive:1AbCdEfGhIjKlMnOpQrStUvWxYz012345\nblock: https://old.example.id/wrong.jpg\n\n"
+        "(Sent from the Pakai Jalan app — submitting this issue updates the feed for everyone.)"
+    )
+    summary = import_assets.apply_photo_fix_issue("photo-fix: kanky-nxt-2026", body)
+    import json
+
+    data = json.loads(target.read_text())
+    assert data["items"]["kanky-nxt-2026"]["images"] == [
+        "https://cdn.example.id/nxt.jpg",
+        "drive:1AbCdEfGhIjKlMnOpQrStUvWxYz012345",
+    ]
+    assert data["blocked_images"] == ["https://old.example.id/wrong.jpg"]
+    assert "2 photo" in summary

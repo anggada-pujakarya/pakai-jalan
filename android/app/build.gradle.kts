@@ -26,6 +26,7 @@ android {
         versionCode = ciRunNumber
         versionName = "1.0.$ciRunNumber"
         buildConfigField("String", "FEED_BASE_URL", "\"$feedBaseUrl\"")
+        buildConfigField("String", "GITHUB_REPO", "\"${System.getenv("GITHUB_REPOSITORY") ?: "anggada-pujakarya/pakai-jalan"}\"")
         vectorDrawables { useSupportLibrary = true }
     }
 

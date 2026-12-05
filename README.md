@@ -2,11 +2,12 @@
 
 **Indonesian footwear release & rumor watcher**: a $0/month serverless crawler on GitHub Actions plus a Kotlin/Jetpack Compose Android app (`net.pujakarya.pakaijalan`).
 
-The crawler tracks new releases, hot products and rumors from **verified Indonesian-owned footwear brands only** (Top 100 seed list + a verified watchlist). Every 8 hours it publishes static JSON feeds, and the app reads them, works offline-first, and adapts to the Galaxy Z Fold8's 10:16 cover screen and 4:3 inner screen.
+The crawler tracks new releases, hot products and rumors from **verified Indonesian-owned footwear brands only** (Top 100 seed list + a verified watchlist). Every 2 hours (at most 12 automatic crawls a day) it publishes static JSON feeds, and the app reads them, works offline-first, and adapts to the Galaxy Z Fold8's 10:16 cover screen and 4:3 inner screen.
 
 ```
 .github/workflows/
-  crawl-footwear.yml   cron every 8h + manual: crawl → validate → commit data/*.json
+  crawl-footwear.yml   cron every 2h, max 12/day (Jakarta date) + manual: crawl → validate → commit data/*.json
+  import-assets.yml    Drive logos (folder scanned every 3h), photo-fix issues, overrides → data/logos, data/images
   build-apk.yml        on android/** changes, tags v*, manual: tests → APK artifact → Release
 crawler/               Python 3.12 crawler (Google News RSS, brand sites, Google Suggest)
   config/              brands_top100.json · brands_verified_extra.json · blocklist.json · keywords.json
@@ -40,6 +41,8 @@ Every CI debug build is signed with the same committed debug key (`android/app/d
 7. runs `crawler/validate.py`, which checks the schema, the **max 3 most-recent / max 5 most-anticipated** caps and that **no blocklisted brand** appears, then commits the data.
 
 A crawl also runs automatically when you push changes under `crawler/`, such as a new brand.
+
+**Daily limit:** scheduled crawls stop after 12 per day (counted per Jakarta calendar day in `data/meta.json` → `crawl_count_today`). Manual runs from the Actions tab always go through. Change `DAILY_CRAWL_LIMIT` in `crawler/main.py` and the limiter step in the workflow to adjust it.
 
 ### Scoring (0–100)
 
@@ -76,8 +79,9 @@ Use `platform_hint: "shopify"` with `"crawl_endpoints": ["https://shop.example/p
 
 ## Manual logos and photo fixes
 
-- **Logos:** `crawler/config/brand_logos.json` maps brand ids to Google Drive files (shared *Anyone with the link*). The **Import manual assets** workflow downloads them, flattens them onto white, makes them square (512 px) and stores them in `data/logos/`. Manual logos always win over crawled ones. Crawled logos are also copied there as square white PNGs, so every logo looks consistent.
-- **Wrong photos or names:** add the card's ID (shown at the bottom of its detail screen, tap to copy) to `crawler/config/manual_overrides.json`:
+- **Logos:** drop a square image named after the brand into the shared Drive folder. Every 3 hours the import workflow scans the folder, matches file names to Top 100 brands and replaces the logo when a new file appears (a newer file for the same brand wins). `crawler/config/brand_logos.json` maps brand ids to Google Drive files (shared *Anyone with the link*). The **Import manual assets** workflow downloads them, flattens them onto white, makes them square (512 px) and stores them in `data/logos/`. Manual logos always win over crawled ones. Crawled logos are also copied there as square white PNGs, so every logo looks consistent.
+- **Wrong photos, from the app:** open the card → **Fix photos**. Remove wrong photos and paste the right image link (in Chrome: long-press the photo → *Copy image address*) or a Google Drive share link. **Save on this phone only** applies instantly on your phone. **Save & publish to feed** also opens a prefilled GitHub issue titled `photo-fix: <card id>`; tap **Submit** and the import workflow writes the fix into `manual_overrides.json`, updates the feed and closes the issue (about 2 minutes). Only issues opened by the repo owner are applied.
+- **Wrong photos or names, by hand:** add the card's ID (shown at the bottom of its detail screen, tap to copy) to `crawler/config/manual_overrides.json`:
 
 ```json
 "items": {
@@ -136,4 +140,4 @@ Android: open `android/` in Android Studio (JDK 17) or run `./gradlew :app:testD
 
 ## GitHub Actions usage
 
-A crawl takes about 4–7 minutes and an APK build about 3–4 minutes. Three crawls a day comes to roughly 400–650 minutes a month, which fits the 2,000 free minutes a private repo gets on GitHub Free. On a public repo, standard runners are free and unlimited. To crawl less often, edit the `cron` line in `crawl-footwear.yml` (e.g. `'0 */12 * * *'`).
+A crawl takes about 4–7 minutes and an APK build about 3–4 minutes. Twelve crawls a day would be about 1,500–2,500 minutes a month, more than the 2,000 free minutes a private repo gets. The repo is **public**, so standard runners are free and unlimited. If you ever make it private again, set the cron back to `'0 */8 * * *'` (3 a day).

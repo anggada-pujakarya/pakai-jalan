@@ -3,6 +3,10 @@ name: Import manual assets
 # Downloads manual brand logos / product photos from Google Drive (see crawler/config/brand_logos.json
 # and crawler/config/manual_overrides.json), processes them and patches data/*.json right away.
 on:
+  schedule:
+    - cron: '30 */3 * * *'   # picks up new logos dropped into the Drive folder
+  issues:
+    types: [opened]          # "photo-fix: <card id>" issues sent from the app
   workflow_dispatch:
     inputs:
       force:
@@ -21,6 +25,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: crawl-footwear   # never overlaps a crawl commit
@@ -28,6 +33,10 @@ concurrency:
 
 jobs:
   import:
+    # Issues only count when the repo owner opened them from the app (title "photo-fix: <card id>")
+    if: >-
+      github.event_name != 'issues' ||
+      (startsWith(github.event.issue.title, 'photo-fix:') && github.event.issue.user.login == github.repository_owner)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -43,6 +52,14 @@ jobs:
 
       - run: pip install -r crawler/requirements.txt
 
+      - name: Apply photo fix from issue
+        id: fix
+        if: github.event_name == 'issues'
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python crawler/import_assets.py --issue --no-scan
+
       - name: Import logos & photos, patch feeds
         run: python crawler/import_assets.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
 
@@ -53,7 +70,7 @@ jobs:
         run: |
           git config user.name "pakai-jalan-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data crawler/config/brand_logos.json crawler/config/manual_overrides.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "assets: import manual logos/photos $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do
@@ -62,3 +79,12 @@ jobs:
             sleep 5
           done
           echo "::error::could not push data commit"; exit 1
+
+      - name: Close the photo-fix issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUMMARY: ${{ steps.fix.outputs.summary }}
+        run: |
+          gh issue close "${{ github.event.issue.number }}" --repo "$GITHUB_REPOSITORY" \
+            --comment "Applied: ${SUMMARY}. Pull to refresh in the app to see it."

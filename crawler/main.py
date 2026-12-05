@@ -44,6 +44,7 @@ MAX_ARTICLE_AGE_DAYS = 60
 LOGO_CACHE = os.path.join(CACHE_DIR, "logos.json")
 LOGO_MAX_AGE_DAYS = 14
 ENRICH_QUERIES = 10
+DAILY_CRAWL_LIMIT = 12  # automatic crawls per Jakarta calendar day (manual runs always allowed)
 DECODE_BUDGET = 220
 EXTRACT_BUDGET = 200
 
@@ -562,8 +563,14 @@ class Crawler:
         pending["items"] = pending["items"][:60]
         pending["count"] = len(pending["items"])
         errors = builder.validate_outputs(feed, other, self.registry, self.verifier)
+        prev_meta = load_json(os.path.join(DATA_DIR, "meta.json"), {}) or {}
+        today = today_jakarta().isoformat()
+        count_today = (prev_meta.get("crawl_count_today") or 0) + 1 if prev_meta.get("crawl_count_date") == today else 1
         meta = {
             "schema_version": builder.SCHEMA_VERSION,
+            "crawl_count_date": today,
+            "crawl_count_today": count_today,
+            "crawl_daily_limit": DAILY_CRAWL_LIMIT,
             "crawler_version": CRAWLER_VERSION,
             "last_crawl_at": generated,
             "last_crawl_date_local": today_jakarta().isoformat(),

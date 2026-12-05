@@ -30,6 +30,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Category
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Layers
 import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.OpenInNew
@@ -43,6 +44,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -64,7 +66,10 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.time.LocalDate
 import java.util.Locale
+import net.pujakarya.pakaijalan.BuildConfig
 import net.pujakarya.pakaijalan.domain.DateFormats
+import net.pujakarya.pakaijalan.domain.LocalFix
+import net.pujakarya.pakaijalan.domain.PhotoLinks
 import net.pujakarya.pakaijalan.domain.FeedItem
 import net.pujakarya.pakaijalan.domain.ReleaseStatus
 import net.pujakarya.pakaijalan.domain.SourceLink
@@ -73,6 +78,7 @@ import net.pujakarya.pakaijalan.ui.components.BrandLogo
 import net.pujakarya.pakaijalan.ui.components.ImagePager
 import net.pujakarya.pakaijalan.ui.components.LabelPill
 import net.pujakarya.pakaijalan.ui.components.MaterialChip
+import net.pujakarya.pakaijalan.ui.components.PhotoFixDialog
 import net.pujakarya.pakaijalan.ui.components.PakaiTopBar
 import net.pujakarya.pakaijalan.ui.components.Pill
 import net.pujakarya.pakaijalan.ui.components.VerifiedBadge
@@ -99,8 +105,33 @@ fun DetailScreen(
     onClose: () -> Unit,
     onToggleBookmark: () -> Unit,
     logoUrl: String? = null,
+    hasLocalFix: Boolean = false,
+    onSaveFix: (LocalFix?) -> Unit = {},
 ) {
     val context = LocalContext.current
+    var fixing by remember(item.id) { mutableStateOf(false) }
+    if (fixing) {
+        PhotoFixDialog(
+            item = item,
+            hasLocalFix = hasLocalFix,
+            onDismiss = { fixing = false },
+            onSaveLocal = { refs ->
+                onSaveFix(LocalFix(refs, refs.isEmpty()))
+                fixing = false
+                Toast.makeText(context, "Saved on this phone", Toast.LENGTH_SHORT).show()
+            },
+            onPublish = { refs, removed ->
+                onSaveFix(LocalFix(refs, refs.isEmpty()))
+                fixing = false
+                Toast.makeText(context, "Tap Submit on GitHub to update the feed", Toast.LENGTH_LONG).show()
+                Links.open(context, PhotoLinks.issueUrl(BuildConfig.GITHUB_REPO, item, refs, removed))
+            },
+            onReset = {
+                onSaveFix(null)
+                fixing = false
+            },
+        )
+    }
     var galleryIndex by remember(item.id) { mutableStateOf<Int?>(null) }
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         PakaiTopBar(
@@ -153,7 +184,7 @@ fun DetailScreen(
                             .verticalScroll(rememberScrollState())
                             .padding(start = 20.dp, end = 20.dp, top = 4.dp, bottom = endPadding),
                         verticalArrangement = Arrangement.spacedBy(16.dp),
-                    ) { DetailBody(item, today, logoUrl) }
+                    ) { DetailBody(item, today, logoUrl, onFixPhotos = { fixing = true }) }
                 }
             } else {
                 Column(
@@ -180,7 +211,7 @@ fun DetailScreen(
                     Column(
                         Modifier.padding(horizontal = 16.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp),
-                    ) { DetailBody(item, today, logoUrl) }
+                    ) { DetailBody(item, today, logoUrl, onFixPhotos = { fixing = true }) }
                 }
             }
         }
@@ -193,7 +224,7 @@ fun DetailScreen(
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?) {
+private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?, onFixPhotos: () -> Unit) {
     val context = LocalContext.current
     FlowRow(
         horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -205,6 +236,11 @@ private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?) {
         item.anticipationLabel?.let { LabelPill(it) }
     }
     Text(item.modelName, style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onBackground)
+    OutlinedButton(onClick = onFixPhotos) {
+        Icon(Icons.Filled.Edit, contentDescription = null, modifier = Modifier.size(16.dp))
+        Spacer(Modifier.width(6.dp))
+        Text("Fix photos")
+    }
     TimelineRow(item, today)
     if (item.summary.isNotBlank()) {
         Text(item.summary, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
