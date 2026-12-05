@@ -67,8 +67,9 @@ LEADING_GENERIC = {
     "original", "official", "casual", "slip", "on", "flat", "shoes", "loafers", "heels", "olahraga", "sport",
 }
 LISTICLE = re.compile(
-    r"^\s*(\d+\s+(rekomendasi|sepatu|sandal|sendal|sneakers|brand|merek|merk|deretan|daftar|pilihan|tips|cara|"
-    r"model|jenis|produk|alasan|fakta)|rekomendasi|daftar|deretan|kumpulan|pilihan)\b",
+    r"^\s*((\d+|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh|sederet|segudang|beberapa|sejumlah)\s+"
+    r"(rekomendasi|sepatu|sandal|sendal|sneakers|brand|merek|merk|deretan|daftar|pilihan|tips|cara|model|jenis|"
+    r"produk|alasan|fakta)|rekomendasi|daftar|deretan|kumpulan|pilihan)\b",
     re.IGNORECASE,
 )
 

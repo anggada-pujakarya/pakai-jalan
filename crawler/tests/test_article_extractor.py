@@ -136,6 +136,7 @@ def test_product_title_cleanup(miner):
     assert miner.is_non_footwear_product("Lyla Series Handbag Wanita")
     assert miner.is_listicle("7 Sepatu Hitam Merek Lokal untuk Acara Kantoran")
     assert miner.is_listicle("Rekomendasi Sepatu Lari Lokal 2026")
+    assert miner.is_listicle("Lima Sepatu Lokal Ini Tawarkan Sol Empuk Mulai Rp189.900")
     assert not miner.is_listicle("Kanky NXT SPD-01 Resmi Rilis")
 
 

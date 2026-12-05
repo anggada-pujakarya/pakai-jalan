@@ -61,6 +61,22 @@ def test_other_local_brand_diversity():
     assert len({r["brand_id"] for r in recent}) == 3  # one card per brand while enough brands exist
 
 
+def test_carry_over_skips_refound_and_reprocessed_items():
+    old_news = mk_item(1)
+    old_news["sources"] = [{"title": "t", "publisher": "p", "url": "https://pub.id/a", "kind": "news"}]
+    renamed = mk_item(2)
+    renamed["sources"] = [{"title": "t", "publisher": "p", "url": "https://pub.id/a", "kind": "news"}]
+    missed = mk_item(3)
+    missed["sources"] = [{"title": "t", "publisher": "p", "url": "https://pub.id/z", "kind": "news"}]
+    rejected_now = mk_item(4)
+    rejected_now["sources"] = [{"title": "t", "publisher": "p", "url": "https://pub.id/r", "kind": "news"}]
+    site_only = mk_item(5)
+    site_only["sources"] = [{"title": "t", "publisher": "shop", "url": "https://shop.id/p", "kind": "official"}]
+    carried = builder.carry_over([renamed], [old_news, missed, rejected_now, site_only], False,
+                                 seen_urls={"https://pub.id/r"})
+    assert [c["id"] for c in carried] == ["item-3"]
+
+
 def test_decoder_accepts_library_result_shapes():
     from sources.google_news_rss import GoogleNewsDecoder as D
     assert D._library_url({"status": True, "decoded_url": "https://pub.id/a"}) == "https://pub.id/a"

@@ -71,12 +71,21 @@ def refresh_recency(item: dict) -> dict:
     return item
 
 
-def carry_over(new_items: list[dict], previous: list[dict], degraded: bool) -> list[dict]:
-    """Keep recently-covered items that this run's RSS window happened to miss."""
+def carry_over(new_items: list[dict], previous: list[dict], degraded: bool,
+               seen_urls: set[str] | None = None) -> list[dict]:
+    """Keep recently-covered news items that this run's RSS window happened to miss.
+
+    Skipped: brand-site-only items (stores are re-crawled every run), items re-found under a new
+    id, and items whose sources were seen again this run (re-processed → current rules decide)."""
     have = {i["id"] for i in new_items}
+    covered = {s.get("url") for i in new_items for s in i.get("sources") or []}
+    seen = (seen_urls or set()) | covered
     out = []
     for it in previous:
         if it.get("id") in have:
+            continue
+        urls = [s.get("url") for s in it.get("sources") or [] if s.get("kind", "news") == "news"]
+        if not urls or any(u in seen for u in urls):
             continue
         age = days_ago(it.get("sort_date"))
         limit = 45 if degraded else CARRY_OVER_DAYS

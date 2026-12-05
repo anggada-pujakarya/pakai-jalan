@@ -14,6 +14,7 @@ import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -68,6 +69,7 @@ class Crawler:
         self.http = HttpClient(self.health, self.deadline)
         self.pending: list[dict] = []
         self.rejections: dict[str, int] = {}
+        self.seen_urls: set[str] = set()
 
     # ------------------------------------------------------------------ brands
     def selected_brands(self) -> list[Brand]:
@@ -118,12 +120,22 @@ class Crawler:
         if not self.args.brands:
             for q, tag in DISCOVERY_QUERIES:
                 queries.append((q, tag, "id", []))
+            # Freshness probe: compare `when:30d` with `after:YYYY-MM-DD` on the same two batches
+            after = (today_jakarta() - timedelta(days=30)).isoformat()
+            for q, ids in build_brand_batches(top)[:2]:
+                queries.append((q.replace("when:30d", f"after:{after}"), "probe_after", "id", ids))
         self.health.inc("google_news_rss.queries", len(queries))
-        for q, tag, loc, ids in queries:
+        for idx, (q, tag, loc, ids) in enumerate(queries):
             if self.deadline.expired(reserve=600):
                 self.health.inc("google_news_rss.skipped_deadline")
                 break
-            items.extend(gn.search(q, tag, loc, ids))
+            got = gn.search(q, tag, loc, ids)
+            if idx < 2 or tag == "probe_after":
+                variant = "after" if tag == "probe_after" else "when"
+                recent = sum(1 for g in got if (days_ago(g.published) or 0) <= 31)
+                self.health.inc(f"probe.{variant}.total", len(got))
+                self.health.inc(f"probe.{variant}.recent", recent)
+            items.extend(got)
         # de-duplicate by link, keep recent
         seen: set[str] = set()
         out = []
@@ -187,6 +199,8 @@ class Crawler:
         extractor.save()
         cands: list[Candidate] = []
         for it, url, art in results:
+            if url:
+                self.seen_urls.add(url)
             c = self.article_to_candidate(it, url, art)
             if c is not None:
                 cands.append(c)
@@ -395,7 +409,7 @@ class Crawler:
         all_cands = brand_cands + news_cands
         items = self.score(all_cands, prev_items + prev_other)
         degraded = (not self.args.skip_news and len(rss_items) == 0) or len(items) == 0
-        carried = builder.carry_over(items, prev_items + prev_other, degraded)
+        carried = builder.carry_over(items, prev_items + prev_other, degraded, self.seen_urls)
         items += carried
         generated = now_utc_iso()
         feed = builder.build_feed(items, generated)
