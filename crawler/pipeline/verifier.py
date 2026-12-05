@@ -27,6 +27,11 @@ NAME_STOP = {
     "november", "desember", "jakarta", "bandung", "surabaya", "yogyakarta", "jogja", "bali", "medan", "semarang",
     "tangerang", "bogor", "bekasi", "depok", "malang", "solo", "cibaduyut", "umkm", "ikm", "pengrajin", "local",
     "pride", "made", "in", "dari", "asal", "untuk", "bikin", "jadi", "punya", "hadir", "dengan", "bisa", "mau",
+    "sejumlah", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan", "sepuluh",
+    "berbagai", "beberapa", "banyak", "para", "semua", "ragam", "aneka", "macam", "jenis", "kumpulan", "hitam",
+    "putih", "merah", "biru", "coklat", "murah", "mahal", "mewah", "nyaman", "keren", "lucu", "unik", "trendi",
+    "kece", "viral", "hits", "laris", "andalan", "pilihan", "alternatif", "kualitas", "harga", "terlaris",
+    "baru", "kekinian", "termurah", "terbaik", "legendaris", "ternama", "terkenal", "sukses", "pemkot", "pemprov",
 }
 
 
@@ -78,6 +83,13 @@ class Verifier:
                 return Verdict("reject", reason=f"blocklisted primary brand: {prim.brand_id}")
             if not self.miner.is_footwear_text(text):
                 return Verdict("reject", reason="no footwear context")
+            in_title = any(m.brand_id == prim.brand_id for m in self.matcher.mentions(title, context_text=text))
+            if not in_title:
+                # Brand only found in the body (could be a sidebar/related-links mention): demand a
+                # footwear headline and repeated mentions before trusting it.
+                hits = sum(1 for m in self.matcher.mentions(body[:6000], context_text=text) if m.brand_id == prim.brand_id)
+                if not self.miner.is_footwear_text(title) or hits < 2:
+                    return Verdict("reject", reason="brand not in headline")
             if self.miner.is_non_footwear_product(title) and not self.miner.is_footwear_text(body[:800]):
                 return Verdict("reject", reason="non-footwear product")
             brand = self.registry.get(prim.brand_id)

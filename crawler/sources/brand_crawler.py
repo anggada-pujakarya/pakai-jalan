@@ -282,7 +282,8 @@ class BrandCrawler:
             if ok:
                 imgs.append(ok)
         iso, display = self.miner.extract_release_date(hay)
-        model = self.miner.extract_model_name(title, brand.display_prefix, [brand.name, brand.short_name])
+        model = self.miner.extract_model_name(title, brand.display_prefix, [brand.name, brand.short_name],
+                                              body=text, known_models=brand.alias_keywords)
         return self._make(
             brand, title=title, url=link, published=published, text=text, images=imgs,
             model_from="headline_model" if model else "headline",

@@ -118,7 +118,8 @@ def select_other_local(items: list[dict]) -> tuple[list[dict], list[dict]]:
 
     # "Most recent" = already-out news/releases; upcoming drops belong to "most anticipated"
     released = [i for i in pool if not upcoming(i)]
-    recent = sorted(released, key=lambda i: (sort_key_date(i), i["metrics"]["hot_score"]), reverse=True)[:OTHER_RECENT_CAP]
+    by_date = sorted(released, key=lambda i: (sort_key_date(i), i["metrics"]["hot_score"]), reverse=True)
+    recent = diversify(by_date, OTHER_RECENT_CAP, per_brand=1)
     recent_ids = {i["id"] for i in recent}
     allow_overlap = len(pool) < 8
 
@@ -127,15 +128,45 @@ def select_other_local(items: list[dict]) -> tuple[list[dict], list[dict]]:
     for r in rumors:
         r["anticipation_label"] = "Upcoming drop" if upcoming(r) else "Rumor"
     rumors.sort(key=lambda i: -i["metrics"]["hot_score"])
-    anticipated = rumors[:OTHER_ANTICIPATED_CAP]
+    anticipated = diversify(rumors, OTHER_ANTICIPATED_CAP, per_brand=2)
     if len(anticipated) < OTHER_ANTICIPATED_CAP:
         used = {i["id"] for i in anticipated}
         fillers = [dict(i) for i in eligible if i["id"] not in used]
-        fillers.sort(key=lambda i: -i["metrics"]["hot_score"])
-        for f in fillers[: OTHER_ANTICIPATED_CAP - len(anticipated)]:
+        fillers.sort(key=lambda i: (-i["metrics"]["hot_score"], sort_key_date(i)), reverse=False)
+        for f in diversify(fillers, OTHER_ANTICIPATED_CAP - len(anticipated), per_brand=2,
+                           seed_counts=_brand_counts(anticipated)):
             f["anticipation_label"] = "Buzz pick (no rumor yet)"
             anticipated.append(f)
     return recent[:OTHER_RECENT_CAP], anticipated[:OTHER_ANTICIPATED_CAP]
+
+
+def _brand_counts(items: list[dict]) -> dict[str, int]:
+    out: dict[str, int] = {}
+    for i in items:
+        out[i["brand_id"]] = out.get(i["brand_id"], 0) + 1
+    return out
+
+
+def diversify(items: list[dict], cap: int, per_brand: int, seed_counts: dict[str, int] | None = None) -> list[dict]:
+    """Keep the given order but allow at most `per_brand` cards per brand; if that leaves
+    empty slots (few brands in the pool), fill them in the original order."""
+    counts = dict(seed_counts or {})
+    picked: list[dict] = []
+    for it in items:
+        if len(picked) >= cap:
+            break
+        if counts.get(it["brand_id"], 0) < per_brand:
+            picked.append(it)
+            counts[it["brand_id"]] = counts.get(it["brand_id"], 0) + 1
+    if len(picked) < cap:
+        ids = {i["id"] for i in picked}
+        for it in items:
+            if len(picked) >= cap:
+                break
+            if it["id"] not in ids:
+                picked.append(it)
+                ids.add(it["id"])
+    return picked
 
 
 def build_other_local(items: list[dict], generated_at: str) -> dict:

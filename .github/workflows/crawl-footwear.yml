@@ -32,7 +32,7 @@ jobs:
       DATA_REPO: ${{ vars.DATA_REPO }}
       HAS_DATA_TOKEN: ${{ secrets.DATA_REPO_TOKEN != '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: actions/setup-python@v5
         with:

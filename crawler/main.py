@@ -129,11 +129,15 @@ class Crawler:
         out = []
         for it in items:
             if not it.gn_url or it.gn_url in seen:
+                self.health.inc("google_news_rss.dropped_duplicate")
                 continue
             seen.add(it.gn_url)
             age = days_ago(it.published)
             if age is not None and age > MAX_ARTICLE_AGE_DAYS:
+                self.health.inc("google_news_rss.dropped_old")
                 continue
+            if age is None:
+                self.health.inc("google_news_rss.undated")
             out.append(it)
         log.info("rss: %d queries, %d unique recent items", len(queries), len(out))
         return out
@@ -224,12 +228,22 @@ class Crawler:
             origin, prefix, aliases, default_cat = "article_verified_local", name, [name], "Sneakers & Running"
             names = [name]
             city = next((c.title() for c in self.miner.cities if contains_term(verdict.evidence, c)), "Indonesia")
+        if self.miner.is_listicle(title):
+            self._reject("listicle / roundup")
+            return None
         lead = f"{title}. {body[:1500]}"
         iso, display = self.miner.extract_release_date(lead)
         status = self.miner.classify_status(title, body, iso)
-        model = self.miner.extract_model_name(title, prefix, names)
+        model = self.miner.extract_model_name(title, prefix, names, body=body, known_models=aliases)
         model_from = "headline_model" if model else "headline"
         if not model:
+            signal_text = f"{title} {body[:600]}"
+            has_signal = bool(iso or display) or any(
+                contains_term(signal_text, s) for s in self.miner.release_signals + self.miner.rumor_signals
+            )
+            if not has_signal:
+                self._reject("no release/model signal")
+                return None
             model = self.miner.clean_product_title(title, prefix)[:80]
         keys = [prefix] + aliases[:3] + model.split()[1:3]
         rel = relevant_text(body, keys)
@@ -273,7 +287,7 @@ class Crawler:
                 brand_words[c.brand_id] = set(re.findall(r"[a-z0-9]+", norm(c.brand_name)))
         clusters = cluster_candidates(cands, brand_words)
         self.health.inc("pipeline.clusters", len(clusters))
-        suggest = None if self.args.skip_suggest else SuggestClient(self.http, self.health)
+        suggest = None if self.args.skip_suggest else SuggestClient(self.http, self.health, max_calls=280)
         prev_by_id = {p.get("id"): p for p in previous if p.get("id")}
         pub_counts = []
         for cl in clusters:
@@ -469,6 +483,8 @@ def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format="%(asctime)s %(levelname)s %(message)s")
     logging.getLogger("urllib3").setLevel(logging.ERROR)
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+    logging.getLogger("httpcore").setLevel(logging.WARNING)
     logging.getLogger("trafilatura").setLevel(logging.ERROR)
     return Crawler(args).run()
 

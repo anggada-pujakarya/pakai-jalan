@@ -232,10 +232,41 @@ class GoogleNewsDecoder:
         except Exception as exc:
             self.health.error("gnews_decoder", f"library {type(exc).__name__}")
             return None
-        if isinstance(res, dict) and res.get("status") and res.get("decoded_url"):
-            return str(res["decoded_url"])
+        url = self._library_url(res)
+        if url:
+            return url
+        self.health.inc("gnews_decoder.library_miss")
+        if not getattr(self, "_logged_shape", False):
+            self._logged_shape = True
+            shape = sorted(res.keys()) if isinstance(res, dict) else type(res).__name__
+            self.health.error("gnews_decoder", f"unrecognised library result shape: {shape}")
+        return None
+
+    @staticmethod
+    def _library_url(res) -> str | None:
+        """Accepts the result shapes used across googlenewsdecoder versions."""
+        def ok(u):
+            return isinstance(u, str) and u.startswith("http") and "news.google.com" not in u
+        if ok(res):
+            return res
         if isinstance(res, dict):
-            self.health.inc("gnews_decoder.library_miss")
+            if res.get("status") is False:
+                return None
+            for k in ("decoded_url", "url", "source_url", "original_url", "decoded"):
+                if ok(res.get(k)):
+                    return res[k]
+            data = res.get("data") or res.get("result")
+            if isinstance(data, dict):
+                for k in ("decoded_url", "url", "source_url"):
+                    if ok(data.get(k)):
+                        return data[k]
+            if ok(data):
+                return data
+        for attr in ("decoded_url", "url", "source_url"):
+            if ok(getattr(res, attr, None)):
+                return getattr(res, attr)
+        if isinstance(res, (list, tuple)) and res:
+            return GoogleNewsDecoder._library_url(res[0])
         return None
 
     def _fetch_params(self, art_id: str) -> dict | None:

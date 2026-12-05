@@ -94,8 +94,21 @@ def test_model_name_from_headline(miner):
     n = reg.get("910-nineten")
     got = miner.extract_model_name("910 Nineten Rilis Trancetopia FW26 untuk Pelari", n.display_prefix, [n.name, n.short_name])
     assert got == "910 Trancetopia FW26"
+    v = reg.get("ventela")
+    assert miner.extract_model_name("Bocoran Ventela x Pokemon Edisi Baru Segera Rilis", v.display_prefix, [v.name, v.short_name]) == "Ventela x Pokemon"
+    nk = reg.get("nokha")
+    assert miner.extract_model_name("Nokha Rilis Boots Kulit Baru", nk.display_prefix, [nk.name, nk.short_name]) is None
     d = reg.get("declan-studios")
-    assert miner.extract_model_name("Declan Summit, Boots Gunung Lokal", d.display_prefix, [d.name, d.short_name]) == "Declan Summit"
+    assert miner.extract_model_name("Declan Summit, boots gunung lokal", d.display_prefix, [d.name, d.short_name]) == "Declan Summit"
+    # Title-Case headlines: plain words need proper-noun evidence in the body or a known model word
+    assert miner.extract_model_name("Declan Summit Jadi Boots Gunung Favorit", d.display_prefix, [d.name, d.short_name],
+                                    known_models=d.alias_keywords) == "Declan Summit"
+    a = reg.get("ardiles")
+    assert miner.extract_model_name("Ardiles Semakin Diminati Anak Muda", a.display_prefix, [a.name, a.short_name]) is None
+    body = "Ardiles merilis Speedy Weedy, sneakers lari baru. Speedy Weedy hadir dalam tiga warna."
+    assert miner.extract_model_name("Ardiles Luncurkan Speedy Weedy", a.display_prefix, [a.name, a.short_name], body=body) == "Ardiles Speedy Weedy"
+    v2 = reg.get("ventela")
+    assert miner.extract_model_name("Ventela Rekomendasi Sepatu Lokal Terbaik", v2.display_prefix, [v2.name, v2.short_name]) is None
 
 
 def test_image_filter_tokens(miner):
@@ -114,6 +127,16 @@ def test_rank_images_prefers_keyword_matches(miner, html):
     cands += inline_images(content_container(soup), base)
     ranked = rank_images(cands, ["kanky", "nxt"], miner, base)
     assert ranked and "kanky" in ranked[0]
+
+
+def test_product_title_cleanup(miner):
+    assert miner.clean_product_title("Sepatu Basket Ballerbro BB PRO 2", "Ballerbro") == "Ballerbro BB PRO 2"
+    assert miner.clean_product_title("Ilona Flat Shoes - Dianable", "Dianable") == "Dianable Ilona Flat Shoes"
+    assert miner.clean_product_title("Signore Black", "Brodo") == "Brodo Signore Black"
+    assert miner.is_non_footwear_product("Lyla Series Handbag Wanita")
+    assert miner.is_listicle("7 Sepatu Hitam Merek Lokal untuk Acara Kantoran")
+    assert miner.is_listicle("Rekomendasi Sepatu Lari Lokal 2026")
+    assert not miner.is_listicle("Kanky NXT SPD-01 Resmi Rilis")
 
 
 def test_non_footwear_word_boundaries(miner):

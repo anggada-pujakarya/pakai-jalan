@@ -47,6 +47,29 @@ def test_other_local_fallback_is_labelled_and_overlap_allowed_when_small():
     assert any(a["anticipation_label"].startswith("Buzz pick") for a in anticipated)
 
 
+def test_other_local_brand_diversity():
+    items = []
+    for i in range(4):
+        it = mk_item(i, days=i, hot=30)
+        it["brand_id"] = "shaddy" if i < 3 else "dianable"
+        items.append(it)
+    for j in range(3):
+        it = mk_item(10 + j, days=10 + j, hot=20)
+        it["brand_id"] = f"brand{j}"
+        items.append(it)
+    recent, _ = builder.select_other_local(items)
+    assert len({r["brand_id"] for r in recent}) == 3  # one card per brand while enough brands exist
+
+
+def test_decoder_accepts_library_result_shapes():
+    from sources.google_news_rss import GoogleNewsDecoder as D
+    assert D._library_url({"status": True, "decoded_url": "https://pub.id/a"}) == "https://pub.id/a"
+    assert D._library_url({"url": "https://pub.id/b"}) == "https://pub.id/b"
+    assert D._library_url("https://pub.id/c") == "https://pub.id/c"
+    assert D._library_url({"status": False, "message": "x"}) is None
+    assert D._library_url({"decoded_url": "https://news.google.com/x"}) is None
+
+
 def test_upcoming_release_counts_as_anticipated():
     fut = (today_jakarta() + timedelta(days=10)).isoformat()
     items = [mk_item(i, days=i) for i in range(9)] + [mk_item(77, release=fut, hot=99)]

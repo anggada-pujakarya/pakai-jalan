@@ -40,6 +40,38 @@ ID_STOPWORDS = {
     "footwear", "pria", "wanita", "anak", "rp", "ribu", "juta", "tahun", "2024", "2025", "2026", "2027",
 }
 
+# Descriptive words that are never a model name on their own ("Boots Kulit Baru" is not a model)
+GENERIC_DESCRIPTORS = {
+    "kulit", "kanvas", "karet", "suede", "mesh", "model", "desain", "gaya", "spesial", "khusus", "cantik",
+    "nyaman", "murah", "mewah", "unik", "futuristis", "elegan", "sporty", "casual", "kasual", "harian", "kerja",
+    "sekolah", "kuliah", "kantor", "pesta", "santai", "hitam", "putih", "merah", "biru", "hijau", "lucu",
+    "stylish", "trendi", "kekinian", "ringan", "empuk", "tahan", "air", "anti", "slip", "original", "asli",
+    "pelari", "pendaki", "pemain", "atlet", "timnas", "persib", "persija", "hadiah", "promo", "diskon",
+    "jalan", "toko", "lokasi", "store", "flagship", "gerai", "outlet", "mall", "plaza", "butik", "showroom",
+    "mulai", "ribu", "ribuan", "juta", "jutaan", "persen", "harga", "ukuran", "nomor", "halaman", "all",
+}
+
+# Non-footwear items not covered by keywords.json (bags, accessories, etc.)
+EXTRA_NON_FOOTWEAR = [
+    "handbag", "hand bag", "tas", "bag", "pouch", "clutch", "purse", "card holder", "keychain", "gantungan kunci",
+    "masker", "scarf", "syal", "hijab", "kerudung", "gelang", "kalung", "cincin", "jam tangan", "payung",
+    "umbrella", "gift card", "voucher", "kemeja", "dress", "rok", "blouse", "tumbler",
+]
+ACRONYM_STOP = {
+    "TKDN", "UMKM", "SNI", "BUMN", "RI", "JNE", "IKM", "DKI", "PT", "CV", "CEO", "IG", "TV", "USD", "IDR", "SD",
+    "SMP", "SMA", "HUT", "UMR", "PON", "KONI", "PSSI", "DPR", "OJK", "BPOM", "MUI", "WIB", "FIFA", "AFF", "NBA",
+}
+LEADING_GENERIC = {
+    "sepatu", "sandal", "sendal", "sneakers", "sneaker", "boots", "boot", "basket", "futsal", "bola", "lari",
+    "running", "gunung", "hiking", "safety", "pria", "wanita", "anak", "kids", "men", "women", "unisex", "new",
+    "original", "official", "casual", "slip", "on", "flat", "shoes", "loafers", "heels", "olahraga", "sport",
+}
+LISTICLE = re.compile(
+    r"^\s*(\d+\s+(rekomendasi|sepatu|sandal|sendal|sneakers|brand|merek|merk|deretan|daftar|pilihan|tips|cara|"
+    r"model|jenis|produk|alasan|fakta)|rekomendasi|daftar|deretan|kumpulan|pilihan)\b",
+    re.IGNORECASE,
+)
+
 MODEL_TOKEN = re.compile(r"^(?:[A-Z0-9][\w\-\.'’+/]*|[a-z]+[A-Z0-9][\w\-]*)$")
 
 
@@ -47,7 +79,7 @@ class TextMiner:
     def __init__(self, keywords: dict):
         self.kw = keywords
         self.footwear_terms: list[str] = keywords.get("footwear_context_terms", [])
-        self.non_footwear: list[str] = keywords.get("non_footwear_exclusions", [])
+        self.non_footwear: list[str] = list(keywords.get("non_footwear_exclusions", [])) + EXTRA_NON_FOOTWEAR
         rel = keywords.get("release_signals", {})
         rum = keywords.get("rumor_signals", {})
         self.release_signals = list(rel.get("id", [])) + list(rel.get("en", []))
@@ -227,48 +259,114 @@ class TextMiner:
         return best[0]
 
     # ------------------------------------------------------------------ model names
-    def extract_model_name(self, title: str, brand_prefix: str, brand_aliases: list[str]) -> str | None:
+    @staticmethod
+    def is_listicle(title: str) -> bool:
+        return bool(LISTICLE.search(title or ""))
+
+    @staticmethod
+    def _title_case_heavy(title: str) -> bool:
+        words = [w for w in re.findall(r"[A-Za-z][A-Za-z'’\-]+", title) if len(w) > 3]
+        if not words:
+            return False
+        caps = sum(1 for w in words if w[0].isupper())
+        return caps / len(words) >= 0.6
+
+    @staticmethod
+    def _proper_noun_in_body(tok: str, body: str) -> bool:
+        """Capitalised mid-sentence in normal prose (and not more often lowercase) → proper noun."""
+        if not body:
+            return False
+        caps = len(re.findall(r"(?<=[a-z,;:] )" + re.escape(tok) + r"(?![\w])", body))
+        lower = len(re.findall(r"(?<![\w])" + re.escape(tok.lower()) + r"(?![\w])", body))
+        return caps >= 1 and caps >= lower
+
+    def _token_evidence(self, tok: str, title_case: bool, body: str, known: set[str]) -> str:
+        """'strong' (code/digits/ALL-CAPS/known model word), 'weak' (proper noun), 'cap' (capitalised
+        but unproven) or '' (not a model word)."""
+        lt = tok.lower().strip(".")
+        if lt in known:
+            return "strong"
+        if lt in ID_STOPWORDS or lt in GENERIC_DESCRIPTORS or tok.upper() in ACRONYM_STOP or len(tok) > 20:
+            return ""
+        if re.match(r"(?i)rp\.?\d", tok) or re.fullmatch(r"\d{1,3}([.,]\d{3})+([.,]\d+)?", tok):
+            return ""  # prices like Rp189.900 / 99.900
+        if any(ch.isdigit() for ch in tok):
+            if re.fullmatch(r"\d{1,2}|(19|20)\d\d|\d+%", tok):
+                return ""  # small numbers, years, percentages
+            return "strong"
+        if len(tok) >= 2 and tok.isupper() and tok.isalnum():
+            return "strong"
+        if re.search(r"[a-z][A-Z]", tok) and len(re.findall(r"[A-Z]", tok)) <= 3:
+            return "strong"
+        if not tok[:1].isupper():
+            return ""
+        if not title_case or self._proper_noun_in_body(tok, body):
+            return "weak"
+        return "cap"
+
+    def extract_model_name(
+        self, title: str, brand_prefix: str, brand_aliases: list[str], body: str = "",
+        known_models: list[str] | None = None,
+    ) -> str | None:
         """Proper-noun model phrase near the brand in a headline, e.g. 'Kanky NXT SPD-01'.
 
-        `brand_aliases` should be brand *names* only (not model aliases such as 'Kanky NXT')."""
+        `brand_aliases` should be brand *names* only. In Title-Case headlines a plain capitalised
+        word only counts when the article body also treats it as a proper noun; tokens with digits,
+        ALL-CAPS codes, or known model words from the brand config always count."""
         title = re.split(r"\s+[\-–—|]\s+(?=[^\-–—|]+$)", title)[0]  # drop ' - Publisher'
         title = re.sub(r"[\"“”‘’«»]", " ", title)
+        collab = self._collab_name(title, brand_prefix)
+        if collab:
+            return collab
         brand_words = set()
         for a in brand_aliases + [brand_prefix]:
             for w in re.findall(r"[\w\-]+", a.lower()):
                 brand_words.add(w)
+        # Model words from config aliases: only words AFTER the brand ("Kanky NXT" → NXT);
+        # aliases like "House of Donatello" are alternative brand names, not models.
+        known: set[str] = set()
+        for km in known_models or []:
+            words = re.findall(r"[\w\-]+", km.lower())
+            idx = next((i for i, w in enumerate(words) if w in brand_words), -1)
+            if idx < 0:
+                continue
+            for w in words[idx + 1:]:
+                if w not in brand_words and w not in ID_STOPWORDS and w not in GENERIC_DESCRIPTORS and len(w) > 1:
+                    known.add(w)
+        title_case = self._title_case_heavy(title)
         tokens = re.findall(r"[\w][\w\-\.'’+/]*", title)
-        # locate brand position
-        pos = -1
         low_tokens = [t.lower() for t in tokens]
         prefix_first = brand_prefix.split()[0].lower() if brand_prefix else ""
-        for i, t in enumerate(low_tokens):
-            if t == prefix_first or t in brand_words:
-                pos = i
-                break
-        runs: list[list[str]] = []
+        pos = next((i for i, t in enumerate(low_tokens) if t == prefix_first or t in brand_words), -1)
+        ev = [
+            "" if tok.lower().strip(".") in brand_words else self._token_evidence(tok, title_case, body, known)
+            for tok in tokens
+        ]
+        # The first word of a sentence-case headline is capitalised anyway: needs body evidence
+        if ev and ev[0] == "weak" and not title_case and not self._proper_noun_in_body(tokens[0], body):
+            ev[0] = "cap"
+        # An unproven capitalised word right next to a model code is part of the name ("Trancetopia FW26")
+        okf = [
+            e in ("strong", "weak")
+            or (e == "cap" and ((i > 0 and ev[i - 1] == "strong") or (i + 1 < len(ev) and ev[i + 1] == "strong")))
+            for i, e in enumerate(ev)
+        ]
+        runs: list[tuple[int, list[str]]] = []
         cur: list[str] = []
         for i, tok in enumerate(tokens):
-            lt = tok.lower().strip(".")
-            is_brand = lt in brand_words
-            ok = (
-                not is_brand
-                and lt not in ID_STOPWORDS
-                and MODEL_TOKEN.match(tok) is not None
-                and not re.fullmatch(r"\d{1,2}", tok)
-            )
+            ok = okf[i]
             if ok:
-                cur.append(tok)
+                cur.append(tok.strip(".,:;"))
             else:
                 if cur:
-                    runs.append((i - len(cur), list(cur)))  # type: ignore[arg-type]
+                    runs.append((i - len(cur), list(cur)))
                 cur = []
         if cur:
-            runs.append((len(tokens) - len(cur), list(cur)))  # type: ignore[arg-type]
+            runs.append((len(tokens) - len(cur), list(cur)))
         if not runs:
             return None
-        # prefer the run closest after the brand mention
-        def dist(run):
+
+        def dist(run: tuple[int, list[str]]) -> int:
             start = run[0]
             if pos < 0:
                 return start
@@ -281,10 +379,43 @@ class TextMiner:
         return f"{brand_prefix} {phrase}".strip()
 
     @staticmethod
+    def _collab_name(title: str, brand_prefix: str) -> str | None:
+        """'Ventela x Pokemon Edisi Baru' -> 'Ventela x Pokemon' (collab marker kept)."""
+        if not brand_prefix:
+            return None
+        m = re.search(r"(?i)(?<![\w])" + re.escape(brand_prefix) + r"\s+(?:x|×)\s+(.+)$", title)
+        if not m:
+            return None
+        partner: list[str] = []
+        for tok in re.findall(r"[\w][\w\-\.'’+&]*", m.group(1)):
+            lt = tok.lower()
+            if lt in ID_STOPWORDS or lt in GENERIC_DESCRIPTORS or not (tok[0].isupper() or tok[0].isdigit()):
+                break
+            partner.append(tok)
+            if len(partner) >= 3:
+                break
+        if not partner:
+            return None
+        return f"{brand_prefix} x {' '.join(partner)}"
+
+    @staticmethod
     def clean_product_title(title: str, brand_prefix: str) -> str:
+        """'Sepatu Basket Ballerbro BB PRO 2' -> 'Ballerbro BB PRO 2'; 'Ilona Flat Shoes - Dianable' -> 'Dianable Ilona Flat Shoes'."""
         t = clean_ws(re.sub(r"\s*[\|–—]\s*.*$", "", title or ""))
-        t = re.sub(r"(?i)^(sepatu|sandal|sendal)\s+", "", t)
-        if not norm(t).startswith(norm(brand_prefix)):
+        m = re.match(r"^(.*\S)\s+-\s+(.{1,40})$", t)
+        if m and brand_prefix and brand_prefix.lower() in m.group(2).lower():
+            t = m.group(1)
+        low = t.lower()
+        p = (brand_prefix or "").lower()
+        idx = low.find(p) if p else -1
+        if idx > 0 and all(w in LEADING_GENERIC for w in re.findall(r"[a-z]+", low[:idx])):
+            t = t[idx:]
+        else:
+            words = t.split()
+            while len(words) > 1 and words[0].lower() in ("sepatu", "sandal", "sendal"):
+                words = words[1:]
+            t = " ".join(words)
+        if p and not t.lower().startswith(p):
             t = f"{brand_prefix} {t}"
         return t[:90]
 

@@ -20,6 +20,13 @@ COLOR_WORDS = {
     "black", "white", "hitam", "putih", "navy", "grey", "gray", "abu", "cream", "krem", "brown", "coklat", "cokelat",
     "red", "merah", "blue", "biru", "green", "hijau", "olive", "tan", "beige", "khaki", "maroon", "pink", "yellow",
     "kuning", "orange", "silver", "gold", "triple", "all", "full", "monochrome", "edition",
+    "ink", "almond", "wood", "mocca", "mocha", "choco", "chocolate", "latte", "sand", "stone", "ivory", "nude",
+    "bone", "taupe", "camel", "cognac", "tobacco", "burgundy", "wine", "mustard", "sage", "mint", "lilac",
+    "lavender", "peach", "rose", "blush", "charcoal", "slate", "jet", "onyx", "midnight", "pearl", "champagne",
+    "bronze", "copper", "rust", "army", "forest", "oak", "walnut", "espresso", "caramel", "honey", "butter",
+    "vanilla", "milk", "cocoa", "coffee", "smoke", "ash", "fog", "cloud", "snow", "coral", "salmon", "teal",
+    "turquoise", "aqua", "indigo", "ungu", "oranye", "emas", "perak", "tua", "muda", "dark", "light", "off",
+    "colorway", "colourway", "warna", "new", "colors", "colours", "color", "colour",
 }
 
 
