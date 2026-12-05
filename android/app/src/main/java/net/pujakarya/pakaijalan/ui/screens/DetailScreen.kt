@@ -124,6 +124,7 @@ fun DetailScreen(
         )
         BoxWithConstraints(Modifier.fillMaxSize()) {
             val wide = maxWidth >= 600.dp
+            val halfHeight = maxHeight * 0.5f
             val navBottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
             val endPadding = bottomPadding + navBottom + 24.dp
             if (wide && tabletopHingePx == null) {
@@ -156,7 +157,7 @@ fun DetailScreen(
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
                     val galleryModifier = if (tabletopHingePx != null) {
-                        Modifier.fillMaxWidth().height(maxHeight * 0.5f)
+                        Modifier.fillMaxWidth().height(halfHeight)
                     } else {
                         Modifier.fillMaxWidth().aspectRatio(4f / 3f)
                     }
