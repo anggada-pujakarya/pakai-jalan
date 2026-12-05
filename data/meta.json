@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "crawler_version": "1.0.0",
+  "last_crawl_at": "2026-12-05T02:07:05Z",
+  "last_crawl_date_local": "2026-12-05",
+  "duration_seconds": 0.0,
+  "degraded_run": true,
+  "stats": {
+    "brands_tracked": 100,
+    "verified_watchlist_brands": 34,
+    "rss_items": 0,
+    "brand_site_candidates": 0,
+    "news_candidates": 0,
+    "feed_items": 0,
+    "other_local_recent": 0,
+    "other_local_anticipated": 0,
+    "carried_over": 0,
+    "pending_review": 0,
+    "rejections": {},
+    "validation_errors": []
+  },
+  "health": {
+    "counters": {
+      "pipeline.clusters": 0
+    },
+    "top_errors": {}
+  }
+}

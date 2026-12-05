@@ -1,0 +1,151 @@
+name: Crawl footwear feeds
+
+on:
+  schedule:
+    - cron: '0 */8 * * *'   # every 8 hours (UTC)
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: 'Crawler time budget in minutes'
+        required: false
+        default: '20'
+  push:
+    branches: [main]
+    paths:
+      - 'crawler/**'
+      - '!crawler/cache/**'
+      - '.github/workflows/crawl-footwear.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl-footwear
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      # Optional: mirror data/*.json to a separate PUBLIC repo (keeps this repo private).
+      DATA_REPO: ${{ vars.DATA_REPO }}
+      HAS_DATA_TOKEN: ${{ secrets.DATA_REPO_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: crawler/requirements.txt
+
+      - name: Install crawler dependencies
+        run: pip install -r crawler/requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest crawler/tests -q
+
+      - name: Restore crawl caches (decoded URLs, extracted articles)
+        uses: actions/cache/restore@v4
+        with:
+          path: crawler/cache
+          key: crawl-cache-${{ github.run_id }}
+          restore-keys: crawl-cache-
+
+      - name: Crawl
+        env:
+          CRAWL_MAX_MINUTES: ${{ github.event.inputs.max_minutes || '20' }}
+        run: |
+          set -o pipefail
+          python crawler/main.py 2>&1 | tee crawl.log
+
+      - name: Save crawl caches
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: crawler/cache
+          key: crawl-cache-${{ github.run_id }}
+
+      - name: Validate feeds (schema, 3/5 caps, zero blocklisted brands)
+        run: python crawler/validate.py
+
+      - name: Upload crawl log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawl-diagnostics
+          path: |
+            crawl.log
+            data/meta.json
+            data/pending_review.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Job summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          m = json.load(open("data/meta.json"))
+          s = m.get("stats", {})
+          print("## Pakai Jalan crawl")
+          print(f"- Last crawl: `{m.get('last_crawl_at')}` ({m.get('duration_seconds')}s, degraded={m.get('degraded_run')})")
+          for k in ("rss_items", "brand_site_candidates", "news_candidates", "feed_items",
+                    "other_local_recent", "other_local_anticipated", "carried_over", "pending_review"):
+              print(f"- {k}: **{s.get(k)}**")
+          print("\n**Rejections:** " + json.dumps(s.get("rejections", {})))
+          PY
+
+      - name: Commit updated data
+        run: |
+          git config user.name "pakai-jalan-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes"
+            exit 0
+          fi
+          git commit -m "data: crawl $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && break
+            sleep 5
+          done
+
+      - name: Mirror data to public data repo (optional)
+        if: env.DATA_REPO != '' && env.HAS_DATA_TOKEN == 'true'
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${DATA_REPO_TOKEN}@github.com/${DATA_REPO}.git" mirror
+          mkdir -p mirror/data
+          cp data/feed.json data/other_local.json data/brands_index.json data/meta.json mirror/data/
+          cd mirror
+          git config user.name "pakai-jalan-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "data: mirror $(date -u +'%Y-%m-%d %H:%M UTC')" && git push)
+
+  # TEMP (bootstrap only): copy the crawl log to the ci-diagnostics branch for remote debugging.
+  diagnostics:
+    needs: crawl
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: crawl-diagnostics
+          path: diag
+        continue-on-error: true
+      - name: Push to ci-diagnostics branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "out/crawl-${GITHUB_RUN_NUMBER}" && cp -r diag/. "out/crawl-${GITHUB_RUN_NUMBER}/" 2>/dev/null || true
+          echo "${{ needs.crawl.result }}" > "out/crawl-${GITHUB_RUN_NUMBER}/result.txt"
+          cd out
+          git init -q -b ci-diagnostics
+          git config user.name "pakai-jalan-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -q -m "diagnostics: crawl ${GITHUB_RUN_NUMBER}"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ci-diagnostics

@@ -1,0 +1,45 @@
+"""Plain data containers shared by sources and pipeline stages."""
+from __future__ import annotations
+
+from dataclasses import asdict, dataclass, field
+
+
+@dataclass
+class Source:
+    title: str
+    publisher: str
+    url: str
+    published_at: str | None
+    kind: str = "news"  # "news" | "official"
+
+    def to_json(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
+class Candidate:
+    """One sighting of a shoe: a brand-site product or one news article."""
+
+    brand_id: str
+    brand_name: str
+    brand_city: str
+    rank: int | None
+    is_top_100: bool
+    verified_origin: str
+    model_name: str
+    model_from: str  # "product" | "headline_model" | "headline"
+    category: str
+    status: str  # "CONFIRMED_RELEASE" | "RUMOR"
+    published: str | None  # ISO date of the source (article date / product publish date)
+    release_date: str | None = None  # ISO date if known
+    release_display: str | None = None  # e.g. "Feb 2026" when only month is known
+    rumor_date: str | None = None
+    summary: str = ""
+    images: list[str] = field(default_factory=list)
+    materials: list[str] = field(default_factory=list)
+    sizes: str | None = None
+    price_idr: str | None = None
+    official_url: str | None = None
+    sources: list[Source] = field(default_factory=list)
+    from_brand_site: bool = False
+    headline: str = ""

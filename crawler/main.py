@@ -1,0 +1,477 @@
+#!/usr/bin/env python3
+"""Pakai Jalan crawler — discovers releases & rumors from verified Indonesian footwear brands.
+
+Usage:
+    python crawler/main.py                    # full crawl, writes data/*.json
+    python crawler/main.py --max-minutes 10   # tighter time budget
+    python crawler/main.py --sync-assets      # also copy feeds into the Android app assets
+"""
+from __future__ import annotations
+
+import argparse
+import logging
+import os
+import re
+import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from common import (  # noqa: E402
+    Deadline, Health, HttpClient, clean_ws, contains_term, days_ago, norm, now_utc_iso, sentences, slugify,
+    today_jakarta,
+)
+from models import Candidate, Source  # noqa: E402
+from pipeline import builder  # noqa: E402
+from pipeline.deduplicator import cluster_candidates  # noqa: E402
+from pipeline.scorer import best_reference_date, composite, mention_velocity, searchability, share_of_voice  # noqa: E402
+from pipeline.verifier import Verifier  # noqa: E402
+from registry import Brand, BrandMatcher, Registry  # noqa: E402
+from sources.article_extractor import ArticleExtractor  # noqa: E402
+from sources.brand_crawler import BrandCrawler  # noqa: E402
+from sources.google_news_rss import (  # noqa: E402
+    DISCOVERY_QUERIES, EN_TOPIC_TERMS, GLOBAL_ARTISAN_IDS, GoogleNewsClient, GoogleNewsDecoder, RssItem,
+    build_brand_batches,
+)
+from sources.searchability import SuggestClient, headline_density  # noqa: E402
+from textmine import TextMiner  # noqa: E402
+
+log = logging.getLogger("pakai-jalan")
+CRAWLER_VERSION = "1.0.0"
+MAX_ARTICLE_AGE_DAYS = 60
+DECODE_BUDGET = 220
+EXTRACT_BUDGET = 200
+
+
+def relevant_text(body: str, keys: list[str]) -> str:
+    """Sentences around brand/model mentions, so a listicle's other shoes don't leak in."""
+    if len(body) <= 1800:
+        return body
+    sents = sentences(body)
+    idx = [i for i, s in enumerate(sents) if any(k and contains_term(s, k) for k in keys)]
+    take: set[int] = set()
+    for i in idx:
+        take.update({i - 1, i, i + 1, i + 2})
+    picked = " ".join(sents[i] for i in sorted(take) if 0 <= i < len(sents))
+    return picked or body[:1500]
+
+
+class Crawler:
+    def __init__(self, args: argparse.Namespace):
+        self.args = args
+        self.deadline = Deadline(args.max_minutes)
+        self.health = Health()
+        self.registry = Registry()
+        self.matcher = BrandMatcher(self.registry)
+        self.miner = TextMiner(self.registry.keywords)
+        self.verifier = Verifier(self.registry, self.matcher, self.miner)
+        self.http = HttpClient(self.health, self.deadline)
+        self.pending: list[dict] = []
+        self.rejections: dict[str, int] = {}
+
+    # ------------------------------------------------------------------ brands
+    def selected_brands(self) -> list[Brand]:
+        brands = self.registry.all_brands()
+        if self.args.brands:
+            wanted = {b.strip() for b in self.args.brands.split(",")}
+            brands = [b for b in brands if b.id in wanted]
+        return brands
+
+    def crawl_brand_sites(self, brands: list[Brand]) -> list[Candidate]:
+        crawler = BrandCrawler(self.http, self.miner, self.health, self.deadline)
+        out: list[Candidate] = []
+        targets = [b for b in brands if b.crawl_endpoints or (b.official_url and b.platform_hint != "news_only")]
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            futs = {pool.submit(crawler.crawl, b): b for b in targets}
+            for fut in as_completed(futs):
+                b = futs[fut]
+                try:
+                    cands = fut.result()
+                except Exception as exc:
+                    self.health.error("brand_crawler", f"{type(exc).__name__} {b.id}")
+                    continue
+                for c in cands:
+                    verdict = self.verifier.check_brand_site(b, c.headline)
+                    if verdict.route in ("top100", "extra"):
+                        out.append(c)
+                    else:
+                        self._reject(verdict.reason)
+        log.info("brand sites: %d candidates from %d brands", len(out), len(targets))
+        return out
+
+    # ------------------------------------------------------------------ news
+    def fetch_rss(self, brands: list[Brand]) -> list[RssItem]:
+        gn = GoogleNewsClient(self.http, self.health)
+        items: list[RssItem] = []
+        top = [b for b in brands if b.is_top_100]
+        top.sort(key=lambda b: (b.status != "active", b.rank or 999))
+        extra = [b for b in brands if not b.is_top_100]
+        queries: list[tuple[str, str, str, list[str]]] = []
+        for q, ids in build_brand_batches(top):
+            queries.append((q, "top100", "id", ids))
+        for q, ids in build_brand_batches(extra):
+            queries.append((q, "extra", "id", ids))
+        artisans = [b for b in brands if b.id in GLOBAL_ARTISAN_IDS]
+        if artisans:
+            terms = " OR ".join(f'"{b.alias_keywords[0] if b.alias_keywords else b.short_name}"' for b in artisans)
+            queries.append((f"({terms}) {EN_TOPIC_TERMS} when:30d", "artisan_en", "en", [b.id for b in artisans]))
+        if not self.args.brands:
+            for q, tag in DISCOVERY_QUERIES:
+                queries.append((q, tag, "id", []))
+        self.health.inc("google_news_rss.queries", len(queries))
+        for q, tag, loc, ids in queries:
+            if self.deadline.expired(reserve=600):
+                self.health.inc("google_news_rss.skipped_deadline")
+                break
+            items.extend(gn.search(q, tag, loc, ids))
+        # de-duplicate by link, keep recent
+        seen: set[str] = set()
+        out = []
+        for it in items:
+            if not it.gn_url or it.gn_url in seen:
+                continue
+            seen.add(it.gn_url)
+            age = days_ago(it.published)
+            if age is not None and age > MAX_ARTICLE_AGE_DAYS:
+                continue
+            out.append(it)
+        log.info("rss: %d queries, %d unique recent items", len(queries), len(out))
+        return out
+
+    def prioritise(self, items: list[RssItem]) -> list[RssItem]:
+        ranked: list[tuple[int, str, RssItem]] = []
+        for it in items:
+            title = it.clean_title
+            prim = self.matcher.primary(title, it.description)
+            if prim is not None and prim.kind == "blocked":
+                self._reject(f"blocklisted primary brand: {prim.brand_id}")
+                continue
+            if prim is not None:
+                prio = 0
+            elif it.query_tag.startswith("discovery"):
+                prio = 1
+            else:
+                prio = 2
+            ranked.append((prio, it.published or "", it))
+        ranked.sort(key=lambda t: t[1], reverse=True)  # newest first...
+        ranked.sort(key=lambda t: t[0])  # ...inside each priority bucket (stable sort)
+        return [t[2] for t in ranked]
+
+    def news_candidates(self, items: list[RssItem]) -> list[Candidate]:
+        decoder = GoogleNewsDecoder(self.http, self.health)
+        extractor = ArticleExtractor(self.http, self.miner, self.health)
+        ordered = self.prioritise(items)
+        decoded = decoder.decode_many([i.gn_url for i in ordered], budget=DECODE_BUDGET, deadline=self.deadline)
+        decoder.save()
+        work = [(it, decoded.get(it.gn_url)) for it in ordered[:EXTRACT_BUDGET]]
+        results: list[tuple[RssItem, str | None, object]] = []
+
+        def job(pair):
+            it, url = pair
+            art = None
+            if url and not self.deadline.expired(reserve=150):
+                keys = [it.clean_title.split(" ")[0]] + it.clean_title.split()[:6]
+                art = extractor.extract(url, keys)
+            return it, url, art
+
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for fut in as_completed([pool.submit(job, w) for w in work]):
+                try:
+                    results.append(fut.result())
+                except Exception as exc:
+                    self.health.error("article_extractor", type(exc).__name__)
+        extractor.save()
+        cands: list[Candidate] = []
+        for it, url, art in results:
+            c = self.article_to_candidate(it, url, art)
+            if c is not None:
+                cands.append(c)
+        log.info("news: %d decoded, %d candidates", len(decoded), len(cands))
+        return cands
+
+    def article_to_candidate(self, it: RssItem, url: str | None, art) -> Candidate | None:
+        title = it.clean_title
+        body = (getattr(art, "body", "") or "") if art is not None and getattr(art, "ok", False) else ""
+        desc = (getattr(art, "description", "") or "") if art is not None else ""
+        if not body:
+            body = f"{it.description} {desc}".strip()
+        verdict = self.verifier.check_article(title, body)
+        published = (getattr(art, "published", None) if art is not None else None) or it.published
+        if verdict.route == "reject":
+            self._reject(verdict.reason)
+            return None
+        if verdict.route == "pending":
+            self.pending.append({
+                "name": verdict.unknown_name,
+                "reason": verdict.reason,
+                "evidence": verdict.evidence,
+                "title": title,
+                "publisher": it.publisher,
+                "url": url or it.gn_url,
+                "published_at": published,
+                "spotted_at": today_jakarta().isoformat(),
+            })
+            return None
+        if verdict.brand is not None:
+            b = verdict.brand
+            brand_id, brand_name, city, rank = b.id, b.short_name, b.city, b.rank
+            is_top, origin, prefix = b.is_top_100, b.verified_origin, b.display_prefix
+            aliases, default_cat = b.alias_keywords, b.category
+            names = [b.name, b.short_name]
+        else:  # article_verified_local
+            name = verdict.unknown_name or "Unknown"
+            brand_id, brand_name, rank, is_top = slugify(name), name, None, False
+            origin, prefix, aliases, default_cat = "article_verified_local", name, [name], "Sneakers & Running"
+            names = [name]
+            city = next((c.title() for c in self.miner.cities if contains_term(verdict.evidence, c)), "Indonesia")
+        lead = f"{title}. {body[:1500]}"
+        iso, display = self.miner.extract_release_date(lead)
+        status = self.miner.classify_status(title, body, iso)
+        model = self.miner.extract_model_name(title, prefix, names)
+        model_from = "headline_model" if model else "headline"
+        if not model:
+            model = self.miner.clean_product_title(title, prefix)[:80]
+        keys = [prefix] + aliases[:3] + model.split()[1:3]
+        rel = relevant_text(body, keys)
+        images = list(getattr(art, "images", []) or []) if art is not None else []
+        summary = clean_ws(desc or body[:240])[:240]
+        source = Source(
+            title=title[:180],
+            publisher=it.publisher or (getattr(art, "site_name", "") if art is not None else "") or "",
+            url=url or it.gn_url,
+            published_at=published,
+            kind="news",
+        )
+        return Candidate(
+            brand_id=brand_id, brand_name=brand_name, brand_city=city, rank=rank, is_top_100=is_top,
+            verified_origin=origin, model_name=model, model_from=model_from,
+            category=self.miner.infer_category(f"{title} {rel[:1500]}", default_cat), status=status,
+            published=published,
+            release_date=iso if iso else (published if status == "CONFIRMED_RELEASE" else None),
+            release_display=display, rumor_date=published if status == "RUMOR" else None,
+            summary=summary, images=self.miner.pick_images(images), materials=self.miner.extract_materials(rel),
+            sizes=self.miner.extract_sizes(rel), price_idr=self.miner.extract_price_idr(rel),
+            official_url=(verdict.brand.official_url if verdict.brand else None), sources=[source],
+            from_brand_site=False, headline=title,
+        )
+
+    def _reject(self, reason: str) -> None:
+        key = re.sub(r":.*$", "", reason)
+        self.rejections[key] = self.rejections.get(key, 0) + 1
+
+    # ------------------------------------------------------------------ scoring & output
+    def score(self, cands: list[Candidate], previous: list[dict]) -> list[dict]:
+        brand_words = {}
+        for b in self.registry.all_brands():
+            words = set()
+            for a in (b.short_name, b.display_prefix, b.name):  # not aliases: they hold model names
+                words.update(re.findall(r"[a-z0-9]+", norm(a)))
+            words -= {"x"}
+            brand_words[b.id] = words
+        for c in cands:
+            if c.brand_id not in brand_words:
+                brand_words[c.brand_id] = set(re.findall(r"[a-z0-9]+", norm(c.brand_name)))
+        clusters = cluster_candidates(cands, brand_words)
+        self.health.inc("pipeline.clusters", len(clusters))
+        suggest = None if self.args.skip_suggest else SuggestClient(self.http, self.health)
+        prev_by_id = {p.get("id"): p for p in previous if p.get("id")}
+        pub_counts = []
+        for cl in clusters:
+            pub_counts.append(len({norm(s.publisher) or s.url for s in cl.news_sources}))
+        max_pubs = max(pub_counts) if pub_counts else 0
+        # Suggest budget goes to the most-covered clusters first
+        order = sorted(range(len(clusters)), key=lambda i: (-pub_counts[i], not clusters[i].has_brand_site))
+        brand_score_cache: dict[str, float] = {}
+        taken: set[str] = set()
+        items: list[dict] = []
+        now_iso = now_utc_iso()
+        today = today_jakarta().isoformat()
+        for idx in order:
+            cl = clusters[idx]
+            merged = cl.merged(self.miner)
+            first = cl.members[0]
+            brand = self.registry.get(cl.brand_id)
+            prefix = brand.display_prefix if brand else first.brand_name
+            news = cl.news_sources
+            uniq_pubs = pub_counts[idx]
+            m7, m30 = mention_velocity([s.published_at for s in news])
+            sov = share_of_voice(uniq_pubs, max_pubs, cl.has_brand_site, m7, m30)
+            s_score = 0.0
+            if suggest is not None and not self.deadline.expired(reserve=60):
+                if prefix not in brand_score_cache:
+                    brand_score_cache[prefix] = suggest.brand_score(prefix)
+                s_score = max(brand_score_cache[prefix], suggest.model_score(prefix, merged["model_name"]))
+            density = headline_density(merged["model_name"], prefix, [c.headline for c in cl.members if not c.from_brand_site])
+            search = searchability(s_score, density)
+            year = builder.item_year(merged["release_date"], merged["release_display"], merged["rumor_date"])
+            iid = builder.make_item_id(cl.brand_id, merged["model_name"], year, taken)
+            prev = prev_by_id.get(iid) or {}
+            discovered = prev.get("discovered_at") or today
+            rumor_date = merged["rumor_date"]
+            if prev.get("rumor_date") and (not rumor_date or prev["rumor_date"] < rumor_date):
+                rumor_date = prev["rumor_date"]
+            latest_source = max([s.published_at for s in news if s.published_at] or [""]) or None
+            if cl.has_brand_site:
+                site_dates = [c.published for c in cl.members if c.from_brand_site and c.published]
+                latest_source = max([d for d in [latest_source] + site_dates if d] or [""]) or None
+            ref = best_reference_date(merged["release_date"], rumor_date, latest_source, discovered)
+            hot, acs, rf = composite(uniq_pubs, sov, search, days_ago(ref))
+            sources = [s.to_json() for s in cl.official_sources[:2]]
+            sources += [s.to_json() for s in sorted(news, key=lambda s: s.published_at or "", reverse=True)[:12]]
+            release_out = merged["release_date"] or merged["release_display"]
+            items.append({
+                "id": iid,
+                "brand_id": cl.brand_id,
+                "brand_name": brand.short_name if brand else first.brand_name,
+                "brand_rank": first.rank if first.is_top_100 else "Other Local",
+                "brand_city": first.brand_city,
+                "is_top_100": first.is_top_100,
+                "verified_origin": first.verified_origin,
+                "category": merged["category"],
+                "model_name": merged["model_name"],
+                "status": merged["status"],
+                "release_date": release_out,
+                "rumor_date": rumor_date,
+                "sort_date": ref,
+                "discovered_at": discovered,
+                "summary": merged["summary"],
+                "images": merged["images"][:3],
+                "materials": merged["materials"],
+                "sizes_available": merged["sizes"],
+                "price_idr": merged["price_idr"],
+                "metrics": {
+                    "article_count": len(news),
+                    "unique_publishers": uniq_pubs,
+                    "share_of_voice_score": sov,
+                    "searchability_score": search,
+                    "hot_score": hot,
+                    "article_count_score": acs,
+                    "recency_factor": rf,
+                    "brand_site_confirmed": cl.has_brand_site,
+                    "mentions_7d": m7,
+                    "mentions_30d": m30,
+                },
+                "official_url": merged["official_url"],
+                "sources": sources,
+                "last_updated": now_iso,
+            })
+        # validate & drop anything that would fail the CI gate
+        clean = []
+        for it in items:
+            errs = builder._validate_item(it, "item", self.verifier)
+            if errs:
+                self.health.error("builder", errs[0])
+                continue
+            clean.append(it)
+        return clean
+
+    def run(self) -> int:
+        brands = self.selected_brands()
+        prev_items, prev_other = builder.load_previous()
+        with ThreadPoolExecutor(max_workers=1) as bg:
+            brand_future = None
+            if not self.args.skip_brands:
+                brand_future = bg.submit(self.crawl_brand_sites, brands)
+            news_cands: list[Candidate] = []
+            rss_items: list[RssItem] = []
+            if not self.args.skip_news:
+                rss_items = self.fetch_rss(brands)
+                news_cands = self.news_candidates(rss_items)
+            brand_cands = brand_future.result() if brand_future is not None else []
+        all_cands = brand_cands + news_cands
+        items = self.score(all_cands, prev_items + prev_other)
+        degraded = (not self.args.skip_news and len(rss_items) == 0) or len(items) == 0
+        carried = builder.carry_over(items, prev_items + prev_other, degraded)
+        items += carried
+        generated = now_utc_iso()
+        feed = builder.build_feed(items, generated)
+        other = builder.build_other_local(items, generated)
+        brands_index = builder.build_brands_index(self.registry, items, generated)
+        pending = {
+            "schema_version": builder.SCHEMA_VERSION,
+            "generated_at": generated,
+            "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified "
+                    "Indonesian brands to crawler/config/brands_verified_extra.json.",
+            "count": 0,
+            "items": [],
+        }
+        seen_names: set[str] = set()
+        for p in sorted(self.pending, key=lambda p: p.get("published_at") or "", reverse=True):
+            key = norm(p.get("name"))
+            if key in seen_names:
+                continue
+            seen_names.add(key)
+            pending["items"].append(p)
+        pending["items"] = pending["items"][:60]
+        pending["count"] = len(pending["items"])
+        errors = builder.validate_outputs(feed, other, self.registry, self.verifier)
+        meta = {
+            "schema_version": builder.SCHEMA_VERSION,
+            "crawler_version": CRAWLER_VERSION,
+            "last_crawl_at": generated,
+            "last_crawl_date_local": today_jakarta().isoformat(),
+            "duration_seconds": round(self.deadline.elapsed(), 1),
+            "degraded_run": degraded,
+            "stats": {
+                "brands_tracked": len(self.registry.top100),
+                "verified_watchlist_brands": len(self.registry.extra),
+                "rss_items": len(rss_items),
+                "brand_site_candidates": len(brand_cands),
+                "news_candidates": len(news_cands),
+                "feed_items": feed["count"],
+                "other_local_recent": len(other["most_recent"]),
+                "other_local_anticipated": len(other["most_anticipated"]),
+                "carried_over": len(carried),
+                "pending_review": pending["count"],
+                "rejections": dict(sorted(self.rejections.items(), key=lambda kv: -kv[1])),
+                "validation_errors": errors[:20],
+            },
+            "health": self.health.summary(),
+        }
+        if self.args.no_write:
+            log.info("dry run: feed=%d other=%d/%d pending=%d errors=%d", feed["count"], len(other["most_recent"]),
+                     len(other["most_anticipated"]), pending["count"], len(errors))
+            return 0 if not errors else 1
+        if errors:
+            log.error("validation failed; keeping previous data. First errors: %s", errors[:5])
+            builder.write_outputs(*self._previous_outputs(), meta={**meta, "degraded_run": True})
+            return 1
+        builder.write_outputs(feed, other, brands_index, pending, meta, sync_assets=self.args.sync_assets)
+        log.info("done in %.0fs: feed=%d other_recent=%d other_anticipated=%d pending=%d", self.deadline.elapsed(),
+                 feed["count"], len(other["most_recent"]), len(other["most_anticipated"]), pending["count"])
+        return 0
+
+    def _previous_outputs(self):
+        from common import DATA_DIR, load_json
+
+        def ld(name, default):
+            return load_json(os.path.join(DATA_DIR, name), default) or default
+
+        return (
+            ld("feed.json", {"schema_version": builder.SCHEMA_VERSION, "items": [], "count": 0}),
+            ld("other_local.json", {"most_recent": [], "most_anticipated": []}),
+            ld("brands_index.json", {"brands": []}),
+            ld("pending_review.json", {"items": []}),
+        )
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(description="Pakai Jalan footwear crawler")
+    p.add_argument("--max-minutes", type=float, default=float(os.environ.get("CRAWL_MAX_MINUTES", "20")))
+    p.add_argument("--brands", default="", help="comma-separated brand ids (debug subset)")
+    p.add_argument("--skip-news", action="store_true")
+    p.add_argument("--skip-brands", action="store_true")
+    p.add_argument("--skip-suggest", action="store_true")
+    p.add_argument("--sync-assets", action="store_true", help="copy feeds into android/app/src/main/assets/data")
+    p.add_argument("--no-write", action="store_true", help="dry run: do not write data/*.json")
+    p.add_argument("-v", "--verbose", action="store_true")
+    args = p.parse_args(argv)
+    logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
+                        format="%(asctime)s %(levelname)s %(message)s")
+    logging.getLogger("urllib3").setLevel(logging.ERROR)
+    logging.getLogger("trafilatura").setLevel(logging.ERROR)
+    return Crawler(args).run()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

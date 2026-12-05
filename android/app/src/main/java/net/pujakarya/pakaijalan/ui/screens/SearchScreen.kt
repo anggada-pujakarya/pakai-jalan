@@ -1,0 +1,145 @@
+package net.pujakarya.pakaijalan.ui.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.SearchOff
+import androidx.compose.material.icons.outlined.BookmarkBorder
+import androidx.compose.material3.AssistChip
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.SuggestionChip
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import java.time.LocalDate
+import net.pujakarya.pakaijalan.domain.SearchEngine
+import net.pujakarya.pakaijalan.ui.AdaptiveLayout
+import net.pujakarya.pakaijalan.ui.ListDetailLayout
+import net.pujakarya.pakaijalan.ui.MainViewModel
+import net.pujakarya.pakaijalan.ui.UiState
+import net.pujakarya.pakaijalan.ui.components.EmptyState
+import net.pujakarya.pakaijalan.ui.components.PakaiTopBar
+import net.pujakarya.pakaijalan.ui.components.SectionHeader
+import net.pujakarya.pakaijalan.ui.theme.MonoSmall
+
+/** Instant local full-text search (models, brands, materials, categories, cities) + watchlist. */
+@Composable
+fun SearchScreen(
+    state: UiState,
+    vm: MainViewModel,
+    layout: AdaptiveLayout,
+    bottomPadding: Dp,
+    today: LocalDate,
+) {
+    val query = state.controls.searchQuery
+    val all = state.snapshot.allItems
+    val results = remember(all, query) { SearchEngine.search(all, query) }
+    val brandHits = remember(state.snapshot.brands, query) { SearchEngine.searchBrands(state.snapshot.brands, query) }
+    val watchItems = remember(all, state.watchlist) { all.filter { it.id in state.watchlist } }
+    val gridState = rememberLazyGridState()
+    val selected = state.snapshot.findItem(state.controls.selectedItemId)
+    val searching = query.isNotBlank()
+    ListDetailLayout(
+        layout = layout,
+        hasSelection = selected != null,
+        list = {
+            Column(Modifier.fillMaxSize().imePadding()) {
+                PakaiTopBar(title = "Search & Watchlist", subtitle = "${all.size} drops indexed offline")
+                FeedGrid(
+                    items = if (searching) results else watchItems,
+                    state = state,
+                    gridState = gridState,
+                    bottomPadding = bottomPadding,
+                    today = today,
+                    onOpen = vm::select,
+                    onBookmark = vm::toggleBookmark,
+                    keyPrefix = if (searching) "result" else "watch",
+                    header = {
+                        SearchHeader(
+                            query = query,
+                            onQuery = vm::setSearchQuery,
+                            searching = searching,
+                            resultCount = results.size,
+                            watchCount = watchItems.size,
+                            brandHits = brandHits.map { it.id to it.shortName },
+                            onBrand = vm::showBrand,
+                        )
+                    },
+                    empty = {
+                        if (searching) {
+                            EmptyState(Icons.Filled.SearchOff, "No matches for \"$query\"", "Search works on models, brands, materials like Vibram or Cordovan, categories and cities.")
+                        } else {
+                            EmptyState(Icons.Outlined.BookmarkBorder, "Your watchlist is empty", "Tap the bookmark on any card to pin upcoming drops and rumors here. Saved on this device only.")
+                        }
+                    },
+                )
+            }
+        },
+        detail = { selected?.let { ItemDetail(it, state, vm, layout, bottomPadding, today) } },
+        emptyDetail = { EmptyDetailPane() },
+    )
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun SearchHeader(
+    query: String,
+    onQuery: (String) -> Unit,
+    searching: Boolean,
+    resultCount: Int,
+    watchCount: Int,
+    brandHits: List<Pair<String, String>>,
+    onBrand: (String) -> Unit,
+) {
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        OutlinedTextField(
+            value = query,
+            onValueChange = onQuery,
+            modifier = Modifier.fillMaxWidth(),
+            singleLine = true,
+            placeholder = { Text("Try Vibram, Carbon, Cordovan, Bandung…") },
+            leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
+            trailingIcon = {
+                if (query.isNotEmpty()) {
+                    IconButton(onClick = { onQuery("") }) { Icon(Icons.Filled.Close, contentDescription = "Clear search") }
+                }
+            },
+            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+            shape = RoundedCornerShape(16.dp),
+        )
+        if (!searching) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                SearchEngine.suggestions.forEach { s ->
+                    SuggestionChip(onClick = { onQuery(s) }, label = { Text(s) })
+                }
+            }
+            SectionHeader(title = "Watchlist", counter = "$watchCount pinned")
+        } else {
+            if (brandHits.isNotEmpty()) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    brandHits.forEach { (id, name) ->
+                        AssistChip(onClick = { onBrand(id) }, label = { Text("Brand: $name") })
+                    }
+                }
+            }
+            Text("$resultCount results", style = MonoSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}

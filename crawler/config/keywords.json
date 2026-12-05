@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-05",
+  "footwear_context_terms": [
+    "sepatu", "sandal", "sendal", "sneakers", "sneaker", "boots", "boot", "loafers", "loafer",
+    "pantofel", "oxford", "derby", "chelsea", "brogue", "monk strap", "heels", "flatshoes",
+    "flat shoes", "mules", "slingback", "mary jane", "wedges", "slip-on", "slip on", "slides",
+    "clogs", "footwear", "alas kaki", "kets", "futsal", "running shoes", "sepatu lari",
+    "sepatu basket", "sepatu bola", "sepatu gunung", "sepatu hiking", "sepatu trekking",
+    "sepatu safety", "safety shoes", "safety boots", "trail running", "handwelted", "goodyear welt"
+  ],
+  "non_footwear_exclusions": [
+    "parfum", "perfume", "eau de parfum", "tas selempang", "sling bag", "shoulder bag",
+    "tote bag", "totebag", "ransel", "backpack", "dompet", "wallet", "sabuk", "ikat pinggang",
+    "belt", "topi", "cap", "beanie", "jaket", "jacket", "hoodie", "crewneck", "kaos", "t-shirt",
+    "tee", "jersey", "kemeja", "celana", "cargo pants", "rompi", "vest", "sarung", "kaus kaki",
+    "kaos kaki", "socks", "tali sepatu", "shoelace", "shoe tree", "shoe care", "cleaner",
+    "pembersih sepatu", "insole terpisah", "deodorant", "pewangi sepatu", "stiker", "sticker",
+    "tumbler", "botol minum", "tenda", "sleeping bag", "carrier", "matras", "helm", "kacamata"
+  ],
+  "release_signals": {
+    "id": [
+      "resmi rilis", "resmi meluncur", "resmi meluncurkan", "meluncurkan", "merilis",
+      "rilis koleksi", "hadirkan", "menghadirkan", "memperkenalkan", "peluncuran",
+      "tersedia mulai", "sudah tersedia", "dijual mulai", "rilis terbaru", "edisi terbaru",
+      "kolaborasi terbaru", "koleksi terbaru", "new arrival", "ready stock"
+    ],
+    "en": [
+      "officially launched", "officially released", "now available", "just dropped",
+      "releases new", "launches new", "unveils", "introduces", "new collection",
+      "new release", "available now", "drops today", "in stores now"
+    ]
+  },
+  "rumor_signals": {
+    "id": [
+      "rumor", "bocoran", "segera rilis", "akan rilis", "akan meluncur", "bakal rilis",
+      "dikabarkan", "diisukan", "teaser", "intip", "bocorkan", "sneak peek", "segera hadir",
+      "coming soon", "pre-order segera", "menuju rilis", "siap rilis", "dinantikan",
+      "antisipasi", "prototype", "sampel awal"
+    ],
+    "en": [
+      "rumor", "rumored", "rumoured", "leaked", "leak", "first look", "teaser", "teases",
+      "sneak peek", "coming soon", "upcoming", "expected to release", "set to drop",
+      "slated for", "prototype", "sample", "pre-order opens"
+    ]
+  },
+  "date_parsing": {
+    "indonesian_months": {
+      "januari": 1, "jan": 1,
+      "februari": 2, "feb": 2,
+      "maret": 3, "mar": 3,
+      "april": 4, "apr": 4,
+      "mei": 5,
+      "juni": 6, "jun": 6,
+      "juli": 7, "jul": 7,
+      "agustus": 8, "ags": 8, "agt": 8,
+      "september": 9, "sep": 9, "sept": 9,
+      "oktober": 10, "okt": 10,
+      "november": 11, "nov": 11,
+      "desember": 12, "des": 12
+    },
+    "release_date_regexes": [
+      "(?:rilis|meluncur|tersedia|dijual|launching|drop|drops|release(?:d)?)(?:\\s+(?:pada|mulai|tanggal|on))?\\s+(\\d{1,2}\\s+[a-zA-Z]+\\s+202\\d)",
+      "(?:rilis|meluncur|launching|coming|upcoming)(?:\\s+(?:pada|di|in))?\\s+([a-zA-Z]+\\s+202\\d)",
+      "(202\\d-\\d{2}-\\d{2})"
+    ]
+  },
+  "materials_lexicon": {
+    "Full-Grain Leather": ["full grain leather", "full-grain leather", "kulit full grain", "full grain buffalo", "kulit sapi asli", "kulit asli", "genuine leather", "pull-up leather", "pull up leather", "nappa leather", "kulit nappa"],
+    "Horween / Shell Cordovan": ["shell cordovan", "horween", "chromexcel", "cxl", "maryam horsebutt", "horsebutt", "shinki hikaku", "teacore", "c.f. stead", "kudu leather", "badalassi carlo"],
+    "K-Leather (Kangaroo)": ["k-leather", "kulit kanguru", "kangaroo leather"],
+    "Suede / Nubuck": ["suede", "vegan suede", "nubuck", "roughout", "rough-out"],
+    "Synthetic / Vegan Leather": ["kulit sintetis", "synthetic leather", "pu leather", "faux leather", "vegan leather", "microfiber leather"],
+    "Canvas": ["kanvas", "canvas", "12 oz canvas", "12oz canvas", "cotton canvas", "katun daur ulang", "recycled cotton"],
+    "Engineered Mesh / Knit": ["mesh", "engineered mesh", "breathable mesh", "jacquard mesh", "knit", "flex knit", "flexknit", "flyknit", "rajut"],
+    "Ripstop / Cordura / Nylon": ["ripstop", "cordura", "ballistic nylon", "nylon"],
+    "Waterproof Membrane": ["uneebtex", "waterproof", "tahan air", "water-resistant", "water repellent", "gore-tex", "goretex"],
+    "Carbon Plate": ["carbon plate", "pelat karbon", "carbon fiber plate", "full-length carbon", "karbon"],
+    "Super Critical Foam / PEBA": ["super critical foam", "supercritical foam", "peba", "pebax", "nitrogen infused", "ortflow", "swift foam", "rapid foam", "fuzzfoam"],
+    "EVA / Phylon": ["eva", "phylon", "dual density eva", "injection phylon", "cmeva", "axtiverest"],
+    "Vibram Outsole": ["vibram", "vibram megagrip", "sol vibram"],
+    "Ortholite Insole": ["ortholite", "insole ortholite"],
+    "Vulcanized Rubber": ["vulcanized", "vulkanisir", "sol karet mentah", "gum sole", "karet alam", "natural rubber"],
+    "TPR / PVC": ["tpr", "thermoplastic rubber", "pvc", "polyurethane", "pu outsole", "tpu"],
+    "Handwelted / Goodyear Welt": ["handwelted", "hand-welted", "hand-sewn welted", "goodyear welt", "gyw", "vellschon", "veldtschoen", "norwegian welt", "storm welt", "blake stitch", "stitchdown"],
+    "3D Printing": ["3d printing", "3d printed", "cetak 3d"],
+    "Safety Toe Cap (Steel / Composite)": ["steel toe", "ujung besi", "ujung baja", "composite toe", "komposit", "sni 7079", "sni 8877", "en iso 20345", "astm f2413"],
+    "Eco / Natural Fibers": ["eceng gondok", "serat kelapa", "kenaf", "bio-leather", "biodegradable", "karet daur ulang"],
+    "Artisan Textiles / Beads": ["batik", "tenun", "endek", "manik-manik", "beaded", "bordir", "denim"]
+  },
+  "size_patterns": {
+    "range_regexes": [
+      "(?:size|ukuran|eu|eur)\\s*[:\\-]?\\s*(3[4-9]|4[0-8])\\s*(?:-|–|—|s/?d|sampai|hingga|to)\\s*(3[5-9]|4[0-9]|50)",
+      "(?:us)\\s*[:\\-]?\\s*([5-9](?:\\.5)?|1[0-5](?:\\.5)?)\\s*(?:-|–|—|to|sampai)\\s*([6-9](?:\\.5)?|1[0-6](?:\\.5)?)",
+      "(?:uk)\\s*[:\\-]?\\s*([3-9](?:\\.5)?|1[0-4](?:\\.5)?)\\s*(?:-|–|—|to|sampai)\\s*([4-9](?:\\.5)?|1[0-5](?:\\.5)?)"
+    ],
+    "valid_eu_min": 34,
+    "valid_eu_max": 50
+  },
+  "indonesian_origin_verification": {
+    "positive_origin_signals": [
+      "brand lokal", "merek lokal", "jenama lokal", "sepatu lokal", "sandal lokal",
+      "buatan indonesia", "asli indonesia", "produk indonesia", "karya anak bangsa",
+      "pengrajin lokal", "pengrajin bandung", "pengrajin cibaduyut", "pengrajin bogor",
+      "pengrajin mojokerto", "umkm", "ikm alas kaki", "made in indonesia",
+      "indonesian brand", "indonesian footwear", "indonesian bootmaker", "local pride"
+    ],
+    "indonesian_cities": [
+      "jakarta", "bandung", "cibaduyut", "surabaya", "tangerang", "tangerang selatan",
+      "bekasi", "depok", "bogor", "semarang", "yogyakarta", "jogja", "solo", "surakarta",
+      "klaten", "sidoarjo", "mojokerto", "gresik", "malang", "pasuruan", "medan",
+      "deli serdang", "bali", "denpasar", "kerobokan", "makassar", "pekanbaru", "palembang",
+      "ciomas", "garut", "tasikmalaya", "magetan", "cimahi"
+    ],
+    "foreign_origin_disqualifiers": [
+      "asal amerika", "asal jepang", "asal jerman", "asal italia", "asal china", "asal tiongkok",
+      "asal korea", "asal inggris", "asal prancis", "asal swiss", "asal spanyol", "asal malaysia",
+      "asal singapura", "asal vietnam", "brand asal as", "merek asal china", "impor dari"
+    ]
+  },
+  "image_filters": {
+    "rejected_url_substrings": [
+      "logo", "icon", "favicon", "avatar", "author", "profile", "banner", "ads", "adserver",
+      "doubleclick", "pixel", "spacer", "sprite", "placeholder", "default-image", "no-image",
+      "loading", "spinner", "share-button", "whatsapp", "facebook", "twitter", "instagram-icon",
+      "youtube-icon", "badge", "watermark", "qr-code", "qrcode", "payment", "bank-", "jne", "jnt"
+    ],
+    "rejected_extensions": [".svg", ".ico", ".gif"],
+    "min_width_px": 300,
+    "min_height_px": 250,
+    "target_images_min": 2,
+    "target_images_max": 3
+  }
+}

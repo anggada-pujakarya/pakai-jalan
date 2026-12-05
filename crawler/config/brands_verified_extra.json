@@ -1,0 +1,675 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-05",
+  "verified_origin_tag": "verified_watchlist",
+  "supported_platforms": [
+    "shopify",
+    "wordpress",
+    "sitemap",
+    "news_only"
+  ],
+  "brands": [
+    {
+      "id": "prof-barnets",
+      "name": "Prof. Barnets",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": "https://bootsofina.com/craftsmen/prof-barnets",
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@prof.barnets"
+      ],
+      "alias_keywords": [
+        "Prof. Barnets",
+        "Prof Barnets Boots",
+        "Prof Barnets Bandung"
+      ],
+      "rss_locale": "id+en"
+    },
+    {
+      "id": "imperium-footwear",
+      "name": "Imperium Footwear",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@imperiumfootwear"
+      ],
+      "alias_keywords": [
+        "Imperium Footwear",
+        "Imperium Boots",
+        "Imperium Bandung"
+      ],
+      "rss_locale": "id+en"
+    },
+    {
+      "id": "santalum",
+      "name": "Santalum",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@santalum_id"
+      ],
+      "alias_keywords": [
+        "Santalum Boots",
+        "Sepatu Santalum",
+        "Santalum Indonesia",
+        "Santalum Mile 85"
+      ],
+      "rss_locale": "id+en"
+    },
+    {
+      "id": "tahura-boots",
+      "name": "Tahura Boots",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@tahuraboots"
+      ],
+      "alias_keywords": [
+        "Tahura Boots",
+        "Tahura Bootmaker",
+        "Tahura Bandung"
+      ],
+      "rss_locale": "id+en"
+    },
+    {
+      "id": "patris",
+      "name": "Patris",
+      "category": "Formal/Dress",
+      "city": "Bogor",
+      "status": "active",
+      "platform_hint": "shopify",
+      "official_url": "https://patris.co.id",
+      "crawl_endpoints": [
+        "https://patris.co.id/collections/shoes/products.json?limit=15",
+        "https://patris.co.id/blogs/lifestyle.atom"
+      ],
+      "social_handles": [
+        "@patris.official"
+      ],
+      "alias_keywords": [
+        "Patris Official",
+        "Sepatu Patris",
+        "Patris Shoes",
+        "Sandal Patris"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "vaia",
+      "name": "VAIA",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "shopify",
+      "official_url": "https://vaia.co.id",
+      "crawl_endpoints": [
+        "https://vaia.co.id/products.json?limit=15",
+        "https://vaia.co.id/sitemap_products_1.xml"
+      ],
+      "social_handles": [
+        "@vaia.official"
+      ],
+      "alias_keywords": [
+        "VAIA Shoes",
+        "Sepatu VAIA",
+        "VAIA Official",
+        "VAIA Essentia"
+      ],
+      "rss_locale": "id+en"
+    },
+    {
+      "id": "cekhas",
+      "name": "Cekhas",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "shopify",
+      "official_url": "https://cekhasofficial.com",
+      "crawl_endpoints": [
+        "https://cekhasofficial.com/products.json?limit=15",
+        "https://cekhasofficial.com/sitemap_products_1.xml"
+      ],
+      "social_handles": [
+        "@cekhas.official"
+      ],
+      "alias_keywords": [
+        "Cekhas",
+        "Sepatu Cekhas",
+        "Cekhas Official",
+        "Cekhas Bandung"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "13th-shoes",
+      "name": "13th Shoes",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@13thshoes"
+      ],
+      "alias_keywords": [
+        "13th Shoes",
+        "Sepatu 13th Shoes",
+        "13th Shoes Bandung"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "berrybenka",
+      "name": "Berrybenka",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@berrybenka"
+      ],
+      "alias_keywords": [
+        "Sepatu Berrybenka",
+        "Berrybenka Shoes",
+        "Sandal Berrybenka"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "isabel-adelia",
+      "name": "Isabel Adelia",
+      "category": "Formal/Dress",
+      "city": "Bogor",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@isabeladelia"
+      ],
+      "alias_keywords": [
+        "Isabel Adelia",
+        "Sepatu Isabel Adelia",
+        "Sandal Isabel Adelia"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "dianable",
+      "name": "Dianable",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "sitemap",
+      "official_url": "https://www.dianableofficial.com",
+      "crawl_endpoints": [
+        "https://www.dianableofficial.com/sitemap.xml"
+      ],
+      "social_handles": [
+        "@dianable.official"
+      ],
+      "alias_keywords": [
+        "Dianable",
+        "Dianable Official",
+        "Sepatu Dianable",
+        "Dianable Sneakerina"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "lace-lynelle",
+      "name": "Lace Lynelle",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@lacelynelle"
+      ],
+      "alias_keywords": [
+        "Lace Lynelle",
+        "Sepatu Lace Lynelle",
+        "Lace Lynelle Shoes"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "shaddy",
+      "name": "Shaddy",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "sitemap",
+      "official_url": "https://shaddyindonesia.com",
+      "crawl_endpoints": [
+        "https://shaddyindonesia.com/sitemap.xml"
+      ],
+      "social_handles": [
+        "@shaddy.indonesia"
+      ],
+      "alias_keywords": [
+        "Shaddy Indonesia",
+        "Sepatu Shaddy",
+        "Shaddy Shoes"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "moofeat-footwear",
+      "name": "Moofeat Footwear",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@moofeat_footwear"
+      ],
+      "alias_keywords": [
+        "Moofeat Footwear",
+        "Sepatu Moofeat",
+        "Moofeat Loafers"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "amble-footwear",
+      "name": "Amble Footwear",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@amblefootwear"
+      ],
+      "alias_keywords": [
+        "Amble Footwear",
+        "Sepatu Amble",
+        "Amble Bandung"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "koku-footwear",
+      "name": "Koku Footwear",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@kokufootwear"
+      ],
+      "alias_keywords": [
+        "Koku Footwear",
+        "Sepatu Koku",
+        "Koku Cibaduyut"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "minen-leather",
+      "name": "Minen Leather",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@minenleather"
+      ],
+      "alias_keywords": [
+        "Minen Leather",
+        "Sepatu Minen Leather",
+        "Minen Patina Bandung"
+      ],
+      "rss_locale": "id+en"
+    },
+    {
+      "id": "paulmay",
+      "name": "Paulmay",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "sitemap",
+      "official_url": "https://www.paulmay.co.id",
+      "crawl_endpoints": [
+        "https://www.paulmay.co.id/sitemap.xml",
+        "https://www.paulmay.co.id/products"
+      ],
+      "social_handles": [
+        "@paulmay_collection"
+      ],
+      "alias_keywords": [
+        "Paulmay",
+        "Sepatu Paulmay",
+        "Paulmay Indonesia"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "fordza",
+      "name": "Fordza (Fordza Giovane)",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@fordza_giovane"
+      ],
+      "alias_keywords": [
+        "Fordza Giovane",
+        "Sepatu Fordza",
+        "Fordza Boots"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "prodigo-footwear",
+      "name": "Prodigo Footwear",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@prodigo_id"
+      ],
+      "alias_keywords": [
+        "Prodigo Footwear",
+        "Sepatu Prodigo",
+        "Prodigo Loafers"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "saba-footwear",
+      "name": "Saba Footwear",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@sabafootwear"
+      ],
+      "alias_keywords": [
+        "Saba Footwear",
+        "Sepatu Saba",
+        "Saba Sneakers"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "xpreme",
+      "name": "Xpreme",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Sepatu Xpreme",
+        "Xpreme Running",
+        "Xpreme Sneakers Lokal"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "logic",
+      "name": "Logic",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Sepatu Logic",
+        "Logic Running",
+        "Sepatu Lari Logic"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "peavolk",
+      "name": "Peavolk",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@peavolk"
+      ],
+      "alias_keywords": [
+        "Peavolk",
+        "Sepatu Peavolk",
+        "Peavolk Sneakers"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "thanksinsomnia",
+      "name": "Thanksinsomnia",
+      "category": "Sneakers & Running",
+      "city": "Tangerang Selatan",
+      "status": "active",
+      "platform_hint": "shopify",
+      "official_url": "https://www.shopthanksinsomnia.com",
+      "crawl_endpoints": [
+        "https://www.shopthanksinsomnia.com/products.json?limit=15"
+      ],
+      "social_handles": [
+        "@thanksinsomnia"
+      ],
+      "alias_keywords": [
+        "Sepatu Thanksinsomnia",
+        "Thanksinsomnia Footwear",
+        "Thanksinsomnia Sneakers"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "nokha",
+      "name": "Nokha",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "wordpress",
+      "official_url": "https://nokha.co",
+      "crawl_endpoints": [
+        "https://nokha.co/wp-json/wc/store/v1/products?per_page=15",
+        "https://nokha.co/sitemap_index.xml"
+      ],
+      "social_handles": [
+        "@nokha.co"
+      ],
+      "alias_keywords": [
+        "Nokha",
+        "Sepatu Nokha",
+        "Nokha Boots",
+        "Nokha Sneakers"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "word-division",
+      "name": "Word Division",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@worddivision"
+      ],
+      "alias_keywords": [
+        "Word Division",
+        "Sepatu Word Division",
+        "Word Division Bandung"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "getzke",
+      "name": "Getzke",
+      "category": "Sneakers & Running",
+      "city": "Tangerang",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@mr.getzke"
+      ],
+      "alias_keywords": [
+        "Getzke",
+        "Sepatu Getzke",
+        "Getzke Footwear"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "avtech",
+      "name": "Avtech",
+      "category": "Outdoor & Mountain",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "wordpress",
+      "official_url": "https://avtechindonesia.com",
+      "crawl_endpoints": [
+        "https://avtechindonesia.com/wp-json/wc/store/v1/products?per_page=15",
+        "https://avtechindonesia.com/product-category/footwear/feed/"
+      ],
+      "social_handles": [
+        "@avtech_indonesia"
+      ],
+      "alias_keywords": [
+        "Avtech",
+        "Sandal Gunung Avtech",
+        "Sepatu Avtech",
+        "Avtech Basalto",
+        "Avtech Dolomite"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "viking-safety-shoes",
+      "name": "Viking Safety Shoes",
+      "category": "Safety Shoes",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Viking Safety Shoes",
+        "Sepatu Safety Viking"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "bull-safety-footwear",
+      "name": "BULL Safety Footwear",
+      "category": "Safety Shoes",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "BULL Safety Footwear",
+        "Sepatu Safety BULL"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "starkia",
+      "name": "Starkia",
+      "category": "Football & Futsal",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Sepatu Starkia",
+        "Starkia Futsal",
+        "Sepatu Bola Starkia"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "hanz",
+      "name": "Hanz",
+      "category": "Football & Futsal",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Sepatu Bola Hanz",
+        "Sepatu Futsal Hanz",
+        "Hanz Footwear"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "zars",
+      "name": "Zars",
+      "category": "Football & Futsal",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Sepatu Bola Zars",
+        "Sepatu Futsal Zars",
+        "Zars Sport"
+      ],
+      "rss_locale": "id"
+    }
+  ]
+}

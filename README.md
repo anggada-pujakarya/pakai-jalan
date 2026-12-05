@@ -1,0 +1,116 @@
+# Pakai Jalan
+
+**Indonesian footwear release & rumor watcher**: a $0/month serverless crawler on GitHub Actions plus a Kotlin/Jetpack Compose Android app (`net.pujakarya.pakaijalan`).
+
+The crawler tracks new releases, hot products and rumors from **verified Indonesian-owned footwear brands only** (Top 100 seed list + a verified watchlist). Every 8 hours it publishes static JSON feeds, and the app reads them, works offline-first, and adapts to the Galaxy Z Fold8's 10:16 cover screen and 4:3 inner screen.
+
+```
+.github/workflows/
+  crawl-footwear.yml   cron every 8h + manual: crawl → validate → commit data/*.json
+  build-apk.yml        on android/** changes, tags v*, manual: tests → APK artifact → Release
+crawler/               Python 3.12 crawler (Google News RSS, brand sites, Google Suggest)
+  config/              brands_top100.json · brands_verified_extra.json · blocklist.json · keywords.json
+  sources/             google_news_rss.py · brand_crawler.py · searchability.py · article_extractor.py
+  pipeline/            verifier.py · deduplicator.py · scorer.py · builder.py
+  main.py · validate.py · tests/
+data/                  feed.json · other_local.json · brands_index.json · pending_review.json · meta.json
+android/               Kotlin + Compose + Material 3 app (min SDK 26, target SDK 35)
+```
+
+## Download the APK
+
+1. Open **Actions → Build APK** and pick the latest green run.
+2. Under **Artifacts**, download **pakai-jalan-debug-apk**. It's a zip that contains `pakai-jalan-debug.apk`.
+3. On the phone, allow *Install unknown apps* for your browser or My Files, then open the APK.
+
+Every CI debug build is signed with the same committed debug key (`android/app/debug-shared.keystore`), so each new APK installs over the old one and your watchlist survives.
+
+**Release builds:** push a tag such as `git tag v1.0.0 && git push origin v1.0.0`. The workflow attaches the APK to a GitHub Release. To also get a signed `assembleRelease`, add these repository secrets: `SIGNING_KEYSTORE_BASE64` (output of `base64 -w0 release.jks`), `SIGNING_STORE_PASSWORD`, `SIGNING_KEY_ALIAS` and `SIGNING_KEY_PASSWORD`.
+
+## Trigger a crawl manually
+
+**Actions → Crawl footwear feeds → Run workflow** (optionally set the time budget in minutes). The job:
+
+1. runs the unit tests,
+2. crawls brand sites in parallel (Shopify `products.json`, WooCommerce Store API, WordPress posts, Atom/RSS, sitemaps + JSON-LD/OpenGraph), using a 6-worker cap, a 1–2 s delay per domain and robots.txt,
+3. queries Google News RSS in OR-batched brand queries, plus discovery queries for brands outside the Top 100,
+4. resolves Google News links with `googlenewsdecoder`, with a built-in batched fallback, caching every decoded URL between runs,
+5. extracts 2–3 shoe images, dates, materials, sizes and price from each article (nothing is invented: unknown means `[]` / `null`),
+6. verifies ownership, clusters articles about the same model, scores each cluster and writes `data/*.json`,
+7. runs `crawler/validate.py`, which checks the schema, the **max 3 most-recent / max 5 most-anticipated** caps and that **no blocklisted brand** appears, then commits the data.
+
+A crawl also runs automatically when you push changes under `crawler/`, such as a new brand.
+
+### Scoring (0–100)
+
+| Component | Weight | How |
+|---|---|---|
+| Article count | 35 | `min(unique publishers / 8, 1) × 35` |
+| Share of voice | 30 | distinct outlets, plus brand-site confirmation, plus 7-day vs 30-day mention velocity |
+| Searchability | 20 | Google Suggest autocomplete match (60%) + exact-model headline density (40%) |
+| Recency | 15 | 0–14 days → 1.0, 15–30 → 0.7, 31–60 → 0.4, 61+ → 0.15 (upcoming drops → 1.0) |
+
+## Review `pending_review.json` and add brands
+
+The verifier has three stages: (1) hard blocklist reject, (2) Top 100 or verified-watchlist match, (3) an unknown brand is auto-admitted only when the article itself states Indonesian founding/ownership (e.g. *"brand lokal asal Bandung"*) and gives no foreign-origin signal. Everything else goes to **`data/pending_review.json`** and is never shown in the app.
+
+To approve a quarantined brand after checking that it really is Indonesian-owned, add it to `crawler/config/brands_verified_extra.json`:
+
+```json
+{
+  "id": "new-brand",
+  "name": "New Brand",
+  "category": "Sneakers & Running",
+  "city": "Bandung",
+  "status": "active",
+  "platform_hint": "news_only",
+  "official_url": null,
+  "crawl_endpoints": [],
+  "social_handles": ["@newbrand"],
+  "alias_keywords": ["New Brand", "Sepatu New Brand"],
+  "rss_locale": "id"
+}
+```
+
+Use `platform_hint: "shopify"` with `"crawl_endpoints": ["https://shop.example/products.json?limit=15"]` when the brand has a store. Foreign, foreign-owned, bankrupt or unverified brands go in `crawler/config/blocklist.json`. Commit the change and a crawl starts automatically.
+
+## Galaxy Z Fold8 layout
+
+| Screen / posture | Layout |
+|---|---|
+| Cover screen, 5.5" 10:16 (compact width) | bottom navigation, one card column, full-screen detail |
+| Inner screen, 7.6" 4:3, rotated to portrait (medium) | navigation rail, 2-column grid, detail with gallery beside specs |
+| Inner screen, natural landscape (expanded) | rail + **list / detail split exactly at the hinge** (Jetpack WindowManager) |
+| Book posture (half-opened, vertical hinge) | list / detail split at the hinge |
+| Tabletop posture (half-opened, horizontal hinge) | detail gallery above the fold, specs below |
+
+The activity handles fold/unfold, rotation and multi-window resizing without restarting, and the UI draws edge to edge.
+
+## Where the app gets data (private vs public repo)
+
+The app downloads `feed.json`, `other_local.json`, `brands_index.json` and `meta.json` from `BuildConfig.FEED_BASE_URL`, which defaults to `https://raw.githubusercontent.com/anggada-pujakarya/pakai-jalan/main/data/`.
+
+- **Private repo:** `raw.githubusercontent.com` refuses anonymous requests, so the app can't sync live. It still works from the snapshot bundled in each APK (CI copies the latest `data/*.json` into the app's assets at build time) and tells you the live feed is unreachable.
+- **Option A: make the repo public.** Live sync works with no other setup, and standard GitHub-hosted runners are free and unlimited for public repos. No secrets are stored in this repo.
+- **Option B: keep the code private and publish only the data.** Create a public repo (e.g. `pakai-jalan-data`) and a fine-grained token with *Contents: read & write* on that repo only. Then set the repository variable `DATA_REPO=anggada-pujakarya/pakai-jalan-data`, the secret `DATA_REPO_TOKEN`, and the variable `FEED_BASE_URL=https://raw.githubusercontent.com/anggada-pujakarya/pakai-jalan-data/main/data/`. Finally, run **Build APK** once so the app points at it.
+
+## Local development
+
+```bash
+pip install -r crawler/requirements.txt
+python -m pytest crawler/tests -q          # crawler unit tests
+python crawler/main.py --max-minutes 10    # full crawl → data/*.json
+python crawler/main.py --brands kanky,brodo --no-write -v   # debug a few brands
+python crawler/validate.py                 # same gate CI uses
+python crawler/main.py --sync-assets       # also refresh android/app/src/main/assets/data
+```
+
+Android: open `android/` in Android Studio (JDK 17) or run `./gradlew :app:testDebugUnitTest :app:assembleDebug`. To point a local build at another feed, use `-PfeedBaseUrl=https://…/data/`.
+
+## Notes and corrections to the original brief
+
+- `official_url` in the brief's JSON example was markdown-mangled (`[https://…](https://…)`). The feed emits plain URLs.
+- The metrics object keeps `hot_score` (the composite score) and adds a breakdown (`article_count_score`, `recency_factor`, `mentions_7d/30d`, `brand_site_confirmed`) for the detail screen.
+- The image filter in `keywords.json` is applied per URL token, so `ads` no longer rejects every `/wp-content/uploads/` image and `icon` no longer rejects `silicone`. Keyword, material and size patterns match whole words only, so `cap` doesn't hit *capung*, `eva` doesn't hit *evaluasi*, and `eu` only matches as a standalone size prefix.
+- *Santalum* (in the brief's #101+ list but missing from the attached JSON) was added to `brands_verified_extra.json` as a Jakarta brand.
+- Crawl caches (decoded URLs, extracted articles) persist between runs via `actions/cache` instead of being committed, which keeps the repo small. `discovered_at` and the earliest `rumor_date` carry over from the previous `feed.json`.

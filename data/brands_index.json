@@ -1,0 +1,1696 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-05T02:07:05Z",
+  "count": 100,
+  "brands": [
+    {
+      "rank": 1,
+      "tier": 1,
+      "id": "eiger-adventure",
+      "name": "EIGER Adventure",
+      "short_name": "EIGER Adventure",
+      "category": "Outdoor & Mountain",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://www.eigeradventure.com",
+      "instagram_url": "https://www.instagram.com/eigeradventure",
+      "social_handles": [
+        "@eigeradventure",
+        "@eiger.east"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 2,
+      "tier": 1,
+      "id": "sepatu-compass",
+      "name": "Compass (Sepatu Compass)",
+      "short_name": "Compass",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://sepatucompass.com",
+      "instagram_url": "https://www.instagram.com/sepatucompass",
+      "social_handles": [
+        "@sepatucompass"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 3,
+      "tier": 1,
+      "id": "ortuseight",
+      "name": "Ortuseight",
+      "short_name": "Ortuseight",
+      "category": "Football & Futsal",
+      "city": "Tangerang",
+      "status": "active",
+      "official_url": "https://www.ortuseight.com",
+      "instagram_url": "https://www.instagram.com/ortuseight",
+      "social_handles": [
+        "@ortuseight"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 4,
+      "tier": 1,
+      "id": "carvil",
+      "name": "Carvil",
+      "short_name": "Carvil",
+      "category": "Sandal",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.carvil.co.id",
+      "instagram_url": "https://www.instagram.com/carvilofficial",
+      "social_handles": [
+        "@carvilofficial"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 5,
+      "tier": 1,
+      "id": "buccheri",
+      "name": "Buccheri",
+      "short_name": "Buccheri",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://buccheri.com",
+      "instagram_url": "https://www.instagram.com/buccheri_id",
+      "social_handles": [
+        "@buccheri_id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 6,
+      "tier": 1,
+      "id": "ardiles",
+      "name": "Ardiles",
+      "short_name": "Ardiles",
+      "category": "Basketball",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": "https://www.ardiles.co.id",
+      "instagram_url": "https://www.instagram.com/ardilesindonesia",
+      "social_handles": [
+        "@ardilesindonesia",
+        "@ardilesbasketball"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 7,
+      "tier": 1,
+      "id": "specs",
+      "name": "Specs",
+      "short_name": "Specs",
+      "category": "Football & Futsal",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.specs.id",
+      "instagram_url": "https://www.instagram.com/specs_indonesia",
+      "social_handles": [
+        "@specs_indonesia"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 8,
+      "tier": 1,
+      "id": "ventela",
+      "name": "Ventela",
+      "short_name": "Ventela",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://www.ventela.com",
+      "instagram_url": "https://www.instagram.com/ventelashoes",
+      "social_handles": [
+        "@ventelashoes",
+        "@ventela.media"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 9,
+      "tier": 1,
+      "id": "aerostreet",
+      "name": "Aerostreet",
+      "short_name": "Aerostreet",
+      "category": "Sneakers & Running",
+      "city": "Klaten",
+      "status": "active",
+      "official_url": "https://aerostreet.co.id",
+      "instagram_url": "https://www.instagram.com/aerostreet",
+      "social_handles": [
+        "@aerostreet"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 10,
+      "tier": 1,
+      "id": "910-nineten",
+      "name": "910 Nineten",
+      "short_name": "910 Nineten",
+      "category": "Sneakers & Running",
+      "city": "Tangerang",
+      "status": "active",
+      "official_url": "https://910.id",
+      "instagram_url": "https://www.instagram.com/910shoes",
+      "social_handles": [
+        "@910shoes"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 11,
+      "tier": 1,
+      "id": "brodo",
+      "name": "Brodo",
+      "short_name": "Brodo",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://bro.do",
+      "instagram_url": "https://www.instagram.com/bro.do",
+      "social_handles": [
+        "@bro.do"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 12,
+      "tier": 1,
+      "id": "swallow",
+      "name": "Swallow",
+      "short_name": "Swallow",
+      "category": "Sandal",
+      "city": "Medan",
+      "status": "active",
+      "official_url": "https://www.swallowfootwear.com",
+      "instagram_url": "https://www.instagram.com/swallowfootwear",
+      "social_handles": [
+        "@swallowfootwear",
+        "@sandalswallowid"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 13,
+      "tier": 1,
+      "id": "mills",
+      "name": "MILLS",
+      "short_name": "MILLS",
+      "category": "Football & Futsal",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://mills.co.id",
+      "instagram_url": "https://www.instagram.com/millssportid",
+      "social_handles": [
+        "@millssportid"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 14,
+      "tier": 1,
+      "id": "ap-boots",
+      "name": "AP Boots",
+      "short_name": "AP Boots",
+      "category": "Safety Shoes",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": "https://www.apboots.id",
+      "instagram_url": "https://www.instagram.com/apboots_id",
+      "social_handles": [
+        "@apboots_id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 15,
+      "tier": 1,
+      "id": "jalan-sriwijaya",
+      "name": "Jalan Sriwijaya / Fortuna Shoes",
+      "short_name": "Jalan Sriwijaya",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://www.gmt-tokyo.com/pages/jalansriwijaya",
+      "instagram_url": "https://www.instagram.com/fortuna_shoes_indonesia",
+      "social_handles": [
+        "@fortuna_shoes_indonesia",
+        "@jalansriwijaya_japan"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 16,
+      "tier": 1,
+      "id": "sagara-bootmaker",
+      "name": "Sagara Bootmaker",
+      "short_name": "Sagara Bootmaker",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://sagarabootmaker.com",
+      "instagram_url": "https://www.instagram.com/sagarabootmaker",
+      "social_handles": [
+        "@sagarabootmaker"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 17,
+      "tier": 1,
+      "id": "kanky",
+      "name": "Kanky",
+      "short_name": "Kanky",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://www.kanky.com",
+      "instagram_url": "https://www.instagram.com/sepatukanky",
+      "social_handles": [
+        "@sepatukanky"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 18,
+      "tier": 1,
+      "id": "mario-minardi",
+      "name": "Mario Minardi",
+      "short_name": "Mario Minardi",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://mariominardi.com",
+      "instagram_url": "https://www.instagram.com/mariominardi_official",
+      "social_handles": [
+        "@mariominardi_official"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 19,
+      "tier": 1,
+      "id": "fladeo",
+      "name": "Fladeo",
+      "short_name": "Fladeo",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://fladeo.co.id",
+      "instagram_url": "https://www.instagram.com/fladeoshoes",
+      "social_handles": [
+        "@fladeoshoes"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 20,
+      "tier": 1,
+      "id": "cheetah-safety",
+      "name": "Cheetah Safety",
+      "short_name": "Cheetah Safety",
+      "category": "Safety Shoes",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://cheetahsafety.com",
+      "instagram_url": "https://www.instagram.com/cheetahsafety",
+      "social_handles": [
+        "@cheetahsafety"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 21,
+      "tier": 2,
+      "id": "consina",
+      "name": "Consina",
+      "short_name": "Consina",
+      "category": "Outdoor & Mountain",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.consina.com",
+      "instagram_url": "https://www.instagram.com/consinaofficial",
+      "social_handles": [
+        "@consinaofficial"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 22,
+      "tier": 2,
+      "id": "arei-outdoor-gear",
+      "name": "Arei Outdoor Gear",
+      "short_name": "Arei Outdoor Gear",
+      "category": "Outdoor & Mountain",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://areioutdoorgear.co.id",
+      "instagram_url": "https://www.instagram.com/areioutdoorgear",
+      "social_handles": [
+        "@areioutdoorgear"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 23,
+      "tier": 2,
+      "id": "aza-wear",
+      "name": "AZA (AZA Wear / DBL)",
+      "short_name": "AZA",
+      "category": "Basketball",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": "https://azawear.com",
+      "instagram_url": "https://www.instagram.com/azawear",
+      "social_handles": [
+        "@azawear"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 24,
+      "tier": 2,
+      "id": "onderhoud-handmade",
+      "name": "Onderhoud Handmade",
+      "short_name": "Onderhoud Handmade",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/onderhoud.handmade",
+      "social_handles": [
+        "@onderhoud.handmade"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 25,
+      "tier": 2,
+      "id": "briselblack-bootmakers",
+      "name": "Briselblack Bootmakers",
+      "short_name": "Briselblack Bootmakers",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://www.briselblack.com",
+      "instagram_url": "https://www.instagram.com/briselblack",
+      "social_handles": [
+        "@briselblack"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 26,
+      "tier": 2,
+      "id": "winson-shoemaker",
+      "name": "Winson Shoemaker / Midas Bootmaker",
+      "short_name": "Winson Shoemaker",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/winsonshoemaker",
+      "social_handles": [
+        "@winsonshoemaker",
+        "@midasbootmaker"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 27,
+      "tier": 2,
+      "id": "txture",
+      "name": "TXTURE",
+      "short_name": "TXTURE",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://txtureboots.com",
+      "instagram_url": "https://www.instagram.com/txture",
+      "social_handles": [
+        "@txture"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 28,
+      "tier": 2,
+      "id": "hijack-sandals",
+      "name": "Hijack Sandals",
+      "short_name": "Hijack Sandals",
+      "category": "Sandal",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://hijacksandals.com",
+      "instagram_url": "https://www.instagram.com/hijacksandals",
+      "social_handles": [
+        "@hijacksandals"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 29,
+      "tier": 2,
+      "id": "pijakbumi",
+      "name": "Pijakbumi",
+      "short_name": "Pijakbumi",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://pijakbumi.com",
+      "instagram_url": "https://www.instagram.com/pijakbumi",
+      "social_handles": [
+        "@pijakbumi"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 30,
+      "tier": 2,
+      "id": "niluh-djelantik",
+      "name": "Niluh Djelantik",
+      "short_name": "Niluh Djelantik",
+      "category": "Formal/Dress",
+      "city": "Bali",
+      "status": "active",
+      "official_url": "https://www.niluhdjelantik.com",
+      "instagram_url": "https://www.instagram.com/niluhdjelantik",
+      "social_handles": [
+        "@niluhdjelantik"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 31,
+      "tier": 2,
+      "id": "pvra",
+      "name": "PVRA",
+      "short_name": "PVRA",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://pvra.co.id",
+      "instagram_url": "https://www.instagram.com/pvra.official",
+      "social_handles": [
+        "@pvra.official",
+        "@pvra.officials"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 32,
+      "tier": 2,
+      "id": "unerd-footwear",
+      "name": "Unerd Footwear",
+      "short_name": "Unerd Footwear",
+      "category": "Sneakers & Running",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": "https://www.unerd.co.id",
+      "instagram_url": "https://www.instagram.com/unerdfootwear",
+      "social_handles": [
+        "@unerdfootwear"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 33,
+      "tier": 2,
+      "id": "patrobas",
+      "name": "Patrobas",
+      "short_name": "Patrobas",
+      "category": "Sneakers & Running",
+      "city": "Semarang",
+      "status": "active",
+      "official_url": "https://www.patrobas.id",
+      "instagram_url": "https://www.instagram.com/patrobas.id",
+      "social_handles": [
+        "@patrobas.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 34,
+      "tier": 2,
+      "id": "homyped",
+      "name": "Homyped",
+      "short_name": "Homyped",
+      "category": "Sandal",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/homyped",
+      "social_handles": [
+        "@homyped"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 35,
+      "tier": 2,
+      "id": "porto-x",
+      "name": "Porto / Porto X",
+      "short_name": "Porto",
+      "category": "Sandal",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://portoxofficial.com",
+      "instagram_url": "https://www.instagram.com/porto_footwear",
+      "social_handles": [
+        "@porto_footwear",
+        "@portoxofficial"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 36,
+      "tier": 2,
+      "id": "league",
+      "name": "League",
+      "short_name": "League",
+      "category": "Sneakers & Running",
+      "city": "Tangerang",
+      "status": "active",
+      "official_url": "https://league-world.com",
+      "instagram_url": "https://www.instagram.com/league_world",
+      "social_handles": [
+        "@league_world"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 37,
+      "tier": 2,
+      "id": "wakai",
+      "name": "Wakai",
+      "short_name": "Wakai",
+      "category": "Sneakers & Running",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/wakaiindonesia",
+      "social_handles": [
+        "@wakaiindonesia"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 38,
+      "tier": 2,
+      "id": "geoff-max",
+      "name": "Geoff Max (GMX)",
+      "short_name": "Geoff Max",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/geoff_max",
+      "social_handles": [
+        "@geoff_max",
+        "@geoffmax_bandung"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 39,
+      "tier": 2,
+      "id": "piero",
+      "name": "Piero",
+      "short_name": "Piero",
+      "category": "Sneakers & Running",
+      "city": "Yogyakarta",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/pieroindonesia",
+      "social_handles": [
+        "@pieroindonesia"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 40,
+      "tier": 2,
+      "id": "jim-joker",
+      "name": "Jim Joker",
+      "short_name": "Jim Joker",
+      "category": "Formal/Dress",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": "https://jimjoker.co.id",
+      "instagram_url": "https://www.instagram.com/jimjoker.official",
+      "social_handles": [
+        "@jimjoker.official"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 41,
+      "tier": 3,
+      "id": "prabu-indonesia",
+      "name": "Prabu Indonesia",
+      "short_name": "Prabu Indonesia",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.prabu.id",
+      "instagram_url": "https://www.instagram.com/prabu.indonesia",
+      "social_handles": [
+        "@prabu.indonesia"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 42,
+      "tier": 3,
+      "id": "krisbow",
+      "name": "Krisbow",
+      "short_name": "Krisbow",
+      "category": "Safety Shoes",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.krisbow.com",
+      "instagram_url": "https://www.instagram.com/krisbowindonesia",
+      "social_handles": [
+        "@krisbowindonesia"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 43,
+      "tier": 3,
+      "id": "dr-osha",
+      "name": "Dr. OSHA",
+      "short_name": "Dr. OSHA",
+      "category": "Safety Shoes",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.safetyshoe.com",
+      "instagram_url": "https://www.instagram.com/droshasafetyshoes",
+      "social_handles": [
+        "@droshasafetyshoes"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 44,
+      "tier": 3,
+      "id": "astec",
+      "name": "Astec",
+      "short_name": "Astec",
+      "category": "Basketball",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.sportsstation.id/astec.html",
+      "instagram_url": "https://www.instagram.com/astec.official",
+      "social_handles": [
+        "@astec.official"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 45,
+      "tier": 3,
+      "id": "ballerbro",
+      "name": "Ballerbro",
+      "short_name": "Ballerbro",
+      "category": "Basketball",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.ballerbro.com",
+      "instagram_url": "https://www.instagram.com/ballerbro_id",
+      "social_handles": [
+        "@ballerbro_id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 46,
+      "tier": 3,
+      "id": "shop-at-blow",
+      "name": "Shop at Blow (BLOW)",
+      "short_name": "Shop at Blow",
+      "category": "Formal/Dress",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": "https://shopatblow.com",
+      "instagram_url": "https://www.instagram.com/shopatblow",
+      "social_handles": [
+        "@shopatblow"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 47,
+      "tier": 3,
+      "id": "elizabeth",
+      "name": "Elizabeth",
+      "short_name": "Elizabeth",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://elizabeth.co.id",
+      "instagram_url": "https://www.instagram.com/elizabeth_ez",
+      "social_handles": [
+        "@elizabeth_ez"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 48,
+      "tier": 3,
+      "id": "adorable-projects",
+      "name": "Adorable Projects",
+      "short_name": "Adorable Projects",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://adorableprojects.store",
+      "instagram_url": "https://www.instagram.com/adorableprojects.official",
+      "social_handles": [
+        "@adorableprojects.official",
+        "@adorableprojectsofficial"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 49,
+      "tier": 3,
+      "id": "mks-shoes",
+      "name": "MKS Shoes",
+      "short_name": "MKS Shoes",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://mksshoes.com",
+      "instagram_url": "https://www.instagram.com/mksshoes",
+      "social_handles": [
+        "@mksshoes"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 50,
+      "tier": 3,
+      "id": "mader",
+      "name": "MADER",
+      "short_name": "MADER",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.mdrstore.com",
+      "instagram_url": "https://www.instagram.com/maderofficial",
+      "social_handles": [
+        "@maderofficial"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 51,
+      "tier": 3,
+      "id": "nappa-milano",
+      "name": "Nappa Milano",
+      "short_name": "Nappa Milano",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://nappamilano.id",
+      "instagram_url": "https://www.instagram.com/nappamilano",
+      "social_handles": [
+        "@nappamilano"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 52,
+      "tier": 3,
+      "id": "portee-goods",
+      "name": "Portee Goods",
+      "short_name": "Portee Goods",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://www.porteegoods.com",
+      "instagram_url": "https://www.instagram.com/porteegoods",
+      "social_handles": [
+        "@porteegoods"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 53,
+      "tier": 3,
+      "id": "donatello",
+      "name": "Donatello",
+      "short_name": "Donatello",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/donatelloshoes",
+      "social_handles": [
+        "@donatelloshoes"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 54,
+      "tier": 3,
+      "id": "ando",
+      "name": "Ando",
+      "short_name": "Ando",
+      "category": "Sandal",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/ando.indonesia",
+      "social_handles": [
+        "@ando.indonesia"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 55,
+      "tier": 3,
+      "id": "tomkins",
+      "name": "Tomkins",
+      "short_name": "Tomkins",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://tomkins.id",
+      "instagram_url": "https://www.instagram.com/tomkinsshoes",
+      "social_handles": [
+        "@tomkinsshoes"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 56,
+      "tier": 3,
+      "id": "yongki-komaladi",
+      "name": "Yongki Komaladi",
+      "short_name": "Yongki Komaladi",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://yongkikomaladiofficial.com",
+      "instagram_url": "https://www.instagram.com/yongkikomaladi_official",
+      "social_handles": [
+        "@yongkikomaladi_official"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 57,
+      "tier": 3,
+      "id": "gino-mariani",
+      "name": "Gino Mariani",
+      "short_name": "Gino Mariani",
+      "category": "Formal/Dress",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/ginomariani",
+      "social_handles": [
+        "@ginomariani"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 58,
+      "tier": 3,
+      "id": "heiden-heritage",
+      "name": "Heiden Heritage (HRTG)",
+      "short_name": "Heiden Heritage",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": "https://www.heiden.id",
+      "instagram_url": "https://www.instagram.com/heidenheritage",
+      "social_handles": [
+        "@heidenheritage"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 59,
+      "tier": 3,
+      "id": "jackson-shoes",
+      "name": "Jackson Shoes",
+      "short_name": "Jackson Shoes",
+      "category": "Sneakers & Running",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": "https://jacksonshoes.id",
+      "instagram_url": "https://www.instagram.com/jacksonshoes.id",
+      "social_handles": [
+        "@jacksonshoes.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 60,
+      "tier": 3,
+      "id": "kodachi",
+      "name": "Kodachi",
+      "short_name": "Kodachi",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 61,
+      "tier": 4,
+      "id": "sepatu-johnson",
+      "name": "Sepatu Johnson",
+      "short_name": "Johnson",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://www.johnson.id",
+      "instagram_url": "https://www.instagram.com/sepatujohnson",
+      "social_handles": [
+        "@sepatujohnson"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 62,
+      "tier": 4,
+      "id": "spotec",
+      "name": "Spotec",
+      "short_name": "Spotec",
+      "category": "Basketball",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.spotec.co.id",
+      "instagram_url": "https://www.instagram.com/spotec.id",
+      "social_handles": [
+        "@spotec.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 63,
+      "tier": 4,
+      "id": "calci",
+      "name": "Calci",
+      "short_name": "Calci",
+      "category": "Football & Futsal",
+      "city": "Bogor",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/calci_indonesia",
+      "social_handles": [
+        "@calci_indonesia"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 64,
+      "tier": 4,
+      "id": "enkai",
+      "name": "Enkai",
+      "short_name": "Enkai",
+      "category": "Football & Futsal",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": "https://enkai.id",
+      "instagram_url": "https://www.instagram.com/enkai.id",
+      "social_handles": [
+        "@enkai.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 65,
+      "tier": 4,
+      "id": "safety-ranger",
+      "name": "Safety Ranger",
+      "short_name": "Safety Ranger",
+      "category": "Safety Shoes",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.safetyranger.co.id",
+      "instagram_url": "https://www.instagram.com/safetyranger.id",
+      "social_handles": [
+        "@safetyranger.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 66,
+      "tier": 4,
+      "id": "kent-safety-shoes",
+      "name": "Kent Safety Shoes",
+      "short_name": "Kent Safety Shoes",
+      "category": "Safety Shoes",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 67,
+      "tier": 4,
+      "id": "petrova",
+      "name": "Petrova",
+      "short_name": "Petrova",
+      "category": "Safety Shoes",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://petrova.co.id",
+      "instagram_url": "https://www.instagram.com/petrovasafetyboots",
+      "social_handles": [
+        "@petrovasafetyboots"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 68,
+      "tier": 4,
+      "id": "zandilac",
+      "name": "Zandilac",
+      "short_name": "Zandilac",
+      "category": "Sandal",
+      "city": "Sidoarjo",
+      "status": "active",
+      "official_url": "https://www.zandilac.com",
+      "instagram_url": "https://www.instagram.com/zandilac",
+      "social_handles": [
+        "@zandilac"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 69,
+      "tier": 4,
+      "id": "yumeida",
+      "name": "Yumeida",
+      "short_name": "Yumeida",
+      "category": "Sandal",
+      "city": "Deli Serdang",
+      "status": "active",
+      "official_url": "https://yumeida.co.id",
+      "instagram_url": "https://www.instagram.com/yumeida.official",
+      "social_handles": [
+        "@yumeida.official"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 70,
+      "tier": 4,
+      "id": "neckermann",
+      "name": "Neckermann",
+      "short_name": "Neckermann",
+      "category": "Sandal",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://www.neckermann.co.id",
+      "instagram_url": "https://www.instagram.com/neckermann_id",
+      "social_handles": [
+        "@neckermann_id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 71,
+      "tier": 4,
+      "id": "weidenmann",
+      "name": "Weidenmann",
+      "short_name": "Weidenmann",
+      "category": "Outdoor & Mountain",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 72,
+      "tier": 4,
+      "id": "outdoor-pro",
+      "name": "Outdoor Pro",
+      "short_name": "Outdoor Pro",
+      "category": "Outdoor & Mountain",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/outdoorpro",
+      "social_handles": [
+        "@outdoorpro"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 73,
+      "tier": 4,
+      "id": "rubtrack",
+      "name": "Rubtrack",
+      "short_name": "Rubtrack",
+      "category": "Outdoor & Mountain",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://rubtrack.co.id",
+      "instagram_url": "https://www.instagram.com/rubtrack.id",
+      "social_handles": [
+        "@rubtrack.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 74,
+      "tier": 4,
+      "id": "junkard-company",
+      "name": "Junkard Company",
+      "short_name": "Junkard Company",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://junkardcompany.com",
+      "instagram_url": "https://www.instagram.com/junkardcompany",
+      "social_handles": [
+        "@junkardcompany"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 75,
+      "tier": 4,
+      "id": "renav-goods-co",
+      "name": "Renav Goods Co.",
+      "short_name": "Renav Goods Co.",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/renavgoodsco",
+      "social_handles": [
+        "@renavgoodsco"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 76,
+      "tier": 4,
+      "id": "fayt-official",
+      "name": "FAYT Official",
+      "short_name": "FAYT Official",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://faytofficial.com",
+      "instagram_url": "https://www.instagram.com/fayt.official",
+      "social_handles": [
+        "@fayt.official"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 77,
+      "tier": 4,
+      "id": "sovella",
+      "name": "Sovella",
+      "short_name": "Sovella",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/sovella.id",
+      "social_handles": [
+        "@sovella.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 78,
+      "tier": 4,
+      "id": "vivi-nici",
+      "name": "VIVI NICI",
+      "short_name": "VIVI NICI",
+      "category": "Formal/Dress",
+      "city": "Bogor",
+      "status": "active",
+      "official_url": "https://vivinici.com",
+      "instagram_url": "https://www.instagram.com/vivinici.official.shop",
+      "social_handles": [
+        "@vivinici.official.shop"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 79,
+      "tier": 4,
+      "id": "urban-and-co",
+      "name": "Urban&Co",
+      "short_name": "Urban&Co",
+      "category": "Formal/Dress",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/urbancopakuwonsby",
+      "social_handles": [
+        "@urbancopakuwonsby"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 80,
+      "tier": 4,
+      "id": "the-little-things-she-needs",
+      "name": "The Little Things She Needs (TLTSN)",
+      "short_name": "TLTSN",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://tltsn.com",
+      "instagram_url": "https://www.instagram.com/tltsnid",
+      "social_handles": [
+        "@tltsnid"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 81,
+      "tier": 5,
+      "id": "gats",
+      "name": "Gats",
+      "short_name": "Gats",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 82,
+      "tier": 5,
+      "id": "pakalolo-boots",
+      "name": "Pakalolo Boots",
+      "short_name": "Pakalolo Boots",
+      "category": "Formal/Dress",
+      "city": "Tangerang",
+      "status": "active",
+      "official_url": "https://pakalolo.id",
+      "instagram_url": "https://www.instagram.com/pakaloloboots",
+      "social_handles": [
+        "@pakaloloboots"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 83,
+      "tier": 5,
+      "id": "fyc-footwear",
+      "name": "FYC Footwear",
+      "short_name": "FYC Footwear",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://fycfootwear.com",
+      "instagram_url": "https://www.instagram.com/fycfootwear",
+      "social_handles": [
+        "@fycfootwear"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 84,
+      "tier": 5,
+      "id": "saint-barkley",
+      "name": "Saint Barkley",
+      "short_name": "Saint Barkley",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://saintbarkleyshoes.com",
+      "instagram_url": "https://www.instagram.com/saintbarkley",
+      "social_handles": [
+        "@saintbarkley",
+        "@sbcatalogue"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 85,
+      "tier": 5,
+      "id": "exodos57",
+      "name": "Exodos57",
+      "short_name": "Exodos57",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/exodos57",
+      "social_handles": [
+        "@exodos57"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 86,
+      "tier": 5,
+      "id": "fine-counsel",
+      "name": "Fine Counsel",
+      "short_name": "Fine Counsel",
+      "category": "Sneakers & Running",
+      "city": "Jakarta",
+      "status": "active",
+      "official_url": "https://finecounsel.id",
+      "instagram_url": "https://www.instagram.com/finecounsel.id",
+      "social_handles": [
+        "@finecounsel.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 87,
+      "tier": 5,
+      "id": "loggo",
+      "name": "Loggo",
+      "short_name": "Loggo",
+      "category": "Sneakers & Running",
+      "city": "Semarang",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/loggo.id",
+      "social_handles": [
+        "@loggo.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 88,
+      "tier": 5,
+      "id": "kasogi",
+      "name": "Kasogi",
+      "short_name": "Kasogi",
+      "category": "Sneakers & Running",
+      "city": "Surabaya",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 89,
+      "tier": 5,
+      "id": "larocking",
+      "name": "Larocking",
+      "short_name": "Larocking",
+      "category": "Sneakers & Running",
+      "city": "Bekasi",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 90,
+      "tier": 5,
+      "id": "declan-studios",
+      "name": "Declan Studios",
+      "short_name": "Declan Studios",
+      "category": "Outdoor & Mountain",
+      "city": "Tangerang Selatan",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/declan.id",
+      "social_handles": [
+        "@declan.id"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 91,
+      "tier": 5,
+      "id": "elfs-active",
+      "name": "Elfs Active",
+      "short_name": "Elfs Active",
+      "category": "Outdoor & Mountain",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": "https://elfsactive.co.id",
+      "instagram_url": "https://www.instagram.com/elfsactive",
+      "social_handles": [
+        "@elfsactive"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 92,
+      "tier": 5,
+      "id": "hipzo",
+      "name": "Hipzo",
+      "short_name": "Hipzo",
+      "category": "Outdoor & Mountain",
+      "city": "Mojokerto",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 93,
+      "tier": 5,
+      "id": "lavio-footwear",
+      "name": "Lavio Footwear",
+      "short_name": "Lavio Footwear",
+      "category": "Safety Shoes",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://www.lavio.id",
+      "instagram_url": "https://www.instagram.com/laviofootwear",
+      "social_handles": [
+        "@laviofootwear"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 94,
+      "tier": 5,
+      "id": "zethro-sports",
+      "name": "Zethro Sports",
+      "short_name": "Zethro Sports",
+      "category": "Football & Futsal",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/zethrosports",
+      "social_handles": [
+        "@zethrosports"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 95,
+      "tier": 5,
+      "id": "apha",
+      "name": "APHA",
+      "short_name": "APHA",
+      "category": "Football & Futsal",
+      "city": "Multi-Kota",
+      "status": "active",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 96,
+      "tier": 5,
+      "id": "camou",
+      "name": "Camou",
+      "short_name": "Camou",
+      "category": "Sandal",
+      "city": "Bandung",
+      "status": "active",
+      "official_url": "https://camou.id",
+      "instagram_url": "https://www.instagram.com/camousandal.sg",
+      "social_handles": [
+        "@camousandal.sg"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 97,
+      "tier": 5,
+      "id": "nah-project",
+      "name": "NAH Project",
+      "short_name": "NAH Project",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "legacy",
+      "official_url": null,
+      "instagram_url": "https://www.instagram.com/nah.project",
+      "social_handles": [
+        "@nah.project"
+      ],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 98,
+      "tier": 5,
+      "id": "edward-forrer",
+      "name": "Edward Forrer",
+      "short_name": "Edward Forrer",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "legacy",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 99,
+      "tier": 5,
+      "id": "chevalier",
+      "name": "Chevalier",
+      "short_name": "Chevalier",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "legacy",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    },
+    {
+      "rank": 100,
+      "tier": 5,
+      "id": "dragonfly",
+      "name": "Dragonfly (Sepatu Capung)",
+      "short_name": "Dragonfly",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "legacy",
+      "official_url": null,
+      "instagram_url": null,
+      "social_handles": [],
+      "tracked_releases": 0,
+      "tracked_rumors": 0
+    }
+  ]
+}

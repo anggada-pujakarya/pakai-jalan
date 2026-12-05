@@ -1,0 +1,19 @@
+package net.pujakarya.pakaijalan.data.remote
+
+import okhttp3.ResponseBody
+import retrofit2.http.GET
+
+/** Static JSON feeds published by the GitHub Actions crawler (BuildConfig.FEED_BASE_URL). */
+interface FeedApi {
+    @GET("feed.json")
+    suspend fun feed(): ResponseBody
+
+    @GET("other_local.json")
+    suspend fun otherLocal(): ResponseBody
+
+    @GET("brands_index.json")
+    suspend fun brands(): ResponseBody
+
+    @GET("meta.json")
+    suspend fun meta(): ResponseBody
+}
