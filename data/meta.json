@@ -1,28 +1,155 @@
 {
   "schema_version": "1.0.0",
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-05T02:07:05Z",
+  "last_crawl_at": "2026-12-05T02:30:10Z",
   "last_crawl_date_local": "2026-12-05",
-  "duration_seconds": 0.0,
-  "degraded_run": true,
+  "duration_seconds": 372.9,
+  "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 34,
-    "rss_items": 0,
-    "brand_site_candidates": 0,
-    "news_candidates": 0,
-    "feed_items": 0,
-    "other_local_recent": 0,
-    "other_local_anticipated": 0,
+    "rss_items": 85,
+    "brand_site_candidates": 220,
+    "news_candidates": 44,
+    "feed_items": 129,
+    "other_local_recent": 3,
+    "other_local_anticipated": 5,
     "carried_over": 0,
-    "pending_review": 0,
-    "rejections": {},
+    "pending_review": 4,
+    "rejections": {
+      "no identifiable brand": 20,
+      "no footwear context": 9,
+      "blocklisted primary brand": 5
+    },
     "validation_errors": []
   },
   "health": {
     "counters": {
-      "pipeline.clusters": 0
+      "article_extractor.errors": 17,
+      "article_extractor.ok": 64,
+      "article_extractor.requests": 81,
+      "brand_crawler.candidates": 220,
+      "brand_feed.requests": 4,
+      "brand_listing.requests": 18,
+      "brand_page.requests": 109,
+      "brand_shopify.errors": 28,
+      "brand_shopify.non_footwear": 48,
+      "brand_shopify.not_json": 6,
+      "brand_shopify.probe_miss": 29,
+      "brand_shopify.products": 249,
+      "brand_shopify.requests": 62,
+      "brand_sitemap.errors": 28,
+      "brand_sitemap.pages": 81,
+      "brand_sitemap.requests": 82,
+      "brand_woo.products": 63,
+      "brand_woo.requests": 16,
+      "brand_wp.errors": 3,
+      "brand_wp.not_json": 1,
+      "brand_wp.posts": 0,
+      "brand_wp.requests": 12,
+      "gnews_decoder.fallback_ok": 83,
+      "gnews_decoder.library_miss": 83,
+      "gnews_decoder.requests": 92,
+      "google_news_rss.items": 1067,
+      "google_news_rss.queries": 50,
+      "google_news_rss.requests": 50,
+      "pipeline.clusters": 201,
+      "suggest.budget_exhausted": 72,
+      "suggest.requests": 160
     },
-    "top_errors": {}
+    "top_errors": {
+      "article_extractor": [
+        {
+          "message": "HTTP 403 okinews.disway.id",
+          "count": 6
+        },
+        {
+          "message": "HTTP 403 sumeksradio.disway.id",
+          "count": 5
+        },
+        {
+          "message": "ConnectionError sumateraekspres.bacakoran.co",
+          "count": 2
+        },
+        {
+          "message": "HTTP 403 www.unpad.ac.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 www.genpi.co",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 shopping.tribunnews.com",
+          "count": 1
+        }
+      ],
+      "brand_shopify": [
+        {
+          "message": "HTTP 404 www.ortuseight.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 buccheri.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 www.eigeradventure.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 www.ventela.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 bro.do",
+          "count": 1
+        },
+        {
+          "message": "HTTP 418 bro.do",
+          "count": 1
+        }
+      ],
+      "brand_sitemap": [
+        {
+          "message": "HTTP 404 www.ortuseight.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 buccheri.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 400 910.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 www.ventela.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 aerostreet.co.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 www.apboots.id",
+          "count": 1
+        }
+      ],
+      "brand_wp": [
+        {
+          "message": "HTTP 401 www.carvil.co.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 401 cheetahsafety.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 petrova.co.id",
+          "count": 1
+        }
+      ]
+    }
   }
 }

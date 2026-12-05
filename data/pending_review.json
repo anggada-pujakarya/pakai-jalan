@@ -1,7 +1,48 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T02:07:05Z",
+  "generated_at": "2026-12-05T02:30:10Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 0,
-  "items": []
+  "count": 4,
+  "items": [
+    {
+      "name": "Sejumlah",
+      "reason": "ownership not stated explicitly",
+      "evidence": "Sejumlah brand lokal juga menawarkan sepatu lari dengan desain sporty, bantalan nyaman, dan harga yang relatif terjangkau.",
+      "title": "Tiga Sepatu Kets Lokal Ini Tawarkan Pilihan untuk Kaki Lebar",
+      "publisher": "www.suaralandak.co.id",
+      "url": "https://amp.suara.com/lifestyle/2026/12/02/160409/8-sepatu-lari-lokal-untuk-jalan-kaki-10-ribu-langkah-nyaman-dipakai-sehari-hari",
+      "published_at": "2026-12-02",
+      "spotted_at": "2026-12-05"
+    },
+    {
+      "name": "Lima",
+      "reason": "ownership not stated explicitly",
+      "evidence": "- Lima merek sepatu lokal menawarkan pilihan alas kaki bersol empuk dan terjangkau.",
+      "title": "Pemkot Jayapura perkuat kolaborasi tekan kasus HIV-AIDS",
+      "publisher": "ANTARA News Papua",
+      "url": "https://www.suara.com/lifestyle/2026/11/22/102000/5-sepatu-jalan-lokal-sol-empuk-terbaik-untuk-hangout-dan-traveling",
+      "published_at": "2026-11-22",
+      "spotted_at": "2026-12-05"
+    },
+    {
+      "name": "Berbagai",
+      "reason": "ownership not stated explicitly",
+      "evidence": "- Berbagai merek lokal dan global menyediakan pilihan sepatu recovery run.",
+      "title": "5 Sandal Lokal Alternatif Crocs, Modelnya Kece dan Nggak Bikin Boncos!",
+      "publisher": "Medcom.id",
+      "url": "https://www.suara.com/lifestyle/2026/11/12/145000/10-sepatu-recovery-run-terbaik-untuk-pemulihan-otot-kaki-cek-harganya",
+      "published_at": "2026-11-12",
+      "spotted_at": "2026-12-05"
+    },
+    {
+      "name": "Hitam",
+      "reason": "ownership not stated explicitly",
+      "evidence": "7 Sepatu Hitam Merek Lokal untuk Acara Kantoran, Rekomendasi Pantofel hingga Loafer.",
+      "title": "7 Sepatu Hitam Merek Lokal untuk Acara Kantoran, Rekomendasi Pantofel hingga Loafer",
+      "publisher": "Liputan6.com",
+      "url": "https://sumateraekspres.bacakoran.co/lifestyle/read/126022/eksistensi-sepatu-ando-dari-brand-lokal-menjadi-pilihan-utama-generasi-muda",
+      "published_at": "2026-11-05",
+      "spotted_at": "2026-12-05"
+    }
+  ]
 }
