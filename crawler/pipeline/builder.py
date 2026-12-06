@@ -109,7 +109,8 @@ def clean_headline(model_name: str, brand_prefix: str, color_words: set[str] | f
         def fix(w: str) -> str:
             if any(ch.isdigit() for ch in w) or (len(w) <= 2 and w.isalpha()):
                 return w  # M2, FL, X
-            return w.capitalize()
+            lead = len(w) - len(w.lstrip("'\"([-"))
+            return w[:lead] + w[lead:].capitalize()
         body = " ".join(fix(w) for w in body.split())
     return re.sub(r"\s+", " ", f"{prefix} {body}".strip())
 

@@ -61,6 +61,7 @@ EXTRA_NON_FOOTWEAR = [
     "masker", "scarf", "syal", "hijab", "kerudung", "gelang", "kalung", "cincin", "jam tangan", "payung",
     "umbrella", "gift card", "voucher", "kemeja", "dress", "rok", "blouse", "tumbler",
     "jersey", "baju", "kaos", "t-shirt", "tshirt", "hoodie", "jaket", "jacket", "celana", "arm sleeve",
+    "pants", "shorts", "socks", "kaos kaki", "topi", "legging", "singlet",
     "conditioner", "shoe cleaner", "cleaning kit", "semir", "shoe polish", "tali sepatu", "shoelace",
     "ankle brace", "knee pad", "deker", "penyangga", "decker", "shin guard", "sarung tangan", "glove",
 ]
