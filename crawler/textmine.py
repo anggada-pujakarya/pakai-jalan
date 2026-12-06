@@ -60,6 +60,9 @@ EXTRA_NON_FOOTWEAR = [
     "handbag", "hand bag", "tas", "bag", "pouch", "clutch", "purse", "card holder", "keychain", "gantungan kunci",
     "masker", "scarf", "syal", "hijab", "kerudung", "gelang", "kalung", "cincin", "jam tangan", "payung",
     "umbrella", "gift card", "voucher", "kemeja", "dress", "rok", "blouse", "tumbler",
+    "jersey", "baju", "kaos", "t-shirt", "tshirt", "hoodie", "jaket", "jacket", "celana", "arm sleeve",
+    "conditioner", "shoe cleaner", "cleaning kit", "semir", "shoe polish", "tali sepatu", "shoelace",
+    "ankle brace", "knee pad", "deker", "penyangga", "decker", "shin guard", "sarung tangan", "glove",
 ]
 ACRONYM_STOP = {
     "TKDN", "UMKM", "SNI", "BUMN", "RI", "JNE", "IKM", "DKI", "PT", "CV", "CEO", "IG", "TV", "USD", "IDR", "SD",
@@ -221,6 +224,18 @@ class TextMiner:
             prefix = "US" if i == 1 else "UK"
             return f"{prefix} {lo} - {hi}"
         return None
+
+    PROMO_RX = re.compile(
+        r"\b(diskon|discount|promo|sale|flash\s*sale|midnight\s*sale|clearance|potongan\s+harga|cashback|"
+        r"harbolnas|payday\s*sale|buy\s*1\s*get\s*1|b1g1|beli\s*1\s*gratis\s*1|\d{1,2}\s*%\s*off|"
+        r"\d{1,2}\.\d{1,2}\s*sale|harga\s+spesial|special\s+price)\b",
+        re.IGNORECASE,
+    )
+
+    @classmethod
+    def is_promo(cls, text: str) -> bool:
+        """Discount / sale wording (headline or lead). 'Pre-order' alone is not a promo."""
+        return bool(cls.PROMO_RX.search(text or ""))
 
     @staticmethod
     def sizes_from_values(values: list[str]) -> str | None:

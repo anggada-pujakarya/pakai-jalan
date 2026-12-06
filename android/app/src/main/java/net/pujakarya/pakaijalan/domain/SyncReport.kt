@@ -85,6 +85,7 @@ object PhotoLinks {
         }
         return snapshot.copy(
             items = fix(snapshot.items),
+            otherItems = fix(snapshot.otherItems),
             otherRecent = fix(snapshot.otherRecent),
             otherAnticipated = fix(snapshot.otherAnticipated),
         )

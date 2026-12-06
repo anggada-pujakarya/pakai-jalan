@@ -6,9 +6,43 @@ import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-enum class StatusFilter(val label: String) { ALL("All"), RELEASES("Releases"), RUMORS("Rumors") }
+/** Radar / Search tag filter: the three card tags. */
+enum class StatusFilter(val label: String, val tag: ItemTag?) {
+    ALL("All", null), RELEASED("Released", ItemTag.RELEASED), RUMOR("Rumor", ItemTag.RUMOR), PROMO("Promo", ItemTag.PROMO);
 
-enum class SortOrder(val label: String) { HOT("Hot Score"), NEWEST("Newest"), MOST_ARTICLES("Most Articles") }
+    fun matches(item: FeedItem): Boolean = tag == null || item.tag == tag
+}
+
+/** Hot Stuff = most talked about + searched (hot score). Newest = latest release date first. */
+enum class SortOrder(val label: String) { HOT("Hot Stuff"), NEWEST("Newest") }
+
+/** 10 cards per page. */
+object Paging {
+    const val PAGE_SIZE = 10
+
+    fun pageCount(total: Int, maxPages: Int = Int.MAX_VALUE): Int =
+        ((total + PAGE_SIZE - 1) / PAGE_SIZE).coerceIn(1, maxPages)
+
+    fun <T> page(items: List<T>, page: Int, maxPages: Int = Int.MAX_VALUE): List<T> {
+        val p = page.coerceIn(0, pageCount(items.size, maxPages) - 1)
+        return items.drop(p * PAGE_SIZE).take(PAGE_SIZE)
+    }
+
+    /** Page numbers to show: first, last and a window around the current one (-1 = gap). */
+    fun window(current: Int, count: Int, span: Int = 1): List<Int> {
+        if (count <= 7) return (0 until count).toList()
+        val set = sortedSetOf(0, count - 1)
+        for (p in (current - span)..(current + span)) if (p in 0 until count) set += p
+        val out = mutableListOf<Int>()
+        var prev = -1
+        for (p in set) {
+            if (prev >= 0 && p - prev > 1) out += -1
+            out += p
+            prev = p
+        }
+        return out
+    }
+}
 
 object Categories {
     const val ALL = "All"
@@ -38,45 +72,48 @@ data class RadarFilters(
 object FeedFilters {
     private val ISO = Regex("""\d{4}-\d{2}-\d{2}""")
 
-    fun newestKey(item: FeedItem): String {
+    /**
+     * Release date first (official store publish date, else the article date — set by the crawler);
+     * upcoming drops count as "today" so they sit with the newest. Rumors without a date use when
+     * they were spotted.
+     */
+    fun newestKey(item: FeedItem, today: String = java.time.LocalDate.now().toString()): String {
         val release = item.releaseDate?.takeIf { ISO.matches(it) }
-        return listOfNotNull(item.sortDate, release, item.rumorDate, item.discoveredAt).maxOrNull() ?: ""
+        if (release != null) return minOf(release, today)
+        return listOfNotNull(item.rumorDate, item.sortDate, item.discoveredAt).maxOrNull() ?: ""
     }
 
     fun apply(items: List<FeedItem>, f: RadarFilters): List<FeedItem> {
         val filtered = items.filter { item ->
-            Categories.matches(f.category, item.category) &&
-                when (f.status) {
-                    StatusFilter.ALL -> true
-                    StatusFilter.RELEASES -> item.status == ReleaseStatus.CONFIRMED_RELEASE
-                    StatusFilter.RUMORS -> item.status == ReleaseStatus.RUMOR
-                } &&
+            Categories.matches(f.category, item.category) && f.status.matches(item) &&
                 (f.brandId == null || item.brandId == f.brandId)
         }
-        return when (f.sort) {
+        return sort(filtered, f.sort)
+    }
+
+    fun sort(filtered: List<FeedItem>, sort: SortOrder): List<FeedItem> {
+        val today = java.time.LocalDate.now().toString()
+        return when (sort) {
             SortOrder.HOT -> filtered.sortedWith(
                 compareByDescending<FeedItem> { it.metrics.hotScore }.thenByDescending { it.metrics.articleCount }
             )
             SortOrder.NEWEST -> filtered.sortedWith(
-                compareByDescending<FeedItem> { newestKey(it) }.thenByDescending { it.metrics.hotScore }
-            )
-            SortOrder.MOST_ARTICLES -> filtered.sortedWith(
-                compareByDescending<FeedItem> { it.metrics.articleCount }.thenByDescending { it.metrics.hotScore }
+                compareByDescending<FeedItem> { newestKey(it, today) }.thenByDescending { it.metrics.hotScore }
             )
         }
     }
 }
 
 object SearchEngine {
-    val suggestions = listOf("Vibram", "Carbon", "Cordovan", "Suede", "Waterproof", "Bandung", "Rumor", "Futsal")
+    val suggestions = listOf("Vibram", "Carbon", "Cordovan", "Suede", "Waterproof", "Bandung", "Futsal", "Boots")
 
     fun tokens(query: String): List<String> = normalizeForSearch(query).split(' ').filter { it.isNotBlank() }
 
-    /** AND-match every query token against model, brand, materials, category, city, status. */
-    fun search(items: List<FeedItem>, query: String): List<FeedItem> {
+    /** AND-match every query token against model, brand, materials, category, city, tag. */
+    fun search(items: List<FeedItem>, query: String, tag: StatusFilter = StatusFilter.ALL): List<FeedItem> {
         val toks = tokens(query)
-        if (toks.isEmpty()) return emptyList()
-        return items.filter { item -> toks.all { item.searchText.contains(it) } }
+        if (toks.isEmpty() && tag == StatusFilter.ALL) return emptyList()
+        return items.filter { item -> tag.matches(item) && toks.all { item.searchText.contains(it) } }
             .sortedByDescending { it.metrics.hotScore }
     }
 

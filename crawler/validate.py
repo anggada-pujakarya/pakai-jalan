@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""CI gate for data/*.json: schema, strict caps (3 recent / 5 anticipated) and zero blocklisted brands."""
+"""CI gate for data/*.json: schema, caps (Other Local list <= 100, legacy 3 recent / 5 anticipated),
+tags and zero blocklisted brands."""
 from __future__ import annotations
 
 import json
@@ -25,6 +26,7 @@ FEED_SCHEMA = {
                 "required": ["id", "brand_id", "brand_name", "model_name", "status", "images", "materials", "metrics", "sources"],
                 "properties": {
                     "status": {"enum": ["CONFIRMED_RELEASE", "RUMOR"]},
+                    "tag": {"enum": ["RELEASED", "RUMOR", "PROMO"]},
                     "images": {"type": "array", "maxItems": 3, "items": {"type": "string"}},
                     "materials": {"type": "array", "items": {"type": "string"}},
                     "sizes_available": {"type": ["string", "null"]},
@@ -44,6 +46,7 @@ OTHER_SCHEMA = {
     "properties": {
         "most_recent": {"type": "array", "maxItems": 3},
         "most_anticipated": {"type": "array", "maxItems": 5},
+        "items": {"type": "array", "maxItems": 100},
     },
 }
 
@@ -74,6 +77,7 @@ def main() -> int:
     other = files["other_local.json"]
     summary = {
         "feed_items": len(feed.get("items", [])),
+        "other_local_items": len(other.get("items", [])),
         "other_most_recent": len(other.get("most_recent", [])),
         "other_most_anticipated": len(other.get("most_anticipated", [])),
         "pending_review": len(files["pending_review.json"].get("items", [])),

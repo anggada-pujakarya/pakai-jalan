@@ -111,10 +111,15 @@ class Cluster:
         confirmed = [c for c in self.members if c.status == "CONFIRMED_RELEASE"]
         rumors = [c for c in self.members if c.status == "RUMOR"]
         status = "CONFIRMED_RELEASE" if confirmed else "RUMOR"
-        # Official store date wins; otherwise the latest confirmed/announced date across sources
-        site_dates = sorted([c.release_date for c in self.members if c.from_brand_site and c.release_date])
-        release_dates = site_dates or sorted([c.release_date for c in self.members if c.release_date])
-        release_date = release_dates[-1] if release_dates else None
+        # Release date: 1) first publication on the official store, 2) a date stated in an article,
+        # 3) the first article that covered the release. Earliest wins at each level.
+        site_dates = sorted(c.release_date for c in self.members if c.from_brand_site and c.release_date)
+        stated = sorted(c.release_date for c in self.members if not c.from_brand_site and c.release_date
+                        and c.release_from_text)
+        covered = sorted(c.release_date for c in self.members if not c.from_brand_site and c.release_date)
+        release_dates = site_dates or stated or covered
+        release_date = release_dates[0] if release_dates else None
+        release_source = "official_store" if site_dates else ("article" if stated else ("first_coverage" if covered else None))
         release_display = None if release_date else next((c.release_display for c in self.members if c.release_display), None)
         rumor_dates = sorted([d for d in ([c.rumor_date for c in rumors] + [c.published for c in rumors]) if d])
         rumor_date = rumor_dates[0] if rumor_dates else None
@@ -129,7 +134,9 @@ class Cluster:
             "status": status,
             "release_date": release_date,
             "release_display": release_display,
+            "release_source": release_source,
             "rumor_date": rumor_date,
+            "promo": any(c.promo for c in self.members),
             "images": miner.pick_images(images),
             "materials": materials[:8],
             "sizes": sizes,

@@ -23,7 +23,8 @@ import requests  # noqa: E402
 from assets import (  # noqa: E402
     BRAND_LOGOS_FILE, IMAGE_DIR, IMAGE_MANIFEST, LOGO_DIR, LOGO_MANIFEST, MANUAL_LOGO_SIZE, _is_svg,
     apply_overrides, drive_download_urls, drive_refs_in_overrides, load_logo_manifest, load_overrides,
-    logo_url_for, save_logo, save_manifest, to_photo_jpeg, to_square_png,
+    OVERRIDES_FILE as OVERRIDES_PATH, apply_size_fallbacks, apply_suggestions, logo_url_for,
+    parse_suggestion_lines, save_logo, save_manifest, to_photo_jpeg, to_square_png,
 )
 from common import DATA_DIR, USER_AGENT, load_json, save_json  # noqa: E402
 from registry import Registry  # noqa: E402
@@ -154,6 +155,11 @@ def patch_feeds() -> None:
         url = logo_url_for(b.get("id"), manifest)
         if url:
             b["logo_url"] = url
+    brand_ov = (load_json(OVERRIDES_PATH, {}) or {}).get("brands") or {}
+    for b in idx.get("brands", []):
+        url = (brand_ov.get(b.get("id")) or {}).get("official_url")
+        if url:
+            b["official_url"] = url
     if idx:
         save_json(idx_path, idx)
 
@@ -161,7 +167,8 @@ def patch_feeds() -> None:
         for it in items:
             if it.get("brand_id") in names:
                 it["brand_name"] = names[it["brand_id"]]
-        return apply_overrides(items)
+        items = apply_overrides(items)
+        return apply_size_fallbacks(items, brand_overrides=brand_ov)
 
     feed_path = os.path.join(DATA_DIR, "feed.json")
     feed = load_json(feed_path, {}) or {}
@@ -171,11 +178,24 @@ def patch_feeds() -> None:
         save_json(feed_path, feed)
     other_path = os.path.join(DATA_DIR, "other_local.json")
     other = load_json(other_path, {}) or {}
-    for key in ("most_recent", "most_anticipated"):
+    for key in ("items", "most_recent", "most_anticipated"):
         if other.get(key) is not None:
             other[key] = fix(other[key])
     if other:
         save_json(other_path, other)
+
+
+def apply_suggestion_issue(title: str, body: str) -> str:
+    """'suggest: …' issue opened from the app's Suggestions outbox (many fixes in one batch)."""
+    from assets import OVERRIDES_FILE
+
+    suggestions = parse_suggestion_lines(body)
+    if not suggestions:
+        return "No suggestions found."
+    ov = load_json(OVERRIDES_FILE, {}) or {}
+    notes = apply_suggestions(ov, suggestions)
+    save_json(OVERRIDES_FILE, ov)
+    return f"Applied {len(notes)} of {len(suggestions)} suggestion(s)."
 
 
 def apply_photo_fix_issue(title: str, body: str) -> str:
@@ -231,7 +251,11 @@ def main() -> int:
     p.add_argument("--issue", action="store_true", help="apply a photo-fix issue from ISSUE_TITLE / ISSUE_BODY env")
     args = p.parse_args()
     if args.issue:
-        summary = apply_photo_fix_issue(os.environ.get("ISSUE_TITLE", ""), os.environ.get("ISSUE_BODY", ""))
+        title, body = os.environ.get("ISSUE_TITLE", ""), os.environ.get("ISSUE_BODY", "")
+        if title.lower().startswith("suggest"):
+            summary = apply_suggestion_issue(title, body)
+        else:
+            summary = apply_photo_fix_issue(title, body)
         print(summary)
         with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as fh:
             fh.write(f"summary={summary}\n")

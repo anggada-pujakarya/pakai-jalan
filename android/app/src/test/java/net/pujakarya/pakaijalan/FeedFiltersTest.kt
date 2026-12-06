@@ -55,7 +55,6 @@ class FeedFiltersTest {
     @Test
     fun sortsByNewestAndMostArticles() {
         assertEquals(listOf("c", "b", "a", "d"), FeedFilters.apply(items, RadarFilters(sort = SortOrder.NEWEST)).map { it.id })
-        assertEquals("b", FeedFilters.apply(items, RadarFilters(sort = SortOrder.MOST_ARTICLES)).first().id)
     }
 
     @Test
@@ -66,8 +65,8 @@ class FeedFiltersTest {
 
     @Test
     fun filtersByStatusAndBrand() {
-        assertEquals(listOf("c"), FeedFilters.apply(items, RadarFilters(status = StatusFilter.RUMORS)).map { it.id })
-        assertEquals(3, FeedFilters.apply(items, RadarFilters(status = StatusFilter.RELEASES)).size)
+        assertEquals(listOf("c"), FeedFilters.apply(items, RadarFilters(status = StatusFilter.RUMOR)).map { it.id })
+        assertEquals(3, FeedFilters.apply(items, RadarFilters(status = StatusFilter.RELEASED)).size)
         assertEquals(listOf("d"), FeedFilters.apply(items, RadarFilters(brandId = "brodo")).map { it.id })
     }
 

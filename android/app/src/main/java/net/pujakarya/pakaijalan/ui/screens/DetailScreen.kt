@@ -30,6 +30,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Category
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.AddComment
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Layers
 import androidx.compose.material.icons.filled.LocationOn
@@ -66,10 +67,10 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.time.LocalDate
 import java.util.Locale
-import net.pujakarya.pakaijalan.BuildConfig
 import net.pujakarya.pakaijalan.domain.DateFormats
 import net.pujakarya.pakaijalan.domain.LocalFix
-import net.pujakarya.pakaijalan.domain.PhotoLinks
+import net.pujakarya.pakaijalan.domain.SuggestField
+import net.pujakarya.pakaijalan.domain.Suggestion
 import net.pujakarya.pakaijalan.domain.FeedItem
 import net.pujakarya.pakaijalan.domain.ReleaseStatus
 import net.pujakarya.pakaijalan.domain.SourceLink
@@ -79,6 +80,8 @@ import net.pujakarya.pakaijalan.ui.components.ImagePager
 import net.pujakarya.pakaijalan.ui.components.LabelPill
 import net.pujakarya.pakaijalan.ui.components.MaterialChip
 import net.pujakarya.pakaijalan.ui.components.PhotoFixDialog
+import net.pujakarya.pakaijalan.ui.components.SuggestInfoDialog
+import net.pujakarya.pakaijalan.ui.components.TaggedTitle
 import net.pujakarya.pakaijalan.ui.components.PakaiTopBar
 import net.pujakarya.pakaijalan.ui.components.Pill
 import net.pujakarya.pakaijalan.ui.components.VerifiedBadge
@@ -107,9 +110,18 @@ fun DetailScreen(
     logoUrl: String? = null,
     hasLocalFix: Boolean = false,
     onSaveFix: (LocalFix?) -> Unit = {},
+    onSuggest: (Suggestion) -> Unit = {},
 ) {
     val context = LocalContext.current
     var fixing by remember(item.id) { mutableStateOf(false) }
+    var suggesting by remember(item.id) { mutableStateOf(false) }
+    if (suggesting) {
+        SuggestInfoDialog(item = item, onDismiss = { suggesting = false }, onAdd = { s ->
+            onSuggest(s)
+            suggesting = false
+            Toast.makeText(context, "Added to Suggestions — send them together from Radar", Toast.LENGTH_LONG).show()
+        })
+    }
     if (fixing) {
         PhotoFixDialog(
             item = item,
@@ -122,9 +134,14 @@ fun DetailScreen(
             },
             onPublish = { refs, removed ->
                 onSaveFix(LocalFix(refs, refs.isEmpty()))
+                val now = System.currentTimeMillis()
+                if (refs.isEmpty()) onSuggest(Suggestion(item.id, SuggestField.HIDE_PHOTOS, "yes", item.headline, now))
+                else onSuggest(Suggestion(item.id, SuggestField.PHOTOS, refs.joinToString(", "), item.headline, now))
+                removed.filter { it.startsWith("https://") && "drive.google.com" !in it }.forEach {
+                    onSuggest(Suggestion(item.id, SuggestField.BLOCK, it, item.headline, now))
+                }
                 fixing = false
-                Toast.makeText(context, "Tap Submit on GitHub to update the feed", Toast.LENGTH_LONG).show()
-                Links.open(context, PhotoLinks.issueUrl(BuildConfig.GITHUB_REPO, item, refs, removed))
+                Toast.makeText(context, "Added to Suggestions — send them together from Radar", Toast.LENGTH_LONG).show()
             },
             onReset = {
                 onSaveFix(null)
@@ -167,7 +184,7 @@ fun DetailScreen(
                 Row(Modifier.fillMaxSize()) {
                     ImagePager(
                         images = item.images,
-                        contentDescription = item.modelName,
+                        contentDescription = item.headline,
                         modifier = Modifier
                             .weight(1f)
                             .fillMaxHeight()
@@ -184,7 +201,7 @@ fun DetailScreen(
                             .verticalScroll(rememberScrollState())
                             .padding(start = 20.dp, end = 20.dp, top = 4.dp, bottom = endPadding),
                         verticalArrangement = Arrangement.spacedBy(16.dp),
-                    ) { DetailBody(item, today, logoUrl, onFixPhotos = { fixing = true }) }
+                    ) { DetailBody(item, today, logoUrl, onFixPhotos = { fixing = true }, onSuggestInfo = { suggesting = true }) }
                 }
             } else {
                 Column(
@@ -201,7 +218,7 @@ fun DetailScreen(
                     }
                     ImagePager(
                         images = item.images,
-                        contentDescription = item.modelName,
+                        contentDescription = item.headline,
                         modifier = galleryModifier,
                         contentScale = ContentScale.Crop,
                         onImageClick = { galleryIndex = it },
@@ -211,20 +228,20 @@ fun DetailScreen(
                     Column(
                         Modifier.padding(horizontal = 16.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp),
-                    ) { DetailBody(item, today, logoUrl, onFixPhotos = { fixing = true }) }
+                    ) { DetailBody(item, today, logoUrl, onFixPhotos = { fixing = true }, onSuggestInfo = { suggesting = true }) }
                 }
             }
         }
     }
     val idx = galleryIndex
     if (idx != null && item.images.isNotEmpty()) {
-        ZoomGalleryDialog(images = item.images, startIndex = idx, title = item.modelName, onDismiss = { galleryIndex = null })
+        ZoomGalleryDialog(images = item.images, startIndex = idx, title = item.headline, onDismiss = { galleryIndex = null })
     }
 }
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?, onFixPhotos: () -> Unit) {
+private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?, onFixPhotos: () -> Unit, onSuggestInfo: () -> Unit) {
     val context = LocalContext.current
     FlowRow(
         horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -235,11 +252,18 @@ private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?, onFix
         VerifiedBadge(item.verifiedOrigin)
         item.anticipationLabel?.let { LabelPill(it) }
     }
-    Text(item.modelName, style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onBackground)
-    OutlinedButton(onClick = onFixPhotos) {
-        Icon(Icons.Filled.Edit, contentDescription = null, modifier = Modifier.size(16.dp))
-        Spacer(Modifier.width(6.dp))
-        Text("Fix photos")
+    TaggedTitle(item, MaterialTheme.typography.headlineSmall)
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        OutlinedButton(onClick = onFixPhotos) {
+            Icon(Icons.Filled.Edit, contentDescription = null, modifier = Modifier.size(16.dp))
+            Spacer(Modifier.width(6.dp))
+            Text("Fix photos")
+        }
+        OutlinedButton(onClick = onSuggestInfo) {
+            Icon(Icons.Filled.AddComment, contentDescription = null, modifier = Modifier.size(16.dp))
+            Spacer(Modifier.width(6.dp))
+            Text("Suggest info")
+        }
     }
     TimelineRow(item, today)
     if (item.summary.isNotBlank()) {
@@ -368,7 +392,19 @@ private fun SpecsGrid(item: FeedItem) {
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Text("Specs", style = MaterialTheme.typography.titleSmall)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            SpecTile(Icons.Filled.Straighten, "Sizes available", item.sizesAvailable ?: "Not stated", Modifier.weight(1f))
+            SpecTile(
+                Icons.Filled.Straighten,
+                "Sizes available",
+                item.sizesAvailable?.let { sz ->
+                    sz + when (item.sizesSource) {
+                        "size_guide" -> " · brand size guide"
+                        "sheet" -> " · size sheet"
+                        "suggest" -> " · suggested"
+                        else -> ""
+                    }
+                } ?: "Not stated",
+                Modifier.weight(1f),
+            )
             SpecTile(Icons.Filled.Payments, "Price", item.priceIdr ?: "Not found", Modifier.weight(1f))
         }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {

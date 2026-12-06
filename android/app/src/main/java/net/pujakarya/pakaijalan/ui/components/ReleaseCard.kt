@@ -57,7 +57,7 @@ fun ReleaseCard(
         Box {
             ImagePager(
                 images = item.images,
-                contentDescription = item.modelName,
+                contentDescription = item.headline,
                 modifier = Modifier.fillMaxWidth().aspectRatio(4f / 3f),
                 brandName = item.brandName,
                 logoUrl = logoUrl,
@@ -90,13 +90,7 @@ fun ReleaseCard(
                 BrandLogo(name = item.brandName, logoUrl = logoUrl, size = 28.dp)
                 BrandBadge(item)
             }
-            Text(
-                text = item.modelName,
-                style = MaterialTheme.typography.titleMedium,
-                color = scheme.onSurface,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis,
-            )
+            TaggedTitle(item = item, style = MaterialTheme.typography.titleMedium, maxLines = 2)
             item.anticipationLabel?.let { LabelPill(it) }
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),

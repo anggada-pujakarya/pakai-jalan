@@ -72,6 +72,7 @@ class FeedRepository(
             items = FeedParser.parseFeed(files[JsonCache.FEED]),
             otherRecent = recent,
             otherAnticipated = anticipated,
+            otherItems = FeedParser.parseOtherList(files[JsonCache.OTHER_LOCAL]),
             brands = FeedParser.parseBrands(files[JsonCache.BRANDS]),
             meta = FeedParser.parseMeta(files[JsonCache.META]),
             origin = origin,

@@ -31,7 +31,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.time.LocalDate
+import androidx.compose.runtime.remember
+import net.pujakarya.pakaijalan.domain.FeedFilters
 import net.pujakarya.pakaijalan.domain.FeedItem
+import net.pujakarya.pakaijalan.domain.SortOrder
+import net.pujakarya.pakaijalan.ui.components.SortMenu
 import net.pujakarya.pakaijalan.domain.FeedParser
 import net.pujakarya.pakaijalan.ui.AdaptiveLayout
 import net.pujakarya.pakaijalan.ui.ListDetailLayout
@@ -45,7 +49,7 @@ import net.pujakarya.pakaijalan.ui.components.SectionHeader
 import net.pujakarya.pakaijalan.ui.components.syncSubtitle
 import net.pujakarya.pakaijalan.ui.theme.LocalAccents
 
-/** Indonesian brands outside the Top 100: strictly 3 most recent + 5 most anticipated. */
+/** Indonesian brands outside the Top 100: up to 100 cards (10 pages x 10), ranked by searches + newest. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun OtherLocalScreen(
@@ -55,8 +59,12 @@ fun OtherLocalScreen(
     bottomPadding: Dp,
     today: LocalDate,
 ) {
-    val recent = state.snapshot.otherRecent.take(FeedParser.OTHER_RECENT_CAP)
-    val anticipated = state.snapshot.otherAnticipated.take(FeedParser.OTHER_ANTICIPATED_CAP)
+    val sort = state.controls.otherSort
+    val all = state.snapshot.otherLocal
+    val items = remember(all, sort) {
+        if (sort == SortOrder.HOT) all.sortedWith(compareByDescending<FeedItem> { it.otherScore }.thenByDescending { it.metrics.hotScore })
+        else FeedFilters.sort(all, SortOrder.NEWEST)
+    }.take(FeedParser.OTHER_LIST_CAP)
     val gridState = rememberLazyGridState()
     val selected = state.snapshot.findItem(state.controls.selectedItemId)
     ListDetailLayout(
@@ -74,60 +82,40 @@ fun OtherLocalScreen(
                     onRefresh = { vm.refresh() },
                     modifier = Modifier.fillMaxSize(),
                 ) {
-                    LazyVerticalGrid(
-                        columns = GridCells.Adaptive(minSize = 300.dp),
-                        state = gridState,
-                        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 24.dp + bottomPadding),
-                        horizontalArrangement = Arrangement.spacedBy(14.dp),
-                        verticalArrangement = Arrangement.spacedBy(14.dp),
-                        modifier = Modifier.fillMaxSize(),
-                    ) {
-                        item(key = "trust", span = { GridItemSpan(maxLineSpan) }) { TrustBadgeCard() }
-                        item(key = "recent-header", span = { GridItemSpan(maxLineSpan) }) {
-                            SectionHeader(
-                                title = "3 Most Recent",
-                                counter = "${recent.size}/${FeedParser.OTHER_RECENT_CAP}",
-                                subtitle = "Newest releases & news from verified local brands",
-                            )
-                        }
-                        if (recent.isEmpty()) {
-                            item(key = "recent-empty", span = { GridItemSpan(maxLineSpan) }) {
-                                EmptyState(Icons.Filled.Storefront, "No recent local news yet", "The next crawl may surface new brands.")
+                    FeedGrid(
+                        items = items,
+                        state = state,
+                        gridState = gridState,
+                        bottomPadding = bottomPadding,
+                        today = today,
+                        onOpen = vm::select,
+                        onBookmark = vm::toggleBookmark,
+                        keyPrefix = "other",
+                        pageKey = sort,
+                        maxPages = 10,
+                        header = {
+                            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                TrustBadgeCard()
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    SectionHeader(
+                                        title = if (sort == SortOrder.HOT) "Most searched + newest" else "Newest releases",
+                                        counter = "${items.size}/${FeedParser.OTHER_LIST_CAP}",
+                                        subtitle = "Trending verified local brands · 10 per page",
+                                        modifier = Modifier.weight(1f),
+                                    )
+                                    SortMenu(current = sort, onSelect = vm::setOtherSort)
+                                }
                             }
-                        }
-                        items(recent, key = { "recent-${it.id}" }) { item -> OtherCard(item, state, vm, today) }
-                        item(key = "anticipated-header", span = { GridItemSpan(maxLineSpan) }) {
-                            SectionHeader(
-                                title = "5 Most Anticipated",
-                                counter = "${anticipated.size}/${FeedParser.OTHER_ANTICIPATED_CAP}",
-                                subtitle = "Rumors & upcoming drops ranked by buzz",
-                            )
-                        }
-                        if (anticipated.isEmpty()) {
-                            item(key = "anticipated-empty", span = { GridItemSpan(maxLineSpan) }) {
-                                EmptyState(Icons.Filled.Storefront, "No rumors spotted", "Teasers and leaks show up here first.")
-                            }
-                        }
-                        items(anticipated, key = { "anticipated-${it.id}" }) { item -> OtherCard(item, state, vm, today) }
-                    }
+                        },
+                        empty = {
+                            EmptyState(Icons.Filled.Storefront, "No local news yet", "The next crawl may surface new brands.")
+                        },
+                    )
                 }
             }
         },
         detail = { selected?.let { ItemDetail(it, state, vm, layout, bottomPadding, today) } },
         emptyDetail = { EmptyDetailPane() },
-    )
-}
-
-@Composable
-private fun OtherCard(item: FeedItem, state: UiState, vm: MainViewModel, today: LocalDate) {
-    ReleaseCard(
-        item = item,
-        bookmarked = item.id in state.watchlist,
-        selected = item.id == state.controls.selectedItemId,
-        today = today,
-        onClick = { vm.select(item.id) },
-        onToggleBookmark = { vm.toggleBookmark(item.id) },
-        logoUrl = state.snapshot.logoFor(item.brandId),
     )
 }
 

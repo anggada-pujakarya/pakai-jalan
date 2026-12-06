@@ -66,7 +66,7 @@ fun PhotoFixDialog(
         title = { Text("Fix photos") },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Text(item.modelName, style = MaterialTheme.typography.titleSmall)
+                TaggedTitle(item, MaterialTheme.typography.titleSmall)
                 if (photos.isEmpty()) {
                     Text(
                         "No photos — the card will show the brand logo.",
@@ -129,8 +129,13 @@ fun PhotoFixDialog(
                     }
                 }
                 Button(onClick = { onPublish(refs(), original.filter { it !in photos }) }, modifier = Modifier.fillMaxWidth()) {
-                    Text("Save & publish to feed")
+                    Text("Save & add to Suggestions")
                 }
+                Text(
+                    "Suggestions are sent to the feed together in one batch from Radar → Suggestions.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
                 OutlinedButton(onClick = { onSaveLocal(refs()) }, modifier = Modifier.fillMaxWidth()) {
                     Text("Save on this phone only")
                 }

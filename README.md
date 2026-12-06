@@ -18,11 +18,28 @@ data/                  feed.json · other_local.json · brands_index.json · pen
 android/               Kotlin + Compose + Material 3 app (min SDK 26, target SDK 35)
 ```
 
+## The app at a glance
+
+- **Headlines** show only brand + shoe model, with one tag: **[RELEASED]**, **[RUMOR]** or **[PROMO]** (a discount or sale seen on the store or in news within 14 days). The tags are also permanent filter chips in Search and the Radar's filter row.
+- **Sort:** *Hot Stuff* (most talked about + searched: articles, publishers, Google searches, recency) or *Newest* (release date, newest first). Release date = first publication on the brand's official store; otherwise a date stated in an article; otherwise the first article that covered it.
+- **10 cards per page** with page buttons at the bottom; changing page jumps to the top, and a ↑ button returns to the top any time.
+- **Other Local:** up to 100 cards (10 pages) from verified Indonesian-owned brands outside the Top 100, ranked by searches + newest (switch to *Newest* with the sort chip). Trending brands added: Andre Anthony, Jovem, Parabellum, Mandy's Shoes, Suedehead, Seba, Chiel, Sage Footwear, Thunderbear, Bavito, FIN'S, Footstep.
+- **Sizes:** store size options → the brand's official size guide page → the [size sheet](https://docs.google.com/spreadsheets/d/18VwMefztb-ivmOWuZuhRwqembI1Qkf1GwLluy23LA3g/edit) → sizes suggested in the app. The card says where a fallback size came from.
+- **No AI services:** the crawler uses no Gemini or other paid API. Everything runs on free GitHub Actions.
+
+## Suggestions (price, links, sizes, photos)
+
+Open a card → **Suggest info** (price, official product link, sizes, the brand's website or size range) or **Fix photos**. Each change shows on your phone right away and goes into **Radar → ⋮ → Suggestions**. Collect as many as you like, then tap **Send all**: one prefilled GitHub issue (`suggest: N updates`) opens, you tap **Submit**, and the import workflow writes everything into `crawler/config/manual_overrides.json` in **one commit**, updates the feed and closes the issue quietly (no bot comment). Only issues opened by the repo owner are applied. A very long outbox is split into parts.
+
+## In-app updates
+
+**Radar → ⋮ → Check new version.** Every app build on `main` is published as the latest GitHub Release (`build-<number>`). The app downloads that APK and opens Android's installer. The first time, Android asks you to allow *Install unknown apps* for Pakai Jalan. A dot on the ⋮ menu means a newer version exists. Your watchlist and suggestions stay.
+
 ## Download the APK
 
-1. Open **Actions → Build APK** and pick the latest green run.
-2. Under **Artifacts**, download **pakai-jalan-debug-apk**. It's a zip that contains `pakai-jalan-debug.apk`.
-3. On the phone, allow *Install unknown apps* for your browser or My Files, then open the APK.
+Easiest: on the phone open **https://github.com/anggada-pujakarya/pakai-jalan/releases/latest**, tap `pakai-jalan-debug.apk`, then open it (allow *Install unknown apps* for your browser once). After that, use **Check new version** inside the app.
+
+Or: **Actions → Build APK** → latest green run → **Artifacts** → **pakai-jalan-debug-apk** (a zip containing the APK).
 
 Every CI debug build is signed with the same committed debug key (`android/app/debug-shared.keystore`), so each new APK installs over the old one and your watchlist survives.
 
@@ -80,7 +97,7 @@ Use `platform_hint: "shopify"` with `"crawl_endpoints": ["https://shop.example/p
 ## Manual logos and photo fixes
 
 - **Logos:** drop a square image named after the brand into the shared Drive folder. Every 3 hours the import workflow scans the folder, matches file names to Top 100 brands and replaces the logo when a new file appears (a newer file for the same brand wins). `crawler/config/brand_logos.json` maps brand ids to Google Drive files (shared *Anyone with the link*). The **Import manual assets** workflow downloads them, flattens them onto white, makes them square (512 px) and stores them in `data/logos/`. Manual logos always win over crawled ones. Crawled logos are also copied there as square white PNGs, so every logo looks consistent.
-- **Wrong photos, from the app:** open the card → **Fix photos**. Remove wrong photos and paste the right image link (in Chrome: long-press the photo → *Copy image address*) or a Google Drive share link. **Save on this phone only** applies instantly on your phone. **Save & publish to feed** also opens a prefilled GitHub issue titled `photo-fix: <card id>`; tap **Submit** and the import workflow writes the fix into `manual_overrides.json`, updates the feed and closes the issue (about 2 minutes). Only issues opened by the repo owner are applied.
+- **Wrong photos, from the app:** open the card → **Fix photos**. Remove wrong photos and paste the right image link (in Chrome: long-press the photo → *Copy image address*) or a Google Drive share link. **Save on this phone only** applies instantly on your phone; **Save & add to Suggestions** also queues it for the next batch (see *Suggestions*).
 - **Wrong photos or names, by hand:** add the card's ID (shown at the bottom of its detail screen, tap to copy) to `crawler/config/manual_overrides.json`:
 
 ```json
@@ -134,7 +151,7 @@ Android: open `android/` in Android Studio (JDK 17) or run `./gradlew :app:testD
 - The image filter in `keywords.json` is applied per URL token, so `ads` no longer rejects every `/wp-content/uploads/` image and `icon` no longer rejects `silicone`. Keyword, material and size patterns match whole words only, so `cap` doesn't hit *capung*, `eva` doesn't hit *evaluasi*, and `eu` only matches as a standalone size prefix.
 - *Santalum* (in the brief's #101+ list but missing from the attached JSON) was added to `brands_verified_extra.json` as a Jakarta brand.
 - Crawl caches (decoded URLs, extracted articles) persist between runs via `actions/cache` instead of being committed, which keeps the repo small. `discovered_at` and the earliest `rumor_date` carry over from the previous `feed.json`.
-- **Other Local** keeps the brief's caps and ordering, plus a diversity rule: at most one card per brand in *3 Most Recent* and two in *5 Most Anticipated*, when enough brands are available. When fewer than five real rumors exist, the remaining slots are filled with the highest-buzz items, labelled *Buzz pick (no rumor yet)*.
+- **Other Local** was widened from the brief's 3 + 5 cards to a single list of up to 100 (at most 8 cards per brand, kept for up to 60 days). The old `most_recent` / `most_anticipated` sections are still written for older app versions.
 - Every decoded Google News link must belong to the RSS item's publisher, and an article whose page title doesn't match the headline is used for its RSS fields only. This guards against attaching one article's images or sources to another headline.
 - Listicles ("7 Rekomendasi Sepatu …") are skipped, because they are roundups rather than single releases. Headline words only become a model name when they look like one (codes such as *R26* or *SS27*, collabs such as *Ardiles x Speedy Weedy*, or proper nouns the article repeats). Otherwise the card uses the headline itself.
 

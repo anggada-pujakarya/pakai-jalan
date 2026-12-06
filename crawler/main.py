@@ -14,6 +14,7 @@ import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from urllib.parse import urlparse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -43,8 +44,12 @@ CRAWLER_VERSION = "1.0.0"
 MAX_ARTICLE_AGE_DAYS = 60
 LOGO_CACHE = os.path.join(CACHE_DIR, "logos.json")
 LOGO_MAX_AGE_DAYS = 14
+SIZE_GUIDE_CACHE = os.path.join(CACHE_DIR, "size_guides.json")
+SIZE_GUIDE_MAX_AGE_DAYS = 14
+SIZE_GUIDE_BRANDS_PER_RUN = 25
 ENRICH_QUERIES = 10
-DAILY_CRAWL_LIMIT = 12  # automatic crawls per Jakarta calendar day (manual runs always allowed)
+DAILY_CRAWL_LIMIT = 12
+PROMO_DAYS = 14  # a sale/discount seen within this many days tags the card [PROMO]  # automatic crawls per Jakarta calendar day (manual runs always allowed)
 DECODE_BUDGET = 220
 EXTRACT_BUDGET = 200
 
@@ -77,6 +82,9 @@ class Crawler:
         self.seen_urls: set[str] = set()
         self.pool: dict[str, list[dict]] = {}
         self.logos: dict[str, str] = {}
+        n = assets.apply_brand_overrides(self.registry)
+        if n:
+            log.info("official websites from suggestions: %d", n)
 
     # ------------------------------------------------------------------ brands
     def selected_brands(self) -> list[Brand]:
@@ -409,6 +417,8 @@ class Crawler:
             sizes=self.miner.extract_sizes(rel), price_idr=self.miner.extract_price_idr(rel),
             official_url=(verdict.brand.official_url if verdict.brand else None), sources=[source],
             from_brand_site=False, headline=title,
+            promo=self.miner.is_promo(f"{title} {summary[:200]}") and (days_ago(published) or 0) <= PROMO_DAYS,
+            release_from_text=bool(iso),
         )
 
     def _reject(self, reason: str) -> None:
@@ -474,7 +484,11 @@ class Crawler:
             hot, acs, rf = composite(uniq_pubs, sov, search, days_ago(ref))
             sources = [s.to_json() for s in cl.official_sources[:2]]
             sources += [s.to_json() for s in sorted(news, key=lambda s: s.published_at or "", reverse=True)[:12]]
+            if merged.get("model_from") == "headline" and builder.is_sentence_like(merged["model_name"], strict=True):
+                self._reject("news title, no shoe model")
+                continue
             release_out = merged["release_date"] or merged["release_display"]
+            promo = bool(merged.get("promo"))
             items.append({
                 "id": iid,
                 "brand_id": cl.brand_id,
@@ -485,8 +499,12 @@ class Crawler:
                 "verified_origin": first.verified_origin,
                 "category": merged["category"],
                 "model_name": merged["model_name"],
+                "headline": builder.clean_headline(merged["model_name"], prefix, COLOR_WORDS,
+                                                   (brand.name, brand.short_name) if brand else ()),
+                "tag": builder.item_tag(merged["status"], promo),
                 "status": merged["status"],
                 "release_date": release_out,
+                "release_source": merged.get("release_source"),
                 "rumor_date": rumor_date,
                 "sort_date": ref,
                 "discovered_at": discovered,
@@ -541,6 +559,7 @@ class Crawler:
         carried = builder.carry_over(items, prev_items + prev_other, degraded, self.seen_urls)
         items += carried
         items = assets.apply_overrides(items)
+        items = self.finish_items(items)
         generated = now_utc_iso()
         feed = builder.build_feed(items, generated)
         other = builder.build_other_local(items, generated)
@@ -583,6 +602,7 @@ class Crawler:
                 "brand_site_candidates": len(brand_cands),
                 "news_candidates": len(news_cands),
                 "feed_items": feed["count"],
+                "other_local_items": len(other.get("items") or []),
                 "other_local_recent": len(other["most_recent"]),
                 "other_local_anticipated": len(other["most_anticipated"]),
                 "carried_over": len(carried),
@@ -604,6 +624,71 @@ class Crawler:
         log.info("done in %.0fs: feed=%d other_recent=%d other_anticipated=%d pending=%d", self.deadline.elapsed(),
                  feed["count"], len(other["most_recent"]), len(other["most_anticipated"]), pending["count"])
         return 0
+
+    # ------------------------------------------------------------------ final touches
+    def finish_items(self, items: list[dict]) -> list[dict]:
+        """Headline + tag for every card (carried-over ones too), promo expiry, missing sizes."""
+        kept = []
+        for it in items:
+            official = any(s.get("kind") == "official" for s in it.get("sources") or [])
+            if not official and builder.is_sentence_like(it.get("model_name", "")):
+                continue  # a news title, not a shoe
+            kept.append(it)
+        items = kept
+        for it in items:
+            brand = self.registry.get(it.get("brand_id"))
+            prefix = brand.display_prefix if brand else it.get("brand_name", "")
+            names = (brand.name, brand.short_name) if brand else ()
+            if not it.get("headline") or it["headline"] == it.get("model_name"):
+                it["headline"] = builder.clean_headline(it.get("model_name", ""), prefix, COLOR_WORDS, names)
+            tag = it.get("tag") or builder.item_tag(it.get("status"), False)
+            if tag == "PROMO" and (days_ago(it.get("sort_date")) or 0) > PROMO_DAYS and not any(
+                s.get("kind") == "official" for s in it.get("sources") or []
+            ):
+                tag = builder.item_tag(it.get("status"), False)
+            it["tag"] = tag
+        missing = sorted({it["brand_id"] for it in items if not it.get("sizes_available")})
+        guides = self.size_guides(missing)
+        sheet_rows = self.size_sheet_rows()
+        brand_ov = (assets.load_overrides().get("brands") or {})
+        items = assets.apply_size_fallbacks(items, sheet_rows=sheet_rows, brand_overrides=brand_ov, guides=guides)
+        self.health.inc("sizes.filled_fallback", sum(1 for i in items if i.get("sizes_source") not in (None, "official")))
+        return items
+
+    def size_sheet_rows(self) -> list[dict]:
+        cfg = load_json(assets.SIZE_SHEET_FILE, {}) or {}
+        url = cfg.get("csv_url")
+        if not url or self.args.skip_brands:
+            return []
+        text = self.http.get_text(url, "size_sheet", check_robots=False)
+        rows = assets.parse_size_sheet_csv(text or "")
+        self.health.inc("size_sheet.rows", len(rows))
+        return rows
+
+    def size_guides(self, brand_ids: list[str]) -> dict[str, str]:
+        cache = load_json(SIZE_GUIDE_CACHE, {}) or {}
+        todo = []
+        for bid in brand_ids:
+            hit = cache.get(bid) or {}
+            age = days_ago(hit.get("ts"))
+            if age is None or age > SIZE_GUIDE_MAX_AGE_DAYS:
+                b = self.registry.get(bid)
+                if b is not None and b.official_url and urlparse(b.official_url).path in ("", "/"):
+                    todo.append(b)
+        if todo and not self.args.skip_brands:
+            crawler = BrandCrawler(self.http, self.miner, self.health, self.deadline)
+            with ThreadPoolExecutor(max_workers=6) as pool:
+                futs = {pool.submit(crawler.fetch_size_guide, b): b for b in todo[:SIZE_GUIDE_BRANDS_PER_RUN]}
+                for fut in as_completed(futs):
+                    b = futs[fut]
+                    try:
+                        found = fut.result()
+                    except Exception as exc:
+                        self.health.error("brand_size_guide", f"{type(exc).__name__} {b.id}")
+                        continue
+                    cache[b.id] = {"sizes": found, "ts": today_jakarta().isoformat()}
+            save_json(SIZE_GUIDE_CACHE, cache)
+        return {bid: v["sizes"] for bid, v in cache.items() if v.get("sizes")}
 
     def _previous_outputs(self):
         from common import DATA_DIR, load_json

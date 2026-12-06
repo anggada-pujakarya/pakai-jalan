@@ -6,6 +6,8 @@ import java.util.concurrent.TimeUnit
 import net.pujakarya.pakaijalan.data.FeedRepository
 import net.pujakarya.pakaijalan.data.local.JsonCache
 import net.pujakarya.pakaijalan.data.local.LocalFixStore
+import net.pujakarya.pakaijalan.data.local.SuggestionStore
+import net.pujakarya.pakaijalan.data.update.UpdateManager
 import net.pujakarya.pakaijalan.data.local.SyncLogStore
 import net.pujakarya.pakaijalan.data.local.WatchlistStore
 import net.pujakarya.pakaijalan.data.remote.FeedApi
@@ -59,4 +61,6 @@ class AppContainer(context: Context) {
     val watchlist = WatchlistStore(appContext)
     val fixes = LocalFixStore(appContext)
     val syncLog = SyncLogStore(appContext)
+    val suggestions = SuggestionStore(appContext)
+    val updates = UpdateManager(appContext, httpClient)
 }

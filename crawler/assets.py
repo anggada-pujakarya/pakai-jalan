@@ -183,3 +183,180 @@ def drive_refs_in_overrides(overrides: dict) -> list[tuple[str, str, int]]:
 
 def save_manifest(path: str, data: dict) -> None:
     save_json(path, dict(sorted(data.items())))
+
+
+# ---------------------------------------------------------------------------- sizes & brand fixes
+SIZE_SHEET_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "config", "size_sheet.json")
+
+
+def _norm_words(s: str | None) -> str:
+    return " ".join(re.findall(r"[a-z0-9]+", (s or "").lower()))
+
+
+def parse_size_sheet_csv(text: str) -> list[dict]:
+    """Rows of the shared size sheet: Brand | Model (blank or 'all' = whole brand) | Sizes."""
+    import csv
+    import io
+
+    rows = []
+    for i, row in enumerate(csv.reader(io.StringIO(text or ""))):
+        if i == 0 or len(row) < 3:
+            continue  # header
+        brand, model, sizes = (c.strip() for c in row[:3])
+        if not brand or not sizes:
+            continue
+        rows.append({"brand": brand, "model": "" if model.lower() in ("", "all", "semua", "*") else model,
+                     "sizes": normalize_sizes(sizes)})
+    return rows
+
+
+def normalize_sizes(raw: str) -> str:
+    s = re.sub(r"\s+", " ", (raw or "").strip())
+    m = re.fullmatch(r"(?:EU\s*)?(\d{2}(?:[.,]5)?)\s*(?:-|–|s/?d|sampai|to)\s*(\d{2}(?:[.,]5)?)", s, re.I)
+    if m:
+        return f"EU {m.group(1)} - {m.group(2)}"
+    return s[:60]
+
+
+def apply_brand_overrides(registry, overrides: dict | None = None) -> int:
+    """Official websites suggested from the app (manual_overrides.json → brands)."""
+    overrides = overrides if overrides is not None else load_overrides()
+    n = 0
+    for bid, ov in (overrides.get("brands") or {}).items():
+        b = registry.get(bid)
+        url = (ov or {}).get("official_url")
+        if b is not None and url and url != b.official_url:
+            b.official_url = url
+            if b.platform_hint == "news_only":
+                b.platform_hint = "auto"
+            n += 1
+    return n
+
+
+def apply_size_fallbacks(items: list[dict], *, sheet_rows: list[dict] | None = None,
+                         brand_overrides: dict | None = None, guides: dict | None = None) -> list[dict]:
+    """Fill missing sizes. Order: store/article (already set) → sheet row for the model →
+    size suggested for the brand in the app → sheet row for the whole brand → official size guide."""
+    sheet_rows = sheet_rows or []
+    brand_overrides = brand_overrides or {}
+    guides = guides or {}
+    out = []
+    for it in items:
+        it = dict(it)
+        if it.get("sizes_available"):
+            it.setdefault("sizes_source", "official")
+            out.append(it)
+            continue
+        names = {_norm_words(it.get("brand_name")), _norm_words(it.get("brand_id")).replace(" ", " ")}
+        model = _norm_words(it.get("model_name"))
+
+        def brand_match(row: dict) -> bool:
+            b = _norm_words(row["brand"])
+            return b in names or b == _norm_words(it.get("brand_id"))
+
+        found, src = None, None
+        for row in sheet_rows:
+            if row["model"] and brand_match(row) and _norm_words(row["model"]) in model:
+                found, src = row["sizes"], "sheet"
+                break
+        if not found and (brand_overrides.get(it.get("brand_id")) or {}).get("sizes"):
+            found, src = normalize_sizes(brand_overrides[it["brand_id"]]["sizes"]), "suggest"
+        if not found:
+            row = next((r for r in sheet_rows if not r["model"] and brand_match(r)), None)
+            if row:
+                found, src = row["sizes"], "sheet"
+        if not found and guides.get(it.get("brand_id")):
+            found, src = guides[it["brand_id"]], "size_guide"
+        if found:
+            it["sizes_available"], it["sizes_source"] = found, src
+        out.append(it)
+    return out
+
+
+def parse_suggestion_lines(body: str) -> list[dict]:
+    """Suggestion batch from the app, one per line:
+      card: <id> | price: Rp 499.000
+      card: <id> | link: https://…          card: <id> | sizes: 39-44
+      card: <id> | photos: https://…, drive:<id>   card: <id> | hide photos
+      card: <id> | block: https://…
+      brand: <brand id> | website: https://…    brand: <brand id> | sizes: 38-45"""
+    out = []
+    for raw in (body or "").splitlines():
+        line = raw.strip().lstrip("-* ").strip()
+        m = re.match(r"^(card|brand)\s*:\s*([a-z0-9][a-z0-9\-]*)\s*\|\s*(.+)$", line, re.I)
+        if not m:
+            continue
+        kind, target, rest = m.group(1).lower(), m.group(2).lower(), m.group(3).strip()
+        if re.fullmatch(r"hide\s*photos?", rest, re.I):
+            out.append({"kind": kind, "id": target, "field": "hide_photos", "value": True})
+            continue
+        f = re.match(r"^([a-z ]+?)\s*:\s*(.+)$", rest, re.I)
+        if not f:
+            continue
+        field, value = f.group(1).strip().lower(), f.group(2).strip()
+        field = {"website": "official_url", "link": "official_url", "official link": "official_url",
+                 "price": "price_idr", "sizes": "sizes", "size": "sizes", "photos": "photos", "photo": "photos",
+                 "block": "block"}.get(field)
+        if field:
+            out.append({"kind": kind, "id": target, "field": field, "value": value})
+    return out
+
+
+def _photo_ref(s: str) -> str | None:
+    s = s.strip().strip("<>")
+    d = re.search(r"drive\.google\.com/(?:file/d/|open\?id=|uc\?(?:.*&)?id=|thumbnail\?id=)([\w-]{20,})", s)
+    if s.startswith("drive:") and len(s) > 26:
+        return s
+    if d:
+        return f"drive:{d.group(1)}"
+    return s if re.match(r"^https://\S+$", s) else None
+
+
+def apply_suggestions(overrides: dict, suggestions: list[dict]) -> list[str]:
+    """Merge app suggestions into manual_overrides; returns short change notes."""
+    items = overrides.setdefault("items", {})
+    brands = overrides.setdefault("brands", {})
+    notes = []
+    for s in suggestions:
+        target, field, value = s["id"], s["field"], s["value"]
+        if s["kind"] == "brand":
+            entry = brands.setdefault(target, {})
+            if field == "official_url" and re.match(r"^https?://\S+\.\S+", value):
+                entry["official_url"] = value
+            elif field == "sizes":
+                entry["sizes"] = normalize_sizes(value)
+            else:
+                continue
+            notes.append(f"brand {target}: {field}")
+            continue
+        entry = items.setdefault(target, {})
+        if field == "hide_photos":
+            entry.pop("images", None)
+            entry["hide_images"] = True
+        elif field == "photos":
+            refs = [r for r in (_photo_ref(p) for p in re.split(r"[,\s]+", value)) if r]
+            if not refs:
+                continue
+            entry.pop("hide_images", None)
+            entry["images"] = refs[:3]
+        elif field == "block":
+            if not value.startswith("https://"):
+                continue
+            blocked = overrides.setdefault("blocked_images", [])
+            if value not in blocked:
+                blocked.append(value)
+        elif field == "official_url":
+            if not re.match(r"^https?://\S+\.\S+", value):
+                continue
+            entry["official_url"] = value
+        elif field == "price_idr":
+            digits = re.sub(r"[^\d]", "", value)
+            if not digits or int(digits) < 10_000:
+                continue
+            entry["price_idr"] = "Rp " + f"{int(digits):,}".replace(",", ".")
+        elif field == "sizes":
+            entry["sizes_available"] = normalize_sizes(value)
+        else:
+            continue
+        notes.append(f"{target}: {field}")
+    return notes

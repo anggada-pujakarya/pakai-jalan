@@ -9,15 +9,20 @@ from datetime import date
 from common import ASSETS_DATA_DIR, DATA_DIR, days_ago, load_json, now_utc_iso, save_json, slugify, today_jakarta
 from pipeline.scorer import W_RECENCY, recency_factor
 
-SCHEMA_VERSION = "1.0.0"
+SCHEMA_VERSION = "1.1.0"
 FEED_CAP = 150
 MAX_SITE_ONLY_PER_BRAND = 3
-OTHER_RECENT_CAP = 3
+OTHER_RECENT_CAP = 3          # legacy sections, kept for older app versions
 OTHER_ANTICIPATED_CAP = 5
+OTHER_LIST_CAP = 100          # Other Local: 10 pages x 10 cards
+OTHER_PER_BRAND = 8           # spread the 100 slots across brands
+OTHER_SITE_ONLY_PER_BRAND = 6
 CARRY_OVER_DAYS = 14
-CARRY_OVER_CAP = 40
+OTHER_CARRY_OVER_DAYS = 60    # Other Local keeps a longer memory so it can fill 100 cards
+CARRY_OVER_CAP = 160
 
 STATUSES = {"CONFIRMED_RELEASE", "RUMOR"}
+TAGS = {"RELEASED", "RUMOR", "PROMO"}
 CATEGORIES = {
     "Formal/Dress", "Sneakers & Running", "Sandal", "Outdoor & Mountain",
     "Safety Shoes", "Football & Futsal", "Basketball",
@@ -27,6 +32,86 @@ REQUIRED_FIELDS = [
     "model_name", "status", "release_date", "rumor_date", "summary", "images", "materials", "sizes_available",
     "price_idr", "metrics", "official_url", "sources", "last_updated",
 ]
+
+
+def item_tag(status: str | None, promo: bool) -> str:
+    """One tag per card: PROMO (discount/sale seen recently) > RUMOR > RELEASED."""
+    if promo:
+        return "PROMO"
+    return "RUMOR" if status == "RUMOR" else "RELEASED"
+
+
+HEADLINE_STOP = {  # marketplace descriptors: the headline ends where these start
+    "sepatu", "shoes", "shoe", "sneakers", "sneaker", "lifestyle", "running", "men", "women", "mens", "womens",
+    "pria", "wanita", "unisex", "flatshoes", "original", "alat", "basketball", "football",
+    "futsal", "sandal", "sandals", "genuine", "leather",
+}
+HEADLINE_DROP = {"defect", "factory", "kids", "anak", "sale", "broken", "size", "new", "colors", "colour", "color", "edition",
+                 "pre-order", "preorder", "po", "online", "exclusive"}
+COLOR_MODIFIERS = {"cotton", "light", "dark", "triple", "all", "off", "soft", "pastel", "neon", "deep", "bright",
+                   "pale", "mint", "dusty", "core", "cloud", "flare", "mono", "putih", "hitam", "abu", "biru",
+                   "merah", "hijau", "coklat", "cokelat", "krem", "tua", "muda"}
+
+
+def is_sentence_like(name: str, strict: bool = False) -> bool:
+    """A news title used as a name ('Bukan cuma soal desain, Ardiles uji ...')."""
+    punct = "," in name or "?" in name or ": " in name or "!" in name
+    return punct or (strict and len(name.split()) > 8)
+
+
+def clean_headline(model_name: str, brand_prefix: str, color_words: set[str] | frozenset[str] = frozenset(),
+                   brand_names: tuple[str, ...] = ()) -> str:
+    """Brand + shoe model only: drops separators, SKU numbers, colourways, marketplace words and
+    shouting caps. 'MILLS DYNAPLATE RUSH M2 FL COTTON PINK/FLARE PEACH/WHITE 9106706' -> 'MILLS Dynaplate Rush M2 FL'"""
+    import re
+
+    colors = set(color_words) | COLOR_MODIFIERS
+    prefix = (brand_prefix or "").strip()
+    s = re.sub(r"\s+", " ", model_name or "").strip()
+    if prefix and not s.lower().startswith(prefix.lower()):
+        s = f"{prefix} {s}"
+    body = s[len(prefix):].strip() if prefix else s
+    # the brand's long name repeated after the prefix: 'TLTSN The Little Things She Needs - AGATHA'
+    for name in sorted({re.split(r"\s*\(|\s+/\s+", n)[0].strip() for n in brand_names if n} | {prefix}, key=len, reverse=True):
+        if name and body.lower().startswith(name.lower() + " ") or body.lower() == name.lower():
+            body = body[len(name):].strip()
+    body = re.sub(r"\bflats?\s*shoes\b|\bflatshoes\b", " ", body, flags=re.I)
+    body = re.sub(r"\[.*?(\]|$)|\(.*?(\)|$)", " ", body)          # [ SIZE 42 ], (LC), (Broken Size SALE)
+    if " - " in body or body.startswith("- "):
+        head, _, tail = body.partition("-") if body.startswith("- ") else body.partition(" - ")
+        words = [w for w in head.split() if w.lower() not in HEADLINE_DROP and w.lower() != prefix.lower()]
+        collab = any(w.lower() == "x" for w in words)
+        body = f"{head} {tail}" if collab or len(words) <= 1 else head
+    tokens = body.split()
+    out: list[str] = []
+    for i, t in enumerate(tokens):
+        low = t.lower().strip(",.'\"")
+        if "/" in t and i >= 1:
+            break                                                    # colourway BLACK/WHITE
+        if low in HEADLINE_STOP and len(out) >= 1:
+            break
+        if low == "in" and len(out) >= 1:
+            break                                                    # "M43 in Vachetta Oil ..."
+        if low in HEADLINE_DROP or (prefix and low == prefix.lower() and not out):
+            continue
+        if re.fullmatch(r"\d{5,}", t):
+            continue                                                 # SKU / article number
+        out.append(t)
+    while len(out) > 1 and out[-1].lower().strip(",") in colors:
+        out.pop()                                                    # trailing colourway
+    if len(out) > 2 and re.fullmatch(r"\d{3,4}", out[-1]) and re.fullmatch(r"[A-Z]{3,6}", out[-2]):
+        out = out[:-2]                                               # store code like 'MINNIK 0027'
+    if len(out) > 1 and re.fullmatch(r"[A-Z]{1,4}\d{4,}[A-Z0-9-]*", out[-1]):
+        out.pop()                                                    # trailing code like LTT1719 (only if a name is left)
+    body = " ".join(out).strip(" -–|:")
+    letters = [c for c in body if c.isalpha()]
+    if letters and sum(c.isupper() for c in letters) / len(letters) > 0.8 and len(letters) > 4:
+        def fix(w: str) -> str:
+            if any(ch.isdigit() for ch in w) or (len(w) <= 2 and w.isalpha()):
+                return w  # M2, FL, X
+            return w.capitalize()
+        body = " ".join(fix(w) for w in body.split())
+    return re.sub(r"\s+", " ", f"{prefix} {body}".strip())
 
 
 def item_year(*dates: str | None) -> str:
@@ -88,7 +173,9 @@ def carry_over(new_items: list[dict], previous: list[dict], degraded: bool,
         if not urls or any(u in seen for u in urls):
             continue
         age = days_ago(it.get("sort_date"))
-        limit = 45 if degraded else CARRY_OVER_DAYS
+        limit = OTHER_CARRY_OVER_DAYS if not it.get("is_top_100") else CARRY_OVER_DAYS
+        if degraded:
+            limit = max(limit, 45)
         if age is not None and age <= limit:
             out.append(refresh_recency(dict(it)))
         if len(out) >= CARRY_OVER_CAP:
@@ -178,12 +265,36 @@ def diversify(items: list[dict], cap: int, per_brand: int, seed_counts: dict[str
     return picked
 
 
+def other_rank_score(item: dict) -> float:
+    """Most searched + newest, equally weighted (0-100)."""
+    m = item.get("metrics") or {}
+    search = float(m.get("searchability_score") or 0.0)
+    newest = 100.0 * recency_factor(days_ago(sort_key_date(item)))
+    return round(0.5 * search + 0.5 * newest, 2)
+
+
+def select_other_list(items: list[dict]) -> list[dict]:
+    pool = [dict(i) for i in items if not i.get("is_top_100")]
+    per_brand_site: dict[str, int] = {}
+    kept = []
+    for it in sorted(pool, key=lambda i: -other_rank_score(i)):
+        if (it.get("metrics") or {}).get("article_count", 0) == 0:
+            n = per_brand_site.get(it["brand_id"], 0)
+            if n >= OTHER_SITE_ONLY_PER_BRAND:
+                continue
+            per_brand_site[it["brand_id"]] = n + 1
+        it["other_score"] = other_rank_score(it)
+        kept.append(it)
+    return diversify(kept, OTHER_LIST_CAP, per_brand=OTHER_PER_BRAND)
+
+
 def build_other_local(items: list[dict], generated_at: str) -> dict:
     recent, anticipated = select_other_local(items)
     return {
         "schema_version": SCHEMA_VERSION,
         "generated_at": generated_at,
-        "caps": {"most_recent": OTHER_RECENT_CAP, "most_anticipated": OTHER_ANTICIPATED_CAP},
+        "caps": {"most_recent": OTHER_RECENT_CAP, "most_anticipated": OTHER_ANTICIPATED_CAP, "items": OTHER_LIST_CAP},
+        "items": select_other_list(items),
         "most_recent": recent,
         "most_anticipated": anticipated,
     }
@@ -251,7 +362,12 @@ def sync_to_assets() -> None:
 def load_previous() -> tuple[list[dict], list[dict]]:
     feed = load_json(os.path.join(DATA_DIR, "feed.json"), {}) or {}
     other = load_json(os.path.join(DATA_DIR, "other_local.json"), {}) or {}
-    prev_other = (other.get("most_recent") or []) + (other.get("most_anticipated") or [])
+    seen: set[str] = set()
+    prev_other = []
+    for it in (other.get("items") or []) + (other.get("most_recent") or []) + (other.get("most_anticipated") or []):
+        if it.get("id") not in seen:
+            seen.add(it.get("id"))
+            prev_other.append(it)
     return list(feed.get("items") or []), prev_other
 
 
@@ -310,7 +426,15 @@ def validate_outputs(feed: dict, other: dict, registry=None, verifier=None) -> l
     if len(anticipated) > OTHER_ANTICIPATED_CAP:
         errs.append(f"other_local.json: most_anticipated has {len(anticipated)} > {OTHER_ANTICIPATED_CAP}")
     extra_ids = {b.id for b in registry.extra} if registry is not None else None
-    for it in recent + anticipated:
+    listed = other.get("items") or []
+    if len(listed) > OTHER_LIST_CAP:
+        errs.append(f"other_local.json: items has {len(listed)} > {OTHER_LIST_CAP}")
+    if len({i.get("id") for i in listed}) != len(listed):
+        errs.append("other_local.json: duplicate ids in items")
+    for it in items + listed:
+        if it.get("tag") is not None and it.get("tag") not in TAGS:
+            errs.append(f"{it.get('id')}: bad tag {it.get('tag')}")
+    for it in recent + anticipated + listed:
         errs += _validate_item(it, "other_local.json", verifier)
         if it.get("is_top_100"):
             errs.append(f"other_local.json: {it.get('id')} is a Top 100 item")

@@ -11,6 +11,17 @@ enum class ReleaseStatus {
     }
 }
 
+/** One tag per card. PROMO = discount/sale seen recently, RUMOR = not out yet, RELEASED = out. */
+enum class ItemTag(val label: String) {
+    RELEASED("RELEASED"), RUMOR("RUMOR"), PROMO("PROMO");
+
+    companion object {
+        fun from(raw: String?, status: ReleaseStatus): ItemTag =
+            entries.firstOrNull { it.name.equals(raw?.trim(), ignoreCase = true) }
+                ?: if (status == ReleaseStatus.RUMOR) RUMOR else RELEASED
+    }
+}
+
 data class SourceLink(
     val title: String,
     val publisher: String,
@@ -60,12 +71,21 @@ data class FeedItem(
     val sources: List<SourceLink>,
     val anticipationLabel: String?,
     val lastUpdated: String?,
+    /** Brand + shoe model only (no news title), e.g. "Kanky x Tirta Story Mizu". */
+    val headline: String = modelName,
+    val tag: ItemTag = if (status == ReleaseStatus.RUMOR) ItemTag.RUMOR else ItemTag.RELEASED,
+    val sizesSource: String? = null,
+    val releaseSource: String? = null,
+    val otherScore: Double = 0.0,
 ) {
+    /** "[RELEASED] Kanky x Tirta Story Mizu" */
+    val title: String get() = "[${tag.label}] $headline"
+
     /** Lower-cased, accent-free haystack for instant local search. */
     val searchText: String by lazy {
         normalizeForSearch(
             listOf(
-                modelName, brandName, brandCity, category, summary, status.name, verifiedOrigin,
+                modelName, headline, brandName, brandCity, category, summary, status.name, tag.name, verifiedOrigin,
                 materials.joinToString(" "), sizesAvailable.orEmpty(), priceIdr.orEmpty(),
                 if (status == ReleaseStatus.RUMOR) "rumor bocoran upcoming" else "release rilis",
             ).joinToString(" ")
@@ -114,9 +134,16 @@ data class FeedSnapshot(
     val meta: Meta?,
     val origin: SnapshotOrigin,
     val syncedAtMillis: Long?,
+    /** Other Local: up to 100 cards ranked by searches + newest (10 pages x 10). */
+    val otherItems: List<FeedItem> = emptyList(),
 ) {
+    /** Other Local list; falls back to the legacy recent/anticipated sections for old feeds. */
+    val otherLocal: List<FeedItem> by lazy {
+        otherItems.ifEmpty { (otherRecent + otherAnticipated).distinctBy { it.id } }
+    }
+
     /** Every tracked item once (other-local sections may overlap when the pool is small). */
-    val allItems: List<FeedItem> by lazy { (items + otherRecent + otherAnticipated).distinctBy { it.id } }
+    val allItems: List<FeedItem> by lazy { (items + otherItems + otherRecent + otherAnticipated).distinctBy { it.id } }
 
     fun findItem(id: String?): FeedItem? = if (id == null) null else allItems.firstOrNull { it.id == id }
 

@@ -1,6 +1,8 @@
 package net.pujakarya.pakaijalan.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -18,7 +20,14 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.History
+import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material.icons.automirrored.filled.Send
+import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.material.icons.filled.SearchOff
+import androidx.compose.material3.Badge
+import androidx.compose.material3.BadgedBox
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
@@ -31,25 +40,37 @@ import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Text
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.time.LocalDate
 import net.pujakarya.pakaijalan.domain.Categories
 import net.pujakarya.pakaijalan.domain.FeedFilters
 import net.pujakarya.pakaijalan.domain.FeedItem
+import kotlinx.coroutines.launch
+import net.pujakarya.pakaijalan.BuildConfig
+import net.pujakarya.pakaijalan.util.Links
+import net.pujakarya.pakaijalan.domain.Paging
 import net.pujakarya.pakaijalan.domain.RadarFilters
 import net.pujakarya.pakaijalan.domain.StatusFilter
 import net.pujakarya.pakaijalan.ui.AdaptiveLayout
 import net.pujakarya.pakaijalan.ui.ListDetailLayout
 import net.pujakarya.pakaijalan.ui.MainViewModel
 import net.pujakarya.pakaijalan.ui.UiState
+import net.pujakarya.pakaijalan.ui.components.BackToTop
 import net.pujakarya.pakaijalan.ui.components.EmptyState
+import net.pujakarya.pakaijalan.ui.components.OutboxDialog
+import net.pujakarya.pakaijalan.ui.components.PagerBar
 import net.pujakarya.pakaijalan.ui.components.PakaiTopBar
 import net.pujakarya.pakaijalan.ui.components.RefreshAction
 import net.pujakarya.pakaijalan.ui.components.ReleaseCard
@@ -72,7 +93,20 @@ fun RadarScreen(
     val gridState = rememberLazyGridState()
     val selected = state.snapshot.findItem(state.controls.selectedItemId)
     var showLog by remember { mutableStateOf(false) }
+    var showOutbox by remember { mutableStateOf(false) }
+    var menu by remember { mutableStateOf(false) }
+    val context = LocalContext.current
     if (showLog) SyncLogDialog(entries = state.controls.syncLog, onDismiss = { showLog = false })
+    if (showOutbox) {
+        OutboxDialog(
+            items = state.outbox,
+            repo = BuildConfig.GITHUB_REPO,
+            onRemove = vm::removeSuggestion,
+            onOpenIssue = { url -> Links.open(context, url) },
+            onSent = vm::markSent,
+            onDismiss = { showOutbox = false },
+        )
+    }
     ListDetailLayout(
         layout = layout,
         hasSelection = selected != null,
@@ -82,8 +116,43 @@ fun RadarScreen(
                     title = "Radar",
                     subtitle = syncSubtitle(state.snapshot),
                     actions = {
-                        IconButton(onClick = { showLog = true }) { Icon(Icons.Filled.History, contentDescription = "Sync log") }
+                        if (state.outbox.isNotEmpty()) {
+                            IconButton(onClick = { showOutbox = true }) {
+                                BadgedBox(badge = { Badge { Text("${state.outbox.size}") } }) {
+                                    Icon(Icons.AutoMirrored.Filled.Send, contentDescription = "Suggestions to send")
+                                }
+                            }
+                        }
                         RefreshAction(state.controls.isRefreshing) { vm.refresh() }
+                        Box {
+                            IconButton(onClick = { menu = true }) {
+                                BadgedBox(badge = { if (state.controls.updateAvailable != null) Badge() }) {
+                                    Icon(Icons.Filled.MoreVert, contentDescription = "More")
+                                }
+                            }
+                            DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+                                DropdownMenuItem(
+                                    text = { Text("Sync log") },
+                                    leadingIcon = { Icon(Icons.Filled.History, contentDescription = null) },
+                                    onClick = { menu = false; showLog = true },
+                                )
+                                DropdownMenuItem(
+                                    text = { Text("Suggestions (${state.outbox.size})") },
+                                    leadingIcon = { Icon(Icons.AutoMirrored.Filled.Send, contentDescription = null) },
+                                    onClick = { menu = false; showOutbox = true },
+                                )
+                                DropdownMenuItem(
+                                    text = {
+                                        Text(
+                                            if (state.controls.updateAvailable != null) "New version available"
+                                            else "Check new version"
+                                        )
+                                    },
+                                    leadingIcon = { Icon(Icons.Filled.SystemUpdate, contentDescription = null) },
+                                    onClick = { menu = false; vm.checkForUpdate() },
+                                )
+                            }
+                        }
                     },
                 )
                 PullToRefreshBox(
@@ -99,6 +168,7 @@ fun RadarScreen(
                         today = today,
                         onOpen = vm::select,
                         onBookmark = vm::toggleBookmark,
+                        pageKey = filters,
                         header = {
                             RadarFilterBar(
                                 filters = filters,
@@ -112,7 +182,7 @@ fun RadarScreen(
                                 icon = Icons.Filled.SearchOff,
                                 title = if (state.snapshot.items.isEmpty()) "No drops yet" else "Nothing matches these filters",
                                 body = if (state.snapshot.items.isEmpty()) {
-                                    "The crawler refreshes every 8 hours. Pull to refresh once the first crawl has run."
+                                    "The crawler refreshes every 2 hours. Pull to refresh once the first crawl has run."
                                 } else {
                                     "Try another category or status."
                                 },
@@ -127,7 +197,11 @@ fun RadarScreen(
     )
 }
 
-/** Shared adaptive card grid (1 column on the cover screen, 2+ on the inner screen). */
+/**
+ * Shared adaptive card grid (1 column on the cover screen, 2+ on the inner screen), 10 cards per page
+ * with page buttons at the bottom; changing page jumps back to the top. [pageKey] resets to page 1
+ * whenever the filters change.
+ */
 @Composable
 fun FeedGrid(
     items: List<FeedItem>,
@@ -140,7 +214,17 @@ fun FeedGrid(
     header: @Composable () -> Unit,
     empty: @Composable () -> Unit,
     keyPrefix: String = "feed",
+    pageKey: Any? = null,
+    maxPages: Int = Int.MAX_VALUE,
 ) {
+    var pageState by rememberSaveable(keyPrefix, pageKey?.hashCode()) { mutableIntStateOf(0) }
+    val pageCount = Paging.pageCount(items.size, maxPages)
+    val page = pageState.coerceIn(0, pageCount - 1)
+    val visible = remember(items, page, maxPages) { Paging.page(items, page, maxPages) }
+    val total = if (maxPages == Int.MAX_VALUE) items.size else minOf(items.size, maxPages * Paging.PAGE_SIZE)
+    val scope = rememberCoroutineScope()
+    val showTop by remember { derivedStateOf { gridState.firstVisibleItemIndex > 2 } }
+    Box(Modifier.fillMaxSize()) {
     LazyVerticalGrid(
         columns = GridCells.Adaptive(minSize = 300.dp),
         state = gridState,
@@ -154,7 +238,7 @@ fun FeedGrid(
         if (items.isEmpty()) {
             item(key = "grid-empty", span = { GridItemSpan(maxLineSpan) }) { empty() }
         }
-        items(items, key = { "$keyPrefix-${it.id}" }) { item ->
+        items(visible, key = { "$keyPrefix-${it.id}" }) { item ->
             ReleaseCard(
                 item = item,
                 bookmarked = item.id in state.watchlist,
@@ -165,6 +249,18 @@ fun FeedGrid(
                 logoUrl = state.snapshot.logoFor(item.brandId),
             )
         }
+        item(key = "grid-pager", span = { GridItemSpan(maxLineSpan) }) {
+            PagerBar(page = page, pageCount = pageCount, total = total, onPage = { p ->
+                pageState = p.coerceIn(0, pageCount - 1)
+                scope.launch { gridState.scrollToItem(0) }
+            })
+        }
+    }
+    BackToTop(
+        visible = showTop,
+        onClick = { scope.launch { gridState.animateScrollToItem(0) } },
+        modifier = Modifier.align(Alignment.BottomEnd).padding(end = 16.dp, bottom = 16.dp + bottomPadding),
+    )
     }
 }
 
@@ -203,7 +299,7 @@ private fun RadarFilterBar(filters: RadarFilters, brandName: String?, resultCoun
             SortMenu(current = filters.sort, onSelect = vm::setSort)
         }
         Text(
-            "$resultCount tracked from the Top 100 verified Indonesian brands",
+            "$resultCount tracked from the Top 100 verified Indonesian brands · 10 per page",
             style = MonoSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
@@ -232,5 +328,6 @@ fun ItemDetail(
         logoUrl = state.snapshot.logoFor(item.brandId),
         hasLocalFix = item.id in state.fixes,
         onSaveFix = { fix -> vm.saveFix(item.id, fix) },
+        onSuggest = vm::suggest,
     )
 }

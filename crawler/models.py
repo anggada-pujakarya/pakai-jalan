@@ -43,3 +43,5 @@ class Candidate:
     sources: list[Source] = field(default_factory=list)
     from_brand_site: bool = False
     headline: str = ""
+    promo: bool = False  # discount / sale seen on the store or in a recent article
+    release_from_text: bool = False  # release_date was stated in the source (not just its publish date)

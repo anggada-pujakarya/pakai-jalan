@@ -52,7 +52,9 @@ import net.pujakarya.pakaijalan.ui.screens.DirectoryScreen
 import net.pujakarya.pakaijalan.ui.screens.OtherLocalScreen
 import net.pujakarya.pakaijalan.ui.screens.RadarScreen
 import net.pujakarya.pakaijalan.ui.screens.SearchScreen
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import net.pujakarya.pakaijalan.ui.components.SyncToast
+import net.pujakarya.pakaijalan.ui.components.UpdateDialog
 import net.pujakarya.pakaijalan.ui.theme.LocalAccents
 import net.pujakarya.pakaijalan.ui.theme.MonoBadge
 
@@ -77,6 +79,11 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
         }
     }
     BackHandler(enabled = state.controls.selectedItemId != null) { viewModel.closeDetail() }
+    // Back from Android's "Install unknown apps" setting → continue the update
+    LifecycleResumeEffect(state.controls.update) {
+        viewModel.recheckInstallPermission()
+        onPauseOrDispose { }
+    }
 
     BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         val layout = AdaptiveLayout.from(maxWidth, fold)
@@ -106,6 +113,13 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
                 }
             }
         }
+        UpdateDialog(
+            update = state.controls.update,
+            onDownload = viewModel::downloadUpdate,
+            installIntent = viewModel::installIntent,
+            permissionIntent = viewModel::permissionIntent,
+            onDismiss = viewModel::dismissUpdate,
+        )
         SyncToast(
             report = state.controls.report,
             onDone = viewModel::consumeReport,

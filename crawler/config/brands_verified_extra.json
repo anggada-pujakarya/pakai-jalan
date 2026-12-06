@@ -670,6 +670,214 @@
         "Zars Sport"
       ],
       "rss_locale": "id"
+    },
+    {
+      "id": "andre-anthony",
+      "name": "Andre Anthony",
+      "category": "Formal/Dress",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "shopify",
+      "official_url": "https://andreanthony.co.id",
+      "crawl_endpoints": [
+        "https://andreanthony.co.id/products.json?limit=15"
+      ],
+      "social_handles": [
+        "@andreanthony.official"
+      ],
+      "alias_keywords": [
+        "Andre Anthony Footwear",
+        "Sepatu Andre Anthony",
+        "Andre Anthony Shoes"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "jovem",
+      "name": "Jovem",
+      "category": "Formal/Dress",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@jovemstudio"
+      ],
+      "alias_keywords": [
+        "Jovem Studio",
+        "Sepatu Jovem",
+        "Jovem Corso",
+        "Jovem Dorja"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "parabellum",
+      "name": "Parabellum",
+      "category": "Outdoor & Mountain",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Parabellum Tactical Gear",
+        "Sepatu Parabellum",
+        "Parabellum Slick",
+        "Parabellum Phantom"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "mandys-shoes",
+      "name": "Mandy's Shoes",
+      "category": "Formal/Dress",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Mandys Shoes",
+        "Mandy's Shoes",
+        "Sepatu Mandys",
+        "Sepatu Mandy's"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "suedehead-shoes",
+      "name": "Suedehead Shoes",
+      "category": "Formal/Dress",
+      "city": "Bali",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Suedehead Shoes",
+        "Sepatu Suedehead",
+        "Suedehead Bali"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "seba-shoes",
+      "name": "Seba Shoes",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Seba Shoes",
+        "Sepatu Seba"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "chiel",
+      "name": "Chiel",
+      "category": "Formal/Dress",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Chiel Shoes",
+        "Sepatu Chiel",
+        "Chiel Footwear"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "sage-footwear",
+      "name": "Sage Footwear",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Sage Footwear",
+        "Sepatu Sage Footwear"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "thunderbear",
+      "name": "Thunderbear",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Sepatu Thunderbear",
+        "Thunderbear Footwear"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "bavito",
+      "name": "Bavito",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Sepatu Bavito",
+        "Bavito Sneakers"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "fins-footwear",
+      "name": "FIN'S",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "FIN'S Footwear",
+        "Sepatu FIN'S",
+        "Sepatu Fins"
+      ],
+      "rss_locale": "id"
+    },
+    {
+      "id": "footstep-footwear",
+      "name": "Footstep Footwear",
+      "category": "Sneakers & Running",
+      "city": "Multi-Kota",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Footstep Footwear",
+        "Sepatu Footstep"
+      ],
+      "rss_locale": "id"
     }
   ]
 }

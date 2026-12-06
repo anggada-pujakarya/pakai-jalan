@@ -22,6 +22,11 @@ import net.pujakarya.pakaijalan.data.local.WatchlistStore
 import net.pujakarya.pakaijalan.domain.FeedSnapshot
 import net.pujakarya.pakaijalan.domain.LocalFix
 import net.pujakarya.pakaijalan.domain.PhotoLinks
+import net.pujakarya.pakaijalan.data.local.SuggestionStore
+import net.pujakarya.pakaijalan.data.update.UpdateManager
+import net.pujakarya.pakaijalan.domain.Suggestion
+import net.pujakarya.pakaijalan.domain.Suggestions
+import net.pujakarya.pakaijalan.domain.UpdateInfo
 import net.pujakarya.pakaijalan.domain.SyncDiff
 import net.pujakarya.pakaijalan.domain.SyncReport
 import net.pujakarya.pakaijalan.domain.RadarFilters
@@ -36,10 +41,27 @@ enum class AppTab(val label: String) {
     SEARCH("Search"),
 }
 
+/** "Check new version" dialog state. */
+sealed interface UpdateUi {
+    data object Hidden : UpdateUi
+    data object Checking : UpdateUi
+    data class UpToDate(val versionName: String) : UpdateUi
+    data class Available(val info: UpdateInfo, val currentName: String) : UpdateUi
+    data class Downloading(val info: UpdateInfo, val progress: Float) : UpdateUi
+    data class NeedsPermission(val info: UpdateInfo, val apk: java.io.File) : UpdateUi
+    data class Ready(val info: UpdateInfo, val apk: java.io.File) : UpdateUi
+    data class Failed(val message: String) : UpdateUi
+}
+
 data class UiControls(
     val tab: AppTab = AppTab.RADAR,
     val filters: RadarFilters = RadarFilters(),
     val searchQuery: String = "",
+    val searchTag: StatusFilter = StatusFilter.ALL,
+    val otherSort: SortOrder = SortOrder.HOT,
+    val update: UpdateUi = UpdateUi.Hidden,
+    /** Newer app version spotted by the quiet daily check (shows a dot on the menu). */
+    val updateAvailable: UpdateInfo? = null,
     val directoryQuery: String = "",
     val directoryTier: Int? = null,
     val directoryCategory: String? = null,
@@ -57,6 +79,7 @@ data class UiState(
     val controls: UiControls = UiControls(),
     val watchlist: Set<String> = emptySet(),
     val fixes: Map<String, LocalFix> = emptyMap(),
+    val outbox: List<Suggestion> = emptyList(),
 )
 
 class MainViewModel(
@@ -64,21 +87,92 @@ class MainViewModel(
     private val watchlistStore: WatchlistStore,
     private val fixStore: LocalFixStore,
     private val syncLogStore: SyncLogStore,
+    private val suggestionStore: SuggestionStore,
+    private val updates: UpdateManager,
 ) : ViewModel() {
 
     private val controls = MutableStateFlow(UiControls(syncLog = syncLogStore.load()))
 
     val state: StateFlow<UiState> =
-        combine(repository.snapshot, controls, watchlistStore.ids, fixStore.fixes) { snap, c, w, f ->
-            UiState(snapshot = PhotoLinks.applyFixes(snap, f), controls = c, watchlist = w, fixes = f)
+        combine(repository.snapshot, controls, watchlistStore.ids, fixStore.fixes, suggestionStore.items) { snap, c, w, f, o ->
+            UiState(
+                snapshot = Suggestions.applyLocal(PhotoLinks.applyFixes(snap, f), o),
+                controls = c, watchlist = w, fixes = f, outbox = o,
+            )
         }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState())
 
     init {
         viewModelScope.launch {
             repository.loadLocal()
             refresh(auto = true)
+            quietUpdateCheck()
         }
     }
+
+    // ------------------------------------------------------------------ app updates
+    private suspend fun quietUpdateCheck() {
+        val info = runCatching { updates.latest() }.getOrNull() ?: return
+        if (info.isNewerThan(updates.currentVersionCode)) controls.update { it.copy(updateAvailable = info) }
+    }
+
+    fun checkForUpdate() {
+        controls.update { it.copy(update = UpdateUi.Checking) }
+        viewModelScope.launch {
+            val result = runCatching { updates.latest() }
+            val info = result.getOrNull()
+            controls.update {
+                it.copy(
+                    update = when {
+                        result.isFailure -> UpdateUi.Failed("Couldn't reach GitHub. Check your connection and try again.")
+                        info == null -> UpdateUi.Failed("No published version found yet.")
+                        info.isNewerThan(updates.currentVersionCode) -> UpdateUi.Available(info, updates.currentVersionName)
+                        else -> UpdateUi.UpToDate(updates.currentVersionName)
+                    },
+                    updateAvailable = info?.takeIf { i -> i.isNewerThan(updates.currentVersionCode) },
+                )
+            }
+        }
+    }
+
+    fun downloadUpdate(info: UpdateInfo) {
+        controls.update { it.copy(update = UpdateUi.Downloading(info, 0f)) }
+        viewModelScope.launch {
+            var last = 0f
+            val apk = runCatching {
+                updates.download(info) { p ->
+                    if (p < 0 || p - last >= 0.02f || p >= 1f) {
+                        last = p
+                        controls.update { it.copy(update = UpdateUi.Downloading(info, p)) }
+                    }
+                }
+            }.getOrElse { e ->
+                controls.update { it.copy(update = UpdateUi.Failed("Download failed: ${e.message ?: "unknown error"}")) }
+                return@launch
+            }
+            controls.update {
+                it.copy(update = if (updates.canInstall()) UpdateUi.Ready(info, apk) else UpdateUi.NeedsPermission(info, apk))
+            }
+        }
+    }
+
+    /** Called when the user comes back from the "Install unknown apps" setting. */
+    fun recheckInstallPermission() = controls.update {
+        val u = it.update
+        if (u is UpdateUi.NeedsPermission && updates.canInstall()) it.copy(update = UpdateUi.Ready(u.info, u.apk)) else it
+    }
+
+    fun installIntent(apk: java.io.File) = updates.installIntent(apk)
+
+    fun permissionIntent() = updates.permissionIntent()
+
+    fun dismissUpdate() = controls.update { it.copy(update = UpdateUi.Hidden) }
+
+    // ------------------------------------------------------------------ suggestions outbox
+    fun suggest(s: Suggestion) = suggestionStore.add(s)
+
+    fun removeSuggestion(s: Suggestion) = suggestionStore.removeSent(listOf(s))
+
+    fun markSent(sent: List<Suggestion>) = suggestionStore.removeSent(sent)
 
     fun refresh(auto: Boolean = false) {
         if (controls.value.isRefreshing) return
@@ -141,6 +235,10 @@ class MainViewModel(
 
     fun setSearchQuery(q: String) = controls.update { it.copy(searchQuery = q) }
 
+    fun setSearchTag(tag: StatusFilter) = controls.update { it.copy(searchTag = tag) }
+
+    fun setOtherSort(sort: SortOrder) = controls.update { it.copy(otherSort = sort) }
+
     fun setDirectoryQuery(q: String) = controls.update { it.copy(directoryQuery = q) }
 
     fun setDirectoryTier(tier: Int?) = controls.update { it.copy(directoryTier = tier) }
@@ -161,7 +259,10 @@ class MainViewModel(
         val Factory: ViewModelProvider.Factory = viewModelFactory {
             initializer {
                 val app = this[ViewModelProvider.AndroidViewModelFactory.APPLICATION_KEY] as PakaiJalanApplication
-                MainViewModel(app.container.repository, app.container.watchlist, app.container.fixes, app.container.syncLog)
+                MainViewModel(
+                    app.container.repository, app.container.watchlist, app.container.fixes, app.container.syncLog,
+                    app.container.suggestions, app.container.updates,
+                )
             }
         }
     }

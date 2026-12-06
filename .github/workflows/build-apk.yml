@@ -110,6 +110,20 @@ jobs:
           path: dist/pakai-jalan-release.apk
           retention-days: 30
 
+      # Every main build becomes the latest GitHub Release: the app's "Check new version" downloads it from here
+      - name: Publish in-app update (GitHub Release)
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Pakai Jalan 1.0.${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
+          make_latest: 'true'
+          files: dist/pakai-jalan-debug.apk
+          body: |
+            versionCode ${{ github.run_number }} · commit ${{ github.sha }}
+            Install from the app: Radar → ⋮ → Check new version.
+
       - name: Attach APKs to GitHub Release (tags v*)
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2

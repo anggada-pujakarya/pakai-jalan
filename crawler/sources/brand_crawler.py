@@ -64,6 +64,45 @@ class BrandCrawler:
             self.pool.setdefault(brand.id, []).append({"title": title, "url": url, "images": images[:3]})
 
     # ------------------------------------------------------------------ logos
+    SIZE_GUIDE_PATHS = ("/pages/size-guide", "/pages/size-chart", "/pages/panduan-ukuran", "/size-guide",
+                        "/size-chart", "/pages/size-guides")
+
+    def fetch_size_guide(self, brand: Brand) -> str | None:
+        """Brand-wide size range from the official size guide page ('EU 36 - 45'), or None."""
+        if not brand.official_url:
+            return None
+        parsed = urlparse(brand.official_url)
+        base = f"{parsed.scheme or 'https'}://{parsed.netloc}"
+        for path in self.SIZE_GUIDE_PATHS:
+            if self.deadline.expired(reserve=90):
+                return None
+            html = self.http.get_text(base + path, "brand_size_guide")
+            if not html:
+                continue
+            found = self.sizes_from_guide_html(html)
+            if found:
+                self.health.inc("brand_size_guide.found")
+                return found
+        return None
+
+    @staticmethod
+    def sizes_from_guide_html(html: str) -> str | None:
+        soup = soup_of(html)
+        text = soup.get_text(" ", strip=True)
+        if not re.search(r"size|ukuran", text, re.I):
+            return None
+        cells: list[str] = []
+        for table in soup.find_all("table"):
+            cells += [c.get_text(" ", strip=True) for c in table.find_all(["td", "th"])]
+        nums = sorted({float(m.replace(",", ".")) for c in cells for m in re.findall(r"(?<![\d.,])(3[4-9]|4\d|50)(?:[.,]5)?(?![\d])", c)})
+        if len(nums) >= 3:
+            fmt = lambda x: str(int(x)) if float(x).is_integer() else str(x)
+            return f"EU {fmt(nums[0])} - {fmt(nums[-1])}"
+        m = re.search(r"(?:EU|size|ukuran)\s*:?\s*(3[4-9]|4\d)\s*(?:-|–|s/?d|sampai|to)\s*(3[4-9]|4\d|50)", text, re.I)
+        if m and float(m.group(2)) > float(m.group(1)):
+            return f"EU {m.group(1)} - {m.group(2)}"
+        return None
+
     def fetch_logo(self, brand: Brand) -> str | None:
         """Brand logo from its own homepage: apple-touch-icon → JSON-LD logo → header logo image →
         large icon → Google's favicon service. Skipped when the official URL is a sub-page of
@@ -168,7 +207,7 @@ class BrandCrawler:
         self, brand: Brand, *, title: str, url: str | None, published: str | None, text: str,
         images: list[str], sizes: str | None = None, price: str | None = None, model_from: str = "product",
         model_name: str | None = None, status: str | None = None, release_date: str | None = None,
-        release_display: str | None = None, extra_cat_text: str = "",
+        release_display: str | None = None, extra_cat_text: str = "", promo: bool = False,
     ) -> Candidate:
         host = domain_of(url) or domain_of(brand.official_url) or brand.short_name
         model = model_name or self.miner.clean_product_title(title, brand.display_prefix)
@@ -198,6 +237,8 @@ class BrandCrawler:
                             published_at=published, kind="official")],
             from_brand_site=True,
             headline=title,
+            promo=promo,
+            release_from_text=True,  # store publish date = official release date
         )
 
     def _recent(self, published: str | None) -> bool:
@@ -250,6 +291,17 @@ class BrandCrawler:
             return None
         return format_idr(lo)
 
+    @staticmethod
+    def _shopify_on_sale(p: dict) -> bool:
+        for v in p.get("variants") or []:
+            try:
+                cmp, price = float(v.get("compare_at_price") or 0), float(v.get("price") or 0)
+            except (TypeError, ValueError):
+                continue
+            if v.get("available") is not False and cmp > price > 0:
+                return True
+        return False
+
     def _shopify(self, brand: Brand, url: str, probe: bool = False) -> list[Candidate]:
         data = self.http.get_json(url, "brand_shopify")
         if not isinstance(data, dict) or not isinstance(data.get("products"), list):
@@ -270,7 +322,9 @@ class BrandCrawler:
             if not title or self.miner.is_non_footwear_product(title, f"{ptype} {tags_s}"):
                 self.health.inc("brand_shopify.non_footwear")
                 continue
-            published = to_iso_date(p.get("published_at") or p.get("created_at"))
+            # first publication on the official store = release date (published_at moves on re-publish)
+            dates = [d for d in (to_iso_date(p.get("created_at")), to_iso_date(p.get("published_at"))) if d]
+            published = min(dates) if dates else None
             imgs = []
             for im in p.get("images") or []:
                 if isinstance(im, dict):
@@ -286,7 +340,7 @@ class BrandCrawler:
             out.append(self._make(
                 brand, title=title, url=purl, published=published, text=f"{body} {ptype} {tags_s}",
                 images=imgs, sizes=self._shopify_sizes(p), price=self._shopify_price(p, host),
-                extra_cat_text=f"{ptype} {tags_s}",
+                extra_cat_text=f"{ptype} {tags_s}", promo=self._shopify_on_sale(p),
             ))
         self.health.inc("brand_shopify.products", len(out))
         return out
@@ -328,6 +382,11 @@ class BrandCrawler:
                     sizes_vals += [str(t.get("name")) for t in attr.get("terms") or [] if isinstance(t, dict)]
             price = None
             pr = p.get("prices") or {}
+            on_sale = bool(p.get("on_sale"))
+            try:
+                on_sale = on_sale or int(pr.get("regular_price") or 0) > int(pr.get("sale_price") or pr.get("price") or 0) > 0
+            except (TypeError, ValueError):
+                pass
             try:
                 if (pr.get("currency_code") or "IDR").upper() == "IDR" and pr.get("price"):
                     minor = int(pr.get("currency_minor_unit") or 0)
@@ -337,7 +396,7 @@ class BrandCrawler:
             out.append(self._make(
                 brand, title=title, url=p.get("permalink") or brand.official_url, published=published,
                 text=desc, images=imgs, sizes=TextMiner.sizes_from_values(sizes_vals), price=price,
-                extra_cat_text=cats,
+                extra_cat_text=cats, promo=on_sale,
             ))
         self.health.inc("brand_woo.products", len(out))
         return out

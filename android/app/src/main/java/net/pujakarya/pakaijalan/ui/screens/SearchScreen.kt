@@ -2,6 +2,7 @@ package net.pujakarya.pakaijalan.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxSize
@@ -16,6 +17,7 @@ import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.SearchOff
 import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material3.AssistChip
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -30,6 +32,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.time.LocalDate
 import net.pujakarya.pakaijalan.domain.SearchEngine
+import net.pujakarya.pakaijalan.domain.StatusFilter
 import net.pujakarya.pakaijalan.ui.AdaptiveLayout
 import net.pujakarya.pakaijalan.ui.ListDetailLayout
 import net.pujakarya.pakaijalan.ui.MainViewModel
@@ -49,13 +52,14 @@ fun SearchScreen(
     today: LocalDate,
 ) {
     val query = state.controls.searchQuery
+    val tag = state.controls.searchTag
     val all = state.snapshot.allItems
-    val results = remember(all, query) { SearchEngine.search(all, query) }
+    val results = remember(all, query, tag) { SearchEngine.search(all, query, tag) }
     val brandHits = remember(state.snapshot.brands, query) { SearchEngine.searchBrands(state.snapshot.brands, query) }
     val watchItems = remember(all, state.watchlist) { all.filter { it.id in state.watchlist } }
     val gridState = rememberLazyGridState()
     val selected = state.snapshot.findItem(state.controls.selectedItemId)
-    val searching = query.isNotBlank()
+    val searching = query.isNotBlank() || tag != StatusFilter.ALL
     ListDetailLayout(
         layout = layout,
         hasSelection = selected != null,
@@ -71,10 +75,13 @@ fun SearchScreen(
                     onOpen = vm::select,
                     onBookmark = vm::toggleBookmark,
                     keyPrefix = if (searching) "result" else "watch",
+                    pageKey = query to tag,
                     header = {
                         SearchHeader(
                             query = query,
                             onQuery = vm::setSearchQuery,
+                            tag = tag,
+                            onTag = vm::setSearchTag,
                             searching = searching,
                             resultCount = results.size,
                             watchCount = watchItems.size,
@@ -84,7 +91,11 @@ fun SearchScreen(
                     },
                     empty = {
                         if (searching) {
-                            EmptyState(Icons.Filled.SearchOff, "No matches for \"$query\"", "Search works on models, brands, materials like Vibram or Cordovan, categories and cities.")
+                            EmptyState(
+                                Icons.Filled.SearchOff,
+                                if (query.isBlank()) "No ${tag.label.lowercase()} cards right now" else "No matches for \"$query\"",
+                                "Search works on models, brands, materials like Vibram or Cordovan, categories, cities and the RELEASED / RUMOR / PROMO tags.",
+                            )
                         } else {
                             EmptyState(Icons.Outlined.BookmarkBorder, "Your watchlist is empty", "Tap the bookmark on any card to pin upcoming drops and rumors here. Saved on this device only.")
                         }
@@ -102,6 +113,8 @@ fun SearchScreen(
 private fun SearchHeader(
     query: String,
     onQuery: (String) -> Unit,
+    tag: StatusFilter,
+    onTag: (StatusFilter) -> Unit,
     searching: Boolean,
     resultCount: Int,
     watchCount: Int,
@@ -124,6 +137,16 @@ private fun SearchHeader(
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
             shape = RoundedCornerShape(16.dp),
         )
+        // Permanent tag filters
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            listOf(StatusFilter.RELEASED, StatusFilter.RUMOR, StatusFilter.PROMO).forEach { t ->
+                FilterChip(
+                    selected = tag == t,
+                    onClick = { onTag(if (tag == t) StatusFilter.ALL else t) },
+                    label = { Text("[${t.tag!!.label}]", maxLines = 1) },
+                )
+            }
+        }
         if (!searching) {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 SearchEngine.suggestions.forEach { s ->

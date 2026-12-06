@@ -142,3 +142,34 @@ fun LabelPill(text: String, modifier: Modifier = Modifier) {
     val accents = LocalAccents.current
     Pill(text = text.uppercase(), container = accents.hotContainer, content = accents.hot, modifier = modifier)
 }
+
+/** "[RELEASED] Kanky x Tirta Story Mizu" with the tag in its colour. */
+@Composable
+fun TaggedTitle(
+    item: FeedItem,
+    style: androidx.compose.ui.text.TextStyle,
+    modifier: Modifier = Modifier,
+    maxLines: Int = Int.MAX_VALUE,
+) {
+    val accents = LocalAccents.current
+    val tagColor = when (item.tag) {
+        net.pujakarya.pakaijalan.domain.ItemTag.RELEASED -> accents.confirmed
+        net.pujakarya.pakaijalan.domain.ItemTag.RUMOR -> accents.rumor
+        net.pujakarya.pakaijalan.domain.ItemTag.PROMO -> accents.hot
+    }
+    val text = androidx.compose.ui.text.buildAnnotatedString {
+        pushStyle(androidx.compose.ui.text.SpanStyle(color = tagColor, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold))
+        append("[${item.tag.label}]")
+        pop()
+        append(" ")
+        append(item.headline)
+    }
+    Text(
+        text = text,
+        style = style,
+        color = MaterialTheme.colorScheme.onSurface,
+        maxLines = maxLines,
+        overflow = TextOverflow.Ellipsis,
+        modifier = modifier,
+    )
+}

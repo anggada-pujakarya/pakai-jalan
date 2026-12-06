@@ -19,6 +19,7 @@ object FeedParser {
 
     const val OTHER_RECENT_CAP = 3
     const val OTHER_ANTICIPATED_CAP = 5
+    const val OTHER_LIST_CAP = 100
 
     private fun root(text: String?): JsonObject? {
         if (text.isNullOrBlank()) return null
@@ -34,8 +35,13 @@ object FeedParser {
 
     fun isOtherLocalDocument(text: String?): Boolean {
         val r = root(text) ?: return false
-        return r["most_recent"] is JsonArray && r["most_anticipated"] is JsonArray
+        return r["items"] is JsonArray || (r["most_recent"] is JsonArray && r["most_anticipated"] is JsonArray)
     }
+
+    /** Other Local list (up to 100). Empty for feeds made before the list existed. */
+    fun parseOtherList(text: String?): List<FeedItem> =
+        root(text)?.arr("items")?.mapNotNull { (it as? JsonObject)?.let(::parseItem) }.orEmpty()
+            .distinctBy { it.id }.take(OTHER_LIST_CAP)
 
     fun isBrandsDocument(text: String?): Boolean = root(text)?.get("brands") is JsonArray
 
@@ -114,6 +120,7 @@ object FeedParser {
             )
         }.orEmpty()
         val isTop = o.bool("is_top_100") ?: (rank != null)
+        val status = ReleaseStatus.from(o.str("status"))
         return FeedItem(
             id = id,
             brandId = o.str("brand_id") ?: "",
@@ -125,7 +132,7 @@ object FeedParser {
             verifiedOrigin = o.str("verified_origin") ?: "",
             category = o.str("category") ?: "Sneakers & Running",
             modelName = model,
-            status = ReleaseStatus.from(o.str("status")),
+            status = status,
             releaseDate = o.str("release_date"),
             rumorDate = o.str("rumor_date"),
             sortDate = o.str("sort_date"),
@@ -140,6 +147,11 @@ object FeedParser {
             sources = sources,
             anticipationLabel = o.str("anticipation_label"),
             lastUpdated = o.str("last_updated"),
+            headline = o.str("headline") ?: model,
+            tag = ItemTag.from(o.str("tag"), status),
+            sizesSource = o.str("sizes_source"),
+            releaseSource = o.str("release_source"),
+            otherScore = o.double("other_score") ?: 0.0,
         )
     }
 }
