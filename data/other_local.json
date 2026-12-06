@@ -1,11 +1,12 @@
 {
-  "schema_version": "1.0.0",
-  "generated_at": "2026-12-06T16:40:06Z",
+  "schema_version": "1.1.0",
+  "generated_at": "2026-12-06T17:36:28Z",
   "caps": {
     "most_recent": 3,
-    "most_anticipated": 5
+    "most_anticipated": 5,
+    "items": 100
   },
-  "most_recent": [
+  "items": [
     {
       "id": "paulmay-denver-white-2026",
       "brand_id": "paulmay",
@@ -16,8 +17,11 @@
       "verified_origin": "verified_watchlist",
       "category": "Sneakers & Running",
       "model_name": "Paulmay Denver - White",
+      "headline": "Paulmay Denver",
+      "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-06",
+      "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-06",
       "discovered_at": "2026-12-06",
@@ -54,7 +58,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-06T16:38:50Z"
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 80.0
     },
     {
       "id": "dianable-ilona-flat-shoes-2026",
@@ -66,8 +71,11 @@
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
       "model_name": "Dianable Ilona Flat Shoes",
+      "headline": "Dianable Ilona",
+      "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-06",
+      "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-06",
       "discovered_at": "2026-12-06",
@@ -102,156 +110,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-06T16:38:50Z"
-    },
-    {
-      "id": "nokha-kody-brown-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Kody Brown",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-06",
-      "rumor_date": null,
-      "sort_date": "2026-12-06",
-      "discovered_at": "2026-12-06",
-      "summary": "Boots yang ribet? Nggak di NOKHA Kody. Ini bukan sekadar sepatu biasa—ini boots yang siap buat semua petualanganmu. Mau jalan santai, eksplorasi kota, atau sekadar nongkrong, Kody bikin kamu tampil effortless tapi tetap standout. ✔ Gaya Mak",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/09/Kody-Brown-1.webp"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 419.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/kody-brown/",
-      "sources": [
-        {
-          "title": "Kody Brown",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/kody-brown/",
-          "published_at": "2026-12-06",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-06T16:38:50Z"
-    }
-  ],
-  "most_anticipated": [
-    {
-      "id": "nokha-aare-barry-cheesecake-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Aare Barry Cheesecake",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-05",
-      "rumor_date": null,
-      "sort_date": "2026-12-05",
-      "discovered_at": "2026-12-05",
-      "summary": "Selalu aktif dan suka eksplorasi? Nokha Aare hadir untuk yang butuh sepatu ringan, nyaman, dan tetap stylish di setiap perjalanan. Mau jalan-jalan ke kota baru, ngejar penerbangan, atau sekadar santai di kafe, sneakers Mary Jane breathable ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/08/Bary-Cheesecake-1.webp"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/aare-barry-cheesecake/",
-      "sources": [
-        {
-          "title": "Aare Barry Cheesecake",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/aare-barry-cheesecake/",
-          "published_at": "2026-12-05",
-          "kind": "official"
-        },
-        {
-          "title": "Aare Cocoa",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/aare-cocoa/",
-          "published_at": "2026-12-05",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-06T16:38:50Z",
-      "anticipation_label": "Buzz pick (no rumor yet)"
-    },
-    {
-      "id": "nokha-aare-matcha-toffee-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Aare Matcha Toffee",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-05",
-      "rumor_date": null,
-      "sort_date": "2026-12-05",
-      "discovered_at": "2026-12-05",
-      "summary": "Selalu aktif dan suka eksplorasi? Nokha Aare hadir untuk yang butuh sepatu ringan, nyaman, dan tetap stylish di setiap perjalanan. Mau jalan-jalan ke kota baru, ngejar penerbangan, atau sekadar santai di kafe, sneakers Mary Jane breathable ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/11/Aare-Matcha-Toffee-2.webp"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/aare-matcha-toffee/",
-      "sources": [
-        {
-          "title": "Aare Matcha Toffee",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/aare-matcha-toffee/",
-          "published_at": "2026-12-05",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-06T16:38:50Z",
-      "anticipation_label": "Buzz pick (no rumor yet)"
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 72.5
     },
     {
       "id": "dianable-faye-flat-shoes-2026",
@@ -263,8 +123,11 @@
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
       "model_name": "Dianable Faye Flat Shoes",
+      "headline": "Dianable Faye",
+      "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-06",
+      "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-06",
       "discovered_at": "2026-12-06",
@@ -302,8 +165,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-06T16:38:50Z",
-      "anticipation_label": "Buzz pick (no rumor yet)"
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 72.5
     },
     {
       "id": "dianable-lizzy-new-colors-flat-shoes-2026",
@@ -315,8 +178,11 @@
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
       "model_name": "Dianable Lizzy New Colors Flat Shoes",
+      "headline": "Dianable Lizzy",
+      "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-06",
+      "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-06",
       "discovered_at": "2026-12-06",
@@ -351,8 +217,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-06T16:38:50Z",
-      "anticipation_label": "Buzz pick (no rumor yet)"
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 72.5
     },
     {
       "id": "paulmay-lisbon-high-white-2026",
@@ -364,8 +230,11 @@
       "verified_origin": "verified_watchlist",
       "category": "Sneakers & Running",
       "model_name": "Paulmay Lisbon High - White",
+      "headline": "Paulmay Lisbon High",
+      "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-06",
+      "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-06",
       "discovered_at": "2026-12-06",
@@ -409,7 +278,1545 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-06T16:38:50Z",
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 72.5
+    },
+    {
+      "id": "paulmay-motion-pro-running-series-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Motion Pro Running Series",
+      "headline": "Paulmay Motion Pro",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-07",
+      "summary": "PAULMAY - Sepatu Motion Pro Running Series | LIGHTWEIGHT SERIESPAULMAY - Sepatu Motion Pro Running SeriesMOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok..silahkan checkout product tambahan bubblewrap di lapak kami ..* Upper : Premiu",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite03_1760592832421.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite02_1760592832392.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite01_1760592832368.jpeg"
+      ],
+      "materials": [
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 349.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/782177/paulmay-__-sepatu-motion-pro-running-series",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Motion Pro Running Series",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/782177/paulmay-__-sepatu-motion-pro-running-series",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 72.5
+    },
+    {
+      "id": "nokha-kody-brown-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Kody Brown",
+      "headline": "Nokha Kody",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-06",
+      "summary": "Boots yang ribet? Nggak di NOKHA Kody. Ini bukan sekadar sepatu biasa—ini boots yang siap buat semua petualanganmu. Mau jalan santai, eksplorasi kota, atau sekadar nongkrong, Kody bikin kamu tampil effortless tapi tetap standout. ✔ Gaya Mak",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/09/Kody-Brown-1.webp"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/kody-brown/",
+      "sources": [
+        {
+          "title": "Kody Brown",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/kody-brown/",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 72.5
+    },
+    {
+      "id": "nokha-aare-barry-cheesecake-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Aare Barry Cheesecake",
+      "headline": "Nokha Aare Barry Cheesecake",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-05",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-05",
+      "discovered_at": "2026-12-05",
+      "summary": "Selalu aktif dan suka eksplorasi? Nokha Aare hadir untuk yang butuh sepatu ringan, nyaman, dan tetap stylish di setiap perjalanan. Mau jalan-jalan ke kota baru, ngejar penerbangan, atau sekadar santai di kafe, sneakers Mary Jane breathable ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/08/Bary-Cheesecake-1.webp"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/aare-barry-cheesecake/",
+      "sources": [
+        {
+          "title": "Aare Barry Cheesecake",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/aare-barry-cheesecake/",
+          "published_at": "2026-12-05",
+          "kind": "official"
+        },
+        {
+          "title": "Aare Cocoa",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/aare-cocoa/",
+          "published_at": "2026-12-05",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 72.5
+    },
+    {
+      "id": "nokha-aare-matcha-toffee-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Aare Matcha Toffee",
+      "headline": "Nokha Aare Matcha Toffee",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-05",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-05",
+      "discovered_at": "2026-12-05",
+      "summary": "Selalu aktif dan suka eksplorasi? Nokha Aare hadir untuk yang butuh sepatu ringan, nyaman, dan tetap stylish di setiap perjalanan. Mau jalan-jalan ke kota baru, ngejar penerbangan, atau sekadar santai di kafe, sneakers Mary Jane breathable ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/11/Aare-Matcha-Toffee-2.webp"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/aare-matcha-toffee/",
+      "sources": [
+        {
+          "title": "Aare Matcha Toffee",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/aare-matcha-toffee/",
+          "published_at": "2026-12-05",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 72.5
+    },
+    {
+      "id": "dianable-kyra-brown-flatshoes-sepatu-wanita-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Kyra Brown Flatshoes Sepatu Wanita",
+      "headline": "Dianable Kyra",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-07",
+      "summary": "Kyra Brown Flatshoes Sepatu Wanita - Dianable | Dianable – Kyra Brown Flatshoes WanitaSepatu Kyra hadir dengan desain unik yang manis dan elegan, dilengkapi double strap dengan detail buckle yang menambah kesan feminin sekaligus modern. Coc",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7ra0t-mdr8fhscc8rc14_1756092018566.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7ra0j-mdr8fhscc8ujea_1756092018709.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7ra0m-mdr8fhscc8em1d_1756092018891.jpeg"
+      ],
+      "materials": [
+        "Suede / Nubuck",
+        "Synthetic / Vegan Leather",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 279.158",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/755536/kyra-brown-flatshoes-sepatu-wanita-__-dianable",
+      "sources": [
+        {
+          "title": "Kyra Brown Flatshoes Sepatu Wanita - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/755536/kyra-brown-flatshoes-sepatu-wanita-__-dianable",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        },
+        {
+          "title": "Ruka Blue Choco Choengsam Flatshoes Wanita - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/881869/ruka-blue-choco-choengsam-flatshoes-wanita-__-dianable",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "shaddy-giada-black-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Giada Black",
+      "headline": "Shaddy Giada",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-07",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-07",
+      "discovered_at": "2026-12-07",
+      "summary": "This beautiful casual double cross sandals not only exudes style but also carries a powerful energy that can be harnessed for good. Crafted from organic leather, it imbues a sense of connection between the wearer and the world around them. ",
+      "images": [
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard3.1_49d812f7-1661-47f5-82a5-12a0a40c3459.jpg?v=1740128170&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard1.1_67370e0b-e393-4b4e-9193-ca97e4bf8674.jpg?v=1740128170&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard3_eb6bf2e7-880a-4926-9a78-0cf8b8d0453b.jpg?v=1740128166&width=1024"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/giada-black",
+      "sources": [
+        {
+          "title": "Giada Black",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/giada-black",
+          "published_at": "2026-12-07",
+          "kind": "official"
+        },
+        {
+          "title": "Giada Khaki",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/giada-khaki",
+          "published_at": "2026-12-07",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "shaddy-edera-ink-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Edera Ink",
+      "headline": "Shaddy Edera",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-07",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-07",
+      "discovered_at": "2026-12-07",
+      "summary": "Raise the bar on your style game with the Edera summer beach sandals! Step out in comfort with their eco-friendly rubber sole and timeless design. With three stunning colors to choose from, you’ll look your best and feel inspired to take on",
+      "images": [
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard4_5281e2dc-0d45-4772-8f38-4f3c1cd2cbf0.jpg?v=1760683893&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard1_9dc1621d-43e4-4fb7-89eb-bc9d46cbb70a.jpg?v=1760683893&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard4_5875694d-dfff-4a54-8aba-b82eb6d0dcff.jpg?v=1760683839&width=1024"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/edera-black",
+      "sources": [
+        {
+          "title": "Edera Ink",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/edera-black",
+          "published_at": "2026-12-07",
+          "kind": "official"
+        },
+        {
+          "title": "Edera Almond",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/edera-vison",
+          "published_at": "2026-12-07",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "paulmay-formal-slip-on-pria-wina-75-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Paulmay Formal Slip on Pria Wina 75",
+      "headline": "Paulmay Formal Slip on",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-07",
+      "summary": "PAULMAY - Sepatu Formal Slip on Pria Wina 75 | PAULMAY - Sepatu Formal Casual Pria Wina 75 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. * Upper : Action Leather * ",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7r98y-llsznqi3tt3g71_1754290049922.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7r98s-llsznqi3v7nwe2_1754290050521.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7r98o-llsznqi3zfd83c_1754290050736.jpeg"
+      ],
+      "materials": [
+        "EVA / Phylon",
+        "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 235.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/745010/paulmay-__-sepatu-formal-slip-on-pria-wina-75",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Formal Slip on Pria Wina 75",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745010/paulmay-__-sepatu-formal-slip-on-pria-wina-75",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "paulmay-formal-pria-madrid-91-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Paulmay Formal Pria Madrid 91",
+      "headline": "Paulmay Formal",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-07",
+      "summary": "PAULMAY - Sepatu Formal Pria Madrid 91 | PAULMAY - Sepatu Formal Pria Madrid 91 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. • Material Action Leather • Outsole TP",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/madrid91black01_1759306770069.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/madrid91black02_1759306770131.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/madrid91black03_1759306770190.jpg"
+      ],
+      "materials": [
+        "EVA / Phylon",
+        "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 235.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/745196/paulmay-__-sepatu-formal-pria-madrid-91",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Formal Pria Madrid 91",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745196/paulmay-__-sepatu-formal-pria-madrid-91",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-sydney-pure-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Sydney Pure",
+      "headline": "Nokha Sydney Pure",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-07",
+      "summary": "Kaki pegal gara-gara sneakers yang nggak support? Udah saatnya upgrade ke NOKHA Sydney, sneakers travel yang ringan, empuk, dan tetap stylish. Nggak cuma enak dipakai, tapi juga bikin langkah makin percaya diri. Mau buat jalan santai, trave",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/02/Sydney-Pure-1-scaled-1.webp"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/sydney-pure-women/",
+      "sources": [
+        {
+          "title": "Sydney Pure",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/sydney-pure-women/",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-zurich-oak-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Nokha Zurich Oak",
+      "headline": "Nokha Zurich",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-04",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-04",
+      "discovered_at": "2026-12-07",
+      "summary": "Zurich adalah boots yang didesain dengan kombinasi material mesh dan vegan leather multitone pada upper-nya. Lapisan di balik upper dan insole-nya empuk, dengan sol bergrip yang anti slip. Keterangan Material : Upper : Mesh & Vegan leather ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/Zurich-Oak-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/Zurich-Oak-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/Zurich-Oak-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/zurich-oak/",
+      "sources": [
+        {
+          "title": "Zurich Oak",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/zurich-oak/",
+          "published_at": "2026-12-04",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "sizes_source": "official",
+      "other_score": 62.0
+    },
+    {
+      "id": "vaia-minor-non-beads-399k-2026",
+      "brand_id": "vaia",
+      "brand_name": "VAIA",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "VAIA Minor [Non Beads] 399K",
+      "headline": "VAIA Minor 399K",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-17",
+      "discovered_at": "2026-12-07",
+      "summary": "Discover selected VAIA pieces at special flat prices! Your chance to own beautiful VAIA styles at more accessible prices. Explore our exclusive selection of footwear and find your favorite pieces before they're gone. PLEASE READ BEFORE PURC",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/MP_Pravina_top1.jpg?v=1794908935",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/Web_Anastasia_Outer-4.jpg?v=1761549223",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/Web_Liyana_Dress_Blue-1.jpg?v=1769410915"
+      ],
+      "materials": [],
+      "sizes_available": "S, M, XL, L",
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://vaia.co.id/products/minor-non-beads-399k",
+      "sources": [
+        {
+          "title": "Minor [Non Beads] 399K",
+          "publisher": "vaia.co.id",
+          "url": "https://vaia.co.id/products/minor-non-beads-399k",
+          "published_at": "2026-11-17",
+          "kind": "official"
+        },
+        {
+          "title": "Minor [Non Beads] 299K",
+          "publisher": "vaia.co.id",
+          "url": "https://vaia.co.id/products/minor-non-beads-299k",
+          "published_at": "2026-11-17",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "sizes_source": "official",
+      "other_score": 47.0
+    },
+    {
+      "id": "patris-valora-sepatu-flatshoes-wanita-2026",
+      "brand_id": "patris",
+      "brand_name": "Patris",
+      "brand_rank": "Other Local",
+      "brand_city": "Bogor",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Patris Valora Sepatu Flatshoes Wanita",
+      "headline": "Patris Valora",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-13",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-23",
+      "discovered_at": "2026-12-07",
+      "summary": "Valora is a timeless choice for polished everyday looks, It features a classic Mary Jane design with a glossy cap detail, bringing elegance to office wear and semi-formal occasions. Flats new",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/12_dba7db95-44fb-488b-895d-9c76ec6fa076.jpg?v=1792997127",
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/6_c27592dd-a8fa-4c42-8fb3-7aef45b233b2.jpg?v=1792997127",
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/3_37d0b8fc-003b-40c8-ab4b-fd7222d3e485.jpg?v=1792997127"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": "EU 37 - 41",
+      "price_idr": "Rp 259.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://patris.co.id/products/patris-valora-sepatu-flatshoes-wanita",
+      "sources": [
+        {
+          "title": "PATRIS Valora Sepatu Flatshoes Wanita",
+          "publisher": "patris.co.id",
+          "url": "https://patris.co.id/products/patris-valora-sepatu-flatshoes-wanita",
+          "published_at": "2026-10-23",
+          "kind": "official"
+        },
+        {
+          "title": "PATRIS Elara Sepatu Flatshoes Wanita",
+          "publisher": "patris.co.id",
+          "url": "https://patris.co.id/products/patris-elara-sepatu-flatshoes-wanita",
+          "published_at": "2026-10-23",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "sizes_source": "official",
+      "other_score": 32.0
+    },
+    {
+      "id": "patris-aveline-sepatu-flatshoes-wanita-2026",
+      "brand_id": "patris",
+      "brand_name": "Patris",
+      "brand_rank": "Other Local",
+      "brand_city": "Bogor",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Patris Aveline Sepatu Flatshoes Wanita",
+      "headline": "Patris Aveline",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-22",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-22",
+      "discovered_at": "2026-12-07",
+      "summary": "Avaline is designed to accompany you from morning to night. It features a distinctive, modern Mary Jane silhouette, accented with an elegant buckle strap. Flats new",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_10_e08ffad3-f238-4e82-b15f-ac3510f562a5.jpg?v=1792724891",
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_4_b511f92a-82ad-47a3-8c67-57d038904cb7.jpg?v=1792724891",
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_7_9df2a4f7-20c9-469d-a427-d591adbefee7.jpg?v=1792724891"
+      ],
+      "materials": [],
+      "sizes_available": "EU 37 - 41",
+      "price_idr": "Rp 259.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://patris.co.id/products/patris-aveline-sepatu-flatshoes-wanita",
+      "sources": [
+        {
+          "title": "PATRIS Aveline Sepatu Flatshoes Wanita",
+          "publisher": "patris.co.id",
+          "url": "https://patris.co.id/products/patris-aveline-sepatu-flatshoes-wanita",
+          "published_at": "2026-10-22",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "sizes_source": "official",
+      "other_score": 32.0
+    },
+    {
+      "id": "cekhas-juliette-black-flat-shoes-genuine-leather-the-tactile-collectio-2026",
+      "brand_id": "cekhas",
+      "brand_name": "Cekhas",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Cekhas Juliette Black Flat Shoes Genuine Leather THE TACTILE Collection",
+      "headline": "Cekhas Juliette",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-23",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-23",
+      "discovered_at": "2026-12-07",
+      "summary": "THE TECTILE Collection New Juliette Flat Shoes Material : Genuine Leather Available on Black, Brown, and Tartan / Plaid color option Fitur : Non Slip outsole, Inner soft pad, Split-toe design Heigh : 1cm Perawatan : simpan di suhu normal ru",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/WhatsAppImage2026-11-07at11.09.24_3.jpg?v=1794025120",
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/WhatsAppImage2026-11-07at11.09.25_1.jpg?v=1794025120",
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/WhatsAppImage2026-11-07at11.09.25_2.jpg?v=1794025120"
+      ],
+      "materials": [
+        "Full-Grain Leather"
+      ],
+      "sizes_available": "EU 37 - 41",
+      "price_idr": "Rp 786.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://cekhasofficial.com/products/cekhas-juliette-black-flat-shoes-genuine-leather-the-tactile-collection",
+      "sources": [
+        {
+          "title": "CEKHAS - Juliette Black Flat Shoes Genuine Leather THE TACTILE Collection",
+          "publisher": "cekhasofficial.com",
+          "url": "https://cekhasofficial.com/products/cekhas-juliette-black-flat-shoes-genuine-leather-the-tactile-collection",
+          "published_at": "2026-10-23",
+          "kind": "official"
+        },
+        {
+          "title": "CEKHAS - Juliette Brown Flat Shoes Genuine Leather THE TACTILE Collection",
+          "publisher": "cekhasofficial.com",
+          "url": "https://cekhasofficial.com/products/cekhas-juliette-brown-flat-shoes-genuine-leather-the-tactile-collection",
+          "published_at": "2026-10-23",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "sizes_source": "official",
+      "other_score": 32.0
+    },
+    {
+      "id": "cekhas-carina-polka-white-black-flat-shoes-the-pattern-collection-2026",
+      "brand_id": "cekhas",
+      "brand_name": "Cekhas",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Cekhas Carina Polka White Black Flat Shoes THE PATTERN Collection",
+      "headline": "Cekhas Carina Polka White Black THE PATTERN Collection",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-21",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-21",
+      "discovered_at": "2026-12-07",
+      "summary": "Carina THE PATTERN Collection Flat Shoes Wanita Material :High-Quality Synthetic Leather dan Canvas ( Printed Synthetic Leather di gunakan pada Zebra dan Polka ) Available on Polka White Black, Polka Brown Yellow, Zebra White Black, Black a",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/DSC09575.jpg?v=1792556259",
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/DSC09474.jpg?v=1792556259",
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/DSC09537.jpg?v=1792556259"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Canvas"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 394.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://cekhasofficial.com/products/cekhas-carina-polka-white-black-flat-shoes-the-pattern-collection",
+      "sources": [
+        {
+          "title": "CEKHAS - Carina Polka White Black Flat Shoes THE PATTERN Collection",
+          "publisher": "cekhasofficial.com",
+          "url": "https://cekhasofficial.com/products/cekhas-carina-polka-white-black-flat-shoes-the-pattern-collection",
+          "published_at": "2026-10-21",
+          "kind": "official"
+        },
+        {
+          "title": "CEKHAS - Carina Full Black Flat Shoes THE PATTERN Collection",
+          "publisher": "cekhasofficial.com",
+          "url": "https://cekhasofficial.com/products/cekhas-carina-full-black-flat-shoes-the-pattern-collection",
+          "published_at": "2026-10-21",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "sizes_source": "official",
+      "other_score": 32.0
+    },
+    {
+      "id": "avtech-2026",
+      "brand_id": "avtech",
+      "brand_name": "Avtech",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Outdoor & Mountain",
+      "model_name": "Avtech",
+      "headline": "Avtech",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-27",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-12",
+      "discovered_at": "2026-12-07",
+      "summary": "AVTECH – Sandal Jepit Gunung Hiking Outdoor Adventure Travel Jepit Harian – DOLOMITE CHEROKEE SERIES Nyaman beraktifitas dengan Sandal Dolomite dari Avtech ini. Dirancang khusus untuk para petualang, sandal ini menggabungkan kenyamanan sand",
+      "images": [
+        "https://avtechindonesia.com/wp-content/uploads/2026/11/1-5.jpg",
+        "https://avtechindonesia.com/wp-content/uploads/2026/11/2-5.jpg",
+        "https://avtechindonesia.com/wp-content/uploads/2026/11/3-5.jpg"
+      ],
+      "materials": [
+        "Ripstop / Cordura / Nylon",
+        "EVA / Phylon",
+        "Engineered Mesh / Knit",
+        "Waterproof Membrane"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 119.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://avtechindonesia.com/product/avtech-sandal-jepit-gunung-hiking-outdoor-adventure-travel-jepit-harian-dolomite-cherokee-series/",
+      "sources": [
+        {
+          "title": "AVTECH – Sandal Jepit Gunung Hiking Outdoor Adventure Travel Jepit Harian – DOLOMITE CHEROKEE SERIES",
+          "publisher": "avtechindonesia.com",
+          "url": "https://avtechindonesia.com/product/avtech-sandal-jepit-gunung-hiking-outdoor-adventure-travel-jepit-harian-dolomite-cherokee-series/",
+          "published_at": "2026-11-12",
+          "kind": "official"
+        },
+        {
+          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO CHEROKEE SERIES",
+          "publisher": "avtechindonesia.com",
+          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-cherokee-series/",
+          "published_at": "2026-11-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 32.0
+    },
+    {
+      "id": "avtech-2026-2",
+      "brand_id": "avtech",
+      "brand_name": "Avtech",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Outdoor & Mountain",
+      "model_name": "Avtech",
+      "headline": "Avtech",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-27",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-04",
+      "discovered_at": "2026-12-07",
+      "summary": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO NAVAJO SERIES Nyaman, Tangguh, Siap Menjelajah. Sandal Gunung Basalto Navajo Series ini dirancang untuk kamu yang suka petualangan tanpa ribet. Dengan desain s",
+      "images": [
+        "https://avtechindonesia.com/wp-content/uploads/2026/11/1-2.jpg",
+        "https://avtechindonesia.com/wp-content/uploads/2026/11/2-2.jpg",
+        "https://avtechindonesia.com/wp-content/uploads/2026/11/3-2.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Ripstop / Cordura / Nylon",
+        "Waterproof Membrane",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 179.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-navajo-series/",
+      "sources": [
+        {
+          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO NAVAJO SERIES",
+          "publisher": "avtechindonesia.com",
+          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-navajo-series/",
+          "published_at": "2026-11-04",
+          "kind": "official"
+        },
+        {
+          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO AZTEC SERIES",
+          "publisher": "avtechindonesia.com",
+          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-aztec-series/",
+          "published_at": "2026-10-27",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "other_score": 32.0
+    },
+    {
+      "id": "andre-anthony-walter-charcoal-2026",
+      "brand_id": "andre-anthony",
+      "brand_name": "Andre Anthony",
+      "brand_rank": "Other Local",
+      "brand_city": "Multi-Kota",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Andre Anthony Walter Charcoal",
+      "headline": "Andre Anthony Walter",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-08-07",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-08-19",
+      "discovered_at": "2026-12-07",
+      "summary": "A hybrid clog designed for recovery days no matter your sport, it merges peak comfort with everyday style. The Walter is our bold step into new territory beyond classic footwear. Built for recovery, worn for comfort. Sandals Leather Sandals",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE09976.jpg?v=1786101342",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/Andre_Anthony_Where_s_Walter_Still_Life_Charcoal_1.jpg?v=1788867483",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/Andre_Anthony_Where_s_Walter_All_Shoes_1.jpg?v=1788867507"
+      ],
+      "materials": [],
+      "sizes_available": "EU 37 - 38",
+      "price_idr": "Rp 1.499.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 17.2,
+        "article_count_score": 0.0,
+        "recency_factor": 0.15,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://andreanthony.co.id/products/walter-charcoal-hybrid-clogs-women",
+      "sources": [
+        {
+          "title": "Walter Charcoal",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/walter-charcoal-hybrid-clogs-women",
+          "published_at": "2026-08-19",
+          "kind": "official"
+        },
+        {
+          "title": "Walter Ice",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/walter-ice-hybrid-clogs-women",
+          "published_at": "2026-08-19",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "sizes_source": "official",
+      "other_score": 30.0
+    }
+  ],
+  "most_recent": [
+    {
+      "id": "shaddy-giada-black-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Giada Black",
+      "headline": "Shaddy Giada",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-07",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-07",
+      "discovered_at": "2026-12-07",
+      "summary": "This beautiful casual double cross sandals not only exudes style but also carries a powerful energy that can be harnessed for good. Crafted from organic leather, it imbues a sense of connection between the wearer and the world around them. ",
+      "images": [
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard3.1_49d812f7-1661-47f5-82a5-12a0a40c3459.jpg?v=1740128170&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard1.1_67370e0b-e393-4b4e-9193-ca97e4bf8674.jpg?v=1740128170&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard3_eb6bf2e7-880a-4926-9a78-0cf8b8d0453b.jpg?v=1740128166&width=1024"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/giada-black",
+      "sources": [
+        {
+          "title": "Giada Black",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/giada-black",
+          "published_at": "2026-12-07",
+          "kind": "official"
+        },
+        {
+          "title": "Giada Khaki",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/giada-khaki",
+          "published_at": "2026-12-07",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z"
+    },
+    {
+      "id": "paulmay-denver-white-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Denver - White",
+      "headline": "Paulmay Denver",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-06",
+      "summary": "PAULMAY - Sepatu Sneakers Pria Wanita Denver - White | PAULMAY - Sepatu Sneakers Pria Denver MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU Leather Good ",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhite01_1758258847886.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhite02_1758258847953.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhite04_1758258847990.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 199.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/745147/paulmay-__-sepatu-sneakers-pria-wanita-denver-__-white",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Sneakers Pria Wanita Denver - White",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745147/paulmay-__-sepatu-sneakers-pria-wanita-denver-__-white",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z"
+    },
+    {
+      "id": "dianable-ilona-flat-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Ilona Flat Shoes",
+      "headline": "Dianable Ilona",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-06",
+      "summary": "Ilona Flat Shoes - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (Untuk size yang READY), Jika lebih dari itu akan di proses di hari berikutnya.Ilona FlatshoesKategori Produk : Flatshoes",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02985_1758694949773.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02967_1758694949893.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02980_1758694949966.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 295.579",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/650756/ilona-flat-shoes-__-dianable",
+      "sources": [
+        {
+          "title": "Ilona Flat Shoes - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/650756/ilona-flat-shoes-__-dianable",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z"
+    }
+  ],
+  "most_anticipated": [
+    {
+      "id": "nokha-aare-barry-cheesecake-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Aare Barry Cheesecake",
+      "headline": "Nokha Aare Barry Cheesecake",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-05",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-05",
+      "discovered_at": "2026-12-05",
+      "summary": "Selalu aktif dan suka eksplorasi? Nokha Aare hadir untuk yang butuh sepatu ringan, nyaman, dan tetap stylish di setiap perjalanan. Mau jalan-jalan ke kota baru, ngejar penerbangan, atau sekadar santai di kafe, sneakers Mary Jane breathable ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/08/Bary-Cheesecake-1.webp"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/aare-barry-cheesecake/",
+      "sources": [
+        {
+          "title": "Aare Barry Cheesecake",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/aare-barry-cheesecake/",
+          "published_at": "2026-12-05",
+          "kind": "official"
+        },
+        {
+          "title": "Aare Cocoa",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/aare-cocoa/",
+          "published_at": "2026-12-05",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "anticipation_label": "Buzz pick (no rumor yet)"
+    },
+    {
+      "id": "nokha-aare-matcha-toffee-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Aare Matcha Toffee",
+      "headline": "Nokha Aare Matcha Toffee",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-05",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-05",
+      "discovered_at": "2026-12-05",
+      "summary": "Selalu aktif dan suka eksplorasi? Nokha Aare hadir untuk yang butuh sepatu ringan, nyaman, dan tetap stylish di setiap perjalanan. Mau jalan-jalan ke kota baru, ngejar penerbangan, atau sekadar santai di kafe, sneakers Mary Jane breathable ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/11/Aare-Matcha-Toffee-2.webp"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/aare-matcha-toffee/",
+      "sources": [
+        {
+          "title": "Aare Matcha Toffee",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/aare-matcha-toffee/",
+          "published_at": "2026-12-05",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "anticipation_label": "Buzz pick (no rumor yet)"
+    },
+    {
+      "id": "dianable-faye-flat-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Faye Flat Shoes",
+      "headline": "Dianable Faye",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-06",
+      "summary": "Faye Flat Shoes - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (Untuk size yang READY), Jika lebih dari itu akan di proses di hari berikutnya.Kategori Produk : Flatshoes WanitaKondisi :",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02781_1758695055412.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02745_1758695055522.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02749_1758695055608.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 275.053",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/650759/faye-flat-shoes-__-dianable",
+      "sources": [
+        {
+          "title": "Faye Flat Shoes - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/650759/faye-flat-shoes-__-dianable",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "anticipation_label": "Buzz pick (no rumor yet)"
+    },
+    {
+      "id": "dianable-lizzy-new-colors-flat-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Lizzy New Colors Flat Shoes",
+      "headline": "Dianable Lizzy",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-06",
+      "summary": "Lizzy New Colors Flat Shoes - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (Untuk size yang READY), Jika lebih dari itu akan di proses di hari berikutnya.Kategori Produk : Sepatu Flat W",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01614_1758705597325.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01625_1758705597419.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01704_1758705597466.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 278.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/654025/lizzy-new-colors-flat-shoes-__-dianable",
+      "sources": [
+        {
+          "title": "Lizzy New Colors Flat Shoes - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/654025/lizzy-new-colors-flat-shoes-__-dianable",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
+      "anticipation_label": "Buzz pick (no rumor yet)"
+    },
+    {
+      "id": "paulmay-lisbon-high-white-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Lisbon High - White",
+      "headline": "Paulmay Lisbon High",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-06",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-06",
+      "discovered_at": "2026-12-06",
+      "summary": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High - White | PAULMAY - Sepatu Sneakers Pria Lisbon High MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU Lea",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhite01_1770969344843.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhite02_1770969344915.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhite03_1770969344951.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 299.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/745157/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-__-white",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High - White",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745157/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-__-white",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        },
+        {
+          "title": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High Cream Grey",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745063/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-cream-grey",
+          "published_at": "2026-12-06",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-06T17:34:24Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     }
   ]
