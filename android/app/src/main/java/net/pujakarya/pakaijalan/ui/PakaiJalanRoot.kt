@@ -52,6 +52,8 @@ import net.pujakarya.pakaijalan.ui.screens.DirectoryScreen
 import net.pujakarya.pakaijalan.ui.screens.OtherLocalScreen
 import net.pujakarya.pakaijalan.ui.screens.RadarScreen
 import net.pujakarya.pakaijalan.ui.screens.SearchScreen
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import net.pujakarya.pakaijalan.ui.components.SyncToast
 import net.pujakarya.pakaijalan.ui.components.UpdateDialog
@@ -79,6 +81,9 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
         }
     }
     BackHandler(enabled = state.controls.selectedItemId != null) { viewModel.closeDetail() }
+    // Session continuity: away 15+ minutes → fresh start (page 1, default filters); otherwise everything stays
+    LifecycleEventEffect(Lifecycle.Event.ON_STOP) { viewModel.onAppBackground() }
+    LifecycleEventEffect(Lifecycle.Event.ON_START) { viewModel.onAppForeground() }
     // Back from Android's "Install unknown apps" setting → continue the update
     LifecycleResumeEffect(state.controls.update) {
         viewModel.recheckInstallPermission()

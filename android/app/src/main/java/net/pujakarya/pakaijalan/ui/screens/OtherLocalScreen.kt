@@ -14,7 +14,6 @@ import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
-import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Storefront
@@ -34,6 +33,7 @@ import java.time.LocalDate
 import androidx.compose.runtime.remember
 import net.pujakarya.pakaijalan.domain.FeedFilters
 import net.pujakarya.pakaijalan.domain.FeedItem
+import net.pujakarya.pakaijalan.domain.SessionMemory
 import net.pujakarya.pakaijalan.domain.SortOrder
 import net.pujakarya.pakaijalan.ui.components.SortMenu
 import net.pujakarya.pakaijalan.domain.FeedParser
@@ -65,7 +65,7 @@ fun OtherLocalScreen(
         if (sort == SortOrder.HOT) all.sortedWith(compareByDescending<FeedItem> { it.otherScore }.thenByDescending { it.metrics.hotScore })
         else FeedFilters.sort(all, SortOrder.NEWEST)
     }.take(FeedParser.OTHER_LIST_CAP)
-    val gridState = rememberLazyGridState()
+    val positionKey = SessionMemory.key("other", sort)
     val selected = state.snapshot.findItem(state.controls.selectedItemId)
     ListDetailLayout(
         layout = layout,
@@ -85,13 +85,14 @@ fun OtherLocalScreen(
                     FeedGrid(
                         items = items,
                         state = state,
-                        gridState = gridState,
+                        positionKey = positionKey,
+                        position = vm.listPosition(positionKey),
+                        onPosition = { vm.saveListPosition(positionKey, it) },
                         bottomPadding = bottomPadding,
                         today = today,
                         onOpen = vm::select,
                         onBookmark = vm::toggleBookmark,
                         keyPrefix = "other",
-                        pageKey = sort,
                         maxPages = 10,
                         header = {
                             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {

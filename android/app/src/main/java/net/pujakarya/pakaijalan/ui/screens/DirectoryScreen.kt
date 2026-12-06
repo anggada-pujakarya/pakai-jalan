@@ -16,7 +16,10 @@ import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
-import androidx.compose.foundation.lazy.grid.rememberLazyGridState
+import androidx.compose.foundation.lazy.grid.LazyGridState
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.snapshotFlow
+import net.pujakarya.pakaijalan.domain.ListPosition
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -64,7 +67,15 @@ fun DirectoryScreen(state: UiState, vm: MainViewModel, bottomPadding: Dp) {
     val brands = remember(state.snapshot.brands, c.directoryQuery, c.directoryTier, c.directoryCategory, c.showLegacy) {
         BrandDirectory.filter(state.snapshot.brands, c.directoryQuery, c.directoryTier, c.directoryCategory, c.showLegacy)
     }
-    val gridState = rememberLazyGridState()
+    // Scroll position survives tab switches for the whole session
+    val gridState = remember {
+        val start = vm.listPosition("directory")
+        LazyGridState(start.index, start.offset)
+    }
+    LaunchedEffect(gridState) {
+        snapshotFlow { ListPosition(0, gridState.firstVisibleItemIndex, gridState.firstVisibleItemScrollOffset) }
+            .collect { vm.saveListPosition("directory", it) }
+    }
     Column(Modifier.fillMaxSize()) {
         PakaiTopBar(
             title = "Top 100 Directory",

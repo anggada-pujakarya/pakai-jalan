@@ -15,7 +15,6 @@ import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyGridState
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
-import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
@@ -40,11 +39,13 @@ import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Text
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -60,7 +61,9 @@ import net.pujakarya.pakaijalan.domain.FeedItem
 import kotlinx.coroutines.launch
 import net.pujakarya.pakaijalan.BuildConfig
 import net.pujakarya.pakaijalan.util.Links
+import net.pujakarya.pakaijalan.domain.ListPosition
 import net.pujakarya.pakaijalan.domain.Paging
+import net.pujakarya.pakaijalan.domain.SessionMemory
 import net.pujakarya.pakaijalan.domain.RadarFilters
 import net.pujakarya.pakaijalan.domain.StatusFilter
 import net.pujakarya.pakaijalan.ui.AdaptiveLayout
@@ -90,7 +93,7 @@ fun RadarScreen(
 ) {
     val filters = state.controls.filters
     val items = remember(state.snapshot.items, filters) { FeedFilters.apply(state.snapshot.items, filters) }
-    val gridState = rememberLazyGridState()
+    val positionKey = SessionMemory.key("radar", filters)
     val selected = state.snapshot.findItem(state.controls.selectedItemId)
     var showLog by remember { mutableStateOf(false) }
     var showOutbox by remember { mutableStateOf(false) }
@@ -163,12 +166,13 @@ fun RadarScreen(
                     FeedGrid(
                         items = items,
                         state = state,
-                        gridState = gridState,
+                        positionKey = positionKey,
+                        position = vm.listPosition(positionKey),
+                        onPosition = { vm.saveListPosition(positionKey, it) },
                         bottomPadding = bottomPadding,
                         today = today,
                         onOpen = vm::select,
                         onBookmark = vm::toggleBookmark,
-                        pageKey = filters,
                         header = {
                             RadarFilterBar(
                                 filters = filters,
@@ -199,14 +203,19 @@ fun RadarScreen(
 
 /**
  * Shared adaptive card grid (1 column on the cover screen, 2+ on the inner screen), 10 cards per page
- * with page buttons at the bottom; changing page jumps back to the top. [pageKey] resets to page 1
- * whenever the filters change.
+ * with page buttons at the bottom; changing page jumps back to the top.
+ *
+ * Page and scroll live in the session memory under [positionKey] (one entry per list + filters), so
+ * opening a card and going back, switching tabs, or clearing a filter returns to the same page and
+ * spot. [resetKey] (e.g. the search text) starts that list from page 1 when it changes.
  */
 @Composable
 fun FeedGrid(
     items: List<FeedItem>,
     state: UiState,
-    gridState: LazyGridState,
+    positionKey: String,
+    position: ListPosition,
+    onPosition: (ListPosition) -> Unit,
     bottomPadding: Dp,
     today: LocalDate,
     onOpen: (String) -> Unit,
@@ -214,16 +223,33 @@ fun FeedGrid(
     header: @Composable () -> Unit,
     empty: @Composable () -> Unit,
     keyPrefix: String = "feed",
-    pageKey: Any? = null,
+    resetKey: String = "",
     maxPages: Int = Int.MAX_VALUE,
 ) {
-    var pageState by rememberSaveable(keyPrefix, pageKey?.hashCode()) { mutableIntStateOf(0) }
+    val start = remember(positionKey) { if (position.token == resetKey) position else ListPosition(token = resetKey) }
+    val gridState = remember(positionKey) { LazyGridState(start.index, start.offset) }
+    var pageState by remember(positionKey) { mutableIntStateOf(start.page) }
+    var token by remember(positionKey) { mutableStateOf(start.token) }
     val pageCount = Paging.pageCount(items.size, maxPages)
     val page = pageState.coerceIn(0, pageCount - 1)
     val visible = remember(items, page, maxPages) { Paging.page(items, page, maxPages) }
     val total = if (maxPages == Int.MAX_VALUE) items.size else minOf(items.size, maxPages * Paging.PAGE_SIZE)
     val scope = rememberCoroutineScope()
-    val showTop by remember { derivedStateOf { gridState.firstVisibleItemIndex > 2 } }
+    val showTop by remember(gridState) { derivedStateOf { gridState.firstVisibleItemIndex > 2 } }
+    // New search text → page 1 of the new results
+    LaunchedEffect(positionKey, resetKey) {
+        if (token != resetKey) {
+            token = resetKey
+            pageState = 0
+            gridState.scrollToItem(0)
+        }
+    }
+    val save by rememberUpdatedState(onPosition)
+    LaunchedEffect(positionKey) {
+        snapshotFlow {
+            ListPosition(pageState, gridState.firstVisibleItemIndex, gridState.firstVisibleItemScrollOffset, token)
+        }.collect { save(it) }
+    }
     Box(Modifier.fillMaxSize()) {
     LazyVerticalGrid(
         columns = GridCells.Adaptive(minSize = 300.dp),

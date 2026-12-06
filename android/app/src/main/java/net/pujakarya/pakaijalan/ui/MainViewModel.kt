@@ -27,6 +27,8 @@ import net.pujakarya.pakaijalan.data.update.UpdateManager
 import net.pujakarya.pakaijalan.domain.Suggestion
 import net.pujakarya.pakaijalan.domain.Suggestions
 import net.pujakarya.pakaijalan.domain.UpdateInfo
+import net.pujakarya.pakaijalan.domain.ListPosition
+import net.pujakarya.pakaijalan.domain.SessionMemory
 import net.pujakarya.pakaijalan.domain.SyncDiff
 import net.pujakarya.pakaijalan.domain.SyncReport
 import net.pujakarya.pakaijalan.domain.RadarFilters
@@ -92,6 +94,26 @@ class MainViewModel(
 ) : ViewModel() {
 
     private val controls = MutableStateFlow(UiControls(syncLog = syncLogStore.load()))
+
+    // ------------------------------------------------------------------ session continuity
+    private val session = SessionMemory()
+
+    /** Page + scroll of a list (per filter/search/sort combination) for this session. */
+    fun listPosition(key: String): ListPosition = session.get(key)
+
+    fun saveListPosition(key: String, pos: ListPosition) = session.put(key, pos)
+
+    fun onAppBackground() = session.onBackground(System.currentTimeMillis())
+
+    /** Back after 15+ minutes away: start fresh (page 1, default filters, no open card) and refresh. */
+    fun onAppForeground() {
+        if (session.onForeground(System.currentTimeMillis())) {
+            controls.update {
+                UiControls(syncLog = it.syncLog, updateAvailable = it.updateAvailable)
+            }
+            refresh(auto = true)
+        }
+    }
 
     val state: StateFlow<UiState> =
         combine(repository.snapshot, controls, watchlistStore.ids, fixStore.fixes, suggestionStore.items) { snap, c, w, f, o ->

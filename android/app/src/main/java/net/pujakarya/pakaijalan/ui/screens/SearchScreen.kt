@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
-import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
@@ -32,6 +31,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.time.LocalDate
 import net.pujakarya.pakaijalan.domain.SearchEngine
+import net.pujakarya.pakaijalan.domain.SessionMemory
 import net.pujakarya.pakaijalan.domain.StatusFilter
 import net.pujakarya.pakaijalan.ui.AdaptiveLayout
 import net.pujakarya.pakaijalan.ui.ListDetailLayout
@@ -57,9 +57,10 @@ fun SearchScreen(
     val results = remember(all, query, tag) { SearchEngine.search(all, query, tag) }
     val brandHits = remember(state.snapshot.brands, query) { SearchEngine.searchBrands(state.snapshot.brands, query) }
     val watchItems = remember(all, state.watchlist) { all.filter { it.id in state.watchlist } }
-    val gridState = rememberLazyGridState()
     val selected = state.snapshot.findItem(state.controls.selectedItemId)
     val searching = query.isNotBlank() || tag != StatusFilter.ALL
+    // Stable while typing (the search field lives in the list header and must keep focus)
+    val positionKey = SessionMemory.key("search", searching, tag)
     ListDetailLayout(
         layout = layout,
         hasSelection = selected != null,
@@ -69,13 +70,15 @@ fun SearchScreen(
                 FeedGrid(
                     items = if (searching) results else watchItems,
                     state = state,
-                    gridState = gridState,
+                    positionKey = positionKey,
+                    position = vm.listPosition(positionKey),
+                    onPosition = { vm.saveListPosition(positionKey, it) },
+                    resetKey = query.trim(),
                     bottomPadding = bottomPadding,
                     today = today,
                     onOpen = vm::select,
                     onBookmark = vm::toggleBookmark,
                     keyPrefix = if (searching) "result" else "watch",
-                    pageKey = query to tag,
                     header = {
                         SearchHeader(
                             query = query,
