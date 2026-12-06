@@ -1,26 +1,26 @@
 {
   "schema_version": "1.0.0",
   "crawl_count_date": "2026-12-06",
-  "crawl_count_today": 4,
+  "crawl_count_today": 5,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-06T00:46:23Z",
+  "last_crawl_at": "2026-12-06T02:48:06Z",
   "last_crawl_date_local": "2026-12-06",
-  "duration_seconds": 185.0,
+  "duration_seconds": 186.2,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 34,
-    "rss_items": 96,
-    "brand_site_candidates": 215,
+    "rss_items": 100,
+    "brand_site_candidates": 212,
     "news_candidates": 22,
-    "feed_items": 100,
+    "feed_items": 98,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
     "carried_over": 0,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 24,
+      "no footwear context": 28,
       "no identifiable brand": 21,
       "no release/model signal": 12,
       "listicle / roundup": 11,
@@ -32,26 +32,27 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 77,
-      "article_extractor.errors": 18,
-      "article_extractor.ok": 2,
-      "article_extractor.requests": 20,
+      "article_extractor.cache_hit": 79,
+      "article_extractor.errors": 19,
+      "article_extractor.ok": 3,
+      "article_extractor.requests": 22,
       "article_extractor.title_mismatch": 2,
-      "article_extractor_retry.errors": 18,
-      "article_extractor_retry.requests": 18,
-      "brand_crawler.candidates": 216,
+      "article_extractor_retry.errors": 19,
+      "article_extractor_retry.requests": 19,
+      "brand_crawler.candidates": 213,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
+      "brand_page.errors": 1,
       "brand_page.requests": 109,
-      "brand_shopify.errors": 28,
+      "brand_shopify.errors": 29,
       "brand_shopify.non_footwear": 55,
       "brand_shopify.not_json": 6,
-      "brand_shopify.probe_miss": 29,
+      "brand_shopify.probe_miss": 30,
       "brand_shopify.products": 241,
-      "brand_shopify.requests": 62,
+      "brand_shopify.requests": 63,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 81,
+      "brand_sitemap.pages": 78,
       "brand_sitemap.requests": 82,
       "brand_woo.products": 56,
       "brand_woo.requests": 16,
@@ -61,16 +62,16 @@
       "brand_wp.requests": 12,
       "enrich.articles": 2,
       "enrich.queries": 7,
-      "enrich.store_photos": 4,
-      "gnews_decoder.cache_hit": 95,
-      "gnews_decoder.library_ok": 2,
+      "enrich.store_photos": 1,
+      "gnews_decoder.cache_hit": 97,
+      "gnews_decoder.library_ok": 4,
       "google_news_rss.dropped_duplicate": 36,
-      "google_news_rss.dropped_old": 942,
-      "google_news_rss.items": 1116,
+      "google_news_rss.dropped_old": 943,
+      "google_news_rss.items": 1122,
       "google_news_rss.queries": 50,
       "google_news_rss.requests": 57,
-      "pipeline.clusters": 165,
-      "suggest.requests": 176
+      "pipeline.clusters": 163,
+      "suggest.requests": 174
     },
     "top_errors": {
       "article_extractor": [
@@ -125,17 +126,23 @@
           "count": 1
         }
       ],
+      "brand_page": [
+        {
+          "message": "HTTP 404 hijacksandals.com",
+          "count": 1
+        }
+      ],
       "brand_shopify": [
+        {
+          "message": "HTTP 404 buccheri.com",
+          "count": 1
+        },
         {
           "message": "HTTP 404 www.ortuseight.com",
           "count": 1
         },
         {
           "message": "HTTP 404 www.eigeradventure.com",
-          "count": 1
-        },
-        {
-          "message": "HTTP 404 buccheri.com",
           "count": 1
         },
         {
@@ -161,11 +168,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 400 910.id",
           "count": 1
         },
         {
-          "message": "HTTP 400 910.id",
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
