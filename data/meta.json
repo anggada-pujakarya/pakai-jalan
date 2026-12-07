@@ -1,30 +1,30 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-07",
-  "crawl_count_today": 6,
+  "crawl_count_today": 7,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-07T00:47:25Z",
+  "last_crawl_at": "2026-12-07T02:55:24Z",
   "last_crawl_date_local": "2026-12-07",
-  "duration_seconds": 185.2,
+  "duration_seconds": 186.9,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 115,
+    "rss_items": 116,
     "brand_site_candidates": 213,
     "news_candidates": 24,
-    "feed_items": 92,
-    "other_local_items": 23,
+    "feed_items": 91,
+    "other_local_items": 25,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 1,
+    "carried_over": 0,
     "pending_review": 1,
     "rejections": {
       "no footwear context": 51,
       "no identifiable brand": 17,
       "no release/model signal": 10,
-      "listicle / roundup": 9,
+      "listicle / roundup": 10,
       "blocklisted primary brand": 3,
       "brand not in headline": 3,
       "news title, no shoe model": 3,
@@ -34,10 +34,10 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 102,
+      "article_extractor.cache_hit": 100,
       "article_extractor.errors": 15,
-      "article_extractor.ok": 1,
-      "article_extractor.requests": 16,
+      "article_extractor.ok": 3,
+      "article_extractor.requests": 18,
       "article_extractor.title_mismatch": 2,
       "article_extractor_retry.errors": 15,
       "article_extractor_retry.requests": 15,
@@ -64,19 +64,18 @@
       "brand_wp.requests": 12,
       "enrich.articles": 3,
       "enrich.queries": 7,
-      "enrich.store_photos": 2,
-      "gnews_decoder.cache_hit": 117,
-      "gnews_decoder.library_ok": 1,
-      "google_news_rss.dropped_duplicate": 35,
+      "gnews_decoder.cache_hit": 115,
+      "gnews_decoder.library_ok": 3,
+      "google_news_rss.dropped_duplicate": 36,
       "google_news_rss.dropped_old": 984,
-      "google_news_rss.items": 1170,
+      "google_news_rss.items": 1173,
       "google_news_rss.queries": 54,
       "google_news_rss.requests": 61,
-      "pipeline.clusters": 150,
+      "pipeline.clusters": 154,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 173
+      "suggest.requests": 170
     },
     "top_errors": {
       "article_extractor": [
@@ -151,15 +150,15 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
-          "count": 1
-        },
-        {
           "message": "HTTP 404 bro.do",
           "count": 1
         },
         {
           "message": "HTTP 418 bro.do",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         }
       ],
