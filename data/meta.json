@@ -1,31 +1,31 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-08",
-  "crawl_count_today": 5,
+  "crawl_count_today": 6,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-08T02:53:37Z",
+  "last_crawl_at": "2026-12-08T04:59:43Z",
   "last_crawl_date_local": "2026-12-08",
-  "duration_seconds": 186.8,
+  "duration_seconds": 203.7,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 120,
-    "brand_site_candidates": 212,
+    "rss_items": 121,
+    "brand_site_candidates": 219,
     "news_candidates": 22,
-    "feed_items": 91,
+    "feed_items": 94,
     "other_local_items": 22,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
     "carried_over": 0,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 54,
-      "no identifiable brand": 20,
+      "no footwear context": 55,
+      "no identifiable brand": 19,
       "listicle / roundup": 12,
       "no release/model signal": 9,
-      "blocklisted primary brand": 3,
+      "blocklisted primary brand": 4,
       "brand not in headline": 3,
       "news title, no shoe model": 3,
       "blocklisted brand in product title": 1
@@ -34,27 +34,29 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 106,
+      "article_extractor.cache_hit": 105,
       "article_extractor.errors": 15,
-      "article_extractor.ok": 2,
-      "article_extractor.requests": 17,
+      "article_extractor.ok": 3,
+      "article_extractor.requests": 18,
       "article_extractor.title_mismatch": 1,
       "article_extractor_retry.errors": 15,
       "article_extractor_retry.requests": 15,
-      "brand_crawler.candidates": 213,
+      "brand_crawler.candidates": 220,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
-      "brand_page.requests": 109,
+      "brand_page.errors": 1,
+      "brand_page.requests": 115,
       "brand_shopify.errors": 28,
-      "brand_shopify.non_footwear": 62,
-      "brand_shopify.not_json": 6,
-      "brand_shopify.probe_miss": 29,
-      "brand_shopify.products": 210,
-      "brand_shopify.requests": 63,
+      "brand_shopify.non_footwear": 63,
+      "brand_shopify.not_json": 5,
+      "brand_shopify.probe_miss": 28,
+      "brand_shopify.products": 209,
+      "brand_shopify.requests": 62,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 80,
+      "brand_sitemap.pages": 87,
       "brand_sitemap.requests": 82,
+      "brand_size_guide.requests": 6,
       "brand_woo.products": 56,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
@@ -65,16 +67,16 @@
       "enrich.queries": 8,
       "gnews_decoder.cache_hit": 120,
       "gnews_decoder.library_ok": 3,
-      "google_news_rss.dropped_duplicate": 30,
-      "google_news_rss.dropped_old": 994,
-      "google_news_rss.items": 1178,
+      "google_news_rss.dropped_duplicate": 33,
+      "google_news_rss.dropped_old": 993,
+      "google_news_rss.items": 1181,
       "google_news_rss.queries": 54,
       "google_news_rss.requests": 62,
-      "pipeline.clusters": 152,
+      "pipeline.clusters": 157,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 172
+      "suggest.requests": 175
     },
     "top_errors": {
       "article_extractor": [
@@ -113,11 +115,11 @@
           "count": 4
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 rri.co.id",
           "count": 1
         },
         {
-          "message": "HTTP 403 rri.co.id",
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
@@ -129,13 +131,19 @@
           "count": 1
         }
       ],
+      "brand_page": [
+        {
+          "message": "HTTP 404 hijacksandals.com",
+          "count": 1
+        }
+      ],
       "brand_shopify": [
         {
-          "message": "HTTP 404 www.ortuseight.com",
+          "message": "HTTP 404 buccheri.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 buccheri.com",
+          "message": "HTTP 404 www.ortuseight.com",
           "count": 1
         },
         {
@@ -151,7 +159,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 418 bro.do",
           "count": 1
         }
       ],
@@ -165,11 +173,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 400 910.id",
           "count": 1
         },
         {
-          "message": "HTTP 400 910.id",
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
