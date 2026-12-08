@@ -1,18 +1,18 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-09",
-  "crawl_count_today": 2,
+  "crawl_count_today": 3,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-08T18:52:04Z",
+  "last_crawl_at": "2026-12-08T20:46:54Z",
   "last_crawl_date_local": "2026-12-09",
-  "duration_seconds": 187.6,
+  "duration_seconds": 190.2,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
     "rss_items": 121,
-    "brand_site_candidates": 221,
+    "brand_site_candidates": 219,
     "news_candidates": 22,
     "feed_items": 94,
     "other_local_items": 25,
@@ -21,8 +21,8 @@
     "carried_over": 0,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 54,
-      "no identifiable brand": 20,
+      "no footwear context": 53,
+      "no identifiable brand": 21,
       "listicle / roundup": 12,
       "no release/model signal": 9,
       "blocklisted primary brand": 4,
@@ -34,14 +34,14 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 106,
+      "article_extractor.cache_hit": 105,
       "article_extractor.errors": 16,
-      "article_extractor.ok": 1,
-      "article_extractor.requests": 17,
+      "article_extractor.ok": 2,
+      "article_extractor.requests": 18,
       "article_extractor.title_mismatch": 2,
       "article_extractor_retry.errors": 16,
       "article_extractor_retry.requests": 16,
-      "brand_crawler.candidates": 222,
+      "brand_crawler.candidates": 220,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
@@ -51,9 +51,9 @@
       "brand_shopify.not_json": 5,
       "brand_shopify.probe_miss": 28,
       "brand_shopify.products": 207,
-      "brand_shopify.requests": 62,
+      "brand_shopify.requests": 61,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 89,
+      "brand_sitemap.pages": 87,
       "brand_sitemap.requests": 82,
       "brand_woo.products": 56,
       "brand_woo.requests": 16,
@@ -65,16 +65,16 @@
       "enrich.queries": 8,
       "gnews_decoder.cache_hit": 121,
       "gnews_decoder.library_ok": 2,
-      "google_news_rss.dropped_duplicate": 36,
-      "google_news_rss.dropped_old": 992,
-      "google_news_rss.items": 1183,
+      "google_news_rss.dropped_duplicate": 34,
+      "google_news_rss.dropped_old": 997,
+      "google_news_rss.items": 1186,
       "google_news_rss.queries": 54,
       "google_news_rss.requests": 62,
-      "pipeline.clusters": 158,
+      "pipeline.clusters": 162,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 177
+      "suggest.requests": 180
     },
     "top_errors": {
       "article_extractor": [
@@ -87,11 +87,11 @@
           "count": 5
         },
         {
-          "message": "HTTP 403 rri.co.id",
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 rri.co.id",
           "count": 1
         },
         {
@@ -113,11 +113,11 @@
           "count": 5
         },
         {
-          "message": "HTTP 403 rri.co.id",
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 rri.co.id",
           "count": 1
         },
         {
@@ -135,11 +135,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ortuseight.com",
+          "message": "HTTP 404 www.eigeradventure.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.eigeradventure.com",
+          "message": "HTTP 404 www.ortuseight.com",
           "count": 1
         },
         {
@@ -165,19 +165,19 @@
           "count": 1
         },
         {
-          "message": "HTTP 400 910.id",
-          "count": 1
-        },
-        {
           "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.apboots.id",
+          "message": "HTTP 400 910.id",
           "count": 1
         },
         {
-          "message": "HTTP 400 sagarabootmaker.com",
+          "message": "HTTP 404 aerostreet.co.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 www.apboots.id",
           "count": 1
         }
       ],
