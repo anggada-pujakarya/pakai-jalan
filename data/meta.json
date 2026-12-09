@@ -1,32 +1,32 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-09",
-  "crawl_count_today": 11,
+  "crawl_count_today": 12,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-09T13:20:06Z",
+  "last_crawl_at": "2026-12-09T15:33:55Z",
   "last_crawl_date_local": "2026-12-09",
-  "duration_seconds": 200.4,
+  "duration_seconds": 245.2,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 117,
+    "rss_items": 119,
     "brand_site_candidates": 211,
     "news_candidates": 20,
-    "feed_items": 90,
-    "other_local_items": 23,
+    "feed_items": 92,
+    "other_local_items": 20,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 2,
+    "carried_over": 1,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 49,
+      "no footwear context": 46,
       "no identifiable brand": 21,
-      "listicle / roundup": 11,
+      "listicle / roundup": 14,
       "no release/model signal": 9,
+      "brand not in headline": 5,
       "blocklisted primary brand": 4,
-      "brand not in headline": 4,
       "news title, no shoe model": 3,
       "blocklisted brand in product title": 1
     },
@@ -34,7 +34,7 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 106,
+      "article_extractor.cache_hit": 107,
       "article_extractor.errors": 10,
       "article_extractor.ok": 1,
       "article_extractor.requests": 11,
@@ -43,37 +43,37 @@
       "article_extractor_retry.requests": 10,
       "brand_crawler.candidates": 212,
       "brand_feed.requests": 4,
-      "brand_listing.errors": 1,
-      "brand_listing.requests": 17,
+      "brand_listing.requests": 18,
       "brand_logo.found": 100,
-      "brand_page.requests": 109,
+      "brand_page.requests": 115,
       "brand_shopify.errors": 30,
       "brand_shopify.non_footwear": 64,
       "brand_shopify.not_json": 5,
       "brand_shopify.probe_miss": 30,
       "brand_shopify.products": 206,
-      "brand_shopify.requests": 62,
-      "brand_sitemap.errors": 29,
+      "brand_shopify.requests": 63,
+      "brand_sitemap.errors": 28,
       "brand_sitemap.pages": 81,
-      "brand_sitemap.requests": 80,
+      "brand_sitemap.requests": 81,
       "brand_woo.products": 54,
       "brand_woo.requests": 16,
-      "brand_wp.errors": 3,
+      "brand_wp.errors": 4,
       "brand_wp.posts": 0,
-      "brand_wp.requests": 12,
-      "enrich.articles": 2,
-      "enrich.queries": 6,
+      "brand_wp.requests": 11,
+      "enrich.articles": 1,
+      "enrich.queries": 7,
       "gnews_decoder.cache_hit": 117,
-      "google_news_rss.dropped_duplicate": 38,
-      "google_news_rss.dropped_old": 999,
-      "google_news_rss.items": 1178,
+      "gnews_decoder.library_ok": 1,
+      "google_news_rss.dropped_duplicate": 36,
+      "google_news_rss.dropped_old": 993,
+      "google_news_rss.items": 1173,
       "google_news_rss.queries": 54,
-      "google_news_rss.requests": 60,
-      "pipeline.clusters": 147,
+      "google_news_rss.requests": 61,
+      "pipeline.clusters": 151,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 171
+      "suggest.requests": 173
     },
     "top_errors": {
       "article_extractor": [
@@ -83,7 +83,11 @@
         },
         {
           "message": "HTTP 403 okinews.disway.id",
-          "count": 3
+          "count": 2
+        },
+        {
+          "message": "HTTP 403 palpos.disway.id",
+          "count": 1
         },
         {
           "message": "HTTP 403 www.unpad.ac.id",
@@ -105,7 +109,11 @@
         },
         {
           "message": "HTTP 403 okinews.disway.id",
-          "count": 3
+          "count": 2
+        },
+        {
+          "message": "HTTP 403 palpos.disway.id",
+          "count": 1
         },
         {
           "message": "HTTP 403 www.unpad.ac.id",
@@ -117,12 +125,6 @@
         },
         {
           "message": "HTTP 403 karawangbekasi.disway.id",
-          "count": 1
-        }
-      ],
-      "brand_listing": [
-        {
-          "message": "ConnectionError www.kanky.com",
           "count": 1
         }
       ],
@@ -189,6 +191,10 @@
         },
         {
           "message": "HTTP 404 petrova.co.id",
+          "count": 1
+        },
+        {
+          "message": "ConnectionError yumeida.co.id",
           "count": 1
         }
       ]
