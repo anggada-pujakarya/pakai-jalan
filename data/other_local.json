@@ -1,12 +1,122 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-10T19:07:38Z",
+  "generated_at": "2026-12-10T21:03:32Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
     "items": 100
   },
   "items": [
+    {
+      "id": "paulmay-ignite-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Ignite",
+      "headline": "Paulmay Ignite",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-10",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-10",
+      "discovered_at": "2026-12-11",
+      "summary": "PAULMAY - Sepatu Sneakers pria Ignite | PAULMAY - Sepatu Sneakers pria Ignite MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. PAULMAY - Sepatu Sneakers pria Ignite Bla",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/fb56b25467ebd3cded46e4114fd07ab0_1754290099551.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/767a1f1eef51a5790fb26fe87c78445e_1754290099658.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/341cd5ca508de3a2f056998c05fa452b_1754290099820.jpeg"
+      ],
+      "materials": [
+        "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 199.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/745065/paulmay-__-sepatu-sneakers-pria-ignite",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Sneakers pria Ignite",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745065/paulmay-__-sepatu-sneakers-pria-ignite",
+          "published_at": "2026-12-10",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-10T21:02:16Z",
+      "other_score": 80.0
+    },
+    {
+      "id": "dianable-gaia-sneakers-ballerina-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Dianable Gaia Sneakers Ballerina Shoes",
+      "headline": "Dianable Gaia",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-10",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-10",
+      "discovered_at": "2026-12-11",
+      "summary": "Gaia Sneakers Ballerina Shoes - Dianable | Dianable Gaia Sepatu Wanita – Elegan, Nyaman, dan StylishTampil stylish tanpa usaha berlebih dengan Dianable Gaia – sepatu wanita yang dirancang untuk kenyamanan dan pesona klasik yang tak lekang o",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/ginee_20250624121751831_9074866425_1750821570471.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/ginee_20250624121812431_9409672799_1750821570581.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/ginee_20250624121739014_4582171703_1750821570637.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 36 - 40",
+      "price_idr": "Rp 320.211",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/724129/gaia-sneakers-ballerina-shoes-__-dianable",
+      "sources": [
+        {
+          "title": "Gaia Sneakers Ballerina Shoes - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/724129/gaia-sneakers-ballerina-shoes-__-dianable",
+          "published_at": "2026-12-10",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-10T21:02:16Z",
+      "sizes_source": "official",
+      "other_score": 72.5
+    },
     {
       "id": "dianable-lizzy-royal-collection-flat-shoes-2026",
       "brand_id": "dianable",
@@ -56,7 +166,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 72.5
     },
     {
@@ -118,7 +228,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 72.5
     },
     {
@@ -177,7 +287,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 62.0
     },
     {
@@ -236,62 +346,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
-      "other_score": 62.0
-    },
-    {
-      "id": "dianable-flair-cream-loafers-shoes-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Flair Cream Loafers Shoes",
-      "headline": "Dianable Flair Cream Loafers",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-11",
-      "summary": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma | Dianable X Nabila Ishma Flair CreamHere we are!!Loafers chunky dengan tali yang unik hadir di kolaborasi Dianable x Nabila Ishma. Perpaduan kulit sintetis sebagai base material di mix de",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01860_1758700727658.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r98x-lpkzy94icqn2de_1734935704272.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r991-lpkzy94icqkr0a_1734935704731.jpeg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 291.474",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
-      "sources": [
-        {
-          "title": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
-          "published_at": "2026-12-10",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 62.0
     },
     {
@@ -345,20 +400,13 @@
           "url": "https://www.dianableofficial.com/products/650771/flea-black-flat-sandals-__-dianable-x-nabila-ishma",
           "published_at": "2026-12-10",
           "kind": "official"
-        },
-        {
-          "title": "Flea Cream Flat Sandals - Dianable x Nabila Ishma",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650772/flea-cream-flat-sandals-__-dianable-x-nabila-ishma",
-          "published_at": "2026-12-10",
-          "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 62.0
     },
     {
-      "id": "dianable-rosie-cream-flat-shoes-2026",
+      "id": "dianable-rosie-black-flat-shoes-2026",
       "brand_id": "dianable",
       "brand_name": "Dianable",
       "brand_rank": "Other Local",
@@ -366,7 +414,7 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "Dianable Rosie Cream Flat Shoes",
+      "model_name": "Dianable Rosie Black Flat Shoes",
       "headline": "Dianable Rosie",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
@@ -375,11 +423,11 @@
       "rumor_date": null,
       "sort_date": "2026-12-10",
       "discovered_at": "2026-12-11",
-      "summary": "Rosie Cream Flat Shoes - Dianable x Nabila Ishma | Dianable x Nabila Ishma - Rosie CreamHere we are!!Flatshoes yang dibuat berbeda dengan model sebelumnya hadir di kolaborasi Dianable x Nabila Ishma. Perpaduan kulit sintetis sebagai base ma",
+      "summary": "Rosie Black Flat Shoes - Dianable x Nabila Ishma | Dianable x Nabila Ishma - Rosie BlackHere we are!!Flatshoes yang dibuat berbeda dengan model sebelumnya hadir di kolaborasi Dianable x Nabila Ishma. Perpaduan kulit sintetis sebagai base ma",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01925_1758783937060.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04681_1758783937175.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04684_1758783937232.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01924_1758783682344.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04726_1758783682443.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04724_1758783682539.jpg"
       ],
       "materials": [
         "Synthetic / Vegan Leather",
@@ -401,72 +449,17 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.dianableofficial.com/products/650775/rosie-cream-flat-shoes-__-dianable-x-nabila-ishma",
+      "official_url": "https://www.dianableofficial.com/products/650773/rosie-black-flat-shoes-__-dianable-x-nabila-ishma",
       "sources": [
         {
-          "title": "Rosie Cream Flat Shoes - Dianable x Nabila Ishma",
+          "title": "Rosie Black Flat Shoes - Dianable x Nabila Ishma",
           "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650775/rosie-cream-flat-shoes-__-dianable-x-nabila-ishma",
+          "url": "https://www.dianableofficial.com/products/650773/rosie-black-flat-shoes-__-dianable-x-nabila-ishma",
           "published_at": "2026-12-10",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
-      "other_score": 62.0
-    },
-    {
-      "id": "dianable-vega-espadrille-shoes-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Vega Espadrille Shoes",
-      "headline": "Dianable Vega Espadrille",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-11",
-      "summary": "Vega Espadrille Shoes - Dianable X Nonaetal | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (Untuk size yang READY), Jika lebih dari itu akan di proses di hari berikutnya.Kategori Produk : Espadril",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02271_1758785208516.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02256_1758785208612.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02240_1758785208671.jpg"
-      ],
-      "materials": [
-        "Canvas",
-        "TPR / PVC"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 291.474",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.dianableofficial.com/products/654011/vega-espadrille-shoes-__-dianable-x-nonaetal",
-      "sources": [
-        {
-          "title": "Vega Espadrille Shoes - Dianable X Nonaetal",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/654011/vega-espadrille-shoes-__-dianable-x-nonaetal",
-          "published_at": "2026-12-10",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 62.0
     },
     {
@@ -528,7 +521,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 62.0
     },
     {
@@ -583,61 +576,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
-      "other_score": 62.0
-    },
-    {
-      "id": "paulmay-go-walk-2026",
-      "brand_id": "paulmay",
-      "brand_name": "Paulmay",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Paulmay Go Walk",
-      "headline": "Paulmay Go Walk",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-11",
-      "summary": "PAULMAY - Sepatu Slip On Running Pria Go Walk | LIGHTWEIGHT SERIES PAULMAY - Sepatu Sneakers Running Pria Go Walk MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. PAULM",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7ras8-m1s5ewcjgo8hcf_1754290037213.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7rasf-m1sb04ewx8zzb3_1754290037376.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7ras9-m1s5ewcji2sx70_1754290037574.jpeg"
-      ],
-      "materials": [
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 199.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.paulmay.co.id/products/744994/paulmay-__-sepatu-slip-on-running-pria-go-walk",
-      "sources": [
-        {
-          "title": "PAULMAY - Sepatu Slip On Running Pria Go Walk",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/744994/paulmay-__-sepatu-slip-on-running-pria-go-walk",
-          "published_at": "2026-12-10",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 62.0
     },
     {
@@ -696,7 +635,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 62.0
     },
@@ -760,7 +699,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 62.0
     },
@@ -820,7 +759,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 50.0
     },
@@ -880,7 +819,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 47.0
     },
@@ -942,7 +881,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -995,7 +934,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1057,7 +996,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1120,7 +1059,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1185,7 +1124,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 32.0
     },
     {
@@ -1249,7 +1188,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "other_score": 32.0
     },
     {
@@ -1308,7 +1247,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "sizes_source": "official",
       "other_score": 30.0
     }
@@ -1370,7 +1309,177 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z"
+      "last_updated": "2026-12-10T21:02:16Z"
+    },
+    {
+      "id": "paulmay-ignite-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Ignite",
+      "headline": "Paulmay Ignite",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-10",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-10",
+      "discovered_at": "2026-12-11",
+      "summary": "PAULMAY - Sepatu Sneakers pria Ignite | PAULMAY - Sepatu Sneakers pria Ignite MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. PAULMAY - Sepatu Sneakers pria Ignite Bla",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/fb56b25467ebd3cded46e4114fd07ab0_1754290099551.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/767a1f1eef51a5790fb26fe87c78445e_1754290099658.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/341cd5ca508de3a2f056998c05fa452b_1754290099820.jpeg"
+      ],
+      "materials": [
+        "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 199.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/745065/paulmay-__-sepatu-sneakers-pria-ignite",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Sneakers pria Ignite",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745065/paulmay-__-sepatu-sneakers-pria-ignite",
+          "published_at": "2026-12-10",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-10T21:02:16Z"
+    },
+    {
+      "id": "dianable-gaia-sneakers-ballerina-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Dianable Gaia Sneakers Ballerina Shoes",
+      "headline": "Dianable Gaia",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-10",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-10",
+      "discovered_at": "2026-12-11",
+      "summary": "Gaia Sneakers Ballerina Shoes - Dianable | Dianable Gaia Sepatu Wanita – Elegan, Nyaman, dan StylishTampil stylish tanpa usaha berlebih dengan Dianable Gaia – sepatu wanita yang dirancang untuk kenyamanan dan pesona klasik yang tak lekang o",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/ginee_20250624121751831_9074866425_1750821570471.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/ginee_20250624121812431_9409672799_1750821570581.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/ginee_20250624121739014_4582171703_1750821570637.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 36 - 40",
+      "price_idr": "Rp 320.211",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/724129/gaia-sneakers-ballerina-shoes-__-dianable",
+      "sources": [
+        {
+          "title": "Gaia Sneakers Ballerina Shoes - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/724129/gaia-sneakers-ballerina-shoes-__-dianable",
+          "published_at": "2026-12-10",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-10T21:02:16Z",
+      "sizes_source": "official"
+    }
+  ],
+  "most_anticipated": [
+    {
+      "id": "andre-anthony-dayton-burgundy-2026",
+      "brand_id": "andre-anthony",
+      "brand_name": "Andre Anthony",
+      "brand_rank": "Other Local",
+      "brand_city": "Multi-Kota",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Andre Anthony Dayton Burgundy",
+      "headline": "Andre Anthony Dayton",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-20",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-03",
+      "discovered_at": "2026-12-10",
+      "summary": "Dayton is a classic Penny Loafer made with full-moccasin construction, featuring Andre Anthony's newly designed classic dress dotted sole. The perfect pair for all occasions, the only pair you will need in your closet. Loafers Handsewn Leat",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00947-2.jpg?v=1796704231",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00961.jpg?v=1796378993",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00949.jpg?v=1796378994"
+      ],
+      "materials": [],
+      "sizes_available": "EU 36 - 37",
+      "price_idr": "Rp 1.599.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://andreanthony.co.id/products/dayton-burgundy",
+      "sources": [
+        {
+          "title": "Dayton Burgundy",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/dayton-burgundy",
+          "published_at": "2026-12-03",
+          "kind": "official"
+        },
+        {
+          "title": "Dayton Burgundy",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/dayton-burgundy-full-moc-penny-loafers",
+          "published_at": "2026-10-20",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-10T21:02:16Z",
+      "sizes_source": "official",
+      "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
       "id": "dianable-lizzy-royal-collection-flat-shoes-2026",
@@ -1421,7 +1530,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z"
+      "last_updated": "2026-12-10T21:02:16Z",
+      "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
       "id": "paulmay-modena-28-2026",
@@ -1482,123 +1592,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z"
-    }
-  ],
-  "most_anticipated": [
-    {
-      "id": "andre-anthony-dayton-burgundy-2026",
-      "brand_id": "andre-anthony",
-      "brand_name": "Andre Anthony",
-      "brand_rank": "Other Local",
-      "brand_city": "Multi-Kota",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Andre Anthony Dayton Burgundy",
-      "headline": "Andre Anthony Dayton",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-20",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-03",
-      "discovered_at": "2026-12-10",
-      "summary": "Dayton is a classic Penny Loafer made with full-moccasin construction, featuring Andre Anthony's newly designed classic dress dotted sole. The perfect pair for all occasions, the only pair you will need in your closet. Loafers Handsewn Leat",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00947-2.jpg?v=1796704231",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00961.jpg?v=1796378993",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00949.jpg?v=1796378994"
-      ],
-      "materials": [],
-      "sizes_available": "EU 36 - 37",
-      "price_idr": "Rp 1.599.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://andreanthony.co.id/products/dayton-burgundy",
-      "sources": [
-        {
-          "title": "Dayton Burgundy",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/dayton-burgundy",
-          "published_at": "2026-12-03",
-          "kind": "official"
-        },
-        {
-          "title": "Dayton Burgundy",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/dayton-burgundy-full-moc-penny-loafers",
-          "published_at": "2026-10-20",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-10T19:06:23Z",
-      "sizes_source": "official",
-      "anticipation_label": "Buzz pick (no rumor yet)"
-    },
-    {
-      "id": "dianable-flair-cream-loafers-shoes-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Flair Cream Loafers Shoes",
-      "headline": "Dianable Flair Cream Loafers",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-11",
-      "summary": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma | Dianable X Nabila Ishma Flair CreamHere we are!!Loafers chunky dengan tali yang unik hadir di kolaborasi Dianable x Nabila Ishma. Perpaduan kulit sintetis sebagai base material di mix de",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01860_1758700727658.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r98x-lpkzy94icqn2de_1734935704272.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r991-lpkzy94icqkr0a_1734935704731.jpeg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 291.474",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
-      "sources": [
-        {
-          "title": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
-          "published_at": "2026-12-10",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
@@ -1652,16 +1646,9 @@
           "url": "https://www.dianableofficial.com/products/650771/flea-black-flat-sandals-__-dianable-x-nabila-ishma",
           "published_at": "2026-12-10",
           "kind": "official"
-        },
-        {
-          "title": "Flea Cream Flat Sandals - Dianable x Nabila Ishma",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650772/flea-cream-flat-sandals-__-dianable-x-nabila-ishma",
-          "published_at": "2026-12-10",
-          "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
@@ -1723,62 +1710,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-10T19:06:23Z",
-      "anticipation_label": "Buzz pick (no rumor yet)"
-    },
-    {
-      "id": "paulmay-formal-casual-pria-wina-76-2026",
-      "brand_id": "paulmay",
-      "brand_name": "Paulmay",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Paulmay Formal Casual Pria Wina 76",
-      "headline": "Paulmay Formal Casual",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-11",
-      "summary": "PAULMAY - Sepatu Formal Casual Pria Wina 76 | PAULMAY - Sepatu Formal Casual Pria Wina 76 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. * Upper : Action Leather * O",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7r98p-lveh49wucqzj7a_1754290108876.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7r98s-lvehrul04433ac_1754290109074.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7r98t-lveh49wufk4ff0_1754290109288.jpeg"
-      ],
-      "materials": [
-        "EVA / Phylon",
-        "TPR / PVC"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 129.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.paulmay.co.id/products/745076/paulmay-__-sepatu-formal-casual-pria-wina-76",
-      "sources": [
-        {
-          "title": "PAULMAY - Sepatu Formal Casual Pria Wina 76",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745076/paulmay-__-sepatu-formal-casual-pria-wina-76",
-          "published_at": "2026-12-10",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-10T19:06:23Z",
+      "last_updated": "2026-12-10T21:02:16Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     }
   ]
