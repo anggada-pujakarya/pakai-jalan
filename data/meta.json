@@ -1,30 +1,30 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-11",
-  "crawl_count_today": 1,
+  "crawl_count_today": 2,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-10T17:23:41Z",
+  "last_crawl_at": "2026-12-10T19:07:38Z",
   "last_crawl_date_local": "2026-12-11",
-  "duration_seconds": 187.0,
+  "duration_seconds": 191.0,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 112,
-    "brand_site_candidates": 219,
+    "rss_items": 117,
+    "brand_site_candidates": 221,
     "news_candidates": 19,
-    "feed_items": 98,
-    "other_local_items": 23,
+    "feed_items": 99,
+    "other_local_items": 22,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
     "carried_over": 2,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 45,
-      "no identifiable brand": 19,
+      "no footwear context": 49,
+      "no identifiable brand": 18,
       "listicle / roundup": 15,
-      "no release/model signal": 6,
+      "no release/model signal": 8,
       "blocklisted primary brand": 5,
       "news title, no shoe model": 3,
       "brand not in headline": 2,
@@ -34,14 +34,14 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 100,
-      "article_extractor.errors": 9,
+      "article_extractor.cache_hit": 104,
+      "article_extractor.errors": 10,
       "article_extractor.ok": 1,
-      "article_extractor.requests": 10,
-      "article_extractor.title_mismatch": 1,
-      "article_extractor_retry.errors": 9,
-      "article_extractor_retry.requests": 9,
-      "brand_crawler.candidates": 220,
+      "article_extractor.requests": 11,
+      "article_extractor.title_mismatch": 3,
+      "article_extractor_retry.errors": 10,
+      "article_extractor_retry.requests": 10,
+      "brand_crawler.candidates": 222,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
@@ -53,7 +53,7 @@
       "brand_shopify.products": 217,
       "brand_shopify.requests": 63,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 87,
+      "brand_sitemap.pages": 89,
       "brand_sitemap.requests": 82,
       "brand_woo.products": 54,
       "brand_woo.requests": 16,
@@ -61,18 +61,18 @@
       "brand_wp.posts": 0,
       "brand_wp.requests": 12,
       "enrich.queries": 6,
-      "gnews_decoder.cache_hit": 109,
+      "gnews_decoder.cache_hit": 114,
       "gnews_decoder.library_ok": 1,
-      "google_news_rss.dropped_duplicate": 37,
-      "google_news_rss.dropped_old": 990,
-      "google_news_rss.items": 1162,
+      "google_news_rss.dropped_duplicate": 38,
+      "google_news_rss.dropped_old": 987,
+      "google_news_rss.items": 1165,
       "google_news_rss.queries": 54,
       "google_news_rss.requests": 60,
       "pipeline.clusters": 159,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 177
+      "suggest.requests": 176
     },
     "top_errors": {
       "article_extractor": [
@@ -82,7 +82,7 @@
         },
         {
           "message": "HTTP 403 sumeksradio.disway.id",
-          "count": 2
+          "count": 3
         },
         {
           "message": "HTTP 403 www.genpi.co",
@@ -104,14 +104,14 @@
         },
         {
           "message": "HTTP 403 sumeksradio.disway.id",
-          "count": 2
-        },
-        {
-          "message": "HTTP 403 www.genpi.co",
-          "count": 1
+          "count": 3
         },
         {
           "message": "HTTP 403 www.unpad.ac.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 www.genpi.co",
           "count": 1
         },
         {
@@ -125,11 +125,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ortuseight.com",
+          "message": "HTTP 404 www.eigeradventure.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.eigeradventure.com",
+          "message": "HTTP 404 www.ortuseight.com",
           "count": 1
         },
         {
@@ -137,11 +137,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 418 bro.do",
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 418 bro.do",
           "count": 1
         }
       ],
