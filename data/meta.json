@@ -1,30 +1,30 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-10",
-  "crawl_count_today": 6,
+  "crawl_count_today": 7,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-10T03:35:08Z",
+  "last_crawl_at": "2026-12-10T05:36:15Z",
   "last_crawl_date_local": "2026-12-10",
-  "duration_seconds": 185.9,
+  "duration_seconds": 203.8,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 122,
-    "brand_site_candidates": 222,
+    "rss_items": 118,
+    "brand_site_candidates": 217,
     "news_candidates": 18,
-    "feed_items": 94,
-    "other_local_items": 21,
+    "feed_items": 93,
+    "other_local_items": 22,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
     "carried_over": 2,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 55,
-      "no identifiable brand": 20,
+      "no footwear context": 51,
+      "no identifiable brand": 19,
       "listicle / roundup": 15,
-      "no release/model signal": 7,
+      "no release/model signal": 8,
       "brand not in headline": 4,
       "blocklisted primary brand": 3,
       "news title, no shoe model": 3,
@@ -34,27 +34,28 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 108,
-      "article_extractor.errors": 8,
-      "article_extractor.ok": 6,
-      "article_extractor.requests": 14,
+      "article_extractor.cache_hit": 109,
+      "article_extractor.errors": 9,
+      "article_extractor.requests": 9,
       "article_extractor.title_mismatch": 3,
-      "article_extractor_retry.errors": 8,
-      "article_extractor_retry.requests": 8,
-      "brand_crawler.candidates": 223,
+      "article_extractor_retry.errors": 9,
+      "article_extractor_retry.requests": 9,
+      "brand_crawler.candidates": 218,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
       "brand_page.requests": 115,
-      "brand_shopify.errors": 29,
-      "brand_shopify.non_footwear": 61,
+      "brand_shopify.errors": 30,
+      "brand_shopify.non_footwear": 60,
       "brand_shopify.not_json": 5,
-      "brand_shopify.probe_miss": 29,
-      "brand_shopify.products": 214,
+      "brand_shopify.probe_miss": 30,
+      "brand_shopify.products": 216,
       "brand_shopify.requests": 63,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 88,
-      "brand_sitemap.requests": 82,
+      "brand_sitemap.pages": 83,
+      "brand_sitemap.requests": 81,
+      "brand_size_guide.errors": 5,
+      "brand_size_guide.requests": 6,
       "brand_woo.products": 54,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
@@ -62,46 +63,49 @@
       "brand_wp.requests": 12,
       "enrich.articles": 1,
       "enrich.queries": 6,
-      "gnews_decoder.cache_hit": 116,
-      "gnews_decoder.library_ok": 6,
+      "gnews_decoder.cache_hit": 118,
       "google_news_rss.dropped_duplicate": 39,
-      "google_news_rss.dropped_old": 989,
-      "google_news_rss.items": 1173,
+      "google_news_rss.dropped_old": 990,
+      "google_news_rss.items": 1171,
       "google_news_rss.queries": 54,
       "google_news_rss.requests": 60,
       "pipeline.clusters": 151,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 167
+      "suggest.requests": 173
     },
     "top_errors": {
       "article_extractor": [
         {
           "message": "HTTP 403 sumeksradio.disway.id",
-          "count": 3
+          "count": 4
         },
         {
           "message": "HTTP 403 okinews.disway.id",
-          "count": 3
+          "count": 2
+        },
+        {
+          "message": "HTTP 403 www.unpad.ac.id",
+          "count": 1
         },
         {
           "message": "HTTP 403 www.genpi.co",
           "count": 1
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 validnews.id",
           "count": 1
         }
       ],
       "article_extractor_retry": [
         {
-          "message": "HTTP 403 okinews.disway.id",
-          "count": 3
+          "message": "HTTP 403 sumeksradio.disway.id",
+          "count": 4
         },
         {
-          "message": "HTTP 403 sumeksradio.disway.id",
-          "count": 3
+          "message": "HTTP 403 okinews.disway.id",
+          "count": 2
         },
         {
           "message": "HTTP 403 www.unpad.ac.id",
@@ -109,6 +113,10 @@
         },
         {
           "message": "HTTP 403 www.genpi.co",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 validnews.id",
           "count": 1
         }
       ],
@@ -156,12 +164,18 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 404 www.apboots.id",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.apboots.id",
+          "message": "HTTP 400 sagarabootmaker.com",
           "count": 1
+        }
+      ],
+      "brand_size_guide": [
+        {
+          "message": "HTTP 404 www.prabu.id",
+          "count": 5
         }
       ],
       "brand_wp": [
