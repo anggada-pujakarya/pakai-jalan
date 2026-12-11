@@ -1,28 +1,28 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-11",
-  "crawl_count_today": 7,
+  "crawl_count_today": 8,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-11T05:29:30Z",
+  "last_crawl_at": "2026-12-11T07:32:38Z",
   "last_crawl_date_local": "2026-12-11",
-  "duration_seconds": 198.6,
+  "duration_seconds": 209.0,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 118,
+    "rss_items": 116,
     "brand_site_candidates": 215,
-    "news_candidates": 20,
+    "news_candidates": 19,
     "feed_items": 99,
-    "other_local_items": 23,
+    "other_local_items": 22,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
     "carried_over": 2,
     "pending_review": 1,
     "rejections": {
       "no footwear context": 46,
-      "no identifiable brand": 19,
+      "no identifiable brand": 18,
       "listicle / roundup": 16,
       "no release/model signal": 9,
       "blocklisted primary brand": 5,
@@ -34,7 +34,7 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 102,
+      "article_extractor.cache_hit": 100,
       "article_extractor.errors": 14,
       "article_extractor.requests": 13,
       "article_extractor.title_mismatch": 3,
@@ -54,24 +54,25 @@
       "brand_sitemap.errors": 28,
       "brand_sitemap.pages": 83,
       "brand_sitemap.requests": 82,
+      "brand_size_guide.errors": 5,
+      "brand_size_guide.requests": 6,
       "brand_woo.products": 54,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
       "brand_wp.posts": 0,
       "brand_wp.requests": 12,
       "enrich.queries": 7,
-      "gnews_decoder.cache_hit": 115,
-      "gnews_decoder.library_ok": 1,
-      "google_news_rss.dropped_duplicate": 36,
-      "google_news_rss.dropped_old": 985,
-      "google_news_rss.items": 1163,
+      "gnews_decoder.cache_hit": 114,
+      "google_news_rss.dropped_duplicate": 38,
+      "google_news_rss.dropped_old": 979,
+      "google_news_rss.items": 1157,
       "google_news_rss.queries": 54,
       "google_news_rss.requests": 61,
-      "pipeline.clusters": 155,
+      "pipeline.clusters": 156,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 170
+      "suggest.requests": 177
     },
     "top_errors": {
       "article_extractor": [
@@ -88,11 +89,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 www.genpi.co",
           "count": 1
         },
         {
-          "message": "HTTP 403 www.genpi.co",
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
@@ -114,11 +115,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 www.genpi.co",
           "count": 1
         },
         {
-          "message": "HTTP 403 www.genpi.co",
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
@@ -144,11 +145,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 418 bro.do",
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 418 bro.do",
           "count": 1
         }
       ],
@@ -162,20 +163,26 @@
           "count": 1
         },
         {
-          "message": "HTTP 400 910.id",
-          "count": 1
-        },
-        {
           "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 400 910.id",
           "count": 1
         },
         {
           "message": "HTTP 404 www.apboots.id",
           "count": 1
+        },
+        {
+          "message": "HTTP 400 sagarabootmaker.com",
+          "count": 1
+        }
+      ],
+      "brand_size_guide": [
+        {
+          "message": "HTTP 404 jacksonshoes.id",
+          "count": 5
         }
       ],
       "brand_wp": [
