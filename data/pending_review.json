@@ -1,19 +1,9 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-12T01:09:38Z",
+  "generated_at": "2026-12-12T03:20:29Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 2,
+  "count": 1,
   "items": [
-    {
-      "name": "Branded",
-      "reason": "ownership not stated explicitly",
-      "evidence": "21 Merek Sepatu Branded Terbaik dan Jadi Favorit di Indonesia.",
-      "title": "21 Merek Sepatu Branded Terbaik dan Jadi Favorit di Indonesia",
-      "publisher": "Popbela.com",
-      "url": "https://www.popbela.com/fashion/style-trends/merek-sepatu-branded-terbaik-n3v01-00-m97rq-cxdbzn",
-      "published_at": "2026-12-11",
-      "spotted_at": "2026-12-12"
-    },
     {
       "name": "Warung Pantura",
       "reason": "ownership not stated explicitly",
