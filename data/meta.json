@@ -1,47 +1,47 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-12",
-  "crawl_count_today": 5,
+  "crawl_count_today": 6,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-12T03:20:29Z",
+  "last_crawl_at": "2026-12-12T05:13:49Z",
   "last_crawl_date_local": "2026-12-12",
-  "duration_seconds": 212.1,
+  "duration_seconds": 210.5,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 111,
-    "brand_site_candidates": 219,
-    "news_candidates": 34,
-    "feed_items": 102,
-    "other_local_items": 22,
+    "rss_items": 110,
+    "brand_site_candidates": 216,
+    "news_candidates": 37,
+    "feed_items": 104,
+    "other_local_items": 20,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
     "carried_over": 1,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 34,
-      "no identifiable brand": 16,
+      "no footwear context": 29,
+      "no identifiable brand": 17,
       "listicle / roundup": 15,
       "no release/model signal": 8,
       "news title, no shoe model": 3,
       "blocklisted primary brand": 2,
-      "brand not in headline": 2,
-      "blocklisted brand in product title": 1
+      "blocklisted brand in product title": 1,
+      "brand not in headline": 1
     },
     "validation_errors": []
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 89,
+      "article_extractor.cache_hit": 94,
       "article_extractor.errors": 16,
-      "article_extractor.ok": 8,
-      "article_extractor.requests": 21,
+      "article_extractor.ok": 3,
+      "article_extractor.requests": 16,
       "article_extractor.title_mismatch": 3,
-      "article_extractor_retry.errors": 15,
-      "article_extractor_retry.requests": 12,
-      "brand_crawler.candidates": 220,
+      "article_extractor_retry.errors": 13,
+      "article_extractor_retry.requests": 13,
+      "brand_crawler.candidates": 217,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
@@ -54,28 +54,27 @@
       "brand_shopify.products": 219,
       "brand_shopify.requests": 62,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 85,
+      "brand_sitemap.pages": 82,
       "brand_sitemap.requests": 81,
-      "brand_woo.products": 60,
+      "brand_woo.products": 55,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
       "brand_wp.posts": 0,
       "brand_wp.requests": 12,
       "enrich.articles": 1,
-      "enrich.queries": 8,
-      "enrich.store_photos": 1,
-      "gnews_decoder.cache_hit": 103,
-      "gnews_decoder.library_ok": 10,
-      "google_news_rss.dropped_duplicate": 33,
-      "google_news_rss.dropped_old": 972,
-      "google_news_rss.items": 1146,
+      "enrich.queries": 9,
+      "gnews_decoder.cache_hit": 109,
+      "gnews_decoder.library_ok": 3,
+      "google_news_rss.dropped_duplicate": 29,
+      "google_news_rss.dropped_old": 970,
+      "google_news_rss.items": 1140,
       "google_news_rss.queries": 54,
-      "google_news_rss.requests": 62,
-      "pipeline.clusters": 158,
+      "google_news_rss.requests": 63,
+      "pipeline.clusters": 157,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 179
+      "suggest.requests": 176
     },
     "top_errors": {
       "article_extractor": [
@@ -88,15 +87,15 @@
           "count": 3
         },
         {
-          "message": "ConnectionError www.detik.com",
+          "message": "ValueError",
           "count": 2
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 industri.kontan.co.id",
           "count": 1
         },
         {
-          "message": "HTTP 403 industri.kontan.co.id",
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
@@ -106,27 +105,27 @@
       ],
       "article_extractor_retry": [
         {
-          "message": "HTTP 403 sumeksradio.disway.id",
-          "count": 3
-        },
-        {
           "message": "HTTP 403 okinews.disway.id",
           "count": 3
         },
         {
-          "message": "ConnectionError www.detik.com",
-          "count": 2
-        },
-        {
-          "message": "HTTP 403 www.unpad.ac.id",
-          "count": 1
+          "message": "HTTP 403 sumeksradio.disway.id",
+          "count": 3
         },
         {
           "message": "HTTP 403 industri.kontan.co.id",
           "count": 1
         },
         {
+          "message": "HTTP 403 www.unpad.ac.id",
+          "count": 1
+        },
+        {
           "message": "HTTP 403 www.genpi.co",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 twaslnews1.twaslnews.com",
           "count": 1
         }
       ],
@@ -138,7 +137,7 @@
       ],
       "brand_shopify": [
         {
-          "message": "HTTP 404 www.ortuseight.com",
+          "message": "HTTP 404 www.eigeradventure.com",
           "count": 1
         },
         {
@@ -146,15 +145,15 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.eigeradventure.com",
-          "count": 1
-        },
-        {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 404 www.ortuseight.com",
           "count": 1
         },
         {
           "message": "HTTP 404 bro.do",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
@@ -172,11 +171,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 400 910.id",
           "count": 1
         },
         {
-          "message": "HTTP 400 910.id",
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
@@ -184,7 +183,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 400 sagarabootmaker.com",
+          "message": "HTTP 404 www.apboots.id",
           "count": 1
         }
       ],
