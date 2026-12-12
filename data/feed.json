@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-12T16:59:22Z",
-  "count": 105,
+  "generated_at": "2026-12-12T18:57:43Z",
+  "count": 104,
   "items": [
     {
       "id": "swallow-haraku-ramen-2026",
@@ -73,21 +73,93 @@
           "kind": "news"
         },
         {
-          "title": "Haraku Ramen dan Swallow Hadirkan Kolaborasi Sandal Eksklusif",
-          "publisher": "RRI.co.id",
-          "url": "https://rri.co.id/padang/ekonomi/bisnis/2954803/haraku-ramen-dan-swallow-hadirkan-kolaborasi-sandal-eksklusif",
-          "published_at": "2026-12-04",
-          "kind": "news"
-        },
-        {
           "title": "Kolaborasi Haraku Ramen dan Swallow di Padang Hadirkan Sandal Karya Ilustrator Lokal",
           "publisher": "Sumbarkita.id",
           "url": "https://sumbarkita.id/kolaborasi-haraku-ramen-dan-swallow-di-padang-hadirkan-sandal-karya-ilustrator-lokal/",
           "published_at": "2026-12-04",
           "kind": "news"
+        },
+        {
+          "title": "Haraku Ramen dan Swallow Hadirkan Kolaborasi Sandal Eksklusif",
+          "publisher": "RRI.co.id",
+          "url": "https://rri.co.id/padang/ekonomi/bisnis/2954803/haraku-ramen-dan-swallow-hadirkan-kolaborasi-sandal-eksklusif",
+          "published_at": "2026-12-04",
+          "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
+    },
+    {
+      "id": "league-ahok-2026",
+      "brand_id": "league",
+      "brand_name": "League",
+      "brand_rank": 36,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "League Ahok",
+      "headline": "League Ahok",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-12-13",
+      "discovered_at": "2026-12-12",
+      "summary": "Dulu Berburu Sepatu Olahraga sampai ke Tokyo, Ahok Kini Jatuh Hati dengan Sepatu Lokal Rp800 Ribuan: Enak Banget Buat Main Golf!",
+      "images": [
+        "https://www.sonora.co.id/media/img/news/1797078473IMG-20261212-WA0010.jpg",
+        "https://www.sonora.co.id/media/img/news/179708581811zon_resized(15).jpeg",
+        "https://www.sonora.co.id/media/img/news/179704750211zon_resized(12).jpeg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 649.000",
+      "metrics": {
+        "article_count": 4,
+        "unique_publishers": 4,
+        "share_of_voice_score": 60.0,
+        "searchability_score": 64.0,
+        "hot_score": 63.3,
+        "article_count_score": 17.5,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": false,
+        "mentions_7d": 4,
+        "mentions_30d": 4
+      },
+      "official_url": "https://league-world.com",
+      "sources": [
+        {
+          "title": "League Perkenalkan Ahok Sebagai Brand Ambassador dan Luncurkan 3 Koleksi Baru",
+          "publisher": "JPNN.com",
+          "url": "https://www.jpnn.com/news/league-perkenalkan-ahok-sebagai-brand-ambassador-dan-luncurkan-3-koleksi-baru",
+          "published_at": "2026-12-13",
+          "kind": "news"
+        },
+        {
+          "title": "Jadi Brand Ambassador League, Ahok Ajak Masyarakat Dukung Sepatu Lokal",
+          "publisher": "Tribunnewsdepok.com",
+          "url": "https://depok.tribunnews.com/news/54024/jadi-brand-ambassador-league-ahok-ajak-masyarakat-dukung-sepatu-lokal",
+          "published_at": "2026-12-12",
+          "kind": "news"
+        },
+        {
+          "title": "Ahok Jadi Brand Ambassador League, Akui Dulu Suka Beli Sepatu Merek Luar Negeri",
+          "publisher": "Wartakotalive.com",
+          "url": "https://wartakota.tribunnews.com/lifestyle/910004/ahok-jadi-brand-ambassador-league-akui-dulu-suka-beli-sepatu-merek-luar-negeri",
+          "published_at": "2026-12-12",
+          "kind": "news"
+        },
+        {
+          "title": "Jadi BA League, Ahok Dorong Penggunaan Sepatu Lokal",
+          "publisher": "Sonora.co.id",
+          "url": "https://www.sonora.co.id/news/46242/jadi-ba-league-ahok-dorong-penggunaan-sepatu-lokal",
+          "published_at": "2026-12-12",
+          "kind": "news"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "ardiles-x-2timestoo-2026",
@@ -149,71 +221,6 @@
         }
       ],
       "last_updated": "2026-12-09T05:21:23Z"
-    },
-    {
-      "id": "league-ahok-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 36,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "League Ahok",
-      "headline": "League Ahok",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Ahok jadi brand ambassador League. Mantan Gubernur DKI Jakarta itu mengaku semakin percaya dengan kualitas sepatu olahraga lokal.",
-      "images": [
-        "https://www.sonora.co.id/media/img/news/1797078473IMG-20261212-WA0010.jpg",
-        "https://www.sonora.co.id/media/img/news/179708581811zon_resized(15).jpeg",
-        "https://www.sonora.co.id/media/img/news/179704750211zon_resized(12).jpeg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 649.000",
-      "metrics": {
-        "article_count": 3,
-        "unique_publishers": 3,
-        "share_of_voice_score": 50.0,
-        "searchability_score": 64.0,
-        "hot_score": 55.9,
-        "article_count_score": 13.1,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": false,
-        "mentions_7d": 3,
-        "mentions_30d": 3
-      },
-      "official_url": "https://league-world.com",
-      "sources": [
-        {
-          "title": "Ahok Jadi Brand Ambassador League, Akui Dulu Suka Beli Sepatu Merek Luar Negeri",
-          "publisher": "Wartakotalive.com",
-          "url": "https://wartakota.tribunnews.com/lifestyle/910004/ahok-jadi-brand-ambassador-league-akui-dulu-suka-beli-sepatu-merek-luar-negeri",
-          "published_at": "2026-12-12",
-          "kind": "news"
-        },
-        {
-          "title": "Jadi Brand Ambassador League, Ahok Ajak Masyarakat Dukung Sepatu Lokal",
-          "publisher": "Tribunnewsdepok.com",
-          "url": "https://depok.tribunnews.com/news/54024/jadi-brand-ambassador-league-ahok-ajak-masyarakat-dukung-sepatu-lokal",
-          "published_at": "2026-12-12",
-          "kind": "news"
-        },
-        {
-          "title": "Jadi BA League, Ahok Dorong Penggunaan Sepatu Lokal",
-          "publisher": "Sonora.co.id",
-          "url": "https://www.sonora.co.id/news/46242/jadi-ba-league-ahok-dorong-penggunaan-sepatu-lokal",
-          "published_at": "2026-12-12",
-          "kind": "news"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
     },
     {
       "id": "buccheri-end-2026",
@@ -328,7 +335,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "buccheri-medan-2026",
@@ -386,7 +393,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "buccheri-palangka-raya-2026",
@@ -444,7 +451,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "buccheri-sidoarjo-2026",
@@ -502,56 +509,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
-    },
-    {
-      "id": "ardiles-x-speedy-weedy-2026",
-      "brand_id": "ardiles",
-      "brand_name": "Ardiles",
-      "brand_rank": 6,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Basketball",
-      "model_name": "Ardiles x Speedy Weedy",
-      "headline": "Ardiles x Speedy Weedy",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-05",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-12-05",
-      "discovered_at": "2026-12-12",
-      "summary": "Ardiles x Speedy Weedy, Sepatu Basket Kolaborasi yang Padukan Performa dan Gaya Streetwear - okinews.disway.id okinews",
-      "images": [
-        "https://raw.githubusercontent.com/anggada-pujakarya/pakai-jalan/main/data/images/ardiles-x-speedy-weedy-2026/1.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 30.0,
-        "searchability_score": 73.3,
-        "hot_score": 43.0,
-        "article_count_score": 4.4,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": false,
-        "mentions_7d": 1,
-        "mentions_30d": 1
-      },
-      "official_url": "https://www.ardiles.co.id/products/902898/ardiles-speedy-weedy-x-kevinswork-%7C-sepatu-basket-pria",
-      "sources": [
-        {
-          "title": "Ardiles x Speedy Weedy, Sepatu Basket Kolaborasi yang Padukan Performa dan Gaya Streetwear - okinews.disway.id",
-          "publisher": "okinews",
-          "url": "https://okinews.disway.id/lifestyle/read/20704/ardiles-x-speedy-weedy-sepatu-basket-kolaborasi-yang-padukan-performa-dan-gaya-streetwear",
-          "published_at": "2026-12-05",
-          "kind": "news"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "declan-summit-2026",
@@ -613,7 +571,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -671,7 +629,56 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
+    },
+    {
+      "id": "ardiles-x-speedy-weedy-2026",
+      "brand_id": "ardiles",
+      "brand_name": "Ardiles",
+      "brand_rank": 6,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "Ardiles x Speedy Weedy",
+      "headline": "Ardiles x Speedy Weedy",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-05",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-12-05",
+      "discovered_at": "2026-12-12",
+      "summary": "Ardiles x Speedy Weedy, Sepatu Basket Kolaborasi yang Padukan Performa dan Gaya Streetwear - okinews.disway.id okinews",
+      "images": [
+        "https://raw.githubusercontent.com/anggada-pujakarya/pakai-jalan/main/data/images/ardiles-x-speedy-weedy-2026/1.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 10.0,
+        "searchability_score": 73.3,
+        "hot_score": 37.0,
+        "article_count_score": 4.4,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 1
+      },
+      "official_url": "https://www.ardiles.co.id/products/902898/ardiles-speedy-weedy-x-kevinswork-%7C-sepatu-basket-pria",
+      "sources": [
+        {
+          "title": "Ardiles x Speedy Weedy, Sepatu Basket Kolaborasi yang Padukan Performa dan Gaya Streetwear - okinews.disway.id",
+          "publisher": "okinews",
+          "url": "https://okinews.disway.id/lifestyle/read/20704/ardiles-x-speedy-weedy-sepatu-basket-kolaborasi-yang-padukan-performa-dan-gaya-streetwear",
+          "published_at": "2026-12-05",
+          "kind": "news"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "ardiles-hadirkan-tiga-seri-sepatu-lari-terlaris-2026",
@@ -720,7 +727,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "buccheri-500-2026",
@@ -770,7 +777,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "declan-semeru-2026",
@@ -833,115 +840,11 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
-      "id": "ardiles-allegro-meta-2026",
-      "brand_id": "ardiles",
-      "brand_name": "Ardiles",
-      "brand_rank": 6,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Basketball",
-      "model_name": "Ardiles Allegro Meta",
-      "headline": "Ardiles Allegro Meta",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Sepatu basket entry-level dengan Powershock+ bounce responsif, breathable mesh upper, dan desain sporty untuk basket dan daily lifestyle.",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/Allegro_Meta_White_1_1786599651146.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/Allegro_Meta_White_2_1786599651228.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/Allegro_Meta_White_5_1786599651268.webp"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 499.800",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ardiles.co.id/products/828871/ardiles-allegro-meta-%7C-sepatu-basket-lifestyle",
-      "sources": [
-        {
-          "title": "Ardiles Allegro Meta | Sepatu Basket Lifestyle",
-          "publisher": "ardiles.co.id",
-          "url": "https://www.ardiles.co.id/products/828871/ardiles-allegro-meta-%7C-sepatu-basket-lifestyle",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
-    },
-    {
-      "id": "ardiles-optima-2026",
-      "brand_id": "ardiles",
-      "brand_name": "Ardiles",
-      "brand_rank": 6,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Basketball",
-      "model_name": "Ardiles Optima",
-      "headline": "Ardiles Optima",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Ardiles Optima, sepatu basket trendi warna-warni dengan teknologi Rapid traction & material breathable. Tersedia size anak & dewasa.",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/hitam_1789008974914.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/hitam_2_1789008974986.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/PEACH_1789008975027.webp"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 639.800",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ardiles.co.id/products/912837/ardiles-optima-%7C-sepatu-basket-trendi-dengan-traksi-responsif",
-      "sources": [
-        {
-          "title": "Ardiles Optima | Sepatu Basket Trendi dengan Traksi Responsif",
-          "publisher": "ardiles.co.id",
-          "url": "https://www.ardiles.co.id/products/912837/ardiles-optima-%7C-sepatu-basket-trendi-dengan-traksi-responsif",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
-    },
-    {
-      "id": "ardiles-ravor-2026",
+      "id": "ardiles-coventry-2-0-2026",
       "brand_id": "ardiles",
       "brand_name": "Ardiles",
       "brand_rank": 6,
@@ -949,26 +852,26 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "Ardiles Ravor",
-      "headline": "Ardiles Ravor",
+      "model_name": "Ardiles Coventry 2.0",
+      "headline": "Ardiles Coventry 2.0",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-12",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Ardiles Ravor, sepatu chunky retro-running dengan breathable mesh, MoveFit Foam nyaman, dan outsole Ultragrip anti-slip. Cocok untuk jalan kaki harian.",
+      "discovered_at": "2026-12-13",
+      "summary": "Sepatu sneakers sporty dengan breathable mesh, MoveFit Foam empuk untuk aktivitas harian, commuting, dan daily walking nyaman seharian.",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/all_black_3_1796369018450.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/all_black_1_1796369018518.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/all_black_1796369018550.webp"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/COVENTRY_20_BLK_WHEAT_1787047237089.webp",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/COVENTRY_20_BLK_WHEAT_1_1787047237163.webp",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/COVENTRY_20_BLK_WHEAT_3_1787047237199.webp"
       ],
       "materials": [
         "Engineered Mesh / Knit"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 429.800",
+      "price_idr": "Rp 489.800",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -981,48 +884,47 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.ardiles.co.id/products/944538/ardiles-ravor-%7C-sepatu-lifestyle-chunky-retro__running-breathable",
+      "official_url": "https://www.ardiles.co.id/products/884863/ardiles-coventry-2.0-%7C-sepatu-sneakers-new-color",
       "sources": [
         {
-          "title": "Ardiles Ravor | Sepatu Lifestyle Chunky Retro-Running Breathable",
+          "title": "Ardiles Coventry 2.0 | Sepatu Sneakers New Color",
           "publisher": "ardiles.co.id",
-          "url": "https://www.ardiles.co.id/products/944538/ardiles-ravor-%7C-sepatu-lifestyle-chunky-retro__running-breathable",
+          "url": "https://www.ardiles.co.id/products/884863/ardiles-coventry-2.0-%7C-sepatu-sneakers-new-color",
           "published_at": "2026-12-12",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
-      "id": "ballerbro-bb-pro-1-2026",
-      "brand_id": "ballerbro",
-      "brand_name": "Ballerbro",
-      "brand_rank": 45,
-      "brand_city": "Jakarta",
+      "id": "ardiles-drive-2-5-2026",
+      "brand_id": "ardiles",
+      "brand_name": "Ardiles",
+      "brand_rank": 6,
+      "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
-      "category": "Basketball",
-      "model_name": "Ballerbro BB Pro 1",
-      "headline": "Ballerbro BB Pro 1",
+      "category": "Sneakers & Running",
+      "model_name": "Ardiles Drive 2.5",
+      "headline": "Ardiles Drive 2.5",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-12",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Sepatu Basket Ballerbro BB Pro 1 | READY STOK! Sepatu Basket Ballerbro BB PRO 1 Hadir dalam 6 Warna : Eletric Green Punch Pink Bright White Summer Black Ice Blue Red Flame Dengan outsole gabungan dari MD + Rubber dengan EVA foam yang empuk,",
+      "discovered_at": "2026-12-13",
+      "summary": "Ardiles Drive 2.5, sepatu lari dengan breathable mesh, toe structure pelindung, dan heel pull tab praktis. Nyaman dan siap untuk lari harian.",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/bac2bc85850048dcb9909a3a816b8045_1781668588212.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/7df47f734c9141cab7c0dac156630579_1781668588237.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/2031c76cbf144b5abf34b2fcb6f7ea97_1781668588218.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/Black5_1796204262258.webp",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/Black4_1796204262333.webp",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/Black2_1796204262383.webp"
       ],
       "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
+        "Engineered Mesh / Knit"
       ],
-      "sizes_available": "EU 39 - 46",
-      "price_idr": "Rp 459.000",
+      "sizes_available": null,
+      "price_idr": "Rp 579.800",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1035,18 +937,77 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.ballerbro.com/products/891906/sepatu-basket-ballerbro-bb-pro-1",
+      "official_url": "https://www.ardiles.co.id/products/944192/ardiles-drive-2.5-%7C-sepatu-lari-breathable-mesh-heel-pull-tab",
       "sources": [
         {
-          "title": "Sepatu Basket Ballerbro BB Pro 1",
-          "publisher": "ballerbro.com",
-          "url": "https://www.ballerbro.com/products/891906/sepatu-basket-ballerbro-bb-pro-1",
+          "title": "Ardiles Drive 2.5 | Sepatu Lari Breathable Mesh Heel Pull Tab",
+          "publisher": "ardiles.co.id",
+          "url": "https://www.ardiles.co.id/products/944192/ardiles-drive-2.5-%7C-sepatu-lari-breathable-mesh-heel-pull-tab",
           "published_at": "2026-12-12",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
-      "sizes_source": "official"
+      "last_updated": "2026-12-12T18:56:22Z"
+    },
+    {
+      "id": "ardiles-gerbera-cross-jumper-2026",
+      "brand_id": "ardiles",
+      "brand_name": "Ardiles",
+      "brand_rank": 6,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Outdoor & Mountain",
+      "model_name": "Ardiles Gerbera Cross Jumper",
+      "headline": "Ardiles Gerbera Cross Jumper",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-13",
+      "summary": "Sepatu trail running dengan Ultra-Grip outsole, Dry Faster mesh, dan Evo Blast Insole untuk trail run, cross country, dan light trekking.",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/black_1_1786675802647.webp",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/black_2_1786675802715.webp",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/black_3_1786675802759.webp"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 549.800",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ardiles.co.id/products/828896/ardiles-gerbera-cross-jumper-%7C-trail-running",
+      "sources": [
+        {
+          "title": "Ardiles Gerbera Cross Jumper | Trail Running",
+          "publisher": "ardiles.co.id",
+          "url": "https://www.ardiles.co.id/products/828896/ardiles-gerbera-cross-jumper-%7C-trail-running",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        },
+        {
+          "title": "Ardiles Gerbera Cross Jumper 1.5 | Sepatu Trail Running",
+          "publisher": "ardiles.co.id",
+          "url": "https://www.ardiles.co.id/products/876050/ardiles-gerbera-cross-jumper-1.5-%7C-sepatu-trail-running",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "ballerbro-bb1-2026",
@@ -1097,7 +1058,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -1153,7 +1114,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "cheetah-4008-2026",
@@ -1209,7 +1170,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "cheetah-matrix-smoke-2026",
@@ -1265,7 +1226,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "cheetah-vector-clear-2026",
@@ -1321,7 +1282,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "hijack-flo-brun-2026",
@@ -1373,7 +1334,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "hijack-flo-claret-2026",
@@ -1425,7 +1386,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "hijack-twyla-sputnik-2026",
@@ -1476,10 +1437,10 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
-      "id": "kanky-nxt-spd-01-2026",
+      "id": "kanky-hazel-2026",
       "brand_id": "kanky",
       "brand_name": "Kanky",
       "brand_rank": 17,
@@ -1487,26 +1448,26 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "Kanky NXT - SPD 01",
-      "headline": "Kanky Nxt Spd 01",
+      "model_name": "Kanky Hazel",
+      "headline": "Kanky Hazel",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-12",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Kanky NXT - SPD 01 | Sepatu Kanky SPD 01 hadir sebagai perwujudan gaya modern dengan sentuhan desain minimalis futuristik. Siluetnya bersih dan tegas, dirancang untuk kamu yang mengutamakan estetika simpel tanpa mengorbankan karakter. Detai",
+      "discovered_at": "2026-12-13",
+      "summary": "Sepatu Kanky - Hazel | “GOOD SHOES TAKE YOU TO GOOD PLACES”Pernahkah kamu membayangkan sepatu dengan kualitas terbaik, kegunaan yang multifungsi, dan dikemas dengan harga yang sangat bersahabat? Sepatu Kanky jawabannya!Diproduksi dengan mat",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/NXT_SPD-01_WEB_Black_White_a_1771838859778.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/NXT_SPD-01_WEB_Black_White_b_1771838961992.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/NXT_SPD-01_WEB_Black_White_d_1771838962163.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/HAZEL_WEB___Peach_a_1794207670549.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/HAZEL_WEB___Peach_b_1794207670619.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/HAZEL_WEB___White_a_1794207670672.jpg"
       ],
       "materials": [
-        "Engineered Mesh / Knit"
+        "EVA / Phylon"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 558.800",
+      "price_idr": "Rp 288.800",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1519,20 +1480,20 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.kanky.com/products/856033/kanky-nxt-__-spd-01",
+      "official_url": "https://www.kanky.com/products/933604/sepatu-kanky--__-hazel",
       "sources": [
         {
-          "title": "Kanky NXT - SPD 01",
+          "title": "Sepatu Kanky - Hazel",
           "publisher": "kanky.com",
-          "url": "https://www.kanky.com/products/856033/kanky-nxt-__-spd-01",
+          "url": "https://www.kanky.com/products/933604/sepatu-kanky--__-hazel",
           "published_at": "2026-12-12",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
-      "id": "kanky-plus-oswald-2026",
+      "id": "kanky-mariposa-2026",
       "brand_id": "kanky",
       "brand_name": "Kanky",
       "brand_rank": 17,
@@ -1540,28 +1501,82 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "Kanky Plus - Oswald",
-      "headline": "Kanky Plus Oswald",
+      "model_name": "Kanky Mariposa",
+      "headline": "Kanky Mariposa",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-12",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Kanky Plus - Oswald | Sepatu sneaker kasual ini dibuat dari 100% genuine leather (kulit asli) berkualitas tinggi yang menghadirkan kombinasi sempurna antara gaya, kenyamanan, dan daya tahan. Menggunakan teknik celup oil vegetable, kulit dip",
+      "discovered_at": "2026-12-13",
+      "summary": "Sepatu Kanky - Mariposa | “GOOD SHOES TAKE YOU TO GOOD PLACES”Pernahkah kamu membayangkan sepatu dengan kualitas terbaik, kegunaan yang multifungsi, dan dikemas dengan harga yang sangat bersahabat? Sepatu Kanky jawabannya!Diproduksi dengan ",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/OSWALD_WEB___All_Black_a_1788168606428.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/OSWALD_WEB___All_Black_b_1788168606514.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/OSWALD_WEB___All_Black_c_1788168606562.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/MARIPOSA_WEB___White_Pink_a_1792405420491.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/MARIPOSA_WEB___White_Pink_b_1792405420561.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/MARIPOSA_WEB___White_Pink_c_1792405420598.jpg"
       ],
       "materials": [
-        "Full-Grain Leather",
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 238.800",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.kanky.com/products/924191/sepatu-kanky-__-mariposa",
+      "sources": [
+        {
+          "title": "Sepatu Kanky - Mariposa",
+          "publisher": "kanky.com",
+          "url": "https://www.kanky.com/products/924191/sepatu-kanky-__-mariposa",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
+    },
+    {
+      "id": "kanky-plus-ethan-2026",
+      "brand_id": "kanky",
+      "brand_name": "Kanky",
+      "brand_rank": 17,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Kanky Plus - Ethan",
+      "headline": "Kanky Plus Ethan",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-13",
+      "summary": "Kanky Plus - Ethan | Tampil santai namun tetap stylish dengan sandal Kanky Plus yang dirancang untuk kenyamanan dan gaya sehari-hari. Dibuat dari material suede berkualitas, sandal ini memiliki tekstur lembut dan tampilan premium yang membe",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/ETHAN_WEB___All_Black_a_1772682585788.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/ETHAN_WEB___All_Black_b_1781260987392.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/ETHAN_WEB___All_Black_c_1781260987477.jpg"
+      ],
+      "materials": [
+        "Suede / Nubuck",
         "EVA / Phylon",
         "TPR / PVC"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 418.800",
+      "price_idr": "Rp 150.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1574,17 +1589,17 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.kanky.com/products/860714/kanky-plus-__-oswald",
+      "official_url": "https://www.kanky.com/products/861542/kanky-plus-__-ethan",
       "sources": [
         {
-          "title": "Kanky Plus - Oswald",
+          "title": "Kanky Plus - Ethan",
           "publisher": "kanky.com",
-          "url": "https://www.kanky.com/products/860714/kanky-plus-__-oswald",
+          "url": "https://www.kanky.com/products/861542/kanky-plus-__-ethan",
           "published_at": "2026-12-12",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "lavio-magna-2026",
@@ -1633,7 +1648,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "safety-ranger-bhatara-2026",
@@ -1684,7 +1699,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "safety-ranger-bima-2026",
@@ -1735,7 +1750,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "safety-ranger-hanoman-2026",
@@ -1786,7 +1801,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "910-geist-ekiden-swift-polo-white-2026",
@@ -1844,7 +1859,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -1905,8 +1920,59 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
+    },
+    {
+      "id": "ballerbro-bb-guardianz-2026",
+      "brand_id": "ballerbro",
+      "brand_name": "Ballerbro",
+      "brand_rank": 45,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "Ballerbro BB Guardianz",
+      "headline": "Ballerbro BB Guardianz",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-13",
+      "summary": "Sepatu Basket BB Guardianz | Sepatu Basket BB GuardianzColorway: Red Crawler, Crimson Navy, Yellow SlashUkuran: 36,37,38,39,40,41,42,43,44,45Keunggulan:Comfortable Fit: Pas di kaki dan nyaman digunakan saat bermain.Excellent Traction: Grip ",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/199978619d86415eaec1875efee827c9_5e105208_1792483433633_0d64f3cd_1792486409867.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/219d1a16d8d84e4097274be3dc3b0e81_55e4471f_1792483433594_547b83b7_1792486410015.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/e9759d04b8674f6fbb15f34956426e60_ccc5a9fd_1792483433638_75dc9ebb_1792486410092.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ballerbro.com/products/924384/sepatu-basket-bb-guardianz",
+      "sources": [
+        {
+          "title": "Sepatu Basket BB Guardianz",
+          "publisher": "ballerbro.com",
+          "url": "https://www.ballerbro.com/products/924384/sepatu-basket-bb-guardianz",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "carvil-sekolah-anak-isac-02-st-2026",
@@ -1967,7 +2033,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -2019,7 +2085,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "consina-trekking-pole-kids-avex-7075-tongkat-mendaki-anak-2026",
@@ -2070,7 +2136,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "jackson-chad-1jg-2026",
@@ -2123,7 +2189,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -2179,7 +2245,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -2234,62 +2300,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
-    },
-    {
-      "id": "kanky-story-kitadake-new-color-kanky-sportstyle-coffee-brown-quarry-gr-2026",
-      "brand_id": "kanky",
-      "brand_name": "Kanky",
-      "brand_rank": 17,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Kanky Story Kitadake NEW COLOR - Kanky Sportstyle \"Coffee Brown & Quarry Grey\"",
-      "headline": "Kanky Story Kitadake",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Kanky Story Kitadake NEW COLOR - Kanky Sportstyle \"Coffee Brown & Quarry Grey\" | KitadakeKanky sportstyle is the new line from Sepatu Kanky that bring the outdoor looks but still great for daily useComing with fresh ideas that bring you an ",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/Story_Kitadake_WEB___Quarry_Grey_a_1794284167764.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/Story_Kitadake_WEB___Quarry_Grey_b_1794284167859.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/Story_Kitadake_WEB___Quarry_Grey_c_1794284167907.jpg"
-      ],
-      "materials": [
-        "Suede / Nubuck",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 388.800",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.kanky.com/products/934043/kanky-story-kitadake-new-color-__-kanky-sportstyle-%22coffee-brown-%26-quarry-grey%22",
-      "sources": [
-        {
-          "title": "Kanky Story Kitadake NEW COLOR - Kanky Sportstyle \"Coffee Brown & Quarry Grey\"",
-          "publisher": "kanky.com",
-          "url": "https://www.kanky.com/products/934043/kanky-story-kitadake-new-color-__-kanky-sportstyle-%22coffee-brown-%26-quarry-grey%22",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
     },
     {
       "id": "lavio-cladico-griper-low-2026",
@@ -2338,7 +2350,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "mills-enerpro-zenith-m2-retro-blue-glow-lime-white-9109403-2026",
@@ -2393,7 +2405,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -2456,7 +2468,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -2515,7 +2527,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -2576,62 +2588,11 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
-      "id": "portee-goods-everest-sandal-2026",
-      "brand_id": "portee-goods",
-      "brand_name": "Portee Goods",
-      "brand_rank": 52,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "Portee Goods Everest Sandal",
-      "headline": "Portee Goods Everest",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Everest Sandal | Everest adalah sandal outdoor sporty yang dirancang untuk mendukung aktivitas aktif dengan kenyamanan maksimal. Desainnya kokoh namun tetap ringan, cocok untuk kegiatan harian, traveling, hingga aktivitas outdoor ringan.Spe",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/EVEREST_ASPHALT_4_1793075338315.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/EVEREST_0000s_0007s_0000_4_1770881718999.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/EVEREST_0000s_0004s_0000_4_1771401906647.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 438.615",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.porteegoods.com/products/849710/everest-sandal",
-      "sources": [
-        {
-          "title": "Everest Sandal",
-          "publisher": "porteegoods.com",
-          "url": "https://www.porteegoods.com/products/849710/everest-sandal",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
-    },
-    {
-      "id": "portee-goods-oxford-captoe-lite-heels-black-2026",
+      "id": "portee-goods-derby-longwing-coklat-espresso-rl-series-2026",
       "brand_id": "portee-goods",
       "brand_name": "Portee Goods",
       "brand_rank": 52,
@@ -2639,26 +2600,26 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "Portee Goods Oxford Captoe Lite Heels Black",
-      "headline": "Portee Goods Oxford Captoe Lite Heels",
+      "model_name": "Portee Goods Derby Longwing Coklat Espresso RL Series",
+      "headline": "Portee Goods Derby Longwing Coklat Espresso RL Series",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-12",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Oxford Captoe Lite Heels Black | Our Oxford Captoe silhouette with our new lightweight injected foam exthane heels outsole or as we like to call it Lite outsole . Its super lightweight at only 278gr. We recommend true size for your perfect ",
+      "discovered_at": "2026-12-13",
+      "summary": "Derby Longwing Coklat Espresso RL Series | sepatu dengan design formal classic dipadukan dengan teknologi terkini.terbuat dari recycle Leather material pada bagian upper yang unik dan khas.bagian ini akan semakin kilap ketika digosok.materi",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/oxford_captoe_life_heels_1_1753691389588.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/oxford_captoe_life_heels_2_1753691389692.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/oxford_captoe_life_heels_3_1753691389727.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/derby_longwing_esspreso_rl_1_1753851329870.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/derby_longwing_esspreso_rl_3_1753851329997.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/derby_longwing_esspreso_rl_2_1753851330079.jpg"
       ],
       "materials": [
-        "Full-Grain Leather"
+        "Synthetic / Vegan Leather"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 582.394",
+      "price_idr": "Rp 367.650",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -2671,17 +2632,123 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.porteegoods.com/products/734421/oxford-captoe-lite-heels-black",
+      "official_url": "https://www.porteegoods.com/products/734271/derby-longwing-coklat-espresso-rl-series",
       "sources": [
         {
-          "title": "Oxford Captoe Lite Heels Black",
+          "title": "Derby Longwing Coklat Espresso RL Series",
           "publisher": "porteegoods.com",
-          "url": "https://www.porteegoods.com/products/734421/oxford-captoe-lite-heels-black",
+          "url": "https://www.porteegoods.com/products/734271/derby-longwing-coklat-espresso-rl-series",
           "published_at": "2026-12-12",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
+    },
+    {
+      "id": "portee-goods-kavana-sepatu-sandal-men-full-black-2026",
+      "brand_id": "portee-goods",
+      "brand_name": "Portee Goods",
+      "brand_rank": 52,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sandal",
+      "model_name": "Portee Goods Kavana Sepatu Sandal Men Full Black",
+      "headline": "Portee Goods Kavana",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-13",
+      "summary": "Kavana Sepatu Sandal Men Full Black | Sepatu Sandal Outdoor Portee KavanaSandal Hybrid Portee Kavana – Tidak untuk naik gunung atau lari, tapi cocok untuk berbagai aktivitas sehari-hari. Ringan, kokoh, dan nyaman seharian. Cocok untuk nyusu",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/KAVANA_1_1753346143834.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/KAVANA_2_1753346143949.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/KAVANA_3_1753346144016.jpg"
+      ],
+      "materials": [
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 410.488",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.porteegoods.com/products/734296/kavana-sepatu-sandal-men-full-black",
+      "sources": [
+        {
+          "title": "Kavana Sepatu Sandal Men Full Black",
+          "publisher": "porteegoods.com",
+          "url": "https://www.porteegoods.com/products/734296/kavana-sepatu-sandal-men-full-black",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
+    },
+    {
+      "id": "portee-goods-oxford-captoe-brogues-black-leather-2026",
+      "brand_id": "portee-goods",
+      "brand_name": "Portee Goods",
+      "brand_rank": 52,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Portee Goods Oxford Captoe Brogues Black Leather",
+      "headline": "Portee Goods Oxford Captoe Brogues",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-13",
+      "summary": "Oxford Captoe Brogues Black Leather | *PRODUK YG KAMI KIRIM ADALAH PRODUK VARIASI MODEL DAN SIZE YG PEMBELI PILIH *MOHON SEBELUM CHECKOUT PERIKSA KEMBALI PILIHAN VARIASI DAN MODELNYA - Oxford Captoe Brogues Black - Genuine Pull Up Leather -",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/WHITE_oxford_captoe_brogues_black_web_1_1756802838571.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/WHITE_oxford_captoe_brogues_black_web_4_1756802838642.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/WHITE_oxford_captoe_brogues_black_web_2_1756802838703.jpg"
+      ],
+      "materials": [
+        "Full-Grain Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 859.058",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.porteegoods.com/products/734417/oxford-captoe-brogues-black-leather",
+      "sources": [
+        {
+          "title": "Oxford Captoe Brogues Black Leather",
+          "publisher": "porteegoods.com",
+          "url": "https://www.porteegoods.com/products/734417/oxford-captoe-brogues-black-leather",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "prabu-cipta-mastrotto-olive-2026",
@@ -2739,11 +2806,11 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
-      "id": "sepatu-johnson-johnson-johnson-x-solo-leveling-arise-white-2026",
+      "id": "sepatu-johnson-johnson-basic-lowcut-lc-black-mono-2026",
       "brand_id": "sepatu-johnson",
       "brand_name": "Johnson",
       "brand_rank": 61,
@@ -2751,24 +2818,143 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "Johnson JOHNSON X SOLO LEVELING - ARISE WHITE",
-      "headline": "Johnson X Solo Leveling Arise",
+      "model_name": "Johnson Basic LowCut (LC) Black Mono",
+      "headline": "Johnson Basic LowCut",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-12",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "JOHNSON - SNEAKERS JOHNSON X SOLO LEVELING - ARISE WHITE | JOHNSON X SOLO LEVELING - ARISE WHITELicensed Official Collaboration ©Solo Leveling Animation PartnersCLEAN VERSION HAS ARRIVED!Kalau Arise Black terlalu dark buat kamu, ini dia ver",
+      "discovered_at": "2026-12-13",
+      "summary": "Johnson Basic LowCut (LC) Black Mono | Sepatu Sekolah / Sneaker Johnson Basic Low Cut Black Mono ( Full Black) Brand: Johnson Art: Basic Low Cut Col : Full Black Size : 37-43 Material : Kanvas Sole: Rubber Sole, Foxing warna hitam Kondisi: ",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-822wi-mnb5buv8n75sd9resize_w450_nl_1781932545197.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-8224y-mglsmhmpkky0b4_1781932545252.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-8224z-mglsmhne9qfe94_1781932545282.webp"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98x-lnn7mjgdqjk75c_1758767511028.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98r-lnn7mjgdry4n41_1758767511137.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98y-lnn7mjgdtcp36d_1758767511214.jpeg"
+      ],
+      "materials": [
+        "Canvas",
+        "Vulcanized Rubber"
+      ],
+      "sizes_available": "EU 37 - 43",
+      "price_idr": "Rp 130.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.johnson.id/products/774497/johnson-basic-lowcut-(lc)-black-mono",
+      "sources": [
+        {
+          "title": "Johnson Basic LowCut (LC) Black Mono",
+          "publisher": "johnson.id",
+          "url": "https://www.johnson.id/products/774497/johnson-basic-lowcut-(lc)-black-mono",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        },
+        {
+          "title": "SEPATU SNEAKERS JOHNSON - STAR LOWCUT (LC) ALL BLACK",
+          "publisher": "johnson.id",
+          "url": "https://www.johnson.id/products/774102/sepatu-sneakers-johnson-__-star-lowcut-(lc)-all-black",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z",
+      "sizes_source": "official"
+    },
+    {
+      "id": "sepatu-johnson-johnson-galaxy-pro-lowcut-lc-2026",
+      "brand_id": "sepatu-johnson",
+      "brand_name": "Johnson",
+      "brand_rank": 61,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Johnson Galaxy Pro Lowcut (LC)",
+      "headline": "Johnson Galaxy Pro Lowcut",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-13",
+      "summary": "Johnson - Galaxy Pro Lowcut (LC) | Denim | Brand : Johnson Artikel : Galaxy Pro Lowcut Warna : Biru Denim Size : 36 - 45 Buatan : Indonesia Kondisi : 100% BARU Harga : Rp 270.000,- Packing Dus + Kertas Johnson + Silica Gel Bahan Upper : Den",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98x-lnwnw2n81ksm0a_1758767496918.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r992-lnwnw2n82yrte6_1758767496977.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r992-lnwnw2n81kd75a_1758767497086.jpeg"
+      ],
+      "materials": [
+        "EVA / Phylon",
+        "Vulcanized Rubber",
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": "EU 36 - 45",
+      "price_idr": "Rp 250.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.johnson.id/products/774433/johnson-__-galaxy-pro-lowcut-(lc)-%7C-denim",
+      "sources": [
+        {
+          "title": "Johnson - Galaxy Pro Lowcut (LC) | Denim",
+          "publisher": "johnson.id",
+          "url": "https://www.johnson.id/products/774433/johnson-__-galaxy-pro-lowcut-(lc)-%7C-denim",
+          "published_at": "2026-12-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z",
+      "sizes_source": "official"
+    },
+    {
+      "id": "sepatu-johnson-johnson-iota-black-2026",
+      "brand_id": "sepatu-johnson",
+      "brand_name": "Johnson",
+      "brand_rank": 61,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Johnson iota Black",
+      "headline": "Johnson iota",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-13",
+      "summary": "Sepatu Sneakers Wanita Johnson - iota Black | Art : iota Color : Black Upper : Vegan Leather + Transparent Ripstop Lining : Busa Lapis Jersey Insole : Johnson Comfort Foam Outsole : Phylon Outsole Size Chart 36 : 23,5 Cm 37 : 24 Cm 38 : 24,",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/c6bc422bbc1e01f561e08fe4ea3ebd79_1758767464965.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/988e1d350e9aa6fb45085c6f942e0f16_1758767465039.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/12a4bf8d25a49550d0ca5357fae3f815_1758767465146.jpeg"
       ],
       "materials": [
         "Synthetic / Vegan Leather",
-        "Canvas"
+        "Ripstop / Cordura / Nylon",
+        "EVA / Phylon"
       ],
       "sizes_available": null,
       "price_idr": "Rp 250.000",
@@ -2784,127 +2970,17 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.johnson.id/products/893275/johnson-__-sneakers-johnson-x-solo-leveling-__-arise-white",
+      "official_url": "https://www.johnson.id/products/774288/sepatu-sneakers-wanita-johnson-__-iota-black",
       "sources": [
         {
-          "title": "JOHNSON - SNEAKERS JOHNSON X SOLO LEVELING - ARISE WHITE",
+          "title": "Sepatu Sneakers Wanita Johnson - iota Black",
           "publisher": "johnson.id",
-          "url": "https://www.johnson.id/products/893275/johnson-__-sneakers-johnson-x-solo-leveling-__-arise-white",
+          "url": "https://www.johnson.id/products/774288/sepatu-sneakers-wanita-johnson-__-iota-black",
           "published_at": "2026-12-12",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
-    },
-    {
-      "id": "sepatu-johnson-johnson-omega-v-2-lowcut-lc-black-white-2026",
-      "brand_id": "sepatu-johnson",
-      "brand_name": "Johnson",
-      "brand_rank": 61,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Johnson OMEGA V.2 LOWCUT (LC) BLACK WHITE",
-      "headline": "Johnson Omega V.2 Lowcut",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "SEPATU SNEAKERS JOHNSON - OMEGA V.2 LOWCUT (LC) BLACK WHITE | Brand : Johnson Artikel : Omega V.2 Type : Lowcut Color : Black White Size : 36 - 45 Shoes Material: Upper : Vegan Premium Leather Lining : Busa Lapis Jersey Sole : TPR Premium I",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/COVER_OMEGA_V2_LOWjpg_1778838587713.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r992-ltawvkqixqus75_1758767418269.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98v-ltawvkqimiftf7_1758767418384.jpeg"
-      ],
-      "materials": [
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 45",
-      "price_idr": "Rp 325.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.johnson.id/products/774093/sepatu-sneakers-johnson-__-omega-v.2-lowcut-(lc)-black-white",
-      "sources": [
-        {
-          "title": "SEPATU SNEAKERS JOHNSON - OMEGA V.2 LOWCUT (LC) BLACK WHITE",
-          "publisher": "johnson.id",
-          "url": "https://www.johnson.id/products/774093/sepatu-sneakers-johnson-__-omega-v.2-lowcut-(lc)-black-white",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z",
-      "sizes_source": "official"
-    },
-    {
-      "id": "sepatu-johnson-johnson-spark-black-white-2026",
-      "brand_id": "sepatu-johnson",
-      "brand_name": "Johnson",
-      "brand_rank": 61,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Johnson SPARK BLACK WHITE",
-      "headline": "Johnson Spark",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "SEPATU SLIP ON JOHNSON - SPARK BLACK WHITE | Brand : Johnson Art : Spark Size : 36 - 40 Harga : 449.000 Material Upper : Kanvas Lining : Vegan Leather + Foam Sole : Phylon SIZE CHART SPARK 36 : 22,5 cm 37 : 23,5 cm 38 : 24,5 cm 39 : 25 cm 4",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7rasj-m4pp8ftron8j9b_1758767396416.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7rash-m4pp8ftr96rc38_1758767396498.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7rasi-m4pp8ftr96zn82_1758767396555.jpeg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Canvas",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 36 - 40",
-      "price_idr": "Rp 150.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.johnson.id/products/774014/sepatu-slip-on-johnson-__-spark-black-white",
-      "sources": [
-        {
-          "title": "SEPATU SLIP ON JOHNSON - SPARK BLACK WHITE",
-          "publisher": "johnson.id",
-          "url": "https://www.johnson.id/products/774014/sepatu-slip-on-johnson-__-spark-black-white",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z",
-      "sizes_source": "official"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "aerostreet-x-wd-willy-2026",
@@ -2953,7 +3029,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "mills-hypercharge-r26-2026",
@@ -3007,7 +3083,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "ortuseight-jogosala-2026",
@@ -3060,7 +3136,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "ortuseight-spring-2026",
@@ -3109,7 +3185,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "adorable-projects-alvita-flat-shoes-black-2026",
@@ -3162,7 +3238,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3227,7 +3303,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3243,10 +3319,10 @@
       "headline": "Arei Commando Hat Andes Arei Outdoorgear",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-10",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-12",
+      "sort_date": "2026-12-10",
       "discovered_at": "2026-12-12",
       "summary": "Kalo Areingers ada disini, tandanya Areingers Sudah Siap Chekout yaa, Sebelum Chekout, yuk Perhatikan Detail Produknya : Spesifikasi : – Bahan : Ripstop – Diameter : 58 cm – Tinggi : 8 cm – Panjang Visor : 6.5 cm Fitur : – Sirkulasi udara y",
       "images": [],
@@ -3273,18 +3349,11 @@
           "title": "Commando Hat Andes Arei Outdoorgear",
           "publisher": "areioutdoorgear.co.id",
           "url": "https://areioutdoorgear.co.id/product/commando-hat-andes/",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        },
-        {
-          "title": "Commando Hat Tarnac Arei Outdoorgear",
-          "publisher": "areioutdoorgear.co.id",
-          "url": "https://areioutdoorgear.co.id/product/commando-hat-tarnac-arei-outdoorgear/",
-          "published_at": "2026-12-12",
+          "published_at": "2026-12-10",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "carvil-machida-02-m-2026",
@@ -3338,7 +3407,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3393,7 +3462,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3455,7 +3524,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3517,7 +3586,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3579,7 +3648,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3627,7 +3696,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "league-mothra-w-white-living-coral-running-shoes-women-2026",
@@ -3689,7 +3758,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3752,7 +3821,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -3811,62 +3880,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
-    },
-    {
-      "id": "portee-goods-brussel-sandals-mules-2026",
-      "brand_id": "portee-goods",
-      "brand_name": "Portee Goods",
-      "brand_rank": 52,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Portee Goods Brussel Sandals Mules",
-      "headline": "Portee Goods Brussel",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Brussel Sandals Mules | Sandal Mules Pria Wanita Premium – Effortlessly Stylish & ComfortableMau tampil stylish tanpa harus mengorbankan kenyamanan?Brussel dari Portee hadir untuk kamu yang menyukai gaya simpel, elegan, dan effortless. Deng",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/2_1796567801489.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/2_1796567801742.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/1_1796567801713.jpg"
-      ],
-      "materials": [
-        "Suede / Nubuck",
-        "TPR / PVC"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 641.250",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.porteegoods.com/products/945089/brussel-sandals-mules",
-      "sources": [
-        {
-          "title": "Brussel Sandals Mules",
-          "publisher": "porteegoods.com",
-          "url": "https://www.porteegoods.com/products/945089/brussel-sandals-mules",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
     },
     {
       "id": "prabu-celia-brown-2026",
@@ -3926,11 +3941,11 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
-      "id": "the-little-things-she-needs-tltsn-the-little-things-she-needs-callie-sepatu-wanita-flat-shoes-sepa-2026",
+      "id": "the-little-things-she-needs-tltsn-the-little-things-she-needs-nora-sepatu-wanita-flat-shoes-sepatu-2026",
       "brand_id": "the-little-things-she-needs",
       "brand_name": "TLTSN",
       "brand_rank": 80,
@@ -3938,22 +3953,20 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "TLTSN The Little Things She Needs - CALLIE Sepatu Wanita Flat Shoes Sepatu Flat Ballerina ",
-      "headline": "TLTSN Callie",
+      "model_name": "TLTSN The Little Things She Needs - NORA Sepatu Wanita Flat Shoes Sepatu Flat Ballerina MA",
+      "headline": "TLTSN NORA",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-13",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
+      "sort_date": "2026-12-13",
+      "discovered_at": "2026-12-13",
       "summary": "The Little Things She Needs (TLTSN) is a women’s footwear brand specializing in comfortable and stylish flat shoes and ballerina flats. Established in 2009, TLTSN offers quality and affordable footwear designed for women of all ages and siz",
       "images": [
-        "https://tltsn.com/wp-content/uploads/2026/10/CALLIE-2.png"
+        "https://tltsn.com/wp-content/uploads/2026/10/NORA-1.png"
       ],
-      "materials": [
-        "Synthetic / Vegan Leather"
-      ],
+      "materials": [],
       "sizes_available": null,
       "price_idr": null,
       "metrics": {
@@ -3968,71 +3981,20 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://tltsn.com/shop/the-little-things-she-needs-callie-sepatu-wanita-flat-shoes-sepatu-flat-ballerina-black/",
+      "official_url": "https://tltsn.com/shop/the-little-things-she-needs-nora-sepatu-wanita-flat-shoes-sepatu-flat-ballerina-maroon/",
       "sources": [
         {
-          "title": "The Little Things She Needs - CALLIE Sepatu Wanita Flat Shoes Sepatu Flat Ballerina BLACK",
+          "title": "The Little Things She Needs - NORA Sepatu Wanita Flat Shoes Sepatu Flat Ballerina MAROON",
           "publisher": "tltsn.com",
-          "url": "https://tltsn.com/shop/the-little-things-she-needs-callie-sepatu-wanita-flat-shoes-sepatu-flat-ballerina-black/",
-          "published_at": "2026-12-12",
+          "url": "https://tltsn.com/shop/the-little-things-she-needs-nora-sepatu-wanita-flat-shoes-sepatu-flat-ballerina-maroon/",
+          "published_at": "2026-12-13",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
-      "id": "the-little-things-she-needs-tltsn-the-little-things-she-needs-miles-sepatu-sandal-wanita-brown-2026",
-      "brand_id": "the-little-things-she-needs",
-      "brand_name": "TLTSN",
-      "brand_rank": 80,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "TLTSN The Little Things She Needs - MILES Sepatu Sandal Wanita BROWN",
-      "headline": "TLTSN Miles",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "The Little Things She Needs is a fashion brand that specializes in comfortable stylish flat ballerina shoes for women. With a focus on empowering women of all ages and sizes, the brand has been providing good-quality, affordable footwear fo",
-      "images": [
-        "https://tltsn.com/wp-content/uploads/2026/09/ginee_20260903164327172_8427460249.jpeg"
-      ],
-      "materials": [
-        "Suede / Nubuck"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://tltsn.com/shop/the-little-things-she-needs-miles-sepatu-sandal-wanita-brown/",
-      "sources": [
-        {
-          "title": "The Little Things She Needs - MILES Sepatu Sandal Wanita BROWN",
-          "publisher": "tltsn.com",
-          "url": "https://tltsn.com/shop/the-little-things-she-needs-miles-sepatu-sandal-wanita-brown/",
-          "published_at": "2026-12-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
-    },
-    {
-      "id": "the-little-things-she-needs-tltsn-the-little-things-she-needs-paloma-flatshoes-sepatu-wanita-lime-2026",
+      "id": "the-little-things-she-needs-tltsn-the-little-things-she-needs-shin-online-exclusive-flatshoes-sepa-2026",
       "brand_id": "the-little-things-she-needs",
       "brand_name": "TLTSN",
       "brand_rank": 80,
@@ -4040,20 +4002,20 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "TLTSN The Little Things She Needs - PALOMA Flatshoes Sepatu Wanita LIME",
-      "headline": "TLTSN Paloma",
+      "model_name": "TLTSN The Little Things She Needs - SHIN [Online Exclusive] Flatshoes Sepatu Wanita BLACK",
+      "headline": "TLTSN SHIN",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-13",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
+      "sort_date": "2026-12-13",
+      "discovered_at": "2026-12-13",
       "summary": "The Little Things She Needs is a fashion brand that specializes in comfortable stylish flat ballerina shoes for women. With a focus on empowering women of all ages and sizes, the brand has been providing good-quality, affordable footwear fo",
       "images": [
-        "https://tltsn.com/wp-content/uploads/2026/09/ginee_20260903164418436_4574054960.jpeg",
-        "https://mail.tltsn.com/wp-content/uploads/2026/09/ginee_20260903164418436_4574054960.jpeg",
-        "https://tltsn.com/wp-content/uploads/2026/09/ginee_20260903165122794_1541896972.jpeg"
+        "https://tltsn.com/wp-content/uploads/2026/09/ginee_20260903153856349_0536010596-1.jpeg",
+        "https://mail.tltsn.com/wp-content/uploads/2026/09/ginee_20260903153856349_0536010596-1.jpeg",
+        "https://tltsn.com/wp-content/uploads/2026/09/ginee_20260902191421631_4223009978.jpeg"
       ],
       "materials": [
         "Synthetic / Vegan Leather"
@@ -4072,24 +4034,24 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://tltsn.com/shop/the-little-things-she-needs-aiko-flatshoes-sepatu-wanita-beige/",
+      "official_url": "https://tltsn.com/shop/the-little-things-she-needs-beth-online-exclusive-flatshoes-sepatu-wanita-black/",
       "sources": [
         {
-          "title": "The Little Things She Needs - AIKO Flatshoes Sepatu Wanita BEIGE",
+          "title": "The Little Things She Needs - BETH [Online Exclusive] Flatshoes Sepatu Wanita BLACK",
           "publisher": "tltsn.com",
-          "url": "https://tltsn.com/shop/the-little-things-she-needs-aiko-flatshoes-sepatu-wanita-beige/",
-          "published_at": "2026-12-12",
+          "url": "https://tltsn.com/shop/the-little-things-she-needs-beth-online-exclusive-flatshoes-sepatu-wanita-black/",
+          "published_at": "2026-12-13",
           "kind": "official"
         },
         {
-          "title": "The Little Things She Needs - PALOMA Flatshoes Sepatu Wanita COLAR",
+          "title": "The Little Things She Needs - SHIN [Online Exclusive] Flatshoes Sepatu Wanita BLACK",
           "publisher": "tltsn.com",
-          "url": "https://tltsn.com/shop/the-little-things-she-needs-paloma-flatshoes-sepatu-wanita-colar/",
-          "published_at": "2026-12-12",
+          "url": "https://tltsn.com/shop/the-little-things-she-needs-shin-online-exclusive-flatshoes-sepatu-wanita-black/",
+          "published_at": "2026-12-13",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "vivi-nici-grace-women-s-mules-2026",
@@ -4104,10 +4066,10 @@
       "headline": "VIVI NICI Grace Women's Mules",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-13",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-12",
+      "sort_date": "2026-12-13",
       "discovered_at": "2026-12-05",
       "summary": "VIVI NICI shoes are made for work and travel; their attractive design and comfortable materials make them perfect for everyday wear. VIVI NICI also comes in up-to-date color options. Suitable for every skin tone and available in a wide rang",
       "images": [
@@ -4138,18 +4100,18 @@
           "title": "VIVI NICI - Grace Women's Mules",
           "publisher": "vivinici.com",
           "url": "https://vivinici.com/products/vivi-nici-grace-sepatu-mules-wanita-hak-5-cm",
-          "published_at": "2026-12-12",
+          "published_at": "2026-12-13",
           "kind": "official"
         },
         {
           "title": "VIVI NICI - Mayden Women's Mules",
           "publisher": "vivinici.com",
           "url": "https://vivinici.com/products/vivi-nici-mayden-sepatu-mules-wanita-hak-5-cm",
-          "published_at": "2026-12-12",
+          "published_at": "2026-12-13",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "vivi-nici-x-zs-epona-2026",
@@ -4164,10 +4126,10 @@
       "headline": "VIVI NICI X ZS Epona",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-13",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-12",
+      "sort_date": "2026-12-13",
       "discovered_at": "2026-12-05",
       "summary": "VIVI NICI PRODUCT DESCRIPTION : Condition : 100% Brand New and High Quality Color : Sweet Corn / Milk Coffee / Black Solid / Clean White / Mauve Purple / Camel Beige Size : 36 - 41 Material : Synthetic leather Insole : PU (Polyurethane) Out",
       "images": [
@@ -4197,11 +4159,11 @@
           "title": "VIVI NICI X ZS - Epona",
           "publisher": "vivinici.com",
           "url": "https://vivinici.com/products/vivi-nici-x-zs-epona",
-          "published_at": "2026-12-12",
+          "published_at": "2026-12-13",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -4217,10 +4179,10 @@
       "headline": "VIVI NICI X ZS Harpy",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-13",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-12",
+      "sort_date": "2026-12-13",
       "discovered_at": "2026-12-05",
       "summary": "VIVI NICI shoes are made for work and travel; their attractive design and comfortable materials make them perfect for everyday wear. VIVI NICI also comes in up-to-date color options. Suitable for every skin tone and available in a wide rang",
       "images": [
@@ -4249,11 +4211,11 @@
           "title": "VIVI NICI X ZS - Harpy",
           "publisher": "vivinici.com",
           "url": "https://vivinici.com/products/vivi-nici-x-zs-harpy",
-          "published_at": "2026-12-12",
+          "published_at": "2026-12-13",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "910-yuza-hikehero-mid-abu-md-putih-gading-2026",
@@ -4307,7 +4269,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -4366,7 +4328,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -4423,7 +4385,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "briselblack-the-keeper-type-3-black-pull-up-cowhide-size-42-s-s-2026",
@@ -4474,7 +4436,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -4535,7 +4497,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -4589,114 +4551,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
-    },
-    {
-      "id": "jim-joker-pure-1bg-coffee-2026",
-      "brand_id": "jim-joker",
-      "brand_name": "Jim Joker",
-      "brand_rank": 40,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Jim Joker Pure 1BG Coffee",
-      "headline": "Jim Joker Pure 1BG",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-12",
-      "discovered_at": "2026-12-05",
-      "summary": "• Sepatu boots warna solid dengan aksen stitching • Nubuck leather upper • Insole sintetis • Outsole sintetis • Tali depan • Round toe Sepatu Jim Joker Pure 1BG merupakan sepatu boots dengan nuansa warna earthy yang di desain untuk kenyaman",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/cea5332d412b4033945d643d72b86701_e5535748-6fb6-4f40-b6a7-5135c502d180.jpg?v=1794450680",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/526739eccbcf4dde9f222947061fe8c0_7496f85c-60ef-44df-9da2-3297ecbd4d46.jpg?v=1794450680",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/1608fc9895f94efab0c5fb1b263e571d_b6aee223-ec3e-408e-bd04-6789cacc1c95.jpg?v=1794450680"
-      ],
-      "materials": [
-        "Suede / Nubuck"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 599.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 25.5,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jimjoker.co.id/products/jim-joker-pure-1bg-coffee",
-      "sources": [
-        {
-          "title": "Jim Joker Pure 1BG Coffee",
-          "publisher": "jimjoker.co.id",
-          "url": "https://jimjoker.co.id/products/jim-joker-pure-1bg-coffee",
-          "published_at": "2026-11-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
-    },
-    {
-      "id": "jim-joker-pure-2cg-black-2026",
-      "brand_id": "jim-joker",
-      "brand_name": "Jim Joker",
-      "brand_rank": 40,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Jim Joker Pure 2CG Black",
-      "headline": "Jim Joker Pure 2CG",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-12",
-      "discovered_at": "2026-12-05",
-      "summary": "• Sneaker kulit detail sole kontras • Nubuck leather upper • Insole tekstil • Rubber outsole • Tali depan • Round toe Sepatu Jim Joker Pure 2CG merupakan sepatu casual dari material Nubuck Leather dengan detail stitching warna senada yang c",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/72693412358240638546ca8e7dbd47a5_7979b17b-b0fd-4bdc-814f-f6355f916c43.jpg?v=1794450988",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/16b8cdc982404e9ba2c7013661c6fe50_356227ff-1d6d-4466-a65b-290f5eed16d9.jpg?v=1794450988",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/b057be26e18d4827a3c9beed4590564b_a628509e-fd63-4654-8f24-e71fc4ec8e39.jpg?v=1794450988"
-      ],
-      "materials": [
-        "Suede / Nubuck"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 489.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 25.5,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jimjoker.co.id/products/jim-joker-pure-2cg-black",
-      "sources": [
-        {
-          "title": "Jim Joker Pure 2CG Black",
-          "publisher": "jimjoker.co.id",
-          "url": "https://jimjoker.co.id/products/jim-joker-pure-2cg-black",
-          "published_at": "2026-11-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-12T16:58:03Z"
     },
     {
       "id": "league-kinetic-w-white-azalea-pink-running-shoe-women-2026",
@@ -4758,7 +4614,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -4809,7 +4665,7 @@
           "kind": "news"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "league-fothra-m-green-pale-aqua-running-shoe-men-2026",
@@ -4864,7 +4720,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -4918,7 +4774,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -4974,7 +4830,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5029,8 +4885,114 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
+    },
+    {
+      "id": "jim-joker-pure-1bg-coffee-2026",
+      "brand_id": "jim-joker",
+      "brand_name": "Jim Joker",
+      "brand_rank": 40,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Jim Joker Pure 1BG Coffee",
+      "headline": "Jim Joker Pure 1BG",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-12",
+      "discovered_at": "2026-12-05",
+      "summary": "• Sepatu boots warna solid dengan aksen stitching • Nubuck leather upper • Insole sintetis • Outsole sintetis • Tali depan • Round toe Sepatu Jim Joker Pure 1BG merupakan sepatu boots dengan nuansa warna earthy yang di desain untuk kenyaman",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/cea5332d412b4033945d643d72b86701_e5535748-6fb6-4f40-b6a7-5135c502d180.jpg?v=1794450680",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/526739eccbcf4dde9f222947061fe8c0_7496f85c-60ef-44df-9da2-3297ecbd4d46.jpg?v=1794450680",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/1608fc9895f94efab0c5fb1b263e571d_b6aee223-ec3e-408e-bd04-6789cacc1c95.jpg?v=1794450680"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 599.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jimjoker.co.id/products/jim-joker-pure-1bg-coffee",
+      "sources": [
+        {
+          "title": "Jim Joker Pure 1BG Coffee",
+          "publisher": "jimjoker.co.id",
+          "url": "https://jimjoker.co.id/products/jim-joker-pure-1bg-coffee",
+          "published_at": "2026-11-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
+    },
+    {
+      "id": "jim-joker-pure-2cg-black-2026",
+      "brand_id": "jim-joker",
+      "brand_name": "Jim Joker",
+      "brand_rank": 40,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Jim Joker Pure 2CG Black",
+      "headline": "Jim Joker Pure 2CG",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-12",
+      "discovered_at": "2026-12-05",
+      "summary": "• Sneaker kulit detail sole kontras • Nubuck leather upper • Insole tekstil • Rubber outsole • Tali depan • Round toe Sepatu Jim Joker Pure 2CG merupakan sepatu casual dari material Nubuck Leather dengan detail stitching warna senada yang c",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/72693412358240638546ca8e7dbd47a5_7979b17b-b0fd-4bdc-814f-f6355f916c43.jpg?v=1794450988",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/16b8cdc982404e9ba2c7013661c6fe50_356227ff-1d6d-4466-a65b-290f5eed16d9.jpg?v=1794450988",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/b057be26e18d4827a3c9beed4590564b_a628509e-fd63-4654-8f24-e71fc4ec8e39.jpg?v=1794450988"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 489.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jimjoker.co.id/products/jim-joker-pure-2cg-black",
+      "sources": [
+        {
+          "title": "Jim Joker Pure 2CG Black",
+          "publisher": "jimjoker.co.id",
+          "url": "https://jimjoker.co.id/products/jim-joker-pure-2cg-black",
+          "published_at": "2026-11-12",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "junkard-chelsea-zipper-2026",
@@ -5091,7 +5053,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "nappa-milano-ruche-loafers-coffee-2026",
@@ -5152,7 +5114,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5215,7 +5177,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5270,7 +5232,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5333,7 +5295,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "aza-by-jackson-ad3-basketball-shoes-bangka-belitung-2026",
@@ -5393,7 +5355,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5448,7 +5410,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5507,7 +5469,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5561,7 +5523,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "spotec-tennis-court-pro-white-blue-2026",
@@ -5623,7 +5585,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5678,7 +5640,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     },
     {
       "id": "txture-2026-3",
@@ -5731,7 +5693,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5783,7 +5745,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5838,7 +5800,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z",
+      "last_updated": "2026-12-12T18:56:22Z",
       "sizes_source": "official"
     },
     {
@@ -5892,7 +5854,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-12T16:58:03Z"
+      "last_updated": "2026-12-12T18:56:22Z"
     }
   ]
 }
