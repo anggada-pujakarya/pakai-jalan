@@ -1,134 +1,77 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-14",
-  "crawl_count_today": 2,
+  "crawl_count_today": 3,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-13T20:47:44Z",
+  "last_crawl_at": "2026-12-13T23:06:19Z",
   "last_crawl_date_local": "2026-12-14",
-  "duration_seconds": 206.5,
-  "degraded_run": false,
+  "duration_seconds": 676.8,
+  "degraded_run": true,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 81,
-    "brand_site_candidates": 220,
-    "news_candidates": 31,
-    "feed_items": 104,
+    "rss_items": 0,
+    "brand_site_candidates": 216,
+    "news_candidates": 0,
+    "feed_items": 97,
     "other_local_items": 27,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 2,
-    "pending_review": 1,
+    "carried_over": 16,
+    "pending_review": 0,
     "rejections": {
-      "no identifiable brand": 18,
-      "listicle / roundup": 12,
-      "no footwear context": 12,
-      "no release/model signal": 7,
-      "news title, no shoe model": 3,
-      "brand not in headline": 2,
-      "blocklisted primary brand": 2,
       "blocklisted brand in product title": 1
     },
     "validation_errors": []
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 79,
-      "article_extractor.errors": 6,
-      "article_extractor.ok": 1,
-      "article_extractor.requests": 6,
-      "article_extractor.title_mismatch": 1,
-      "article_extractor_retry.errors": 5,
-      "article_extractor_retry.requests": 4,
-      "brand_crawler.candidates": 221,
+      "brand_crawler.candidates": 217,
       "brand_feed.requests": 4,
-      "brand_listing.errors": 2,
-      "brand_listing.requests": 16,
+      "brand_listing.errors": 4,
+      "brand_listing.requests": 14,
       "brand_logo.found": 100,
-      "brand_page.requests": 115,
-      "brand_shopify.errors": 29,
+      "brand_page.requests": 109,
+      "brand_shopify.errors": 30,
       "brand_shopify.non_footwear": 56,
-      "brand_shopify.not_json": 5,
+      "brand_shopify.not_json": 4,
       "brand_shopify.probe_miss": 29,
       "brand_shopify.products": 219,
-      "brand_shopify.requests": 62,
-      "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 85,
-      "brand_sitemap.requests": 81,
+      "brand_shopify.requests": 60,
+      "brand_sitemap.errors": 30,
+      "brand_sitemap.pages": 81,
+      "brand_sitemap.requests": 79,
       "brand_woo.products": 52,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
       "brand_wp.posts": 0,
       "brand_wp.requests": 12,
-      "enrich.articles": 4,
-      "enrich.queries": 9,
-      "gnews_decoder.cache_hit": 85,
-      "gnews_decoder.library_ok": 1,
-      "google_news_rss.dropped_duplicate": 23,
-      "google_news_rss.dropped_old": 980,
-      "google_news_rss.items": 1113,
+      "enrich.queries": 0,
+      "google_news_rss.errors": 25,
+      "google_news_rss.items": 0,
       "google_news_rss.queries": 54,
-      "google_news_rss.requests": 63,
-      "pipeline.clusters": 168,
+      "google_news_rss.requests": 25,
+      "google_news_rss.skipped_deadline": 1,
+      "pipeline.clusters": 142,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 188
+      "suggest.requests": 160
     },
     "top_errors": {
-      "article_extractor": [
-        {
-          "message": "HTTP 403 www.ayobandung.com",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 rri.co.id",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 www.unpad.ac.id",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 validnews.id",
-          "count": 1
-        },
-        {
-          "message": "ValueError",
-          "count": 1
-        },
-        {
-          "message": "ConnectionError www.detik.com",
-          "count": 1
-        }
-      ],
-      "article_extractor_retry": [
-        {
-          "message": "HTTP 403 www.unpad.ac.id",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 rri.co.id",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 www.ayobandung.com",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 validnews.id",
-          "count": 1
-        },
-        {
-          "message": "ConnectionError www.detik.com",
-          "count": 1
-        }
-      ],
       "brand_listing": [
         {
           "message": "ConnectionError www.ortuseight.com",
           "count": 2
+        },
+        {
+          "message": "ConnectionError www.neckermann.co.id",
+          "count": 1
+        },
+        {
+          "message": "ConnectTimeout www.lavio.id",
+          "count": 1
         }
       ],
       "brand_shopify": [
@@ -195,6 +138,12 @@
         {
           "message": "HTTP 404 petrova.co.id",
           "count": 1
+        }
+      ],
+      "google_news_rss": [
+        {
+          "message": "HTTP 503 news.google.com",
+          "count": 25
         }
       ]
     }
