@@ -1,30 +1,30 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-14",
-  "crawl_count_today": 1,
+  "crawl_count_today": 2,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-13T18:59:43Z",
+  "last_crawl_at": "2026-12-13T20:47:44Z",
   "last_crawl_date_local": "2026-12-14",
-  "duration_seconds": 230.2,
+  "duration_seconds": 206.5,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 82,
-    "brand_site_candidates": 218,
-    "news_candidates": 33,
+    "rss_items": 81,
+    "brand_site_candidates": 220,
+    "news_candidates": 31,
     "feed_items": 104,
-    "other_local_items": 28,
+    "other_local_items": 27,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
     "carried_over": 2,
     "pending_review": 1,
     "rejections": {
       "no identifiable brand": 18,
-      "no footwear context": 13,
       "listicle / roundup": 12,
-      "no release/model signal": 6,
+      "no footwear context": 12,
+      "no release/model signal": 7,
       "news title, no shoe model": 3,
       "brand not in headline": 2,
       "blocklisted primary brand": 2,
@@ -34,14 +34,14 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 82,
+      "article_extractor.cache_hit": 79,
       "article_extractor.errors": 6,
       "article_extractor.ok": 1,
-      "article_extractor.requests": 7,
-      "article_extractor.title_mismatch": 3,
-      "article_extractor_retry.errors": 4,
+      "article_extractor.requests": 6,
+      "article_extractor.title_mismatch": 1,
+      "article_extractor_retry.errors": 5,
       "article_extractor_retry.requests": 4,
-      "brand_crawler.candidates": 219,
+      "brand_crawler.candidates": 221,
       "brand_feed.requests": 4,
       "brand_listing.errors": 2,
       "brand_listing.requests": 16,
@@ -52,42 +52,38 @@
       "brand_shopify.not_json": 5,
       "brand_shopify.probe_miss": 29,
       "brand_shopify.products": 219,
-      "brand_shopify.requests": 61,
+      "brand_shopify.requests": 62,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 83,
-      "brand_sitemap.requests": 80,
+      "brand_sitemap.pages": 85,
+      "brand_sitemap.requests": 81,
       "brand_woo.products": 52,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
       "brand_wp.posts": 0,
-      "brand_wp.requests": 11,
-      "enrich.articles": 6,
+      "brand_wp.requests": 12,
+      "enrich.articles": 4,
       "enrich.queries": 9,
-      "gnews_decoder.cache_hit": 88,
+      "gnews_decoder.cache_hit": 85,
       "gnews_decoder.library_ok": 1,
       "google_news_rss.dropped_duplicate": 23,
-      "google_news_rss.dropped_old": 982,
-      "google_news_rss.items": 1116,
+      "google_news_rss.dropped_old": 980,
+      "google_news_rss.items": 1113,
       "google_news_rss.queries": 54,
       "google_news_rss.requests": 63,
-      "pipeline.clusters": 165,
+      "pipeline.clusters": 168,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 189
+      "suggest.requests": 188
     },
     "top_errors": {
       "article_extractor": [
         {
-          "message": "ValueError",
-          "count": 2
-        },
-        {
-          "message": "HTTP 403 rri.co.id",
+          "message": "HTTP 403 www.ayobandung.com",
           "count": 1
         },
         {
-          "message": "HTTP 403 www.ayobandung.com",
+          "message": "HTTP 403 rri.co.id",
           "count": 1
         },
         {
@@ -96,6 +92,14 @@
         },
         {
           "message": "HTTP 403 validnews.id",
+          "count": 1
+        },
+        {
+          "message": "ValueError",
+          "count": 1
+        },
+        {
+          "message": "ConnectionError www.detik.com",
           "count": 1
         }
       ],
@@ -105,15 +109,19 @@
           "count": 1
         },
         {
-          "message": "HTTP 403 www.ayobandung.com",
-          "count": 1
-        },
-        {
           "message": "HTTP 403 rri.co.id",
           "count": 1
         },
         {
+          "message": "HTTP 403 www.ayobandung.com",
+          "count": 1
+        },
+        {
           "message": "HTTP 403 validnews.id",
+          "count": 1
+        },
+        {
+          "message": "ConnectionError www.detik.com",
           "count": 1
         }
       ],
@@ -167,11 +175,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 400 sagarabootmaker.com",
+          "message": "HTTP 404 www.apboots.id",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.apboots.id",
+          "message": "HTTP 400 sagarabootmaker.com",
           "count": 1
         }
       ],
@@ -185,7 +193,7 @@
           "count": 1
         },
         {
-          "message": "ConnectionError petrova.co.id",
+          "message": "HTTP 404 petrova.co.id",
           "count": 1
         }
       ]
