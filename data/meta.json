@@ -1,27 +1,27 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-13",
-  "crawl_count_today": 4,
+  "crawl_count_today": 5,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-13T01:21:50Z",
+  "last_crawl_at": "2026-12-13T03:37:06Z",
   "last_crawl_date_local": "2026-12-13",
-  "duration_seconds": 205.5,
+  "duration_seconds": 199.6,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
     "rss_items": 91,
-    "brand_site_candidates": 223,
-    "news_candidates": 32,
-    "feed_items": 104,
-    "other_local_items": 27,
+    "brand_site_candidates": 220,
+    "news_candidates": 33,
+    "feed_items": 105,
+    "other_local_items": 25,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
     "carried_over": 2,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 19,
+      "no footwear context": 18,
       "no identifiable brand": 18,
       "listicle / roundup": 13,
       "no release/model signal": 8,
@@ -34,13 +34,14 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 83,
+      "article_extractor.cache_hit": 81,
       "article_extractor.errors": 15,
-      "article_extractor.requests": 13,
+      "article_extractor.ok": 1,
+      "article_extractor.requests": 16,
       "article_extractor.title_mismatch": 3,
-      "article_extractor_retry.errors": 12,
+      "article_extractor_retry.errors": 13,
       "article_extractor_retry.requests": 13,
-      "brand_crawler.candidates": 224,
+      "brand_crawler.candidates": 221,
       "brand_feed.requests": 4,
       "brand_listing.errors": 2,
       "brand_listing.requests": 16,
@@ -54,7 +55,7 @@
       "brand_shopify.products": 219,
       "brand_shopify.requests": 61,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 88,
+      "brand_sitemap.pages": 85,
       "brand_sitemap.requests": 81,
       "brand_woo.products": 52,
       "brand_woo.requests": 16,
@@ -63,17 +64,18 @@
       "brand_wp.requests": 12,
       "enrich.articles": 5,
       "enrich.queries": 7,
-      "gnews_decoder.cache_hit": 97,
-      "google_news_rss.dropped_duplicate": 30,
-      "google_news_rss.dropped_old": 981,
+      "gnews_decoder.cache_hit": 96,
+      "gnews_decoder.library_ok": 1,
+      "google_news_rss.dropped_duplicate": 28,
+      "google_news_rss.dropped_old": 984,
       "google_news_rss.items": 1129,
       "google_news_rss.queries": 54,
       "google_news_rss.requests": 61,
-      "pipeline.clusters": 165,
+      "pipeline.clusters": 164,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 190
+      "suggest.requests": 186
     },
     "top_errors": {
       "article_extractor": [
@@ -112,11 +114,11 @@
           "count": 3
         },
         {
-          "message": "HTTP 403 www.genpi.co",
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 www.genpi.co",
           "count": 1
         },
         {
@@ -146,15 +148,15 @@
           "count": 1
         },
         {
+          "message": "HTTP 404 www.eigeradventure.com",
+          "count": 1
+        },
+        {
           "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
           "message": "HTTP 404 aerostreet.co.id",
-          "count": 1
-        },
-        {
-          "message": "HTTP 404 sepatucompass.com",
           "count": 1
         },
         {
