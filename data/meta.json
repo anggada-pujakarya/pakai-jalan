@@ -1,30 +1,30 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-13",
-  "crawl_count_today": 8,
+  "crawl_count_today": 9,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-13T09:39:23Z",
+  "last_crawl_at": "2026-12-13T11:10:38Z",
   "last_crawl_date_local": "2026-12-13",
-  "duration_seconds": 244.0,
+  "duration_seconds": 201.9,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
     "rss_items": 83,
-    "brand_site_candidates": 216,
-    "news_candidates": 31,
-    "feed_items": 100,
-    "other_local_items": 25,
+    "brand_site_candidates": 214,
+    "news_candidates": 30,
+    "feed_items": 104,
+    "other_local_items": 22,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 2,
+    "carried_over": 3,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 17,
       "no identifiable brand": 17,
+      "no footwear context": 16,
       "listicle / roundup": 12,
-      "no release/model signal": 6,
+      "no release/model signal": 7,
       "news title, no shoe model": 3,
       "brand not in headline": 2,
       "blocklisted primary brand": 2,
@@ -34,51 +34,58 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 83,
+      "article_extractor.cache_hit": 81,
       "article_extractor.errors": 7,
-      "article_extractor.requests": 7,
+      "article_extractor.ok": 1,
+      "article_extractor.requests": 8,
       "article_extractor.title_mismatch": 3,
       "article_extractor_retry.errors": 5,
       "article_extractor_retry.requests": 5,
-      "brand_crawler.candidates": 217,
+      "brand_crawler.candidates": 215,
       "brand_feed.requests": 4,
-      "brand_listing.errors": 3,
-      "brand_listing.requests": 15,
+      "brand_listing.errors": 2,
+      "brand_listing.requests": 16,
       "brand_logo.found": 100,
-      "brand_page.requests": 109,
-      "brand_shopify.errors": 30,
+      "brand_page.errors": 3,
+      "brand_page.requests": 115,
+      "brand_shopify.errors": 28,
       "brand_shopify.non_footwear": 56,
       "brand_shopify.not_json": 5,
-      "brand_shopify.probe_miss": 30,
+      "brand_shopify.probe_miss": 28,
       "brand_shopify.products": 219,
-      "brand_shopify.requests": 62,
-      "brand_sitemap.errors": 29,
-      "brand_sitemap.pages": 81,
-      "brand_sitemap.requests": 80,
+      "brand_shopify.requests": 61,
+      "brand_sitemap.errors": 28,
+      "brand_sitemap.pages": 79,
+      "brand_sitemap.requests": 81,
       "brand_woo.products": 52,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
       "brand_wp.posts": 0,
       "brand_wp.requests": 12,
-      "enrich.articles": 6,
-      "enrich.queries": 9,
-      "gnews_decoder.cache_hit": 90,
-      "google_news_rss.dropped_duplicate": 25,
-      "google_news_rss.dropped_old": 978,
-      "google_news_rss.items": 1114,
+      "enrich.articles": 5,
+      "enrich.queries": 8,
+      "gnews_decoder.cache_hit": 88,
+      "gnews_decoder.library_ok": 1,
+      "google_news_rss.dropped_duplicate": 26,
+      "google_news_rss.dropped_old": 975,
+      "google_news_rss.items": 1110,
       "google_news_rss.queries": 54,
-      "google_news_rss.requests": 63,
-      "pipeline.clusters": 160,
+      "google_news_rss.requests": 62,
+      "pipeline.clusters": 157,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 182
+      "suggest.requests": 181
     },
     "top_errors": {
       "article_extractor": [
         {
           "message": "ValueError",
           "count": 2
+        },
+        {
+          "message": "HTTP 403 www.ayobandung.com",
+          "count": 1
         },
         {
           "message": "HTTP 403 twaslnews1.twaslnews.com",
@@ -90,10 +97,6 @@
         },
         {
           "message": "HTTP 403 www.unpad.ac.id",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 www.ayobandung.com",
           "count": 1
         },
         {
@@ -103,19 +106,19 @@
       ],
       "article_extractor_retry": [
         {
-          "message": "HTTP 403 twaslnews1.twaslnews.com",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 www.ayobandung.com",
-          "count": 1
-        },
-        {
           "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
+          "message": "HTTP 403 twaslnews1.twaslnews.com",
+          "count": 1
+        },
+        {
           "message": "HTTP 403 rri.co.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 www.ayobandung.com",
           "count": 1
         },
         {
@@ -127,10 +130,12 @@
         {
           "message": "ConnectionError www.ortuseight.com",
           "count": 2
-        },
+        }
+      ],
+      "brand_page": [
         {
-          "message": "ConnectTimeout www.lavio.id",
-          "count": 1
+          "message": "HTTP 404 hijacksandals.com",
+          "count": 3
         }
       ],
       "brand_shopify": [
@@ -173,7 +178,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 404 www.apboots.id",
           "count": 1
         },
         {
@@ -181,7 +186,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.apboots.id",
+          "message": "HTTP 404 fladeo.co.id",
           "count": 1
         }
       ],
