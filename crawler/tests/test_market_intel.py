@@ -221,3 +221,9 @@ def test_shopify_store_with_memory(tmp_path):
     assert not any("Cap" in n or "Jersey" in n for n in names)  # not footwear
     bundle = next(c for n, c in names.items() if "Bundle" in n)
     assert bundle.promo and bundle.promo_kind == "BUNDLE" and bundle.store_release is False
+
+
+def test_city_sale_with_mall_event_word_is_a_deal():
+    assert classify_article("Promo Akhir Tahun, BUCCHERI Palangka Raya Beri Cashback hingga Rp 500 Ribu",
+                            "Pameran di mall berlangsung hingga 3 Januari", has_model=False) == "deal"
+    assert classify_article("Kanky rilis NXT terbaru, diskon 10% hari pertama", "", has_model=True) == "product"

@@ -515,6 +515,9 @@ class Crawler:
         catalog_names = self.catalog.names(brand_id)
         prices = []
         for m in re.finditer(r"rp\.?\s*[\d.]{5,}", text, re.I):
+            before = text[max(0, m.start() - 30):m.start()].lower()
+            if re.search(r"cash\s*back|potongan|diskon|voucher|hemat|belanja|minimal|min\.|hadiah|senilai", before):
+                continue  # deal terms, not a shoe price
             p = self.miner.extract_price_idr(m.group(0))
             if p and p not in prices:
                 prices.append(p)
@@ -523,7 +526,8 @@ class Crawler:
             url=url, publisher=(it.publisher if it is not None else domain(url)) or domain(url),
             published=published, tier=tier, type_code=et[0], type_label=et[1], date_label=label, start=start, end=end,
             places=locations(text), featured=featured_products(text, prefix, catalog_names, bw),
-            partners=partners(text, bw), deal=promo_details(text)[1], prices=prices[:3],
+            partners=partners(text, bw), deal=promo_details(text)[1],
+            prices=prices[:3] if kind == "event" else [],
             images=self.miner.pick_images(images), spotted=spotted,
         ))
         self.health.inc(f"news.{kind}s")
@@ -772,8 +776,8 @@ class Crawler:
             store = "official" in kinds
             mine = bool(kinds & {"spotted", "reference"})
             imgs = list(it.get("images") or [])
-            if not store and not mine and not imgs:
-                self._reject("news card without any photo")
+            if not mine and not imgs:
+                self._reject("card without any photo")
                 continue
             if self.vision.available and imgs:
                 verdict = self.vision.verdict(imgs)
@@ -826,6 +830,19 @@ class Crawler:
             ):
                 tag = builder.item_tag(it.get("status"), False)
             it["tag"] = tag
+        # one card per shoe: colourways listed as separate store products share a headline
+        seen_heads: set[tuple[str, str]] = set()
+        unique = []
+        for it in sorted(items, key=lambda i: -((i.get("metrics") or {}).get("hot_score") or 0)):
+            key = (it.get("brand_id"), (it.get("headline") or "").lower())
+            brand = self.registry.get(it.get("brand_id"))
+            bare = brand is not None and key[1].strip() in {brand.display_prefix.lower(), brand.short_name.lower()}
+            if key in seen_heads or bare:
+                self._reject("duplicate colourway / no model name")
+                continue
+            seen_heads.add(key)
+            unique.append(it)
+        items = unique
         for it in items:
             it["confidence"] = self.confidence(it)
         missing = sorted({it["brand_id"] for it in items if not it.get("sizes_available")})

@@ -180,8 +180,13 @@ def event_type(text: str) -> tuple[str, str] | None:
 def classify_article(title: str, body: str, has_model: bool) -> str:
     """'event' | 'deal' | 'product'. Product = about a specific shoe (needs a valid model name)."""
     lead = f"{title}. {body[:1200]}"
-    et = event_type(title) or (event_type(lead) if EVENT_VERBS.search(lead) else None)
+    title_event = event_type(title)
     kind, _ = promo_details(title)
+    if kind and not title_event:
+        # "BUCCHERI Makassar tawarkan cashback & diskon 50%": a sale, even when held at a mall event
+        launch = re.search(r"\b(rilis|luncur\w*|launch\w*|terbaru|new\s+release)\b", title, re.I)
+        return "product" if (has_model and launch) else "deal"
+    et = title_event or (event_type(lead) if EVENT_VERBS.search(lead) else None)
     if et and et[0] in ("LAUNCH_EVENT", "POPUP", "EXHIBITION", "STORE_OPENING", "COMMUNITY", "AMBASSADOR"):
         # "Ortuseight luncurkan Jogosala" is a product; "Ortuseight gelar launching event Jogosala di PIM" is an event
         if not (has_model and not event_type(title) and et[0] != "LAUNCH_EVENT"):

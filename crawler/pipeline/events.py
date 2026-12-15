@@ -15,6 +15,7 @@ DEAL_KEEP_DAYS = 21
 MERGE_WINDOW_DAYS = 21
 MAX_EVENTS = 80
 MAX_DEALS = 60
+RULES = 2  # records made by older rules are rebuilt from scratch
 
 
 def _id(*parts: str) -> str:
@@ -88,6 +89,8 @@ def build(sightings: list[EventSighting], previous: dict, *, image_filter=None) 
     groups: list[dict] = []
     prev = (previous.get("events") or []) + (previous.get("deals") or [])
     for rec in prev:  # carry over, re-merged with new sightings below
+        if rec.get("rules") != RULES:
+            continue
         rec = dict(rec)
         rec["sources"] = list(rec.get("sources") or [])
         groups.append(rec)
@@ -148,6 +151,7 @@ def build(sightings: list[EventSighting], previous: dict, *, image_filter=None) 
         g["status"] = "UPCOMING" if upcoming else ("ONGOING" if g.get("end") and (days_ago(g["end"]) or 0) <= 0 else "PAST"
                                                    if g.get("end") and (days_ago(g["end"]) or 0) > 0 else "REPORTED")
         g["sort_date"] = g.get("start") or g.get("last_seen") or today_jakarta().isoformat()
+        g["rules"] = RULES
         (deals if g["kind"] == "deal" else events).append(g)
     events.sort(key=lambda g: (g["status"] != "UPCOMING", g["status"] != "ONGOING", -(len(g["sources"]))), reverse=False)
     events.sort(key=lambda g: g["sort_date"], reverse=True)
