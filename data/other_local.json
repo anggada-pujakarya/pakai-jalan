@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T16:58:41Z",
+  "generated_at": "2026-12-15T17:03:24Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
@@ -61,7 +61,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -121,11 +121,211 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 72.5
+    },
+    {
+      "id": "nokha-yuki-milky-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Yuki Milky",
+      "headline": "Nokha Yuki Milky",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-12",
+      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/yuki-milky/",
+      "sources": [
+        {
+          "title": "Yuki Milky",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/yuki-milky/",
+          "published_at": "2026-12-12",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T17:02:37Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-smatra-royal-blue-men-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Smatra Royal Blue Men",
+      "headline": "Nokha Smatra Royal",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-15",
+      "summary": "Smatra adalah sneakers bertali dengan uppers yang memiliki berbagai pilihan warna multitone. Sneakers ini ringan dan empuk, cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Smatra Sneakers : Upper: Vegan Lea",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/smatra-royal-blue-men/",
+      "sources": [
+        {
+          "title": "Smatra Royal Blue Men",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/smatra-royal-blue-men/",
+          "published_at": "2026-12-12",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Smatra Royal Brown Men",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/smatra-royal-brown-men-2/",
+          "published_at": "2026-12-12",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T17:02:37Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-smatra-origin-men-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Smatra Origin Men",
+      "headline": "Nokha Smatra Origin",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-15",
+      "summary": "Smatra adalah sneakers bertali dengan uppers yang memiliki berbagai pilihan warna multitone. Sneakers ini ringan dan empuk, cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Smatra Sneakers : Upper: Vegan Lea",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ORIGIN-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ORIGIN-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ORIGIN-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/smatra-origin-men/",
+      "sources": [
+        {
+          "title": "Smatra Origin Men",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/smatra-origin-men/",
+          "published_at": "2026-12-12",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T17:02:37Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
     },
     {
       "id": "shaddy-sora-pine-2026",
@@ -490,206 +690,6 @@
       "other_score": 62.0
     },
     {
-      "id": "nokha-yuki-milky-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Yuki Milky",
-      "headline": "Nokha Yuki Milky",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/yuki-milky/",
-      "sources": [
-        {
-          "title": "Yuki Milky",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/yuki-milky/",
-          "published_at": "2026-12-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:57:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-smatra-royal-blue-men-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Smatra Royal Blue Men",
-      "headline": "Nokha Smatra Royal",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-15",
-      "summary": "Smatra adalah sneakers bertali dengan uppers yang memiliki berbagai pilihan warna multitone. Sneakers ini ringan dan empuk, cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Smatra Sneakers : Upper: Vegan Lea",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 39 - 44",
-      "price_idr": "Rp 419.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/smatra-royal-blue-men/",
-      "sources": [
-        {
-          "title": "Smatra Royal Blue Men",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/smatra-royal-blue-men/",
-          "published_at": "2026-12-12",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Smatra Royal Brown Men",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/smatra-royal-brown-men-2/",
-          "published_at": "2026-12-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:57:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-smatra-origin-men-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Smatra Origin Men",
-      "headline": "Nokha Smatra Origin",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-15",
-      "summary": "Smatra adalah sneakers bertali dengan uppers yang memiliki berbagai pilihan warna multitone. Sneakers ini ringan dan empuk, cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Smatra Sneakers : Upper: Vegan Lea",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ORIGIN-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ORIGIN-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ORIGIN-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 39 - 44",
-      "price_idr": "Rp 419.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/smatra-origin-men/",
-      "sources": [
-        {
-          "title": "Smatra Origin Men",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/smatra-origin-men/",
-          "published_at": "2026-12-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:57:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
       "id": "andre-anthony-como-pull-up-dark-brown-2026",
       "brand_id": "andre-anthony",
       "brand_name": "Andre Anthony",
@@ -743,7 +743,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -805,7 +805,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -874,7 +874,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -944,7 +944,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1004,7 +1004,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1074,7 +1074,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1145,7 +1145,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1208,7 +1208,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1271,206 +1271,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "vaia-carsa-70-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "VAIA Carsa 70 MM",
-      "headline": "VAIA Carsa 70 MM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-16",
-      "discovered_at": "2026-12-15",
-      "summary": "Carsa Pumps embodies feminine elegance with a refined, sophisticated silhouette. Crafted from genuine leather and delicate mesh, the pointed-toe design is elevated by subtle premium bead detailing, creating a graceful statement without feel",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa4.jpg?v=1792143528",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa5.jpg?v=1792143528",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa1.jpg?v=1792143528"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Engineered Mesh / Knit",
-        "Suede / Nubuck"
-      ],
-      "sizes_available": "EU 36 - 42",
-      "price_idr": "Rp 1.105.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://vaia.co.id/products/carsa-70-mm",
-      "sources": [
-        {
-          "title": "Carsa 70 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/carsa-70-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Aura 70 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/aura-70-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:57:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "vaia-evania-10-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "VAIA Evania 10 MM",
-      "headline": "VAIA Evania 10 MM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-16",
-      "discovered_at": "2026-12-15",
-      "summary": "Evania Mary Jane brings a romantic touch to everyday dressing with its refined square-toe silhouette and delicate feminine details. Crafted from a combination of genuine leather and mesh, the upper is adorned with subtle premium bead embell",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania6.jpg?v=1792141885",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania5.jpg?v=1792141885",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania2.jpg?v=1792141885"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 1.185.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://vaia.co.id/products/evania-10-mm",
-      "sources": [
-        {
-          "title": "Evania 10 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/evania-10-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:57:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "vaia-ralia-85-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "VAIA Ralia 85 MM",
-      "headline": "VAIA Ralia 85 MM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-16",
-      "discovered_at": "2026-12-15",
-      "summary": "Ralia features a sleek, pointed-toe silhouette that elegantly elongates the foot, creating a refined and feminine look. The slingback design adds a graceful finishing touch while providing a more secure fit, complemented by an 8.5 cm high h",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia5.jpg?v=1792141034",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia4.jpg?v=1792141034",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia3.jpg?v=1792141035"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Suede / Nubuck",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 36 - 40",
-      "price_idr": "Rp 1.085.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://vaia.co.id/products/ralia-85-mm",
-      "sources": [
-        {
-          "title": "Ralia 85 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/ralia-85-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1535,7 +1336,8 @@
       "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
-      "photo_check": "shoe"
+      "photo_check": "shoe",
+      "other_score": 62.0
     },
     {
       "id": "nokha-yuki-milky-2026",
@@ -1595,7 +1397,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1654,7 +1456,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1715,7 +1517,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1787,7 +1589,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1851,7 +1653,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:57:18Z",
+      "last_updated": "2026-12-15T17:02:37Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1915,6 +1717,7 @@
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
+      "other_score": 62.0,
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
@@ -1974,6 +1777,7 @@
       "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
+      "other_score": 62.0,
       "anticipation_label": "Buzz pick (no rumor yet)"
     }
   ]

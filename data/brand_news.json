@@ -1,60 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T16:58:41Z",
-  "events": [
-    {
-      "id": "ac425e5bf0ed",
-      "kind": "event",
-      "brand_id": "buccheri",
-      "brand_name": "Buccheri",
-      "is_top_100": true,
-      "type_code": "EXHIBITION",
-      "type_label": "Exhibition / festival",
-      "date_label": "until 3 Jan 2027",
-      "start": null,
-      "end": "2027-01-03",
-      "places": [
-        "Jakarta",
-        "Bengkulu"
-      ],
-      "featured": [],
-      "partners": [],
-      "deal": "Up to 50% off",
-      "prices": [],
-      "images": [
-        "https://awsimages.detik.net.id/api/wm/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883368_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-        "https://awsimages.detik.net.id/community/media/visual/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883368_169.jpeg?w=1200"
-      ],
-      "sources": [
-        {
-          "title": "Sambut Akhir Tahun, BUCCHERI Beri Promo Spesial di Bengkulu Indah Mall",
-          "publisher": "detikcom",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8794267/sambut-akhir-tahun-buccheri-beri-promo-spesial-di-bengkulu-indah-mall",
-          "published_at": "2026-12-12",
-          "tier": "trusted",
-          "kind": "news"
-        }
-      ],
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
-      "spotted": false,
-      "title": "Buccheri exhibition / festival · Jakarta",
-      "bullets": [
-        "What: Exhibition / festival",
-        "When: until 3 Jan 2027",
-        "Where: Jakarta, Bengkulu",
-        "Deal: Up to 50% off",
-        "Coverage: 1 article (detikcom)"
-      ],
-      "status": "ONGOING",
-      "sort_date": "2026-12-12",
-      "rules": 2,
-      "featured_links": []
-    }
-  ],
+  "generated_at": "2026-12-15T17:03:24Z",
+  "events": [],
   "deals": [
     {
-      "id": "1d54f1047582",
+      "id": "0e0ae719607e",
       "kind": "deal",
       "brand_id": "buccheri",
       "brand_name": "Buccheri",
@@ -65,22 +15,40 @@
       "start": null,
       "end": "2027-01-03",
       "places": [
+        "Sun Plaza",
         "Jakarta",
+        "Medan",
+        "Bengkulu",
         "Palangka Raya",
-        "Sidoarjo",
-        "Kendari"
+        "Sidoarjo"
       ],
       "featured": [],
       "partners": [],
       "deal": "Up to 10% off, cashback Rp 500.000",
       "prices": [],
       "images": [
-        "https://awsimages.detik.net.id/api/wm/2026/12/12/buccheri-1797042601238_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-        "https://awsimages.detik.net.id/community/media/visual/2026/12/12/buccheri-1797042601238_169.jpeg?w=1200",
-        "https://awsimages.detik.net.id/api/wm/2026/12/12/buccheri-1797042601368_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-        "https://awsimages.detik.net.id/community/media/visual/2026/12/12/buccheri-1797042601368_169.jpeg?w=1200"
+        "https://awsimages.detik.net.id/api/wm/2026/12/11/buccheri-1796993739857_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+        "https://awsimages.detik.net.id/community/media/visual/2026/12/11/buccheri-1796993739857.jpeg?w=1200",
+        "https://awsimages.detik.net.id/api/wm/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883368_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+        "https://awsimages.detik.net.id/community/media/visual/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883368_169.jpeg?w=1200"
       ],
       "sources": [
+        {
+          "title": "BUCCHERI Hadirkan Promo Akhir Tahun di Sun Plaza Medan, Ini Penawarannya",
+          "publisher": "detikcom",
+          "url": "https://www.detik.com/sumut/berita/d-8794280/buccheri-hadirkan-promo-akhir-tahun-di-sun-plaza-medan-ini-penawarannya",
+          "published_at": "2026-12-12",
+          "tier": "trusted",
+          "kind": "news"
+        },
+        {
+          "title": "Sambut Akhir Tahun, BUCCHERI Beri Promo Spesial di Bengkulu Indah Mall",
+          "publisher": "detikcom",
+          "url": "https://www.detik.com/sumbagsel/berita/d-8794267/sambut-akhir-tahun-buccheri-beri-promo-spesial-di-bengkulu-indah-mall",
+          "published_at": "2026-12-12",
+          "tier": "trusted",
+          "kind": "news"
+        },
         {
           "title": "Promo Akhir Tahun, BUCCHERI Palangka Raya Beri Cashback hingga Rp 500 Ribu",
           "publisher": "detikcom",
@@ -106,19 +74,19 @@
           "kind": "news"
         }
       ],
-      "first_seen": "2026-12-13",
+      "first_seen": "2026-12-12",
       "last_seen": "2026-12-13",
       "spotted": false,
-      "title": "Buccheri sale · 4 cities",
+      "title": "Buccheri sale · 6 cities",
       "bullets": [
         "Deal: Up to 10% off, cashback Rp 500.000",
         "Period: until 3 Jan 2027",
-        "Where: Jakarta, Palangka Raya, Sidoarjo, Kendari",
-        "Coverage: 3 articles (Wolipop, detikcom)"
+        "Where: Sun Plaza, Jakarta, Medan, Bengkulu, Palangka Raya, Sidoarjo",
+        "Coverage: 5 articles (Wolipop, detikcom)"
       ],
       "status": "ONGOING",
       "sort_date": "2026-12-13",
-      "rules": 2,
+      "rules": 3,
       "featured_links": []
     }
   ]
