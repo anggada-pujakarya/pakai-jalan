@@ -227,3 +227,8 @@ def test_city_sale_with_mall_event_word_is_a_deal():
     assert classify_article("Promo Akhir Tahun, BUCCHERI Palangka Raya Beri Cashback hingga Rp 500 Ribu",
                             "Pameran di mall berlangsung hingga 3 Januari", has_model=False) == "deal"
     assert classify_article("Kanky rilis NXT terbaru, diskon 10% hari pertama", "", has_model=True) == "product"
+
+
+def test_promo_spesial_at_a_mall_is_a_deal():
+    assert classify_article("Sambut Akhir Tahun, BUCCHERI Beri Promo Spesial di Bengkulu Indah Mall",
+                            "Booth pameran digelar di atrium", has_model=False) == "deal"

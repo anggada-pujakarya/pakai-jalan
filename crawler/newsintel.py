@@ -68,7 +68,7 @@ PROMO_PATTERNS: list[tuple[str, re.Pattern]] = [
     ("VOUCHER", re.compile(r"\b(voucher|kode\s+promo|promo\s+code|kupon)\b", re.I)),
     ("FREE_GIFT", re.compile(r"\b(gratis|free)\s+(?:kaos\s*kaki|socks|tote\s*bag|merchandise|merch|hadiah|gift)", re.I)),
     ("FLASH_SALE", re.compile(r"\b(flash\s*sale|midnight\s*sale|harbolnas|\d{1,2}\.\d{1,2}\s*sale|payday\s*sale)\b", re.I)),
-    ("DISCOUNT", re.compile(r"\b(diskon|discount|potongan\s+harga|sale|clearance|end\s+of\s+season|harga\s+spesial|"
+    ("DISCOUNT", re.compile(r"\b(diskon|discount|promo|potongan\s+harga|sale|clearance|end\s+of\s+season|harga\s+spesial|"
                             r"special\s+price|\d{1,2}\s*%\s*off)\b", re.I)),
 ]
 PCT_RX = re.compile(r"(?:diskon|discount|potongan|hingga|up\s+to|sampai)?\s*(\d{1,2})\s*(?:%|persen)", re.I)
