@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T16:52:13Z",
+  "generated_at": "2026-12-15T16:58:41Z",
   "events": [
     {
       "id": "ac425e5bf0ed",
@@ -15,21 +15,15 @@
       "end": "2027-01-03",
       "places": [
         "Jakarta",
-        "Bengkulu",
-        "Sidoarjo",
-        "Kendari"
+        "Bengkulu"
       ],
       "featured": [],
       "partners": [],
-      "deal": "Up to 50% off, cashback Rp 500.000",
-      "prices": [
-        "Rp 500.000"
-      ],
+      "deal": "Up to 50% off",
+      "prices": [],
       "images": [
         "https://awsimages.detik.net.id/api/wm/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883368_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-        "https://awsimages.detik.net.id/community/media/visual/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883368_169.jpeg?w=1200",
-        "https://awsimages.detik.net.id/api/wm/2026/12/12/buccheri-1797042601368_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-        "https://awsimages.detik.net.id/community/media/visual/2026/12/12/buccheri-1797042601368_169.jpeg?w=1200"
+        "https://awsimages.detik.net.id/community/media/visual/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883368_169.jpeg?w=1200"
       ],
       "sources": [
         {
@@ -37,6 +31,61 @@
           "publisher": "detikcom",
           "url": "https://www.detik.com/sumbagsel/berita/d-8794267/sambut-akhir-tahun-buccheri-beri-promo-spesial-di-bengkulu-indah-mall",
           "published_at": "2026-12-12",
+          "tier": "trusted",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "spotted": false,
+      "title": "Buccheri exhibition / festival · Jakarta",
+      "bullets": [
+        "What: Exhibition / festival",
+        "When: until 3 Jan 2027",
+        "Where: Jakarta, Bengkulu",
+        "Deal: Up to 50% off",
+        "Coverage: 1 article (detikcom)"
+      ],
+      "status": "ONGOING",
+      "sort_date": "2026-12-12",
+      "rules": 2,
+      "featured_links": []
+    }
+  ],
+  "deals": [
+    {
+      "id": "1d54f1047582",
+      "kind": "deal",
+      "brand_id": "buccheri",
+      "brand_name": "Buccheri",
+      "is_top_100": true,
+      "type_code": "SALE",
+      "type_label": "Sale",
+      "date_label": "until 3 Jan 2027",
+      "start": null,
+      "end": "2027-01-03",
+      "places": [
+        "Jakarta",
+        "Palangka Raya",
+        "Sidoarjo",
+        "Kendari"
+      ],
+      "featured": [],
+      "partners": [],
+      "deal": "Up to 10% off, cashback Rp 500.000",
+      "prices": [],
+      "images": [
+        "https://awsimages.detik.net.id/api/wm/2026/12/12/buccheri-1797042601238_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+        "https://awsimages.detik.net.id/community/media/visual/2026/12/12/buccheri-1797042601238_169.jpeg?w=1200",
+        "https://awsimages.detik.net.id/api/wm/2026/12/12/buccheri-1797042601368_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+        "https://awsimages.detik.net.id/community/media/visual/2026/12/12/buccheri-1797042601368_169.jpeg?w=1200"
+      ],
+      "sources": [
+        {
+          "title": "Promo Akhir Tahun, BUCCHERI Palangka Raya Beri Cashback hingga Rp 500 Ribu",
+          "publisher": "detikcom",
+          "url": "https://www.detik.com/kalimantan/berita/d-8794689/promo-akhir-tahun-buccheri-palangka-raya-beri-cashback-hingga-rp-500-ribu",
+          "published_at": "2026-12-13",
           "tier": "trusted",
           "kind": "news"
         },
@@ -57,72 +106,19 @@
           "kind": "news"
         }
       ],
-      "first_seen": "2026-12-12",
+      "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "spotted": false,
-      "title": "Buccheri exhibition / festival · Jakarta",
+      "title": "Buccheri sale · 4 cities",
       "bullets": [
-        "What: Exhibition / festival",
-        "When: until 3 Jan 2027",
-        "Where: Jakarta, Bengkulu, Sidoarjo, Kendari",
-        "Deal: Up to 50% off, cashback Rp 500.000",
-        "Price: Rp 500.000",
+        "Deal: Up to 10% off, cashback Rp 500.000",
+        "Period: until 3 Jan 2027",
+        "Where: Jakarta, Palangka Raya, Sidoarjo, Kendari",
         "Coverage: 3 articles (Wolipop, detikcom)"
       ],
       "status": "ONGOING",
       "sort_date": "2026-12-13",
-      "featured_links": []
-    }
-  ],
-  "deals": [
-    {
-      "id": "1d54f1047582",
-      "kind": "deal",
-      "brand_id": "buccheri",
-      "brand_name": "Buccheri",
-      "is_top_100": true,
-      "type_code": "SALE",
-      "type_label": "Sale",
-      "date_label": "until 3 Jan 2027",
-      "start": null,
-      "end": "2027-01-03",
-      "places": [
-        "Jakarta",
-        "Palangka Raya"
-      ],
-      "featured": [],
-      "partners": [],
-      "deal": "Up to 10% off, cashback Rp 500.000",
-      "prices": [
-        "Rp 500.000"
-      ],
-      "images": [
-        "https://awsimages.detik.net.id/api/wm/2026/12/12/buccheri-1797042601238_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-        "https://awsimages.detik.net.id/community/media/visual/2026/12/12/buccheri-1797042601238_169.jpeg?w=1200"
-      ],
-      "sources": [
-        {
-          "title": "Promo Akhir Tahun, BUCCHERI Palangka Raya Beri Cashback hingga Rp 500 Ribu",
-          "publisher": "detikcom",
-          "url": "https://www.detik.com/kalimantan/berita/d-8794689/promo-akhir-tahun-buccheri-palangka-raya-beri-cashback-hingga-rp-500-ribu",
-          "published_at": "2026-12-13",
-          "tier": "trusted",
-          "kind": "news"
-        }
-      ],
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "spotted": false,
-      "title": "Buccheri sale · 2 cities",
-      "bullets": [
-        "Deal: Up to 10% off, cashback Rp 500.000",
-        "Period: until 3 Jan 2027",
-        "Where: Jakarta, Palangka Raya",
-        "Price: Rp 500.000",
-        "Coverage: 1 article (detikcom)"
-      ],
-      "status": "ONGOING",
-      "sort_date": "2026-12-13",
+      "rules": 2,
       "featured_links": []
     }
   ]

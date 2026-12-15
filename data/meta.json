@@ -1,41 +1,42 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-15",
-  "crawl_count_today": 13,
+  "crawl_count_today": 14,
   "crawl_daily_limit": 12,
   "crawler_version": "1.1.0",
-  "last_crawl_at": "2026-12-15T16:52:13Z",
+  "last_crawl_at": "2026-12-15T16:58:41Z",
   "last_crawl_date_local": "2026-12-15",
-  "duration_seconds": 719.5,
+  "duration_seconds": 256.0,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 371,
-    "brand_site_candidates": 123,
-    "news_candidates": 11,
-    "feed_items": 42,
-    "other_local_items": 19,
+    "rss_items": 368,
+    "brand_site_candidates": 128,
+    "news_candidates": 9,
+    "feed_items": 36,
+    "other_local_items": 23,
     "events": 1,
     "deals": 1,
     "confidence": {
-      "SINGLE_SOURCE": 1,
-      "CONFIRMED": 70
+      "CONFIRMED": 64,
+      "SINGLE_SOURCE": 1
     },
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 5,
+    "carried_over": 2,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 150,
-      "no identifiable brand": 17,
-      "blocklisted primary brand": 16,
-      "no shoe model named": 11,
+      "no footwear context": 157,
+      "blocklisted primary brand": 17,
+      "no identifiable brand": 15,
+      "no shoe model named": 9,
+      "duplicate colourway / no model name": 8,
       "listicle / roundup": 5,
-      "no shoe in the photos": 5,
-      "low-quality source only": 4,
-      "old card": 4,
-      "store item is not footwear": 2,
+      "card without any photo": 4,
+      "no shoe in the photos": 3,
+      "store item is not footwear": 3,
+      "low-quality source only": 2,
       "blocklisted brand in product title": 1,
       "brand not in headline": 1,
       "photos can't be checked (site blocks the crawler)": 1
@@ -44,70 +45,62 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 34,
-      "article_extractor.errors": 7,
-      "article_extractor.ok": 160,
-      "article_extractor.requests": 167,
+      "article_extractor.cache_hit": 182,
+      "article_extractor.errors": 6,
+      "article_extractor.ok": 4,
+      "article_extractor.requests": 20,
       "article_extractor.title_mismatch": 1,
-      "article_extractor_retry.errors": 6,
-      "article_extractor_retry.requests": 6,
-      "brand_crawler.candidates": 124,
-      "brand_crawler.non_footwear": 922,
+      "article_extractor_retry.errors": 5,
+      "article_extractor_retry.requests": 15,
+      "brand_crawler.candidates": 129,
+      "brand_crawler.non_footwear": 913,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
-      "brand_page.errors": 1,
-      "brand_page.requests": 132,
-      "brand_shopify.errors": 25,
-      "brand_shopify.not_json": 6,
-      "brand_shopify.probe_miss": 26,
-      "brand_shopify.products": 4420,
-      "brand_shopify.requests": 60,
-      "brand_shopify_new.requests": 113,
-      "brand_sitemap.baseline_urls": 3349,
+      "brand_page.requests": 8,
+      "brand_shopify.errors": 37,
+      "brand_shopify.not_json": 7,
+      "brand_shopify.probe_miss": 39,
+      "brand_shopify.products": 4678,
+      "brand_shopify.requests": 75,
+      "brand_shopify_new.requests": 24,
       "brand_sitemap.errors": 27,
+      "brand_sitemap.new_urls": 0,
+      "brand_sitemap.rechecked": 8,
       "brand_sitemap.requests": 82,
       "brand_woo.products": 112,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
       "brand_wp.posts": 0,
       "brand_wp.requests": 12,
-      "enrich.queries": 7,
-      "gnews_decoder.cache_hit": 69,
-      "gnews_decoder.errors": 1,
-      "gnews_decoder.fallback_ok": 10,
-      "gnews_decoder.library_miss": 10,
-      "gnews_decoder.library_ok": 210,
-      "gnews_decoder.requests": 20,
-      "google_news_rss.dropped_duplicate": 26,
-      "google_news_rss.dropped_old": 995,
-      "google_news_rss.items": 1426,
+      "enrich.articles": 1,
+      "enrich.queries": 4,
+      "gnews_decoder.cache_hit": 270,
+      "gnews_decoder.library_ok": 83,
+      "google_news_rss.dropped_duplicate": 23,
+      "google_news_rss.dropped_old": 1002,
+      "google_news_rss.items": 1421,
       "google_news_rss.queries": 62,
-      "google_news_rss.requests": 69,
-      "news.deals": 1,
-      "news.events": 3,
-      "news.junk_model": 5,
-      "pipeline.clusters": 82,
+      "google_news_rss.requests": 66,
+      "news.deals": 3,
+      "news.events": 1,
+      "news.junk_model": 4,
+      "pipeline.clusters": 84,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 95,
-      "vision.checked_new": 227,
-      "vision_fetch.errors": 2,
-      "vision_fetch.requests": 226
+      "suggest.requests": 96,
+      "vision.checked_new": 21,
+      "vision_fetch.requests": 21
     },
     "top_errors": {
       "article_extractor": [
         {
-          "message": "HTTP 403 www.unpad.ac.id",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 okinews.disway.id",
-          "count": 1
-        },
-        {
           "message": "HTTP 403 kamibijak.merahputih.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
@@ -115,25 +108,25 @@
           "count": 1
         },
         {
+          "message": "HTTP 403 www.merahputih.com",
+          "count": 1
+        },
+        {
           "message": "ValueError",
           "count": 1
         },
         {
-          "message": "HTTP 403 www.merahputih.com",
+          "message": "HTTP 403 twaslnews1.twaslnews.com",
           "count": 1
         }
       ],
       "article_extractor_retry": [
         {
-          "message": "HTTP 403 www.unpad.ac.id",
-          "count": 1
-        },
-        {
-          "message": "HTTP 403 okinews.disway.id",
-          "count": 1
-        },
-        {
           "message": "HTTP 403 kamibijak.merahputih.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
@@ -149,13 +142,11 @@
           "count": 1
         }
       ],
-      "brand_page": [
-        {
-          "message": "HTTP 404 hijacksandals.com",
-          "count": 1
-        }
-      ],
       "brand_shopify": [
+        {
+          "message": "HTTP 404 www.ardiles.co.id",
+          "count": 1
+        },
         {
           "message": "HTTP 404 www.ortuseight.com",
           "count": 1
@@ -165,15 +156,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
-          "count": 1
-        },
-        {
-          "message": "HTTP 404 sepatucompass.com",
-          "count": 1
-        },
-        {
           "message": "HTTP 404 bro.do",
+          "count": 1
+        },
+        {
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
@@ -191,11 +178,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 400 910.id",
           "count": 1
         },
         {
-          "message": "HTTP 400 910.id",
+          "message": "HTTP 404 aerostreet.co.id",
           "count": 1
         },
         {
@@ -203,7 +190,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 fladeo.co.id",
+          "message": "HTTP 400 sagarabootmaker.com",
           "count": 1
         }
       ],
@@ -218,22 +205,6 @@
         },
         {
           "message": "HTTP 404 petrova.co.id",
-          "count": 1
-        }
-      ],
-      "gnews_decoder": [
-        {
-          "message": "unrecognised library result shape: ['message', 'success']",
-          "count": 1
-        }
-      ],
-      "vision_fetch": [
-        {
-          "message": "HTTP 403 rri.co.id",
-          "count": 1
-        },
-        {
-          "message": "ConnectionError cdn.infobrand.id",
           "count": 1
         }
       ]

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T16:52:13Z",
+  "generated_at": "2026-12-15T16:58:41Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
@@ -61,7 +61,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -121,11 +121,373 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 72.5
+    },
+    {
+      "id": "shaddy-sora-pine-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Sora Pine",
+      "headline": "Shaddy Sora Pine",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 1.431.000 (was Rp 1.590.000, −10%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "A fresh take on the classic fisherman sandal. SORA blends structure and softness with its intricate upper detailing and easy, breathable design. Crafted for everyday wear with just the right amount of charm, it’s available in two versatile ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_e56918af-cfcc-4837-9b91-137ecb7e0c20.jpg?v=1754295320",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_e8929740-ca39-4ddf-9481-55a0e32dbfc5.jpg?v=1754295320",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_b8d01774-bc93-4191-bc2b-bcedddf7e9bd.jpg?v=1754295320"
+      ],
+      "materials": [],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 1.431.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/sora-pine",
+      "sources": [
+        {
+          "title": "Sora Pine",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/sora-pine",
+          "published_at": "2026-12-15",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "shaddy-lume-ink-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Lume Ink",
+      "headline": "Shaddy Lume",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 1.436.500 (was Rp 1.690.000, −15%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Effortless ease with a touch of texture. LUME is our open-toe slingback sandal designed for all-day comfort and subtle charm. Featuring a wrinkle-finish upper for a soft, lived-in feel, LUME slips on with ease and stays secure with a clean ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_62c1eed8-0ec2-42ff-92d6-ad67513af0df.jpg?v=1754296214",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_f0b7e1ed-2122-4c8b-a3cc-99f12d91658f.jpg?v=1754296213",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_e7629ff5-e06b-48b8-a228-afdf5bf969d0.jpg?v=1754296213"
+      ],
+      "materials": [],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 1.436.500",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/lume-ink",
+      "sources": [
+        {
+          "title": "Lume Ink",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/lume-ink",
+          "published_at": "2026-12-15",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "shaddy-capri-rose-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Capri Rose",
+      "headline": "Shaddy Capri",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Bold in texture, soft in feel. CAPRI is a peep-toe ankle sandal fully wrapped in braided details—structured yet effortless. With its all-over weave and clean silhouette, CAPRI brings depth to any look. Available in two timeless colorways fo",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_a4e93d7b-af12-4024-802c-79a9ceb08fc7.jpg?v=1754296031",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_95f38b18-c5f5-4556-a2f8-ad0420949860.jpg?v=1754296031",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_267fa248-b69b-4164-8608-cf191aef65a6.jpg?v=1754296031"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 1.800.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/capri-rose",
+      "sources": [
+        {
+          "title": "Capri Rose",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/capri-rose",
+          "published_at": "2026-12-15",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "shaddy-isla-toffee-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Isla Toffee",
+      "headline": "Shaddy Isla Toffee",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 1.440.000 (was Rp 1.800.000, −20%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Where soft structure meets subtle flair. ISLA is a peep-toe ankle sandal featuring delicate braided details on the upper, adding a refined touch to its easy silhouette. Designed to move with you, it’s available in three versatile colorways ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_b12e6921-657d-46a0-acb9-92dfa2440815.jpg?v=1754295244",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_8aa77e42-c3ce-4959-a3fc-2e0b4fc57866.jpg?v=1754295244",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_7e276863-6036-4193-aba5-529b24b51f3e.jpg?v=1754295244"
+      ],
+      "materials": [],
+      "sizes_available": "EU 40 - 41",
+      "price_idr": "Rp 1.440.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/isla-toffee",
+      "sources": [
+        {
+          "title": "Isla Toffee",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/isla-toffee",
+          "published_at": "2026-12-15",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "shaddy-clea-powder-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Clea Powder",
+      "headline": "Shaddy Clea Powder",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Meet Clea, our softest sandal yet. This peep-toe, slingback flat is made from smooth suede that feels as good as it looks — lightweight, breathable, and made for sunny days on the move. Easy to slip on, easy to style — Clea brings a laid-ba",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_c0e89f4f-534e-4c5f-8b71-c38cf5d520e1.jpg?v=1752219631",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_31f052c0-3fd7-42b2-bbb8-af8ad737d948.jpg?v=1752219631",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_2d53b05b-1eb3-4d31-b40e-0c6bbc610986.jpg?v=1752219631"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": "EU 36 - 40",
+      "price_idr": "Rp 1.690.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/clea-powder",
+      "sources": [
+        {
+          "title": "Clea Powder",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/clea-powder",
+          "published_at": "2026-12-15",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "shaddy-clea-jardin-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Clea Jardin",
+      "headline": "Shaddy Clea Jardin",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Meet Clea, our softest sandal yet. This peep-toe, slingback flat is made from smooth suede that feels as good as it looks — lightweight, breathable, and made for sunny days on the move. Easy to slip on, easy to style — Clea brings a laid-ba",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_e316b8b9-a572-4c57-b493-473fb0ae7c33.jpg?v=1752219549",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_d4f0bbb7-6ee7-40bb-ae81-61af5e4755f7.jpg?v=1752219549",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_41633fce-9c5f-4118-980e-e7cd38d567fe.jpg?v=1752219549"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 1.690.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/clea-jardin",
+      "sources": [
+        {
+          "title": "Clea Jardin",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/clea-jardin",
+          "published_at": "2026-12-15",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "other_score": 62.0
     },
     {
       "id": "nokha-yuki-milky-2026",
@@ -185,7 +547,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -257,7 +619,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -321,7 +683,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -381,7 +743,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -443,7 +805,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -512,336 +874,11 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 57.5
-    },
-    {
-      "id": "vaia-avoria-10-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "VAIA Avoria 10 MM",
-      "headline": "VAIA Avoria 10 MM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-17",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-17",
-      "discovered_at": "2026-12-15",
-      "summary": "Avoria brings a romantic touch to everyday dressing with VAIA’s signature Sneakerina silhouette. Crafted from a refined combination of genuine leather and delicate embroidered mesh, the design creates a soft contrast between structured leat",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAvoria5.jpg?v=1792210086",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAvoria4.jpg?v=1792210086",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAvoria3.jpg?v=1792210086"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 1.155.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://vaia.co.id/products/avoria-10-mm",
-      "sources": [
-        {
-          "title": "Avoria 10 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/avoria-10-mm",
-          "published_at": "2026-10-17",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:46:38Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "vaia-alestria-40-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "VAIA Alestria 40 MM",
-      "headline": "VAIA Alestria 40 MM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-17",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-17",
-      "discovered_at": "2026-12-15",
-      "summary": "Alestria reimagines the classic loafer with a softer, more feminine VAIA perspective. Designed with a combination of genuine leather and delicately embroidered mesh, the shoe balances timeless structure with intricate texture and graceful d",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAviana5_8f3581e7-9448-465f-bcbe-61ba90e20395.jpg?v=1792208000",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAviana4_d76aec9e-97ac-4697-a239-69585d8e97a3.jpg?v=1792208000",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAviana2_6ef7adf8-4585-4ded-904d-f54c6bf919a4.jpg?v=1792208000"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 1.005.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://vaia.co.id/products/alesteria-40-mm",
-      "sources": [
-        {
-          "title": "Alestria 40 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/alesteria-40-mm",
-          "published_at": "2026-10-17",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:46:38Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "vaia-carsa-70-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "VAIA Carsa 70 MM",
-      "headline": "VAIA Carsa 70 MM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-16",
-      "discovered_at": "2026-12-15",
-      "summary": "Carsa Pumps embodies feminine elegance with a refined, sophisticated silhouette. Crafted from genuine leather and delicate mesh, the pointed-toe design is elevated by subtle premium bead detailing, creating a graceful statement without feel",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa4.jpg?v=1792143528",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa5.jpg?v=1792143528",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa1.jpg?v=1792143528"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Engineered Mesh / Knit",
-        "Suede / Nubuck"
-      ],
-      "sizes_available": "EU 36 - 42",
-      "price_idr": "Rp 1.105.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://vaia.co.id/products/carsa-70-mm",
-      "sources": [
-        {
-          "title": "Carsa 70 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/carsa-70-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Aura 70 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/aura-70-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:46:38Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "vaia-evania-10-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "VAIA Evania 10 MM",
-      "headline": "VAIA Evania 10 MM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-16",
-      "discovered_at": "2026-12-15",
-      "summary": "Evania Mary Jane brings a romantic touch to everyday dressing with its refined square-toe silhouette and delicate feminine details. Crafted from a combination of genuine leather and mesh, the upper is adorned with subtle premium bead embell",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania6.jpg?v=1792141885",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania5.jpg?v=1792141885",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania2.jpg?v=1792141885"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 1.185.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://vaia.co.id/products/evania-10-mm",
-      "sources": [
-        {
-          "title": "Evania 10 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/evania-10-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:46:38Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "vaia-ralia-85-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "VAIA Ralia 85 MM",
-      "headline": "VAIA Ralia 85 MM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-16",
-      "discovered_at": "2026-12-15",
-      "summary": "Ralia features a sleek, pointed-toe silhouette that elegantly elongates the foot, creating a refined and feminine look. The slingback design adds a graceful finishing touch while providing a more secure fit, complemented by an 8.5 cm high h",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia5.jpg?v=1792141034",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia4.jpg?v=1792141034",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia3.jpg?v=1792141035"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Suede / Nubuck",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 36 - 40",
-      "price_idr": "Rp 1.085.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://vaia.co.id/products/ralia-85-mm",
-      "sources": [
-        {
-          "title": "Ralia 85 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/ralia-85-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:46:38Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
     },
     {
       "id": "patris-valora-sepatu-flatshoes-wanita-2026",
@@ -907,7 +944,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -967,7 +1004,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1037,7 +1074,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1108,48 +1145,46 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 32.0
     },
     {
-      "id": "avtech-2026",
-      "brand_id": "avtech",
-      "brand_name": "Avtech",
+      "id": "vaia-avoria-10-mm-2026",
+      "brand_id": "vaia",
+      "brand_name": "VAIA",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Outdoor & Mountain",
-      "model_name": "Avtech",
-      "headline": "Avtech",
+      "category": "Formal/Dress",
+      "model_name": "VAIA Avoria 10 MM",
+      "headline": "VAIA Avoria 10 MM",
       "tag": "RELEASED",
       "rules": 2,
       "promo_note": null,
       "promo_kind": null,
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-27",
+      "release_date": "2026-10-17",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-11-12",
+      "sort_date": "2026-10-17",
       "discovered_at": "2026-12-15",
-      "summary": "AVTECH – Sandal Jepit Gunung Hiking Outdoor Adventure Travel Jepit Harian – DOLOMITE CHEROKEE SERIES Nyaman beraktifitas dengan Sandal Dolomite dari Avtech ini. Dirancang khusus untuk para petualang, sandal ini menggabungkan kenyamanan sand",
+      "summary": "Avoria brings a romantic touch to everyday dressing with VAIA’s signature Sneakerina silhouette. Crafted from a refined combination of genuine leather and delicate embroidered mesh, the design creates a soft contrast between structured leat",
       "images": [
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/1-5.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/2-5.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/3-5.jpg"
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAvoria5.jpg?v=1792210086",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAvoria4.jpg?v=1792210086",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAvoria3.jpg?v=1792210086"
       ],
       "materials": [
-        "Ripstop / Cordura / Nylon",
-        "EVA / Phylon",
-        "Engineered Mesh / Knit",
-        "Waterproof Membrane"
+        "Full-Grain Leather",
+        "Engineered Mesh / Knit"
       ],
-      "sizes_available": null,
-      "price_idr": "Rp 119.000",
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 1.155.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1162,66 +1197,57 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://avtechindonesia.com/product/avtech-sandal-jepit-gunung-hiking-outdoor-adventure-travel-jepit-harian-dolomite-cherokee-series/",
+      "official_url": "https://vaia.co.id/products/avoria-10-mm",
       "sources": [
         {
-          "title": "AVTECH – Sandal Jepit Gunung Hiking Outdoor Adventure Travel Jepit Harian – DOLOMITE CHEROKEE SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-jepit-gunung-hiking-outdoor-adventure-travel-jepit-harian-dolomite-cherokee-series/",
-          "published_at": "2026-11-12",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO CHEROKEE SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-cherokee-series/",
-          "published_at": "2026-11-12",
+          "title": "Avoria 10 MM",
+          "publisher": "vaia.co.id",
+          "url": "https://vaia.co.id/products/avoria-10-mm",
+          "published_at": "2026-10-17",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
+      "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 32.0
     },
     {
-      "id": "avtech-2026-2",
-      "brand_id": "avtech",
-      "brand_name": "Avtech",
+      "id": "vaia-alestria-40-mm-2026",
+      "brand_id": "vaia",
+      "brand_name": "VAIA",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Outdoor & Mountain",
-      "model_name": "Avtech",
-      "headline": "Avtech",
+      "category": "Formal/Dress",
+      "model_name": "VAIA Alestria 40 MM",
+      "headline": "VAIA Alestria 40 MM",
       "tag": "RELEASED",
       "rules": 2,
       "promo_note": null,
       "promo_kind": null,
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-27",
+      "release_date": "2026-10-17",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-11-04",
+      "sort_date": "2026-10-17",
       "discovered_at": "2026-12-15",
-      "summary": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO NAVAJO SERIES Nyaman, Tangguh, Siap Menjelajah. Sandal Gunung Basalto Navajo Series ini dirancang untuk kamu yang suka petualangan tanpa ribet. Dengan desain s",
+      "summary": "Alestria reimagines the classic loafer with a softer, more feminine VAIA perspective. Designed with a combination of genuine leather and delicately embroidered mesh, the shoe balances timeless structure with intricate texture and graceful d",
       "images": [
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/1-2.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/2-2.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/3-2.jpg"
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAviana5_8f3581e7-9448-465f-bcbe-61ba90e20395.jpg?v=1792208000",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAviana4_d76aec9e-97ac-4697-a239-69585d8e97a3.jpg?v=1792208000",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBAviana2_6ef7adf8-4585-4ded-904d-f54c6bf919a4.jpg?v=1792208000"
       ],
       "materials": [
-        "Engineered Mesh / Knit",
-        "Ripstop / Cordura / Nylon",
-        "Waterproof Membrane",
-        "EVA / Phylon"
+        "Full-Grain Leather",
+        "Engineered Mesh / Knit"
       ],
-      "sizes_available": null,
-      "price_idr": "Rp 179.000",
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 1.005.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1234,32 +1260,283 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-navajo-series/",
+      "official_url": "https://vaia.co.id/products/alesteria-40-mm",
       "sources": [
         {
-          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO NAVAJO SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-navajo-series/",
-          "published_at": "2026-11-04",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO AZTEC SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-aztec-series/",
-          "published_at": "2026-10-27",
+          "title": "Alestria 40 MM",
+          "publisher": "vaia.co.id",
+          "url": "https://vaia.co.id/products/alesteria-40-mm",
+          "published_at": "2026-10-17",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 32.0
+    },
+    {
+      "id": "vaia-carsa-70-mm-2026",
+      "brand_id": "vaia",
+      "brand_name": "VAIA",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "VAIA Carsa 70 MM",
+      "headline": "VAIA Carsa 70 MM",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-16",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-16",
+      "discovered_at": "2026-12-15",
+      "summary": "Carsa Pumps embodies feminine elegance with a refined, sophisticated silhouette. Crafted from genuine leather and delicate mesh, the pointed-toe design is elevated by subtle premium bead detailing, creating a graceful statement without feel",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa4.jpg?v=1792143528",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa5.jpg?v=1792143528",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa1.jpg?v=1792143528"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "Engineered Mesh / Knit",
+        "Suede / Nubuck"
+      ],
+      "sizes_available": "EU 36 - 42",
+      "price_idr": "Rp 1.105.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://vaia.co.id/products/carsa-70-mm",
+      "sources": [
+        {
+          "title": "Carsa 70 MM",
+          "publisher": "vaia.co.id",
+          "url": "https://vaia.co.id/products/carsa-70-mm",
+          "published_at": "2026-10-16",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Aura 70 MM",
+          "publisher": "vaia.co.id",
+          "url": "https://vaia.co.id/products/aura-70-mm",
+          "published_at": "2026-10-16",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 32.0
+    },
+    {
+      "id": "vaia-evania-10-mm-2026",
+      "brand_id": "vaia",
+      "brand_name": "VAIA",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "VAIA Evania 10 MM",
+      "headline": "VAIA Evania 10 MM",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-16",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-16",
+      "discovered_at": "2026-12-15",
+      "summary": "Evania Mary Jane brings a romantic touch to everyday dressing with its refined square-toe silhouette and delicate feminine details. Crafted from a combination of genuine leather and mesh, the upper is adorned with subtle premium bead embell",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania6.jpg?v=1792141885",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania5.jpg?v=1792141885",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBEvania2.jpg?v=1792141885"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "Engineered Mesh / Knit"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 1.185.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://vaia.co.id/products/evania-10-mm",
+      "sources": [
+        {
+          "title": "Evania 10 MM",
+          "publisher": "vaia.co.id",
+          "url": "https://vaia.co.id/products/evania-10-mm",
+          "published_at": "2026-10-16",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 32.0
+    },
+    {
+      "id": "vaia-ralia-85-mm-2026",
+      "brand_id": "vaia",
+      "brand_name": "VAIA",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "VAIA Ralia 85 MM",
+      "headline": "VAIA Ralia 85 MM",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-16",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-16",
+      "discovered_at": "2026-12-15",
+      "summary": "Ralia features a sleek, pointed-toe silhouette that elegantly elongates the foot, creating a refined and feminine look. The slingback design adds a graceful finishing touch while providing a more secure fit, complemented by an 8.5 cm high h",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia5.jpg?v=1792141034",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia4.jpg?v=1792141034",
+        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBRalia3.jpg?v=1792141035"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "Suede / Nubuck",
+        "Engineered Mesh / Knit"
+      ],
+      "sizes_available": "EU 36 - 40",
+      "price_idr": "Rp 1.085.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://vaia.co.id/products/ralia-85-mm",
+      "sources": [
+        {
+          "title": "Ralia 85 MM",
+          "publisher": "vaia.co.id",
+          "url": "https://vaia.co.id/products/ralia-85-mm",
+          "published_at": "2026-10-16",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 32.0
     }
   ],
   "most_recent": [
+    {
+      "id": "shaddy-sora-pine-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Sora Pine",
+      "headline": "Shaddy Sora Pine",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 1.431.000 (was Rp 1.590.000, −10%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "A fresh take on the classic fisherman sandal. SORA blends structure and softness with its intricate upper detailing and easy, breathable design. Crafted for everyday wear with just the right amount of charm, it’s available in two versatile ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_e56918af-cfcc-4837-9b91-137ecb7e0c20.jpg?v=1754295320",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_e8929740-ca39-4ddf-9481-55a0e32dbfc5.jpg?v=1754295320",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_b8d01774-bc93-4191-bc2b-bcedddf7e9bd.jpg?v=1754295320"
+      ],
+      "materials": [],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 1.431.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/sora-pine",
+      "sources": [
+        {
+          "title": "Sora Pine",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/sora-pine",
+          "published_at": "2026-12-15",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
+    },
     {
       "id": "nokha-yuki-milky-2026",
       "brand_id": "nokha",
@@ -1318,7 +1595,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1377,80 +1654,9 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "avtech-2026",
-      "brand_id": "avtech",
-      "brand_name": "Avtech",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Outdoor & Mountain",
-      "model_name": "Avtech",
-      "headline": "Avtech",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-27",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-12",
-      "discovered_at": "2026-12-15",
-      "summary": "AVTECH – Sandal Jepit Gunung Hiking Outdoor Adventure Travel Jepit Harian – DOLOMITE CHEROKEE SERIES Nyaman beraktifitas dengan Sandal Dolomite dari Avtech ini. Dirancang khusus untuk para petualang, sandal ini menggabungkan kenyamanan sand",
-      "images": [
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/1-5.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/2-5.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/3-5.jpg"
-      ],
-      "materials": [
-        "Ripstop / Cordura / Nylon",
-        "EVA / Phylon",
-        "Engineered Mesh / Knit",
-        "Waterproof Membrane"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 119.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://avtechindonesia.com/product/avtech-sandal-jepit-gunung-hiking-outdoor-adventure-travel-jepit-harian-dolomite-cherokee-series/",
-      "sources": [
-        {
-          "title": "AVTECH – Sandal Jepit Gunung Hiking Outdoor Adventure Travel Jepit Harian – DOLOMITE CHEROKEE SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-jepit-gunung-hiking-outdoor-adventure-travel-jepit-harian-dolomite-cherokee-series/",
-          "published_at": "2026-11-12",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO CHEROKEE SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-cherokee-series/",
-          "published_at": "2026-11-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:46:38Z",
-      "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }
   ],
@@ -1509,7 +1715,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1581,7 +1787,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1645,143 +1851,128 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
-      "id": "andre-anthony-arlo-denim-2026",
-      "brand_id": "andre-anthony",
-      "brand_name": "Andre Anthony",
-      "brand_rank": "Other Local",
-      "brand_city": "Multi-Kota",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Andre Anthony Arlo Denim",
-      "headline": "Andre Anthony Arlo Denim",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-18",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-18",
-      "discovered_at": "2026-12-15",
-      "summary": "Our hiking-inspired derby is built from roughed-out leather (reversed cowhide leather), giving the shoe a rugged yet urban look. Crafted with a rubber toe cap, a reinforced heel, and gunmetal hardware, it features an outdoor-ready silhouett",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02254.jpg?v=1796811346",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/LXY02247.jpg?v=1796811429",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/LXY02148-2.jpg?v=1796811429"
-      ],
-      "materials": [
-        "Artisan Textiles / Beads"
-      ],
-      "sizes_available": "EU 41 - 45",
-      "price_idr": "Rp 1.599.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 25.5,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://andreanthony.co.id/products/arlo-denim-hiking-derby-goriworks-andre-anthony",
-      "sources": [
-        {
-          "title": "Arlo Denim",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/arlo-denim-hiking-derby-goriworks-andre-anthony",
-          "published_at": "2026-11-18",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:46:38Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "anticipation_label": "Buzz pick (no rumor yet)"
-    },
-    {
-      "id": "vaia-carsa-70-mm-2026",
-      "brand_id": "vaia",
-      "brand_name": "VAIA",
+      "id": "shaddy-lume-ink-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "VAIA Carsa 70 MM",
-      "headline": "VAIA Carsa 70 MM",
+      "model_name": "Shaddy Lume Ink",
+      "headline": "Shaddy Lume",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 1.436.500 (was Rp 1.690.000, −15%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Effortless ease with a touch of texture. LUME is our open-toe slingback sandal designed for all-day comfort and subtle charm. Featuring a wrinkle-finish upper for a soft, lived-in feel, LUME slips on with ease and stays secure with a clean ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_62c1eed8-0ec2-42ff-92d6-ad67513af0df.jpg?v=1754296214",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_f0b7e1ed-2122-4c8b-a3cc-99f12d91658f.jpg?v=1754296213",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_e7629ff5-e06b-48b8-a228-afdf5bf969d0.jpg?v=1754296213"
+      ],
+      "materials": [],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 1.436.500",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/lume-ink",
+      "sources": [
+        {
+          "title": "Lume Ink",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/lume-ink",
+          "published_at": "2026-12-15",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-15T16:57:18Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "anticipation_label": "Buzz pick (no rumor yet)"
+    },
+    {
+      "id": "shaddy-capri-rose-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Capri Rose",
+      "headline": "Shaddy Capri",
       "tag": "RELEASED",
       "rules": 2,
       "promo_note": null,
       "promo_kind": null,
       "new_arrival": true,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-16",
+      "release_date": "2026-12-15",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-10-16",
+      "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "Carsa Pumps embodies feminine elegance with a refined, sophisticated silhouette. Crafted from genuine leather and delicate mesh, the pointed-toe design is elevated by subtle premium bead detailing, creating a graceful statement without feel",
+      "summary": "Bold in texture, soft in feel. CAPRI is a peep-toe ankle sandal fully wrapped in braided details—structured yet effortless. With its all-over weave and clean silhouette, CAPRI brings depth to any look. Available in two timeless colorways fo",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa4.jpg?v=1792143528",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa5.jpg?v=1792143528",
-        "https://cdn.shopify.com/s/files/1/0569/7139/5123/files/WBCarsa1.jpg?v=1792143528"
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_a4e93d7b-af12-4024-802c-79a9ceb08fc7.jpg?v=1754296031",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_95f38b18-c5f5-4556-a2f8-ad0420949860.jpg?v=1754296031",
+        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_267fa248-b69b-4164-8608-cf191aef65a6.jpg?v=1754296031"
       ],
-      "materials": [
-        "Full-Grain Leather",
-        "Engineered Mesh / Knit",
-        "Suede / Nubuck"
-      ],
-      "sizes_available": "EU 36 - 42",
-      "price_idr": "Rp 1.105.000",
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 1.800.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
         "share_of_voice_score": 20.0,
         "searchability_score": 24.0,
-        "hot_score": 16.8,
+        "hot_score": 25.8,
         "article_count_score": 0.0,
-        "recency_factor": 0.4,
+        "recency_factor": 1.0,
         "brand_site_confirmed": true,
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://vaia.co.id/products/carsa-70-mm",
+      "official_url": "https://shaddyindonesia.com/products/capri-rose",
       "sources": [
         {
-          "title": "Carsa 70 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/carsa-70-mm",
-          "published_at": "2026-10-16",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Aura 70 MM",
-          "publisher": "vaia.co.id",
-          "url": "https://vaia.co.id/products/aura-70-mm",
-          "published_at": "2026-10-16",
+          "title": "Capri Rose",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/capri-rose",
+          "published_at": "2026-12-15",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-15T16:46:38Z",
+      "last_updated": "2026-12-15T16:57:18Z",
       "confidence": "CONFIRMED",
-      "sizes_source": "official",
       "photo_check": "shoe",
       "anticipation_label": "Buzz pick (no rumor yet)"
     }
