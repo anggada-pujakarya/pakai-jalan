@@ -1,7 +1,58 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T19:16:46Z",
-  "events": [],
+  "generated_at": "2026-12-15T21:00:53Z",
+  "events": [
+    {
+      "id": "ac425e5bf0ed",
+      "kind": "event",
+      "brand_id": "buccheri",
+      "brand_name": "Buccheri",
+      "is_top_100": true,
+      "type_code": "EXHIBITION",
+      "type_label": "Exhibition / festival",
+      "date_label": "until 3 Jan 2027",
+      "start": null,
+      "end": "2027-01-03",
+      "places": [
+        "Summarecon Mall",
+        "Jakarta",
+        "Bekasi"
+      ],
+      "featured": [],
+      "partners": [],
+      "deal": "Up to 50% off, cashback Rp 500.000",
+      "prices": [],
+      "images": [
+        "https://awsimages.detik.net.id/api/wm/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883448_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+        "https://awsimages.detik.net.id/community/media/visual/2026/12/11/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50-1796992883448_169.jpeg?w=1200"
+      ],
+      "sources": [
+        {
+          "title": "BUCCHERI Hadirkan Cashback hingga Rp 500 Ribu & Bazar Diskon hingga 50%",
+          "publisher": "detikcom",
+          "url": "https://www.detik.com/jabar/berita/d-8794262/buccheri-hadirkan-cashback-hingga-rp-500-ribu-bazar-diskon-hingga-50",
+          "published_at": "2026-12-12",
+          "tier": "trusted",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "spotted": false,
+      "title": "Buccheri exhibition / festival · Summarecon Mall",
+      "bullets": [
+        "What: Exhibition / festival",
+        "When: until 3 Jan 2027",
+        "Where: Summarecon Mall, Jakarta, Bekasi",
+        "Deal: Up to 50% off, cashback Rp 500.000",
+        "Coverage: 1 article (detikcom)"
+      ],
+      "status": "ONGOING",
+      "sort_date": "2026-12-12",
+      "rules": 3,
+      "featured_links": []
+    }
+  ],
   "deals": [
     {
       "id": "0e0ae719607e",
