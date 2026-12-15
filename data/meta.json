@@ -1,19 +1,19 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-16",
-  "crawl_count_today": 3,
+  "crawl_count_today": 4,
   "crawl_daily_limit": 12,
   "crawler_version": "1.1.0",
-  "last_crawl_at": "2026-12-15T17:10:40Z",
+  "last_crawl_at": "2026-12-15T17:16:25Z",
   "last_crawl_date_local": "2026-12-16",
-  "duration_seconds": 140.0,
+  "duration_seconds": 163.3,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 368,
-    "brand_site_candidates": 107,
-    "news_candidates": 11,
+    "rss_items": 370,
+    "brand_site_candidates": 118,
+    "news_candidates": 12,
     "feed_items": 36,
     "other_local_items": 20,
     "events": 0,
@@ -24,17 +24,17 @@
     },
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 7,
-    "pending_review": 1,
+    "carried_over": 6,
+    "pending_review": 0,
     "rejections": {
       "no footwear context": 152,
-      "blocklisted primary brand": 16,
-      "no identifiable brand": 15,
+      "blocklisted primary brand": 17,
+      "no identifiable brand": 16,
       "no shoe model named": 10,
-      "listicle / roundup": 5,
+      "duplicate colourway / no model name": 8,
+      "listicle / roundup": 4,
       "low-quality source only": 4,
       "no shoe in the photos": 4,
-      "duplicate colourway / no model name": 3,
       "store item is not footwear": 3,
       "card without any photo": 2,
       "blocklisted brand in product title": 1,
@@ -45,58 +45,57 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 192,
+      "article_extractor.cache_hit": 187,
       "article_extractor.errors": 7,
-      "article_extractor.ok": 2,
-      "article_extractor.requests": 9,
+      "article_extractor.ok": 5,
+      "article_extractor.requests": 15,
       "article_extractor.title_mismatch": 1,
       "article_extractor_retry.errors": 6,
-      "article_extractor_retry.requests": 6,
-      "brand_crawler.candidates": 108,
+      "article_extractor_retry.requests": 9,
+      "brand_crawler.candidates": 119,
       "brand_crawler.non_footwear": 911,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
       "brand_page.requests": 16,
-      "brand_shopify.errors": 27,
-      "brand_shopify.not_json": 19,
-      "brand_shopify.probe_miss": 41,
+      "brand_shopify.errors": 37,
+      "brand_shopify.not_json": 7,
+      "brand_shopify.probe_miss": 39,
       "brand_shopify.products": 4420,
-      "brand_shopify.requests": 75,
+      "brand_shopify.requests": 73,
       "brand_shopify_new.requests": 16,
-      "brand_sitemap.errors": 22,
+      "brand_sitemap.errors": 27,
       "brand_sitemap.new_urls": 0,
       "brand_sitemap.rechecked": 16,
-      "brand_sitemap.requests": 75,
-      "brand_woo.not_json": 2,
-      "brand_woo.products": 90,
-      "brand_woo.requests": 14,
-      "brand_wp.errors": 2,
-      "brand_wp.not_json": 6,
+      "brand_sitemap.requests": 82,
+      "brand_woo.products": 112,
+      "brand_woo.requests": 16,
+      "brand_wp.errors": 3,
       "brand_wp.posts": 0,
       "brand_wp.requests": 12,
+      "enrich.articles": 1,
       "enrich.queries": 7,
       "enrich.store_photos": 1,
-      "gnews_decoder.cache_hit": 350,
-      "gnews_decoder.library_ok": 3,
+      "gnews_decoder.cache_hit": 345,
+      "gnews_decoder.library_ok": 11,
       "google_news_rss.dropped_duplicate": 26,
-      "google_news_rss.dropped_old": 994,
-      "google_news_rss.items": 1422,
+      "google_news_rss.dropped_old": 991,
+      "google_news_rss.items": 1421,
       "google_news_rss.queries": 62,
       "google_news_rss.requests": 69,
       "news.deals": 5,
       "news.junk_model": 5,
-      "pipeline.clusters": 72,
+      "pipeline.clusters": 78,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 88,
+      "suggest.requests": 91,
       "vision.checked_new": 0
     },
     "top_errors": {
       "article_extractor": [
         {
-          "message": "HTTP 403 rri.co.id",
+          "message": "HTTP 403 okinews.disway.id",
           "count": 1
         },
         {
@@ -104,11 +103,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 403 okinews.disway.id",
+          "message": "HTTP 403 kamibijak.merahputih.com",
           "count": 1
         },
         {
-          "message": "HTTP 403 kamibijak.merahputih.com",
+          "message": "HTTP 403 rri.co.id",
           "count": 1
         },
         {
@@ -122,7 +121,7 @@
       ],
       "article_extractor_retry": [
         {
-          "message": "HTTP 403 rri.co.id",
+          "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
@@ -130,11 +129,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 403 www.unpad.ac.id",
+          "message": "HTTP 403 okinews.disway.id",
           "count": 1
         },
         {
-          "message": "HTTP 403 okinews.disway.id",
+          "message": "HTTP 403 rri.co.id",
           "count": 1
         },
         {
@@ -148,11 +147,11 @@
       ],
       "brand_shopify": [
         {
-          "message": "HTTP 404 www.ortuseight.com",
+          "message": "HTTP 404 www.ardiles.co.id",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ardiles.co.id",
+          "message": "HTTP 404 www.ortuseight.com",
           "count": 1
         },
         {
@@ -160,11 +159,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 404 sepatucompass.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 sepatucompass.com",
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
@@ -194,13 +193,17 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 fladeo.co.id",
+          "message": "HTTP 404 www.apboots.id",
           "count": 1
         }
       ],
       "brand_wp": [
         {
           "message": "HTTP 401 www.carvil.co.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 401 cheetahsafety.com",
           "count": 1
         },
         {
