@@ -232,3 +232,15 @@ def test_city_sale_with_mall_event_word_is_a_deal():
 def test_promo_spesial_at_a_mall_is_a_deal():
     assert classify_article("Sambut Akhir Tahun, BUCCHERI Beri Promo Spesial di Bengkulu Indah Mall",
                             "Booth pameran digelar di atrium", has_model=False) == "deal"
+
+
+def test_merged_deal_keeps_the_biggest_discount(monkeypatch):
+    import pipeline.events as ev
+
+    monkeypatch.setattr(ev, "days_ago", lambda d: 0 if d else None)
+    a = _sighting("Medan", "https://n/1", 10)
+    a.deal = "Up to 50% off, cashback Rp 500.000"
+    b = _sighting("Palu", "https://n/2", 11)
+    b.deal = "Up to 10% off, cashback Rp 500.000, voucher"
+    doc = event_builder.build([a, b], {})
+    assert doc["deals"][0]["bullets"][0] == "Deal: Up to 50% off, cashback Rp 500.000"

@@ -22,6 +22,14 @@ def _id(*parts: str) -> str:
     return hashlib.sha1("|".join(parts).encode()).hexdigest()[:12]
 
 
+def _deal_rank(note: str | None) -> tuple[int, int]:
+    """Best deal wins when articles disagree: biggest % off, then the most detailed note."""
+    if not note:
+        return (-1, -1)
+    pcts = [int(p) for p in re.findall(r"(\d{1,2})%", note)]
+    return (max(pcts) if pcts else 0, len(note))
+
+
 def _merge_key(s: EventSighting) -> tuple[str, str, str]:
     return s.kind, s.brand_id, s.type_code
 
@@ -126,7 +134,7 @@ def build(sightings: list[EventSighting], previous: dict, *, image_filter=None) 
             for v in vals:
                 if v and v not in target[key]:
                     target[key].append(v)
-        if s.deal and (not target.get("deal") or len(s.deal) > len(target["deal"])):
+        if s.deal and _deal_rank(s.deal) > _deal_rank(target.get("deal")):
             target["deal"] = s.deal
         target["spotted"] = target["spotted"] or s.spotted
 
