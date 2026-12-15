@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T09:52:50Z",
+  "generated_at": "2026-12-15T11:32:01Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
@@ -8,16 +8,16 @@
   },
   "items": [
     {
-      "id": "paulmay-ignite-2026",
+      "id": "paulmay-modena-01-2026",
       "brand_id": "paulmay",
       "brand_name": "Paulmay",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Paulmay Ignite",
-      "headline": "Paulmay Ignite",
+      "category": "Formal/Dress",
+      "model_name": "Paulmay Modena 01",
+      "headline": "Paulmay Modena 01",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -25,14 +25,76 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "PAULMAY - Sepatu Sneakers pria Ignite | PAULMAY - Sepatu Sneakers pria Ignite MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. PAULMAY - Sepatu Sneakers pria Ignite Bla",
+      "summary": "PAULMAY - Sepatu Slip on Pria Modena 01 | PAULMAY - Sepatu Casual Pria Modena 01 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. * Upper : Action Leather * Outsole : ",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/fb56b25467ebd3cded46e4114fd07ab0_1754290099551.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/767a1f1eef51a5790fb26fe87c78445e_1754290099658.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/341cd5ca508de3a2f056998c05fa452b_1754290099820.jpeg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black01_1759306894921.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black02_1759306895005.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black03_1759306895039.jpg"
       ],
       "materials": [
+        "EVA / Phylon",
         "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 235.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/745193/paulmay-__-sepatu-slip-on-pria-modena-01",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Slip on Pria Modena 01",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745193/paulmay-__-sepatu-slip-on-pria-modena-01",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        },
+        {
+          "title": "PAULMAY Sepatu Casual Pria Modena 36",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745179/paulmay-sepatu-casual-pria-modena-36",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T11:30:35Z",
+      "other_score": 72.5
+    },
+    {
+      "id": "paulmay-denver-white-grey-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Denver White Grey",
+      "headline": "Paulmay Denver",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Paulmay Sepatu Sneakers Pria Wanita Denver White Grey | PAULMAY - Sepatu Sneakers Pria Denver MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU Leather Good",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey01_1770974310521.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey02_1770974310599.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey03_1770974310649.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather"
       ],
       "sizes_available": null,
       "price_idr": "Rp 199.000",
@@ -40,58 +102,6 @@
         "article_count": 0,
         "unique_publishers": 0,
         "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.paulmay.co.id/products/745065/paulmay-__-sepatu-sneakers-pria-ignite",
-      "sources": [
-        {
-          "title": "PAULMAY - Sepatu Sneakers pria Ignite",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745065/paulmay-__-sepatu-sneakers-pria-ignite",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T09:51:31Z",
-      "other_score": 80.0
-    },
-    {
-      "id": "dianable-lizzy-flat-shoes-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Lizzy Flat Shoes",
-      "headline": "Dianable Lizzy",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Lizzy Flat Shoes - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (Untuk size yang READY), Jika lebih dari itu akan di proses di hari berikutnya.Kategori Produk : Sepatu Flat WanitaKondis",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01596_1758707025342.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01548_1758707025433.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01704_1758707025490.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 279.158",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
         "searchability_score": 45.0,
         "hot_score": 30.0,
         "article_count_score": 0.0,
@@ -100,28 +110,21 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.dianableofficial.com/products/654023/lizzy-flat-shoes-__-dianable",
+      "official_url": "https://www.paulmay.co.id/products/745061/paulmay-sepatu-sneakers-pria-wanita-denver-white-grey",
       "sources": [
         {
-          "title": "Lizzy Flat Shoes - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/654023/lizzy-flat-shoes-__-dianable",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        },
-        {
-          "title": "Lizzy Lace Flat Shoes - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/654024/lizzy-lace-flat-shoes-__-dianable",
+          "title": "Paulmay Sepatu Sneakers Pria Wanita Denver White Grey",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745061/paulmay-sepatu-sneakers-pria-wanita-denver-white-grey",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 72.5
     },
     {
-      "id": "paulmay-lisbon-high-white-black-2026",
+      "id": "paulmay-motion-pro-running-series-2026",
       "brand_id": "paulmay",
       "brand_name": "Paulmay",
       "brand_rank": "Other Local",
@@ -129,8 +132,8 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Sneakers & Running",
-      "model_name": "Paulmay Lisbon High - White Black",
-      "headline": "Paulmay Lisbon High",
+      "model_name": "Paulmay Motion Pro Running Series",
+      "headline": "Paulmay Motion Pro",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -138,17 +141,17 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High - White Black | PAULMAY - Sepatu Sneakers Pria Lisbon High MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : ",
+      "summary": "PAULMAY - Sepatu Motion Pro Running Series | LIGHTWEIGHT SERIESPAULMAY - Sepatu Motion Pro Running SeriesMOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok..silahkan checkout product tambahan bubblewrap di lapak kami ..* Upper : Premiu",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhiteblack01_1770277874352.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhiteblack02_1770277874419.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhiteblack03_1770277874452.jpeg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite03_1760592832421.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite02_1760592832392.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite01_1760592832368.jpeg"
       ],
       "materials": [
-        "Synthetic / Vegan Leather"
+        "EVA / Phylon"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 299.000",
+      "price_idr": "Rp 349.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -161,17 +164,17 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.paulmay.co.id/products/745168/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-__-white-black",
+      "official_url": "https://www.paulmay.co.id/products/782177/paulmay-__-sepatu-motion-pro-running-series",
       "sources": [
         {
-          "title": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High - White Black",
+          "title": "PAULMAY - Sepatu Motion Pro Running Series",
           "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745168/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-__-white-black",
+          "url": "https://www.paulmay.co.id/products/782177/paulmay-__-sepatu-motion-pro-running-series",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 72.5
     },
     {
@@ -233,7 +236,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 72.5
     },
     {
@@ -291,7 +294,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 72.5
     },
     {
@@ -350,7 +353,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 62.0
     },
     {
@@ -409,20 +412,20 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 62.0
     },
     {
-      "id": "dianable-sawa-mules-wanita-motif-etnik-premium-2026",
+      "id": "dianable-kana-platform-sandal-2026",
       "brand_id": "dianable",
       "brand_name": "Dianable",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Sawa Mules Wanita Motif Etnik Premium",
-      "headline": "Dianable Sawa Mules",
+      "category": "Sandal",
+      "model_name": "Dianable Kana Platform Sandal",
+      "headline": "Dianable Kana Platform",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -430,19 +433,74 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "Sawa Mules Wanita Motif Etnik Premium - Dianable | Dianable - Sawa Mules Wanita Motif Etnik Premium HeelsTampil etnik, anggun, & effortless dengan Sawa Mules dari Dianable!Cari sepatu yang praktis tinggal slip-on tapi tetap kelihatan mewah ",
+      "summary": "Kana Platform Sandal - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (untuk size yang READY) jika lebih dari itu akan di proses sehari setelahnya.Kana SandalKategori Produk : Sandal Flat",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08467_1785468644478.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08465_1785468644564.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08436_1785468644609.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03196_1758703753647.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03197_1758703753761.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04534_1758703753848.jpg"
+      ],
+      "materials": [
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 283.263",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/650753/kana-platform-sandal-__-dianable",
+      "sources": [
+        {
+          "title": "Kana Platform Sandal - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/650753/kana-platform-sandal-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T11:30:35Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "dianable-sera-sandal-slide-wanita-motif-etnik-premium-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sandal",
+      "model_name": "Dianable Sera Sandal Slide Wanita Motif Etnik Premium",
+      "headline": "Dianable Sera",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Sera Sandal Slide Wanita Motif Etnik Premium - Dianable | Dianable - Sera Sandal Slide Wanita Motif Etnik Premium Buckle Marble - Sandal Selop Cewek Kasual Empuk NyamanTampil simpel, chic, dan elegan dengan Sera Sandal dari Dianable! Cari s",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08578_1785469252052.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08566_1785469252129.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08576_1785469252168.jpg"
       ],
       "materials": [
         "Synthetic / Vegan Leather",
         "Canvas",
-        "EVA / Phylon"
+        "EVA / Phylon",
+        "TPR / PVC"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 344.000",
+      "price_idr": "Rp 322.100",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -455,21 +513,21 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.dianableofficial.com/products/903104/sawa-mules-wanita-motif-etnik-premium-__-dianable",
+      "official_url": "https://www.dianableofficial.com/products/903109/sera-sandal-slide-wanita-motif-etnik-premium-__-dianable",
       "sources": [
         {
-          "title": "Sawa Mules Wanita Motif Etnik Premium - Dianable",
+          "title": "Sera Sandal Slide Wanita Motif Etnik Premium - Dianable",
           "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/903104/sawa-mules-wanita-motif-etnik-premium-__-dianable",
+          "url": "https://www.dianableofficial.com/products/903109/sera-sandal-slide-wanita-motif-etnik-premium-__-dianable",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 62.0
     },
     {
-      "id": "dianable-lyria-heels-mules-shoes-2026",
+      "id": "dianable-flair-cream-loafers-shoes-2026",
       "brand_id": "dianable",
       "brand_name": "Dianable",
       "brand_rank": "Other Local",
@@ -477,8 +535,8 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "Dianable Lyria Heels Mules Shoes",
-      "headline": "Dianable Lyria Heels Mules",
+      "model_name": "Dianable Flair Cream Loafers Shoes",
+      "headline": "Dianable Flair Cream Loafers",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -486,71 +544,18 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "Lyria Heels Mules Shoes - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (Untuk size yang READY), Jika lebih dari itu akan di proses di hari berikutnya.Kategori Produk : Sepatu Heels Mule",
+      "summary": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma | Dianable X Nabila Ishma Flair CreamHere we are!!Loafers chunky dengan tali yang unik hadir di kolaborasi Dianable x Nabila Ishma. Perpaduan kulit sintetis sebagai base material di mix de",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02409_1758781411184.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02289_1758781411312.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC02313_1758781411404.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 275.053",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.dianableofficial.com/products/650784/lyria-heels-mules-shoes-__-dianable",
-      "sources": [
-        {
-          "title": "Lyria Heels Mules Shoes - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650784/lyria-heels-mules-shoes-__-dianable",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T09:51:31Z",
-      "other_score": 62.0
-    },
-    {
-      "id": "dianable-deena-maroon-flatshoes-sepatu-wanita-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Deena Maroon Flatshoes Sepatu Wanita",
-      "headline": "Dianable Deena",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Deena Maroon Flatshoes Sepatu Wanita - Dianable | Dianable – Deena Flower Mesh Flatshoes Wanita Tampil Anggun dengan Deena Flatshoes Bermotif Bunga dan Jaring Modern!Deena Flatshoes dirancang untuk wanita yang menyukai gaya chic dan nyaman.",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/dianable_dianable_-_deena_maroon_flatshoes_sepatu_wanita_full01_uur4mjtm_1758687801765.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/dianable_dianable_-_deena_maroon_flatshoes_sepatu_wanita_full02_oi3g6us4_1758687801932.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/dianable_dianable_-_deena_maroon_flatshoes_sepatu_wanita_full03_bxrp63rg_1758687802037.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01860_1758700727658.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r98x-lpkzy94icqn2de_1734935704272.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r991-lpkzy94icqkr0a_1734935704731.jpeg"
       ],
       "materials": [
         "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
+        "EVA / Phylon"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 295.579",
+      "price_idr": "Rp 291.474",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -563,30 +568,30 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.dianableofficial.com/products/773224/deena-maroon-flatshoes-sepatu-wanita-__-dianable",
+      "official_url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
       "sources": [
         {
-          "title": "Deena Maroon Flatshoes Sepatu Wanita - Dianable",
+          "title": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma",
           "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/773224/deena-maroon-flatshoes-sepatu-wanita-__-dianable",
+          "url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 62.0
     },
     {
-      "id": "paulmay-formal-pria-modena-08-2026",
-      "brand_id": "paulmay",
-      "brand_name": "Paulmay",
+      "id": "dianable-aneth-flat-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "Paulmay Formal Pria Modena 08",
-      "headline": "Paulmay Formal",
+      "model_name": "Dianable Aneth Flat Shoes",
+      "headline": "Dianable Aneth",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -594,18 +599,18 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "PAULMAY - Sepatu Formal Pria Modena 08 | PAULMAY - Sepatu Casual Slip on Pria Modena 08 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. * Upper : Action Leather * Out",
+      "summary": "Aneth Flat Shoes - Dianable | Aneth Flat Shoes by DianabelDesain manis dengan detail lasercut yang memberikan kesan feminin dan elegan.Upper: Premium Synthetic Leather dengan motif Daisy Lasercut.Insole: Phylon (nyaman, empuk, dan sangat ri",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena08black01_1758521265812.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena08black02_1758521265924.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena08black03_1758521265960.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08796_1770708503505.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08906_1770708503583.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08825_1770708503634.jpg"
       ],
       "materials": [
-        "EVA / Phylon",
-        "TPR / PVC"
+        "Synthetic / Vegan Leather",
+        "EVA / Phylon"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 235.000",
+      "price_idr": "Rp 389.474",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -618,37 +623,30 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.paulmay.co.id/products/745186/paulmay-__-sepatu-formal-pria-modena-08",
+      "official_url": "https://www.dianableofficial.com/products/848885/aneth-flat-shoes-__-dianable",
       "sources": [
         {
-          "title": "PAULMAY - Sepatu Formal Pria Modena 08",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745186/paulmay-__-sepatu-formal-pria-modena-08",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        },
-        {
-          "title": "PAULMAY Sepatu Slip On Pria Modena 33",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745188/paulmay-sepatu-slip-on-pria-modena-33",
+          "title": "Aneth Flat Shoes - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/848885/aneth-flat-shoes-__-dianable",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 62.0
     },
     {
-      "id": "paulmay-formal-kerja-pria-venesia-24-2026",
-      "brand_id": "paulmay",
-      "brand_name": "Paulmay",
+      "id": "dianable-sachi-pink-latte-cheongsam-mules-wanita-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "Paulmay Formal Kerja Pria Venesia 24",
-      "headline": "Paulmay Formal Kerja",
+      "model_name": "Dianable Sachi Pink Latte Cheongsam Mules Wanita",
+      "headline": "Dianable Sachi Pink Latte Cheongsam Mules",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -656,18 +654,19 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "PAULMAY - Sepatu Formal Kerja Pria Venesia 24 | PAULMAY - Sepatu Formal Pria Venesia 24 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. * Upper : Action Leather * Out",
+      "summary": "Sachi Pink Latte Cheongsam Mules Wanita - Dianable | Dianable – Sachi Pink Latte Cheongsam Mules WanitaSentuhan anggun, praktis, dan penuh karakter kini hadir dalam Sachi Pink Latte Cheongsam Mules dari Dianable! Memadukan kenyamanan maksim",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/venesia24black01_1759823964729.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/venesia24black02_1759823964814.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/venesia24black03_1759823964858.jpeg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04201_1779354141040.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03920_1779354141114.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03930_1779354141159.jpg"
       ],
       "materials": [
+        "Synthetic / Vegan Leather",
         "EVA / Phylon",
-        "TPR / PVC"
+        "Artisan Textiles / Beads"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 235.000",
+      "price_idr": "Rp 322.222",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -680,17 +679,72 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.paulmay.co.id/products/837262/paulmay-__-sepatu-formal-kerja-pria-venesia-24",
+      "official_url": "https://www.dianableofficial.com/products/881851/sachi-pink-latte-cheongsam-mules-wanita-__-dianable",
       "sources": [
         {
-          "title": "PAULMAY - Sepatu Formal Kerja Pria Venesia 24",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/837262/paulmay-__-sepatu-formal-kerja-pria-venesia-24",
+          "title": "Sachi Pink Latte Cheongsam Mules Wanita - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/881851/sachi-pink-latte-cheongsam-mules-wanita-__-dianable",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "paulmay-mono-series-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Mono Series",
+      "headline": "Paulmay Mono Series",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "PAULMAY - Sepatu Sneakers Mono Series | PAULMAY - Sepatu Sneakers Mono SeriesMOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok..silahkan checkout product tambahan bubblewrap di lapak kami ..* Upper : Premium Mesh PU Leather Good Grade",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite01_1769404557286.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite02_1763625770213.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/monowhite03_1769404557365.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 259.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/808678/paulmay-__-sepatu-sneakers-mono-series",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Sneakers Mono Series",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/808678/paulmay-__-sepatu-sneakers-mono-series",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 62.0
     },
     {
@@ -740,7 +794,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 62.0
     },
     {
@@ -796,7 +850,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 62.0
     },
@@ -856,7 +910,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 50.0
     },
@@ -916,7 +970,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 42.5
     },
@@ -947,7 +1001,7 @@
       "materials": [
         "Full-Grain Leather"
       ],
-      "sizes_available": "EU 39 - 44",
+      "sizes_available": "EU 39 - 46",
       "price_idr": "Rp 1.899.900",
       "metrics": {
         "article_count": 0,
@@ -978,7 +1032,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 42.5
     },
@@ -1031,7 +1085,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1084,7 +1138,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1146,7 +1200,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1209,7 +1263,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1274,7 +1328,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 32.0
     },
     {
@@ -1338,7 +1392,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 32.0
     },
     {
@@ -1399,23 +1453,23 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "other_score": 19.5
     }
   ],
   "most_recent": [
     {
-      "id": "paulmay-ignite-2026",
+      "id": "paulmay-modena-01-2026",
       "brand_id": "paulmay",
       "brand_name": "Paulmay",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Paulmay Ignite",
-      "headline": "Paulmay Ignite",
+      "category": "Formal/Dress",
+      "model_name": "Paulmay Modena 01",
+      "headline": "Paulmay Modena 01",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -1423,68 +1477,18 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "PAULMAY - Sepatu Sneakers pria Ignite | PAULMAY - Sepatu Sneakers pria Ignite MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. PAULMAY - Sepatu Sneakers pria Ignite Bla",
+      "summary": "PAULMAY - Sepatu Slip on Pria Modena 01 | PAULMAY - Sepatu Casual Pria Modena 01 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. * Upper : Action Leather * Outsole : ",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/fb56b25467ebd3cded46e4114fd07ab0_1754290099551.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/767a1f1eef51a5790fb26fe87c78445e_1754290099658.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/341cd5ca508de3a2f056998c05fa452b_1754290099820.jpeg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black01_1759306894921.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black02_1759306895005.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black03_1759306895039.jpg"
       ],
       "materials": [
+        "EVA / Phylon",
         "TPR / PVC"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 199.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.paulmay.co.id/products/745065/paulmay-__-sepatu-sneakers-pria-ignite",
-      "sources": [
-        {
-          "title": "PAULMAY - Sepatu Sneakers pria Ignite",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745065/paulmay-__-sepatu-sneakers-pria-ignite",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T09:51:31Z"
-    },
-    {
-      "id": "dianable-lizzy-flat-shoes-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Lizzy Flat Shoes",
-      "headline": "Dianable Lizzy",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Lizzy Flat Shoes - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (Untuk size yang READY), Jika lebih dari itu akan di proses di hari berikutnya.Kategori Produk : Sepatu Flat WanitaKondis",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01596_1758707025342.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01548_1758707025433.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01704_1758707025490.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 279.158",
+      "price_idr": "Rp 235.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1497,24 +1501,24 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.dianableofficial.com/products/654023/lizzy-flat-shoes-__-dianable",
+      "official_url": "https://www.paulmay.co.id/products/745193/paulmay-__-sepatu-slip-on-pria-modena-01",
       "sources": [
         {
-          "title": "Lizzy Flat Shoes - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/654023/lizzy-flat-shoes-__-dianable",
+          "title": "PAULMAY - Sepatu Slip on Pria Modena 01",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745193/paulmay-__-sepatu-slip-on-pria-modena-01",
           "published_at": "2026-12-15",
           "kind": "official"
         },
         {
-          "title": "Lizzy Lace Flat Shoes - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/654024/lizzy-lace-flat-shoes-__-dianable",
+          "title": "PAULMAY Sepatu Casual Pria Modena 36",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745179/paulmay-sepatu-casual-pria-modena-36",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z"
+      "last_updated": "2026-12-15T11:30:35Z"
     },
     {
       "id": "shaddy-giada-black-2026",
@@ -1572,7 +1576,60 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z"
+      "last_updated": "2026-12-15T11:30:35Z"
+    },
+    {
+      "id": "dianable-kana-platform-sandal-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sandal",
+      "model_name": "Dianable Kana Platform Sandal",
+      "headline": "Dianable Kana Platform",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Kana Platform Sandal - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (untuk size yang READY) jika lebih dari itu akan di proses sehari setelahnya.Kana SandalKategori Produk : Sandal Flat",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03196_1758703753647.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03197_1758703753761.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04534_1758703753848.jpg"
+      ],
+      "materials": [
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 283.263",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/650753/kana-platform-sandal-__-dianable",
+      "sources": [
+        {
+          "title": "Kana Platform Sandal - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/650753/kana-platform-sandal-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T11:30:35Z"
     }
   ],
   "most_anticipated": [
@@ -1632,7 +1689,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
@@ -1692,7 +1749,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "sizes_source": "official",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
@@ -1751,7 +1808,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
@@ -1813,11 +1870,11 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
-      "id": "paulmay-lisbon-high-white-black-2026",
+      "id": "paulmay-denver-white-grey-2026",
       "brand_id": "paulmay",
       "brand_name": "Paulmay",
       "brand_rank": "Other Local",
@@ -1825,8 +1882,8 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Sneakers & Running",
-      "model_name": "Paulmay Lisbon High - White Black",
-      "headline": "Paulmay Lisbon High",
+      "model_name": "Paulmay Denver White Grey",
+      "headline": "Paulmay Denver",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -1834,17 +1891,17 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High - White Black | PAULMAY - Sepatu Sneakers Pria Lisbon High MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : ",
+      "summary": "Paulmay Sepatu Sneakers Pria Wanita Denver White Grey | PAULMAY - Sepatu Sneakers Pria Denver MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU Leather Good",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhiteblack01_1770277874352.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhiteblack02_1770277874419.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/lisbonwhiteblack03_1770277874452.jpeg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey01_1770974310521.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey02_1770974310599.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey03_1770974310649.jpeg"
       ],
       "materials": [
         "Synthetic / Vegan Leather"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 299.000",
+      "price_idr": "Rp 199.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1857,17 +1914,17 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.paulmay.co.id/products/745168/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-__-white-black",
+      "official_url": "https://www.paulmay.co.id/products/745061/paulmay-sepatu-sneakers-pria-wanita-denver-white-grey",
       "sources": [
         {
-          "title": "PAULMAY - Sepatu Sneakers Pria Wanita Lisbon High - White Black",
+          "title": "Paulmay Sepatu Sneakers Pria Wanita Denver White Grey",
           "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745168/paulmay-__-sepatu-sneakers-pria-wanita-lisbon-high-__-white-black",
+          "url": "https://www.paulmay.co.id/products/745061/paulmay-sepatu-sneakers-pria-wanita-denver-white-grey",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T09:51:31Z",
+      "last_updated": "2026-12-15T11:30:35Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     }
   ]
