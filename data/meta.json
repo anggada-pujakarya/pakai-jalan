@@ -1,31 +1,31 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-15",
-  "crawl_count_today": 5,
+  "crawl_count_today": 6,
   "crawl_daily_limit": 12,
   "crawler_version": "1.0.0",
-  "last_crawl_at": "2026-12-15T01:13:47Z",
+  "last_crawl_at": "2026-12-15T03:31:39Z",
   "last_crawl_date_local": "2026-12-15",
-  "duration_seconds": 256.2,
+  "duration_seconds": 243.3,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 69,
-    "brand_site_candidates": 220,
-    "news_candidates": 29,
-    "feed_items": 105,
-    "other_local_items": 27,
+    "rss_items": 63,
+    "brand_site_candidates": 216,
+    "news_candidates": 25,
+    "feed_items": 102,
+    "other_local_items": 25,
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 4,
+    "carried_over": 5,
     "pending_review": 1,
     "rejections": {
       "no identifiable brand": 13,
-      "listicle / roundup": 11,
+      "listicle / roundup": 10,
       "no footwear context": 7,
       "news title, no shoe model": 6,
-      "no release/model signal": 5,
+      "no release/model signal": 4,
       "brand not in headline": 2,
       "blocklisted primary brand": 2,
       "blocklisted brand in product title": 1
@@ -34,45 +34,43 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 66,
+      "article_extractor.cache_hit": 61,
       "article_extractor.errors": 4,
-      "article_extractor.ok": 1,
-      "article_extractor.requests": 5,
+      "article_extractor.requests": 4,
       "article_extractor_retry.errors": 3,
       "article_extractor_retry.requests": 3,
-      "brand_crawler.candidates": 221,
+      "brand_crawler.candidates": 217,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
       "brand_page.requests": 115,
-      "brand_shopify.errors": 29,
+      "brand_shopify.errors": 28,
       "brand_shopify.non_footwear": 57,
-      "brand_shopify.not_json": 5,
+      "brand_shopify.not_json": 6,
       "brand_shopify.probe_miss": 29,
-      "brand_shopify.products": 215,
-      "brand_shopify.requests": 60,
-      "brand_sitemap.errors": 28,
-      "brand_sitemap.pages": 87,
-      "brand_sitemap.requests": 78,
+      "brand_shopify.products": 216,
+      "brand_shopify.requests": 62,
+      "brand_sitemap.errors": 27,
+      "brand_sitemap.pages": 82,
+      "brand_sitemap.requests": 80,
       "brand_woo.products": 52,
       "brand_woo.requests": 16,
       "brand_wp.errors": 4,
       "brand_wp.posts": 0,
       "brand_wp.requests": 11,
       "enrich.articles": 1,
-      "enrich.queries": 9,
-      "gnews_decoder.cache_hit": 70,
-      "gnews_decoder.library_ok": 1,
-      "google_news_rss.dropped_duplicate": 24,
-      "google_news_rss.dropped_old": 992,
-      "google_news_rss.items": 1123,
+      "enrich.queries": 5,
+      "gnews_decoder.cache_hit": 65,
+      "google_news_rss.dropped_duplicate": 21,
+      "google_news_rss.dropped_old": 1005,
+      "google_news_rss.items": 1116,
       "google_news_rss.queries": 54,
-      "google_news_rss.requests": 63,
-      "pipeline.clusters": 170,
+      "google_news_rss.requests": 59,
+      "pipeline.clusters": 164,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 190
+      "suggest.requests": 180
     },
     "top_errors": {
       "article_extractor": [
@@ -125,11 +123,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 418 bro.do",
           "count": 1
         },
         {
-          "message": "HTTP 418 bro.do",
+          "message": "HTTP 404 sepatucompass.com",
           "count": 1
         }
       ],
@@ -139,11 +137,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 400 910.id",
+          "message": "HTTP 404 www.ventela.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
+          "message": "HTTP 400 910.id",
           "count": 1
         },
         {
@@ -151,11 +149,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.apboots.id",
+          "message": "HTTP 400 sagarabootmaker.com",
           "count": 1
         },
         {
-          "message": "HTTP 400 sagarabootmaker.com",
+          "message": "HTTP 404 www.apboots.id",
           "count": 1
         }
       ],
