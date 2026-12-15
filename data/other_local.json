@@ -1,12 +1,119 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T11:32:01Z",
+  "generated_at": "2026-12-15T13:25:08Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
     "items": 100
   },
   "items": [
+    {
+      "id": "andre-anthony-diane-burgundy-2026",
+      "brand_id": "andre-anthony",
+      "brand_name": "Andre Anthony",
+      "brand_rank": "Other Local",
+      "brand_city": "Multi-Kota",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Andre Anthony Diane Burgundy",
+      "headline": "Andre Anthony Diane",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-03",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-03",
+      "discovered_at": "2026-12-13",
+      "summary": "Diane is a classic Mary Jane made with full-moccasin construction but with a woven leather upper detail, featuring Andre Anthony's newly designed classic dress dotted sole. The perfect pair for all occasions, one that will elevate your look",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01987-2.jpg?v=1796704876",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02004-2.jpg?v=1796704987",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01991_b71c0af5-fc8f-46cb-a424-ac30d06cd99b.jpg?v=1796380105"
+      ],
+      "materials": [],
+      "sizes_available": "EU 38 - 39",
+      "price_idr": "Rp 1.599.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://andreanthony.co.id/products/diane-burgundy-women-mary-jane",
+      "sources": [
+        {
+          "title": "Diane Burgundy",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/diane-burgundy-women-mary-jane",
+          "published_at": "2026-12-03",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "sizes_source": "official",
+      "other_score": 72.5
+    },
+    {
+      "id": "paulmay-denver-black-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Denver - Black",
+      "headline": "Paulmay Denver",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "PAULMAY - Sepatu Sneakers Pria Wanita Denver - Black | PAULMAY - Sepatu Sneakers Pria Denver MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU Leather Good ",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverblack01_1758258896794.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverblack02_1758258896867.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverblack03_1758258896917.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 199.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.paulmay.co.id/products/745164/paulmay-__-sepatu-sneakers-pria-wanita-denver-__-black",
+      "sources": [
+        {
+          "title": "PAULMAY - Sepatu Sneakers Pria Wanita Denver - Black",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745164/paulmay-__-sepatu-sneakers-pria-wanita-denver-__-black",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "other_score": 72.5
+    },
     {
       "id": "paulmay-modena-01-2026",
       "brand_id": "paulmay",
@@ -66,115 +173,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
-      "other_score": 72.5
-    },
-    {
-      "id": "paulmay-denver-white-grey-2026",
-      "brand_id": "paulmay",
-      "brand_name": "Paulmay",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Paulmay Denver White Grey",
-      "headline": "Paulmay Denver",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Paulmay Sepatu Sneakers Pria Wanita Denver White Grey | PAULMAY - Sepatu Sneakers Pria Denver MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU Leather Good",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey01_1770974310521.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey02_1770974310599.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey03_1770974310649.jpeg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 199.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.paulmay.co.id/products/745061/paulmay-sepatu-sneakers-pria-wanita-denver-white-grey",
-      "sources": [
-        {
-          "title": "Paulmay Sepatu Sneakers Pria Wanita Denver White Grey",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745061/paulmay-sepatu-sneakers-pria-wanita-denver-white-grey",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
-      "other_score": 72.5
-    },
-    {
-      "id": "paulmay-motion-pro-running-series-2026",
-      "brand_id": "paulmay",
-      "brand_name": "Paulmay",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Paulmay Motion Pro Running Series",
-      "headline": "Paulmay Motion Pro",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "PAULMAY - Sepatu Motion Pro Running Series | LIGHTWEIGHT SERIESPAULMAY - Sepatu Motion Pro Running SeriesMOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok..silahkan checkout product tambahan bubblewrap di lapak kami ..* Upper : Premiu",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite03_1760592832421.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite02_1760592832392.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/motionprowhite01_1760592832368.jpeg"
-      ],
-      "materials": [
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 349.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.paulmay.co.id/products/782177/paulmay-__-sepatu-motion-pro-running-series",
-      "sources": [
-        {
-          "title": "PAULMAY - Sepatu Motion Pro Running Series",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/782177/paulmay-__-sepatu-motion-pro-running-series",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 72.5
     },
     {
@@ -236,7 +235,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 72.5
     },
     {
@@ -294,8 +293,294 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 72.5
+    },
+    {
+      "id": "dianable-sachi-white-choco-cheongsam-mules-wanita-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Sachi White Choco Cheongsam Mules Wanita",
+      "headline": "Dianable Sachi White Choco Cheongsam Mules",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Sachi White Choco Cheongsam Mules Wanita - Dianable | Dianable – Sachi White Choco Cheongsam Mules WanitaSentuhan anggun, praktis, dan penuh karakter kini hadir dalam Sachi White Choco Cheongsam Mules dari Dianable! Memadukan kenyamanan mak",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03805_1779353669626.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04227_1779353669744.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04479_1779353669790.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "EVA / Phylon",
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 322.222",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/881847/sachi-white-choco-cheongsam-mules-wanita-__-dianable",
+      "sources": [
+        {
+          "title": "Sachi White Choco Cheongsam Mules Wanita - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/881847/sachi-white-choco-cheongsam-mules-wanita-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "dianable-meena-flatshoes-dark-brown-sepatu-wanita-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Meena Flatshoes Dark Brown Sepatu Wanita",
+      "headline": "Dianable Meena",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Meena Flatshoes Dark Brown Sepatu Wanita | Sneakerina - Dianable | Dianable Meena Flatshoes Dark Brown – Stylish, Nyaman, dan Trendy untuk Setiap LangkahmuTampil effortless tapi tetap chic dengan Dianable Meena Flat Shoes! Desainnya yang mo",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-81ztm-mfkvsjuugikved_1760060910750.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-81ztf-mfkvsjukfimn32_1760060910856.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-81zth-mfkvsjv65wy198_1760060910935.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Suede / Nubuck",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 36 - 40",
+      "price_idr": "Rp 369.474",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/779841/meena-flatshoes-dark-brown-sepatu-wanita-%7C-sneakerina-__-dianable",
+      "sources": [
+        {
+          "title": "Meena Flatshoes Dark Brown Sepatu Wanita | Sneakerina - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/779841/meena-flatshoes-dark-brown-sepatu-wanita-%7C-sneakerina-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        },
+        {
+          "title": "Kyra Brown Flatshoes Sepatu Wanita - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/755536/kyra-brown-flatshoes-sepatu-wanita-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "sizes_source": "official",
+      "other_score": 62.0
+    },
+    {
+      "id": "dianable-flair-cream-loafers-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Flair Cream Loafers Shoes",
+      "headline": "Dianable Flair Cream Loafers",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma | Dianable X Nabila Ishma Flair CreamHere we are!!Loafers chunky dengan tali yang unik hadir di kolaborasi Dianable x Nabila Ishma. Perpaduan kulit sintetis sebagai base material di mix de",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01860_1758700727658.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r98x-lpkzy94icqn2de_1734935704272.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r991-lpkzy94icqkr0a_1734935704731.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 291.474",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
+      "sources": [
+        {
+          "title": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "dianable-carol-flat-mules-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Carol Flat Mules Shoes",
+      "headline": "Dianable Carol Flat Mules",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Carol Flat Mules Shoes - Dianable | Carol Flat Mules Shoes by DianabelGaya simpel namun mewah, sempurna untuk kenyamanan maksimal setiap hari.Upper: Perpaduan Nylon Embroidery & Premium Synthetic Leather.Aksesori: Metal Buckle yang elegan &",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08670_1770711098837.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08744_1770711098956.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08656_1770711098996.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Ripstop / Cordura / Nylon",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 355.263",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/848918/carol-flat-mules-shoes-__-dianable",
+      "sources": [
+        {
+          "title": "Carol Flat Mules Shoes - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/848918/carol-flat-mules-shoes-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "other_score": 62.0
+    },
+    {
+      "id": "dianable-nova-mules-shoes-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Nova Mules Shoes",
+      "headline": "Dianable Nova Mules",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Nova Mules Shoes - Dianable X Nonaetal | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (Untuk size yang READY), Jika lebih dari itu akan di proses di hari berikutnya.Kategori Produk : Sepatu Flat M",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7ras8-m3oscurh30bz28_1734935725827.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7rasf-m3orbsi7ual917_1734935726029.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7rask-m3orbsi7sw0t38_1734935726168.jpeg"
+      ],
+      "materials": [
+        "Canvas",
+        "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 254.526",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/654013/nova-mules-shoes-__-dianable-x-nonaetal",
+      "sources": [
+        {
+          "title": "Nova Mules Shoes - Dianable X Nonaetal",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/654013/nova-mules-shoes-__-dianable-x-nonaetal",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "other_score": 62.0
     },
     {
       "id": "shaddy-giada-black-2026",
@@ -353,7 +638,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 62.0
     },
     {
@@ -412,20 +697,20 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 62.0
     },
     {
-      "id": "dianable-kana-platform-sandal-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
+      "id": "paulmay-go-walk-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Sandal",
-      "model_name": "Dianable Kana Platform Sandal",
-      "headline": "Dianable Kana Platform",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Go Walk",
+      "headline": "Paulmay Go Walk",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -433,17 +718,17 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "Kana Platform Sandal - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (untuk size yang READY) jika lebih dari itu akan di proses sehari setelahnya.Kana SandalKategori Produk : Sandal Flat",
+      "summary": "PAULMAY - Sepatu Slip On Running Pria Go Walk | LIGHTWEIGHT SERIES PAULMAY - Sepatu Sneakers Running Pria Go Walk MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. PAULM",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03196_1758703753647.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03197_1758703753761.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04534_1758703753848.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7ras8-m1s5ewcjgo8hcf_1754290037213.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7rasf-m1sb04ewx8zzb3_1754290037376.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7ras9-m1s5ewcji2sx70_1754290037574.jpeg"
       ],
       "materials": [
         "EVA / Phylon"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 283.263",
+      "price_idr": "Rp 199.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -456,30 +741,30 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.dianableofficial.com/products/650753/kana-platform-sandal-__-dianable",
+      "official_url": "https://www.paulmay.co.id/products/744994/paulmay-__-sepatu-slip-on-running-pria-go-walk",
       "sources": [
         {
-          "title": "Kana Platform Sandal - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650753/kana-platform-sandal-__-dianable",
+          "title": "PAULMAY - Sepatu Slip On Running Pria Go Walk",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/744994/paulmay-__-sepatu-slip-on-running-pria-go-walk",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 62.0
     },
     {
-      "id": "dianable-sera-sandal-slide-wanita-motif-etnik-premium-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
+      "id": "paulmay-go-run-2026",
+      "brand_id": "paulmay",
+      "brand_name": "Paulmay",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Sandal",
-      "model_name": "Dianable Sera Sandal Slide Wanita Motif Etnik Premium",
-      "headline": "Dianable Sera",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Go Run",
+      "headline": "Paulmay Go Run",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -487,75 +772,17 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "Sera Sandal Slide Wanita Motif Etnik Premium - Dianable | Dianable - Sera Sandal Slide Wanita Motif Etnik Premium Buckle Marble - Sandal Selop Cewek Kasual Empuk NyamanTampil simpel, chic, dan elegan dengan Sera Sandal dari Dianable! Cari s",
+      "summary": "PAULMAY - Sepatu Sneakers Running Pria Go Run | LIGHTWEIGHT SERIES PAULMAY - Sepatu Sneakers Running Pria Go Run MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Uppe",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08578_1785469252052.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08566_1785469252129.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08576_1785469252168.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7rbkb-m7buae3tn6vpd1_1754290018915.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7rbkd-m7buae3tiyhq71_1754290019038.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/id-11134207-7rbk5-m7buae3tiz7o7e_1754290019199.jpeg"
       ],
       "materials": [
-        "Synthetic / Vegan Leather",
-        "Canvas",
-        "EVA / Phylon",
-        "TPR / PVC"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 322.100",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.dianableofficial.com/products/903109/sera-sandal-slide-wanita-motif-etnik-premium-__-dianable",
-      "sources": [
-        {
-          "title": "Sera Sandal Slide Wanita Motif Etnik Premium - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/903109/sera-sandal-slide-wanita-motif-etnik-premium-__-dianable",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
-      "other_score": 62.0
-    },
-    {
-      "id": "dianable-flair-cream-loafers-shoes-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Flair Cream Loafers Shoes",
-      "headline": "Dianable Flair Cream Loafers",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma | Dianable X Nabila Ishma Flair CreamHere we are!!Loafers chunky dengan tali yang unik hadir di kolaborasi Dianable x Nabila Ishma. Perpaduan kulit sintetis sebagai base material di mix de",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC01860_1758700727658.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r98x-lpkzy94icqn2de_1734935704272.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-7r991-lpkzy94icqkr0a_1734935704731.jpeg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
         "EVA / Phylon"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 291.474",
+      "price_idr": "Rp 279.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -568,128 +795,17 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
+      "official_url": "https://www.paulmay.co.id/products/744971/paulmay-__-sepatu-sneakers-running-pria-go-run",
       "sources": [
         {
-          "title": "Flair Cream Loafers Shoes - Dianable x Nabila Ishma",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650769/flair-cream-loafers-shoes-__-dianable-x-nabila-ishma",
+          "title": "PAULMAY - Sepatu Sneakers Running Pria Go Run",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/744971/paulmay-__-sepatu-sneakers-running-pria-go-run",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
-      "other_score": 62.0
-    },
-    {
-      "id": "dianable-aneth-flat-shoes-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Aneth Flat Shoes",
-      "headline": "Dianable Aneth",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Aneth Flat Shoes - Dianable | Aneth Flat Shoes by DianabelDesain manis dengan detail lasercut yang memberikan kesan feminin dan elegan.Upper: Premium Synthetic Leather dengan motif Daisy Lasercut.Insole: Phylon (nyaman, empuk, dan sangat ri",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08796_1770708503505.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08906_1770708503583.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC08825_1770708503634.jpg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 389.474",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.dianableofficial.com/products/848885/aneth-flat-shoes-__-dianable",
-      "sources": [
-        {
-          "title": "Aneth Flat Shoes - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/848885/aneth-flat-shoes-__-dianable",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
-      "other_score": 62.0
-    },
-    {
-      "id": "dianable-sachi-pink-latte-cheongsam-mules-wanita-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Dianable Sachi Pink Latte Cheongsam Mules Wanita",
-      "headline": "Dianable Sachi Pink Latte Cheongsam Mules",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Sachi Pink Latte Cheongsam Mules Wanita - Dianable | Dianable – Sachi Pink Latte Cheongsam Mules WanitaSentuhan anggun, praktis, dan penuh karakter kini hadir dalam Sachi Pink Latte Cheongsam Mules dari Dianable! Memadukan kenyamanan maksim",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04201_1779354141040.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03920_1779354141114.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03930_1779354141159.jpg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "EVA / Phylon",
-        "Artisan Textiles / Beads"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 322.222",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.dianableofficial.com/products/881851/sachi-pink-latte-cheongsam-mules-wanita-__-dianable",
-      "sources": [
-        {
-          "title": "Sachi Pink Latte Cheongsam Mules Wanita - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/881851/sachi-pink-latte-cheongsam-mules-wanita-__-dianable",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 62.0
     },
     {
@@ -744,7 +860,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 62.0
     },
     {
@@ -794,7 +910,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "other_score": 62.0
     },
     {
@@ -850,12 +966,12 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
       "other_score": 62.0
     },
     {
-      "id": "andre-anthony-dayton-burgundy-2026",
+      "id": "andre-anthony-como-pull-up-dark-brown-2026",
       "brand_id": "andre-anthony",
       "brand_name": "Andre Anthony",
       "brand_rank": "Other Local",
@@ -863,119 +979,52 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "Andre Anthony Dayton Burgundy",
-      "headline": "Andre Anthony Dayton",
+      "model_name": "Andre Anthony Como Pull-Up Dark Brown",
+      "headline": "Andre Anthony Como Pull-Up",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-20",
+      "release_date": "2026-11-19",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-03",
-      "discovered_at": "2026-12-10",
-      "summary": "Dayton is a classic Penny Loafer made with full-moccasin construction, featuring Andre Anthony's newly designed classic dress dotted sole. The perfect pair for all occasions, the only pair you will need in your closet. Loafers Handsewn Leat",
+      "sort_date": "2026-11-19",
+      "discovered_at": "2026-12-15",
+      "summary": "A classic piece, but with a twist of elegance. Still embodying the handsewn spirit of Andre Anthony, Como is a leather clog designed for your daily wear. Whether if it's casual or even dressed up with linen pants and shirt, it's the most co",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00947-2.jpg?v=1796704231",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00961.jpg?v=1796378993",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00949.jpg?v=1796378994"
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01920.jpg?v=1796376744",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01935.jpg?v=1796376744",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01921.jpg?v=1796376744"
       ],
       "materials": [],
-      "sizes_available": "EU 36 - 39",
-      "price_idr": "Rp 1.599.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://andreanthony.co.id/products/dayton-burgundy",
-      "sources": [
-        {
-          "title": "Dayton Burgundy",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/dayton-burgundy",
-          "published_at": "2026-12-03",
-          "kind": "official"
-        },
-        {
-          "title": "Dayton Burgundy",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/dayton-burgundy-full-moc-penny-loafers",
-          "published_at": "2026-10-20",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
-      "sizes_source": "official",
-      "other_score": 50.0
-    },
-    {
-      "id": "andre-anthony-diane-burgundy-2026",
-      "brand_id": "andre-anthony",
-      "brand_name": "Andre Anthony",
-      "brand_rank": "Other Local",
-      "brand_city": "Multi-Kota",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Andre Anthony Diane Burgundy",
-      "headline": "Andre Anthony Diane",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-22",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-03",
-      "discovered_at": "2026-12-13",
-      "summary": "Diane is a classic Mary Jane made with full-moccasin construction but with a woven leather upper detail, featuring Andre Anthony's newly designed classic dress dotted sole. The perfect pair for all occasions, one that will elevate your look",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01987-2.jpg?v=1796704876",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02004-2.jpg?v=1796704987",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01991_b71c0af5-fc8f-46cb-a424-ac30d06cd99b.jpg?v=1796380105"
-      ],
-      "materials": [],
-      "sizes_available": "EU 38 - 39",
-      "price_idr": "Rp 1.599.900",
+      "sizes_available": "EU 39 - 46",
+      "price_idr": "Rp 1.349.900",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
         "share_of_voice_score": 20.0,
         "searchability_score": 45.0,
-        "hot_score": 30.0,
+        "hot_score": 25.5,
         "article_count_score": 0.0,
-        "recency_factor": 1.0,
+        "recency_factor": 0.7,
         "brand_site_confirmed": true,
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://andreanthony.co.id/products/diane-burgundy-women-mary-jane",
+      "official_url": "https://andreanthony.co.id/products/como-pull-up-dark-brown",
       "sources": [
         {
-          "title": "Diane Burgundy",
+          "title": "Como Pull-Up Dark Brown",
           "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/diane-burgundy-women-mary-jane",
-          "published_at": "2026-12-03",
-          "kind": "official"
-        },
-        {
-          "title": "Diane Burgundy",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/diane-burgundy",
-          "published_at": "2026-10-22",
+          "url": "https://andreanthony.co.id/products/como-pull-up-dark-brown",
+          "published_at": "2026-11-19",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
-      "other_score": 42.5
+      "other_score": 57.5
     },
     {
-      "id": "andre-anthony-dan-pull-up-dark-brown-2026",
+      "id": "andre-anthony-arlo-pull-up-dark-brown-2026",
       "brand_id": "andre-anthony",
       "brand_name": "Andre Anthony",
       "brand_rank": "Other Local",
@@ -983,56 +1032,118 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "Andre Anthony Dan Pull-Up Dark Brown",
-      "headline": "Andre Anthony Dan Pull-Up",
+      "model_name": "Andre Anthony Arlo Pull Up Dark Brown",
+      "headline": "Andre Anthony Arlo Pull Up",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-22",
+      "release_date": "2026-11-18",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-10-22",
-      "discovered_at": "2026-12-13",
-      "summary": "A modern interpretation of the classic Tyrolean silhouette, the Dan Moc Toe Derbies combine rugged durability with understated elegance. Constructed with lasting technique and handsewn with American waxed thread, the upper is crafted from o",
+      "sort_date": "2026-11-18",
+      "discovered_at": "2026-12-15",
+      "summary": "Our hiking-inspired derby is built from our signature Oiled Pull-Up Leather, giving the shoe a very clean yet rugged look. Crafted with a rubber toe cap, a reinforced heel, and gunmetal hardware, it features an outdoor-ready silhouette desi",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02271.jpg?v=1796810878",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02269.jpg?v=1796810878",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02272.jpg?v=1796810878"
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02189.jpg?v=1796714632",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/4DEC-1-COVER.jpg?v=1796714688",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/4DEC-2.jpg?v=1796714655"
       ],
       "materials": [
         "Full-Grain Leather"
       ],
-      "sizes_available": "EU 39 - 46",
-      "price_idr": "Rp 1.899.900",
+      "sizes_available": "EU 41 - 45",
+      "price_idr": "Rp 1.799.900",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
         "share_of_voice_score": 20.0,
         "searchability_score": 45.0,
-        "hot_score": 21.0,
+        "hot_score": 25.5,
         "article_count_score": 0.0,
-        "recency_factor": 0.4,
+        "recency_factor": 0.7,
         "brand_site_confirmed": true,
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://andreanthony.co.id/products/dan-pull-up-dark-brown",
+      "official_url": "https://andreanthony.co.id/products/arlo-pull-up-dark-brown-hiking-derby",
       "sources": [
         {
-          "title": "Dan Pull-Up Dark Brown",
+          "title": "Arlo Pull Up Dark Brown",
           "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/dan-pull-up-dark-brown",
-          "published_at": "2026-10-22",
+          "url": "https://andreanthony.co.id/products/arlo-pull-up-dark-brown-hiking-derby",
+          "published_at": "2026-11-18",
           "kind": "official"
         },
         {
-          "title": "Dan Pull-Up Black",
+          "title": "Arlo Pull Up Black",
           "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/dan-pull-up-black",
+          "url": "https://andreanthony.co.id/products/arlo-pull-up-black-hiking-derbies",
+          "published_at": "2026-11-18",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "sizes_source": "official",
+      "other_score": 57.5
+    },
+    {
+      "id": "andre-anthony-arlo-denim-2026",
+      "brand_id": "andre-anthony",
+      "brand_name": "Andre Anthony",
+      "brand_rank": "Other Local",
+      "brand_city": "Multi-Kota",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Andre Anthony Arlo Denim",
+      "headline": "Andre Anthony Arlo Denim",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-22",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-18",
+      "discovered_at": "2026-12-15",
+      "summary": "Our hiking-inspired derby is built from roughed-out leather (reversed cowhide leather), giving the shoe a rugged yet urban look. Crafted with a rubber toe cap, a reinforced heel, and gunmetal hardware, it features an outdoor-ready silhouett",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02256.jpg?v=1796811346",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/LXY02247.jpg?v=1796811429",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/LXY02148-2.jpg?v=1796811429"
+      ],
+      "materials": [
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": "EU 41 - 45",
+      "price_idr": "Rp 1.599.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 25.5,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://andreanthony.co.id/products/arlo-denim-hiking-derby-goriworks-andre-anthony",
+      "sources": [
+        {
+          "title": "Arlo Denim",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/arlo-denim-hiking-derby-goriworks-andre-anthony",
+          "published_at": "2026-11-18",
+          "kind": "official"
+        },
+        {
+          "title": "Arlo Olive",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/arlo-olive-hiking-derby",
           "published_at": "2026-10-22",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
       "other_score": 42.5
     },
@@ -1085,7 +1196,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1138,7 +1249,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1200,7 +1311,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
       "other_score": 32.0
     },
@@ -1263,136 +1374,8 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
-      "other_score": 32.0
-    },
-    {
-      "id": "avtech-2026",
-      "brand_id": "avtech",
-      "brand_name": "Avtech",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Outdoor & Mountain",
-      "model_name": "Avtech",
-      "headline": "Avtech",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-27",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-12",
-      "discovered_at": "2026-12-15",
-      "summary": "AVTECH – Sandal Jepit Gunung Hiking Outdoor Adventure Travel Jepit Harian – DOLOMITE CHEROKEE SERIES Nyaman beraktifitas dengan Sandal Dolomite dari Avtech ini. Dirancang khusus untuk para petualang, sandal ini menggabungkan kenyamanan sand",
-      "images": [
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/1-5.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/2-5.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/3-5.jpg"
-      ],
-      "materials": [
-        "Ripstop / Cordura / Nylon",
-        "EVA / Phylon",
-        "Engineered Mesh / Knit",
-        "Waterproof Membrane"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 119.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://avtechindonesia.com/product/avtech-sandal-jepit-gunung-hiking-outdoor-adventure-travel-jepit-harian-dolomite-cherokee-series/",
-      "sources": [
-        {
-          "title": "AVTECH – Sandal Jepit Gunung Hiking Outdoor Adventure Travel Jepit Harian – DOLOMITE CHEROKEE SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-jepit-gunung-hiking-outdoor-adventure-travel-jepit-harian-dolomite-cherokee-series/",
-          "published_at": "2026-11-12",
-          "kind": "official"
-        },
-        {
-          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO CHEROKEE SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-cherokee-series/",
-          "published_at": "2026-11-12",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
-      "other_score": 32.0
-    },
-    {
-      "id": "avtech-2026-2",
-      "brand_id": "avtech",
-      "brand_name": "Avtech",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Outdoor & Mountain",
-      "model_name": "Avtech",
-      "headline": "Avtech",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-27",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-04",
-      "discovered_at": "2026-12-15",
-      "summary": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO NAVAJO SERIES Nyaman, Tangguh, Siap Menjelajah. Sandal Gunung Basalto Navajo Series ini dirancang untuk kamu yang suka petualangan tanpa ribet. Dengan desain s",
-      "images": [
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/1-2.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/2-2.jpg",
-        "https://avtechindonesia.com/wp-content/uploads/2026/11/3-2.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Ripstop / Cordura / Nylon",
-        "Waterproof Membrane",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 179.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-navajo-series/",
-      "sources": [
-        {
-          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO NAVAJO SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-navajo-series/",
-          "published_at": "2026-11-04",
-          "kind": "official"
-        },
-        {
-          "title": "AVTECH – Sandal Gunung Hiking Outdoor Adventure Trekking Travel Harian – BASALTO AZTEC SERIES",
-          "publisher": "avtechindonesia.com",
-          "url": "https://avtechindonesia.com/product/avtech-sandal-gunung-hiking-outdoor-adventure-trekking-travel-harian-basalto-aztec-series/",
-          "published_at": "2026-10-27",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
       "other_score": 32.0
     },
     {
@@ -1453,23 +1436,23 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
       "other_score": 19.5
     }
   ],
   "most_recent": [
     {
-      "id": "paulmay-modena-01-2026",
+      "id": "paulmay-denver-black-2026",
       "brand_id": "paulmay",
       "brand_name": "Paulmay",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Paulmay Modena 01",
-      "headline": "Paulmay Modena 01",
+      "category": "Sneakers & Running",
+      "model_name": "Paulmay Denver - Black",
+      "headline": "Paulmay Denver",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -1477,18 +1460,17 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "PAULMAY - Sepatu Slip on Pria Modena 01 | PAULMAY - Sepatu Casual Pria Modena 01 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. * Upper : Action Leather * Outsole : ",
+      "summary": "PAULMAY - Sepatu Sneakers Pria Wanita Denver - Black | PAULMAY - Sepatu Sneakers Pria Denver MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU Leather Good ",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black01_1759306894921.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black02_1759306895005.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black03_1759306895039.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverblack01_1758258896794.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverblack02_1758258896867.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverblack03_1758258896917.jpeg"
       ],
       "materials": [
-        "EVA / Phylon",
-        "TPR / PVC"
+        "Synthetic / Vegan Leather"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 235.000",
+      "price_idr": "Rp 199.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1501,24 +1483,72 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.paulmay.co.id/products/745193/paulmay-__-sepatu-slip-on-pria-modena-01",
+      "official_url": "https://www.paulmay.co.id/products/745164/paulmay-__-sepatu-sneakers-pria-wanita-denver-__-black",
       "sources": [
         {
-          "title": "PAULMAY - Sepatu Slip on Pria Modena 01",
+          "title": "PAULMAY - Sepatu Sneakers Pria Wanita Denver - Black",
           "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745193/paulmay-__-sepatu-slip-on-pria-modena-01",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        },
-        {
-          "title": "PAULMAY Sepatu Casual Pria Modena 36",
-          "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745179/paulmay-sepatu-casual-pria-modena-36",
+          "url": "https://www.paulmay.co.id/products/745164/paulmay-__-sepatu-sneakers-pria-wanita-denver-__-black",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z"
+      "last_updated": "2026-12-15T13:23:55Z"
+    },
+    {
+      "id": "dianable-sachi-white-choco-cheongsam-mules-wanita-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Sachi White Choco Cheongsam Mules Wanita",
+      "headline": "Dianable Sachi White Choco Cheongsam Mules",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Sachi White Choco Cheongsam Mules Wanita - Dianable | Dianable – Sachi White Choco Cheongsam Mules WanitaSentuhan anggun, praktis, dan penuh karakter kini hadir dalam Sachi White Choco Cheongsam Mules dari Dianable! Memadukan kenyamanan mak",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03805_1779353669626.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04227_1779353669744.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04479_1779353669790.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "EVA / Phylon",
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 322.222",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/881847/sachi-white-choco-cheongsam-mules-wanita-__-dianable",
+      "sources": [
+        {
+          "title": "Sachi White Choco Cheongsam Mules Wanita - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/881847/sachi-white-choco-cheongsam-mules-wanita-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z"
     },
     {
       "id": "shaddy-giada-black-2026",
@@ -1576,123 +1606,10 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z"
-    },
-    {
-      "id": "dianable-kana-platform-sandal-2026",
-      "brand_id": "dianable",
-      "brand_name": "Dianable",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sandal",
-      "model_name": "Dianable Kana Platform Sandal",
-      "headline": "Dianable Kana Platform",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Kana Platform Sandal - Dianable | Pesanan yang telah diverifikasi sebelum jam 11.00 akan kami kirimkan pada hari yang sama (untuk size yang READY) jika lebih dari itu akan di proses sehari setelahnya.Kana SandalKategori Produk : Sandal Flat",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03196_1758703753647.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC03197_1758703753761.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/DSC04534_1758703753848.jpg"
-      ],
-      "materials": [
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 283.263",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.dianableofficial.com/products/650753/kana-platform-sandal-__-dianable",
-      "sources": [
-        {
-          "title": "Kana Platform Sandal - Dianable",
-          "publisher": "dianableofficial.com",
-          "url": "https://www.dianableofficial.com/products/650753/kana-platform-sandal-__-dianable",
-          "published_at": "2026-12-15",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z"
+      "last_updated": "2026-12-15T13:23:55Z"
     }
   ],
   "most_anticipated": [
-    {
-      "id": "andre-anthony-dayton-burgundy-2026",
-      "brand_id": "andre-anthony",
-      "brand_name": "Andre Anthony",
-      "brand_rank": "Other Local",
-      "brand_city": "Multi-Kota",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Andre Anthony Dayton Burgundy",
-      "headline": "Andre Anthony Dayton",
-      "tag": "RELEASED",
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-20",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-03",
-      "discovered_at": "2026-12-10",
-      "summary": "Dayton is a classic Penny Loafer made with full-moccasin construction, featuring Andre Anthony's newly designed classic dress dotted sole. The perfect pair for all occasions, the only pair you will need in your closet. Loafers Handsewn Leat",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00947-2.jpg?v=1796704231",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00961.jpg?v=1796378993",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE00949.jpg?v=1796378994"
-      ],
-      "materials": [],
-      "sizes_available": "EU 36 - 39",
-      "price_idr": "Rp 1.599.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://andreanthony.co.id/products/dayton-burgundy",
-      "sources": [
-        {
-          "title": "Dayton Burgundy",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/dayton-burgundy",
-          "published_at": "2026-12-03",
-          "kind": "official"
-        },
-        {
-          "title": "Dayton Burgundy",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/dayton-burgundy-full-moc-penny-loafers",
-          "published_at": "2026-10-20",
-          "kind": "official"
-        }
-      ],
-      "last_updated": "2026-12-15T11:30:35Z",
-      "sizes_source": "official",
-      "anticipation_label": "Buzz pick (no rumor yet)"
-    },
     {
       "id": "andre-anthony-diane-burgundy-2026",
       "brand_id": "andre-anthony",
@@ -1706,7 +1623,7 @@
       "headline": "Andre Anthony Diane",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-22",
+      "release_date": "2026-12-03",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-03",
@@ -1740,16 +1657,9 @@
           "url": "https://andreanthony.co.id/products/diane-burgundy-women-mary-jane",
           "published_at": "2026-12-03",
           "kind": "official"
-        },
-        {
-          "title": "Diane Burgundy",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/diane-burgundy",
-          "published_at": "2026-10-22",
-          "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "sizes_source": "official",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
@@ -1808,7 +1718,7 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
@@ -1870,20 +1780,20 @@
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
       "anticipation_label": "Buzz pick (no rumor yet)"
     },
     {
-      "id": "paulmay-denver-white-grey-2026",
+      "id": "paulmay-modena-01-2026",
       "brand_id": "paulmay",
       "brand_name": "Paulmay",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Paulmay Denver White Grey",
-      "headline": "Paulmay Denver",
+      "category": "Formal/Dress",
+      "model_name": "Paulmay Modena 01",
+      "headline": "Paulmay Modena 01",
       "tag": "RELEASED",
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-15",
@@ -1891,17 +1801,18 @@
       "rumor_date": null,
       "sort_date": "2026-12-15",
       "discovered_at": "2026-12-15",
-      "summary": "Paulmay Sepatu Sneakers Pria Wanita Denver White Grey | PAULMAY - Sepatu Sneakers Pria Denver MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. silahkan checkout product tambahan bubblewrap di lapak kami .. * Upper : PU Leather Good",
+      "summary": "PAULMAY - Sepatu Slip on Pria Modena 01 | PAULMAY - Sepatu Casual Pria Modena 01 MOHON TAMBAHKAN BUBBLE WRAP Jika ingin dus tidak penyok.. Silahkan check out product tambahan bubblewrap di lapak kami .. * Upper : Action Leather * Outsole : ",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey01_1770974310521.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey02_1770974310599.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/denverwhitegrey03_1770974310649.jpeg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black01_1759306894921.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black02_1759306895005.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12444/product/modena01black03_1759306895039.jpg"
       ],
       "materials": [
-        "Synthetic / Vegan Leather"
+        "EVA / Phylon",
+        "TPR / PVC"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 199.000",
+      "price_idr": "Rp 235.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1914,17 +1825,88 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.paulmay.co.id/products/745061/paulmay-sepatu-sneakers-pria-wanita-denver-white-grey",
+      "official_url": "https://www.paulmay.co.id/products/745193/paulmay-__-sepatu-slip-on-pria-modena-01",
       "sources": [
         {
-          "title": "Paulmay Sepatu Sneakers Pria Wanita Denver White Grey",
+          "title": "PAULMAY - Sepatu Slip on Pria Modena 01",
           "publisher": "paulmay.co.id",
-          "url": "https://www.paulmay.co.id/products/745061/paulmay-sepatu-sneakers-pria-wanita-denver-white-grey",
+          "url": "https://www.paulmay.co.id/products/745193/paulmay-__-sepatu-slip-on-pria-modena-01",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        },
+        {
+          "title": "PAULMAY Sepatu Casual Pria Modena 36",
+          "publisher": "paulmay.co.id",
+          "url": "https://www.paulmay.co.id/products/745179/paulmay-sepatu-casual-pria-modena-36",
           "published_at": "2026-12-15",
           "kind": "official"
         }
       ],
-      "last_updated": "2026-12-15T11:30:35Z",
+      "last_updated": "2026-12-15T13:23:55Z",
+      "anticipation_label": "Buzz pick (no rumor yet)"
+    },
+    {
+      "id": "dianable-meena-flatshoes-dark-brown-sepatu-wanita-2026",
+      "brand_id": "dianable",
+      "brand_name": "Dianable",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Dianable Meena Flatshoes Dark Brown Sepatu Wanita",
+      "headline": "Dianable Meena",
+      "tag": "RELEASED",
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-15",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-15",
+      "discovered_at": "2026-12-15",
+      "summary": "Meena Flatshoes Dark Brown Sepatu Wanita | Sneakerina - Dianable | Dianable Meena Flatshoes Dark Brown – Stylish, Nyaman, dan Trendy untuk Setiap LangkahmuTampil effortless tapi tetap chic dengan Dianable Meena Flat Shoes! Desainnya yang mo",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-81ztm-mfkvsjuugikved_1760060910750.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-81ztf-mfkvsjukfimn32_1760060910856.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/5173/product/id-11134207-81zth-mfkvsjv65wy198_1760060910935.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Suede / Nubuck",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 36 - 40",
+      "price_idr": "Rp 369.474",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.dianableofficial.com/products/779841/meena-flatshoes-dark-brown-sepatu-wanita-%7C-sneakerina-__-dianable",
+      "sources": [
+        {
+          "title": "Meena Flatshoes Dark Brown Sepatu Wanita | Sneakerina - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/779841/meena-flatshoes-dark-brown-sepatu-wanita-%7C-sneakerina-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        },
+        {
+          "title": "Kyra Brown Flatshoes Sepatu Wanita - Dianable",
+          "publisher": "dianableofficial.com",
+          "url": "https://www.dianableofficial.com/products/755536/kyra-brown-flatshoes-sepatu-wanita-__-dianable",
+          "published_at": "2026-12-15",
+          "kind": "official"
+        }
+      ],
+      "last_updated": "2026-12-15T13:23:55Z",
+      "sizes_source": "official",
       "anticipation_label": "Buzz pick (no rumor yet)"
     }
   ]
