@@ -21,6 +21,7 @@ import androidx.compose.material.icons.filled.NewReleases
 import androidx.compose.material.icons.filled.Verified
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.InputChip
 import androidx.compose.material3.MaterialTheme
@@ -59,6 +60,7 @@ fun AppMark(modifier: Modifier = Modifier, size: Dp = 34.dp) {
 }
 
 /** Releases | Promo | Events */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun RadarSectionTabs(section: RadarSection, counts: Triple<Int, Int, Int>, onSelect: (RadarSection) -> Unit) {
     PrimaryTabRow(selectedTabIndex = section.ordinal, containerColor = MaterialTheme.colorScheme.background) {

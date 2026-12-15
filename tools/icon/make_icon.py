@@ -1,4 +1,4 @@
-"""Pakai Jalan app icon: a sneaker outsole print stamped on asphalt, over a sonar/radar sweep.
+"""Pakai Jalan app icon: a sneaker outsole print as a slap sticker, over a spray-painted sonar with a halftone sweep.
 
 One source of truth → Android vector drawables (adaptive icon background / foreground / monochrome,
 header mark) + an SVG preview. Run: python3 tools/icon/make_icon.py  (writes into android/app/src/main/res).
@@ -75,53 +75,113 @@ def grain(seed: int = 7, n: int = 140, box=(0, 0, 108, 108), rmin=0.25, rmax=0.7
 
 
 # --------------------------------------------------------------------------- layers (shape dicts)
+# Streetwear take: black wall, spray-painted sonar rings with drips, halftone radar sweep in safety
+# orange, and the outsole print as a slap sticker (acid lime, black tread, white die-cut border, hard shadow).
+BLACK = "#0B0B0C"
+ORANGE = "#FF5A1F"
+ACID = "#D7FF1F"
+WHITE = "#F7F5EE"
+LEAD = 52.0  # radar sweep leading edge (degrees, 0 = up)
+
+
+def ring_segments(r: float, gaps: list[tuple[float, float]]) -> str:
+    """A ring drawn as arcs with gaps (stencil / spray look). gaps = [(start_deg, end_deg)] to leave out."""
+    def pt(a):
+        rad = math.radians(a - 90)
+        return C + r * math.cos(rad), C + r * math.sin(rad)
+    segs, cur = [], 0.0
+    for g0, g1 in sorted(gaps) + [(360.0, 360.0)]:
+        if g0 > cur:
+            x0, y0 = pt(cur)
+            x1, y1 = pt(g0)
+            large = 1 if g0 - cur > 180 else 0
+            segs.append(f"M{x0:.2f},{y0:.2f} A{r},{r} 0 {large},1 {x1:.2f},{y1:.2f}")
+        cur = g1
+    return " ".join(segs)
+
+
+def halftone_sweep(lead: float, span: float = 95.0, r_max: float = 49.0, step: float = 3.0) -> str:
+    dots = []
+    y = C - r_max
+    while y <= C + r_max:
+        x = C - r_max
+        while x <= C + r_max:
+            dx, dy = x - C, y - C
+            dist = math.hypot(dx, dy)
+            if 4 < dist <= r_max:
+                ang = (math.degrees(math.atan2(dy, dx)) + 90) % 360
+                behind = (lead - ang) % 360
+                if behind <= span:
+                    t = 1 - behind / span
+                    rad = 1.45 * t ** 1.3
+                    if rad >= 0.28:
+                        dots.append(circle(round(x, 2), round(y, 2), round(rad, 2)))
+            x += step
+        y += step
+    return " ".join(dots)
+
+
+def drips(r: float = 31.0) -> str:
+    """Spray-paint drips running down from the middle ring (lower left, inside the icon mask)."""
+    out = []
+    for ang, length, w in ((204, 5.5, 1.3), (214, 3.0, 1.0), (226, 6.5, 1.4), (238, 3.5, 1.0)):
+        rad = math.radians(ang - 90)
+        x, top = C + r * math.cos(rad), C + r * math.sin(rad) - 0.6
+        out.append(f"M{x - w / 2:.2f},{top:.2f} L{x + w / 2:.2f},{top:.2f} L{x + w / 2:.2f},{top + length:.2f} "
+                   f"A{w / 2},{w / 2} 0 0,1 {x - w / 2:.2f},{top + length:.2f} Z")
+        out.append(circle(round(x, 2), round(top + length + 0.3, 2), round(w * 0.8, 2)))
+    return " ".join(out)
+
+
 def background() -> list[dict]:
-    shapes = [
-        {"d": "M0,0 H108 V108 H0 Z", "fill": ASPHALT},
-        {"d": grain(), "fill": "#FFFFFF", "alpha": 0.045},
-        {"d": grain(11, 90), "fill": "#000000", "alpha": 0.35},
+    return [
+        {"d": "M0,0 H108 V108 H0 Z", "fill": BLACK},
+        {"d": grain(), "fill": "#FFFFFF", "alpha": 0.06},
+        # halftone radar sweep + hard leading edge
+        {"d": halftone_sweep(LEAD), "fill": ORANGE},
+        {"d": f"M{C},{C} L{C + 49 * math.cos(math.radians(LEAD - 90)):.2f},{C + 49 * math.sin(math.radians(LEAD - 90)):.2f}",
+         "stroke": ORANGE, "width": 2.6, "cap": "round"},
+        # spray-painted sonar rings (broken like a stencil) + drips off the outer ring
+        {"d": ring_segments(43, [(120, 131), (205, 213), (300, 318)]), "stroke": WHITE, "width": 2.4, "alpha": 0.92, "cap": "round"},
+        {"d": ring_segments(31, [(40, 52), (160, 171), (250, 262)]), "stroke": WHITE, "width": 1.9, "alpha": 0.75, "cap": "round"},
+        {"d": ring_segments(19, [(80, 95), (275, 290)]), "stroke": WHITE, "width": 1.5, "alpha": 0.6, "cap": "round"},
+        {"d": drips(), "fill": WHITE, "alpha": 0.92},
+        # crosshair ticks
+        {"d": f"M{C},4 V12 M{C},96 V104 M4,{C} H12 M96,{C} H104", "stroke": WHITE, "width": 1.6, "alpha": 0.8, "cap": "round"},
     ]
-    # sonar sweep: trailing wedges fade out behind the leading edge
-    lead = 58.0
-    for span, alpha in ((70, 0.07), (45, 0.10), (24, 0.16), (10, 0.24)):
-        shapes.append({"d": arc_wedge(C, C, 47, lead - span, lead), "fill": LIME, "alpha": alpha})
-    for r, a in ((14, 0.35), (25, 0.28), (36, 0.22), (47, 0.16)):
-        shapes.append({"d": circle(C, C, r), "stroke": LIME, "width": 1.1, "alpha": a})
-    shapes.append({"d": f"M{C},6 V102 M6,{C} H102", "stroke": LIME, "width": 0.6, "alpha": 0.12})
-    rad = math.radians(lead - 90)
-    shapes.append({"d": f"M{C},{C} L{C + 47 * math.cos(rad):.2f},{C + 47 * math.sin(rad):.2f}",
-                   "stroke": LIME, "width": 1.6, "alpha": 0.9, "cap": "round"})
-    return shapes
 
 
 def footprint(mono: bool = False) -> list[dict]:
-    """The outsole print, stamped slightly rotated (mid-stride)."""
-    ink = "#FFFFFF" if mono else PAPER
-    cut = ASPHALT
-    group = {"group": True, "rotate": -22, "px": C, "py": C + 1, "tx": 1.5, "ty": 0, "children": []}
+    """The outsole print as a slap sticker, stamped at an angle (mid-stride)."""
+    group = {"group": True, "rotate": -24, "px": C, "py": C + 1, "tx": 2.0, "ty": -1.0, "scale": 0.86, "children": []}
     ch = group["children"]
-    ch.append({"d": SOLE, "fill": ink})
-    if not mono:
-        # tread: lugs cut out of the print (forefoot herringbone, heel bars, arch gap)
-        ch.append({"clip": SOLE, "children": [
-            {"clip": FOREFOOT_CLIP, "children": [
-                {"d": herringbone(27.0, 55.5), "stroke": cut, "width": 1.0, "join": "round"}]},
-            # arch doesn't touch the ground: forefoot and heel print separately
-            {"d": "M30,56.8 L80,56.8 L80,64.2 L30,64.2 Z", "fill": cut},
-            {"clip": HEEL_CLIP, "children": [
-                {"d": heel_bars(68.0, 86.5), "stroke": cut, "width": 1.05}]},
-            # worn, stamped-ink texture
-            {"d": grain(23, 110, box=(38, 20, 72, 88), rmin=0.2, rmax=0.65), "fill": cut, "alpha": 0.85},
-            {"d": SOLE, "stroke": cut, "width": 1.4},
-        ]})
+    if mono:
+        ch.append({"d": SOLE, "fill": "#FFFFFF"})
+        return [group]
+    # hard drop shadow, die-cut white sticker border, acid-lime print
+    ch.append({"group": True, "rotate": 0, "px": C, "py": C, "tx": 2.6, "ty": 2.6,
+               "children": [{"d": SOLE, "stroke": ORANGE, "width": 6.4, "join": "round"}, {"d": SOLE, "fill": ORANGE}]})
+    ch.append({"d": SOLE, "stroke": WHITE, "width": 6.4, "join": "round"})
+    ch.append({"d": SOLE, "fill": ACID})
+    ch.append({"clip": SOLE, "children": [
+        {"clip": FOREFOOT_CLIP, "children": [
+            {"d": herringbone(27.0, 55.5), "stroke": BLACK, "width": 1.25, "join": "round"}]},
+        {"d": "M30,56.8 L80,56.8 L80,64.2 L30,64.2 Z", "fill": BLACK},
+        {"clip": HEEL_CLIP, "children": [
+            {"d": heel_bars(68.0, 86.5), "stroke": BLACK, "width": 1.3}]},
+        {"d": grain(23, 120, box=(38, 20, 72, 88), rmin=0.2, rmax=0.7), "fill": BLACK, "alpha": 0.9},
+    ]})
+    ch.append({"d": SOLE, "stroke": BLACK, "width": 1.7, "join": "round"})
     return [group]
 
 
 def blips() -> list[dict]:
     out = []
-    for (x, y, r) in ((78.5, 33.5, 2.4), (31.5, 71.5, 1.7), (73.5, 77.0, 1.3)):
-        out.append({"d": circle(x, y, r * 2.4), "fill": LIME, "alpha": 0.18})
-        out.append({"d": circle(x, y, r), "fill": LIME})
+    for (x, y, r) in ((75.5, 32.5, 2.6), (31.0, 71.0, 1.9)):
+        out.append({"d": circle(x, y, r + 1.6), "stroke": WHITE, "width": 1.2})
+        out.append({"d": circle(x, y, r), "fill": ORANGE})
+    # speed streaks behind the step
+    out.append({"d": "M24,41 H34 M21,47 H32 M26,53 H33", "stroke": WHITE, "width": 2.0, "cap": "round", "alpha": 0.9})
     return out
 
 
@@ -129,8 +189,10 @@ def blips() -> list[dict]:
 def _svg_shape(s: dict, defs: list[str], counter: list[int]) -> str:
     if s.get("group"):
         inner = "".join(_svg_shape(c, defs, counter) for c in s["children"])
+        sc = s.get("scale", 1)
+        px, py = s.get("px", C), s.get("py", C)
         return (f'<g transform="translate({s.get("tx", 0)},{s.get("ty", 0)}) '
-                f'rotate({s.get("rotate", 0)} {s.get("px", C)} {s.get("py", C)})">{inner}</g>')
+                f'rotate({s.get("rotate", 0)} {px} {py}) translate({px},{py}) scale({sc}) translate({-px},{-py})">{inner}</g>')
     if "clip" in s:
         counter[0] += 1
         cid = f"c{counter[0]}"
@@ -158,9 +220,10 @@ def svg(layers: list[dict], size: int = 108, view: tuple = (0, 0, 108, 108), mas
 def _vd_shape(s: dict, ind: str) -> str:
     if s.get("group"):
         inner = "".join(_vd_shape(c, ind + "    ") for c in s["children"])
+        sc = s.get("scale", 1)
         return (f'{ind}<group android:rotation="{s.get("rotate", 0)}" android:pivotX="{s.get("px", C)}" '
-                f'android:pivotY="{s.get("py", C)}" android:translateX="{s.get("tx", 0)}" '
-                f'android:translateY="{s.get("ty", 0)}">\n{inner}{ind}</group>\n')
+                f'android:pivotY="{s.get("py", C)}" android:scaleX="{sc}" android:scaleY="{sc}" '
+                f'android:translateX="{s.get("tx", 0)}" android:translateY="{s.get("ty", 0)}">\n{inner}{ind}</group>\n')
     if "clip" in s:
         inner = "".join(_vd_shape(c, ind + "    ") for c in s["children"])
         return (f'{ind}<group>\n{ind}    <clip-path android:pathData="{s["clip"]}" />\n{inner}{ind}</group>\n')
