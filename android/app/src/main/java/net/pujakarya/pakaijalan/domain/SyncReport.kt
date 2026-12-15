@@ -9,8 +9,11 @@ data class SyncReport(
     val updated: List<String>,
     val removed: Int,
     val logosChanged: Int,
+    val newEvents: List<String> = emptyList(),
+    val newDeals: List<String> = emptyList(),
 ) {
-    val hasChanges: Boolean get() = added.isNotEmpty() || updated.isNotEmpty() || removed > 0 || logosChanged > 0
+    val hasChanges: Boolean get() = added.isNotEmpty() || updated.isNotEmpty() || removed > 0 || logosChanged > 0 ||
+        newEvents.isNotEmpty() || newDeals.isNotEmpty()
 
     /** Short log lines for the pop-up and the sync history. */
     fun lines(): List<String> {
@@ -21,6 +24,8 @@ data class SyncReport(
         if (added.isNotEmpty()) out += "+${added.size} new: " + preview(added)
         if (updated.isNotEmpty()) out += "${updated.size} updated: " + preview(updated)
         if (removed > 0) out += "$removed removed"
+        if (newEvents.isNotEmpty()) out += "+${newEvents.size} event${if (newEvents.size == 1) "" else "s"}: " + preview(newEvents)
+        if (newDeals.isNotEmpty()) out += "+${newDeals.size} brand deal${if (newDeals.size == 1) "" else "s"}: " + preview(newDeals)
         if (logosChanged > 0) out += "$logosChanged brand logo${if (logosChanged == 1) "" else "s"} updated"
         if (!hasChanges && !sameCrawl) out += "No changes in your feed"
         return out
@@ -55,6 +60,8 @@ object SyncDiff {
             updated = if (firstSync) emptyList() else updated,
             removed = if (firstSync) 0 else removed,
             logosChanged = if (firstSync) 0 else logos,
+            newEvents = if (firstSync) emptyList() else new.events.filter { e -> old.events.none { it.id == e.id } }.map { it.title },
+            newDeals = if (firstSync) emptyList() else new.deals.filter { d -> old.deals.none { it.id == d.id } }.map { it.title },
         )
     }
 }

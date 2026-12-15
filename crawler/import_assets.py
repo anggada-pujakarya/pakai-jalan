@@ -102,12 +102,24 @@ def import_logos(force: bool) -> tuple[int, list[str]]:
     cfg = load_json(BRAND_LOGOS_FILE, {}) or {}
     manifest = load_logo_manifest()
     done, failed = 0, []
-    for brand_id, entry in sorted((cfg.get("logos") or {}).items()):
-        source = f"drive:{entry['drive_file_id']}"
+    logos = {bid: f"drive:{e['drive_file_id']}" for bid, e in (cfg.get("logos") or {}).items() if e.get("drive_file_id")}
+    # logos suggested from the app (Drive link or https image) win over the folder
+    for bid, ov in ((load_overrides().get("brands") or {}).items()):
+        if (ov or {}).get("logo"):
+            logos[bid] = ov["logo"]
+    for brand_id, source in sorted(logos.items()):
+        entry = (cfg.get("logos") or {}).get(brand_id) or {"file_name": source}
         current = manifest.get(brand_id) or {}
         if not force and current.get("source") == source and os.path.exists(os.path.join(LOGO_DIR, f"{brand_id}.png")):
             continue
-        raw = download_drive(entry["drive_file_id"])
+        if source.startswith("drive:"):
+            raw = download_drive(source.split(":", 1)[1])
+        else:
+            try:
+                r = requests.get(source, timeout=30, headers={"User-Agent": USER_AGENT})
+                raw = r.content if r.status_code == 200 else None
+            except requests.RequestException:
+                raw = None
         # Manual logos are already square artwork: no trimming, no margin → fills the frame
         png = to_square_png(raw, MANUAL_LOGO_SIZE, trim=False, margin=0.0) if raw else None
         if not png:

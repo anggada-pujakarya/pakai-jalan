@@ -73,6 +73,18 @@ def main() -> int:
     errors += validate_outputs(files["feed.json"], files["other_local.json"], reg, verifier)
     if len(files["brands_index.json"].get("brands", [])) != 100:
         errors.append("brands_index.json: expected 100 brands")
+    news = load_json(os.path.join(DATA_DIR, "brand_news.json"))
+    if news is not None:  # EVENTS + brand-wide deals (optional file)
+        for key, cap in (("events", 80), ("deals", 60)):
+            recs = news.get(key)
+            if not isinstance(recs, list) or len(recs) > cap:
+                errors.append(f"brand_news.json: {key} missing or over {cap}")
+                continue
+            for r in recs:
+                if not r.get("id") or not r.get("title") or not isinstance(r.get("bullets"), list):
+                    errors.append(f"brand_news.json: {key} record without id/title/bullets")
+                if reg.get(r.get("brand_id")) is None:
+                    errors.append(f"brand_news.json: unknown brand {r.get('brand_id')}")
     feed = files["feed.json"]
     other = files["other_local.json"]
     summary = {
@@ -81,6 +93,8 @@ def main() -> int:
         "other_most_recent": len(other.get("most_recent", [])),
         "other_most_anticipated": len(other.get("most_anticipated", [])),
         "pending_review": len(files["pending_review.json"].get("items", [])),
+        "events": len((news or {}).get("events", [])),
+        "deals": len((news or {}).get("deals", [])),
         "errors": len(errors),
     }
     print(json.dumps(summary))

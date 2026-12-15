@@ -47,17 +47,20 @@ class FeedRepository(
                 val other = async { api.otherLocal().use { it.string() } }
                 val brands = async { api.brands().use { it.string() } }
                 val meta = async { api.meta().use { it.string() } }
+                // optional: a feed made before EVENTS existed has no brand_news.json
+                val news = async { runCatching { api.brandNews().use { it.string() } }.getOrNull() }
                 mapOf(
                     JsonCache.FEED to feed.await(),
                     JsonCache.OTHER_LOCAL to other.await(),
                     JsonCache.BRANDS to brands.await(),
                     JsonCache.META to meta.await(),
+                    JsonCache.BRAND_NEWS to news.await(),
                 )
             }
             require(FeedParser.isFeedDocument(files[JsonCache.FEED])) { "feed.json is not a valid feed" }
             require(FeedParser.isOtherLocalDocument(files[JsonCache.OTHER_LOCAL])) { "other_local.json is invalid" }
             require(FeedParser.isBrandsDocument(files[JsonCache.BRANDS])) { "brands_index.json is invalid" }
-            files.forEach { (name, text) -> cache.write(name, text) }
+            files.forEach { (name, text) -> if (text != null) cache.write(name, text) }
             val now = System.currentTimeMillis()
             cache.lastSyncMillis = now
             val snap = build(files, SnapshotOrigin.NETWORK, now)
@@ -68,11 +71,15 @@ class FeedRepository(
 
     private fun build(files: Map<String, String?>, origin: SnapshotOrigin, syncedAt: Long?): FeedSnapshot {
         val (recent, anticipated) = FeedParser.parseOtherLocal(files[JsonCache.OTHER_LOCAL])
+        val (events, deals) = FeedParser.parseBrandNews(files[JsonCache.BRAND_NEWS])
         return FeedSnapshot(
             items = FeedParser.parseFeed(files[JsonCache.FEED]),
             otherRecent = recent,
             otherAnticipated = anticipated,
             otherItems = FeedParser.parseOtherList(files[JsonCache.OTHER_LOCAL]),
+            events = events,
+            deals = deals,
+            extraBrands = FeedParser.parseExtraBrands(files[JsonCache.BRANDS]),
             brands = FeedParser.parseBrands(files[JsonCache.BRANDS]),
             meta = FeedParser.parseMeta(files[JsonCache.META]),
             origin = origin,

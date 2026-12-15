@@ -91,11 +91,13 @@ fun ReleaseCard(
                 BrandBadge(item)
             }
             TaggedTitle(item = item, style = MaterialTheme.typography.titleMedium, maxLines = 2)
+            item.promoNote?.let { PromoNote(it) }
             item.anticipationLabel?.let { LabelPill(it) }
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                 verticalArrangement = Arrangement.spacedBy(6.dp),
             ) {
+                ConfidencePill(item.confidence)
                 HotScorePill(item.metrics.hotScore)
                 ArticlesPill(item.metrics.articleCount)
                 item.sizesAvailable?.let { SizePill(it) }

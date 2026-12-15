@@ -1,0 +1,18 @@
+{
+  "note": "News source quality. trusted = established media / sneaker & lifestyle outlets; low = content farms (can't make a card on their own, only support one); blocked = ignored. A rule for a domain covers its subdomains. You can change these from the app: Suggestions -> Add source site. watch_sites are searched directly every crawl.",
+  "trusted": [
+    "hypebeast.com", "hypebae.com", "kompas.com", "kompas.id", "detik.com", "cnnindonesia.com", "cnbcindonesia.com",
+    "kumparan.com", "tempo.co", "antaranews.com", "liputan6.com", "idntimes.com", "popbela.com",
+    "goodnewsfromindonesia.id", "bandwagon.asia", "merahputih.com", "whiteboardjournal.com", "swa.co.id",
+    "marketeers.com", "infobrand.id", "mix.co.id", "bisnis.com", "kontan.co.id", "katadata.co.id", "jpnn.com",
+    "medcom.id", "suara.com", "fimela.com", "tirto.id", "republika.co.id", "okezone.com", "sindonews.com",
+    "beritasatu.com", "wolipop.detik.com", "voi.id"
+  ],
+  "normal": [],
+  "low": ["disway.id"],
+  "blocked": [],
+  "watch_sites": [
+    "hypebeast.com", "kompas.com", "popbela.com", "goodnewsfromindonesia.id", "bandwagon.asia", "merahputih.com",
+    "whiteboardjournal.com", "idntimes.com"
+  ]
+}

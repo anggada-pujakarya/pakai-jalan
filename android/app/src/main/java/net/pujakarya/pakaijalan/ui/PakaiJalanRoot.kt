@@ -55,6 +55,9 @@ import net.pujakarya.pakaijalan.ui.screens.SearchScreen
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.LifecycleResumeEffect
+import android.widget.Toast
+import androidx.compose.ui.platform.LocalContext
+import net.pujakarya.pakaijalan.ui.components.SpottedDialog
 import net.pujakarya.pakaijalan.ui.components.SyncToast
 import net.pujakarya.pakaijalan.ui.components.UpdateDialog
 import net.pujakarya.pakaijalan.ui.theme.LocalAccents
@@ -70,6 +73,7 @@ private fun AppTab.icon(): ImageVector = when (this) {
 @Composable
 fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    val context = LocalContext.current
     val snackbar = remember { SnackbarHostState() }
     val today = remember { LocalDate.now() }
 
@@ -117,6 +121,18 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
                     TabContent(state, viewModel, layout, bottomPadding = 0.dp, today = today)
                 }
             }
+        }
+        state.controls.sharedText?.let { shared ->
+            SpottedDialog(
+                sharedText = shared,
+                brands = state.snapshot.allBrandChoices,
+                onAdd = { s ->
+                    viewModel.suggest(s)
+                    viewModel.consumeShared()
+                    Toast.makeText(context, "Added to Suggestions — send them together from Radar", Toast.LENGTH_LONG).show()
+                },
+                onDismiss = viewModel::consumeShared,
+            )
         }
         UpdateDialog(
             update = state.controls.update,

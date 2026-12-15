@@ -43,6 +43,9 @@ enum class AppTab(val label: String) {
     SEARCH("Search"),
 }
 
+/** Radar sections. */
+enum class RadarSection(val label: String) { RELEASES("Releases"), PROMO("Promo"), EVENTS("Events") }
+
 /** "Check new version" dialog state. */
 sealed interface UpdateUi {
     data object Hidden : UpdateUi
@@ -57,6 +60,9 @@ sealed interface UpdateUi {
 
 data class UiControls(
     val tab: AppTab = AppTab.RADAR,
+    val radarSection: RadarSection = RadarSection.RELEASES,
+    /** Text shared to Pakai Jalan from another app (Instagram, TikTok, Shopee...) waiting for the Spotted dialog. */
+    val sharedText: String? = null,
     val filters: RadarFilters = RadarFilters(),
     val searchQuery: String = "",
     val searchTag: StatusFilter = StatusFilter.ALL,
@@ -109,7 +115,7 @@ class MainViewModel(
     fun onAppForeground() {
         if (session.onForeground(System.currentTimeMillis())) {
             controls.update {
-                UiControls(syncLog = it.syncLog, updateAvailable = it.updateAvailable)
+                UiControls(syncLog = it.syncLog, updateAvailable = it.updateAvailable, sharedText = it.sharedText)
             }
             refresh(auto = true)
         }
@@ -258,6 +264,20 @@ class MainViewModel(
     fun setSearchQuery(q: String) = controls.update { it.copy(searchQuery = q) }
 
     fun setSearchTag(tag: StatusFilter) = controls.update { it.copy(searchTag = tag) }
+
+    fun setRadarSection(section: RadarSection) = controls.update { it.copy(radarSection = section, selectedItemId = null) }
+
+    /** Featured product without its own card → search for it. */
+    fun searchFor(text: String) = controls.update {
+        it.copy(tab = AppTab.SEARCH, searchQuery = text, searchTag = StatusFilter.ALL, selectedItemId = null)
+    }
+
+    /** A post shared from another app → Spotted dialog. */
+    fun onShared(text: String?) {
+        if (!text.isNullOrBlank()) controls.update { it.copy(sharedText = text.trim()) }
+    }
+
+    fun consumeShared() = controls.update { it.copy(sharedText = null) }
 
     fun setOtherSort(sort: SortOrder) = controls.update { it.copy(otherSort = sort) }
 

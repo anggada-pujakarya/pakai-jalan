@@ -7,16 +7,34 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
 
 /** What a suggestion changes. [line] is the key the import workflow reads. */
-enum class SuggestField(val label: String, val line: String, val forBrand: Boolean = false) {
+enum class SuggestField(val label: String, val line: String, val forBrand: Boolean = false, val global: Boolean = false) {
     PRICE("Price", "price"),
     LINK("Official product link", "link"),
     SIZES("Sizes", "sizes"),
     PHOTOS("Photos", "photos"),
     HIDE_PHOTOS("Hide photos", "hide photos"),
     BLOCK("Wrong photo", "block"),
+    REFERENCE("Reference link", "reference"),
     WEBSITE("Brand website", "website", forBrand = true),
     BRAND_SIZES("Brand size range", "sizes", forBrand = true),
+    BRAND_SOURCE("Brand source", "source", forBrand = true),
+    BRAND_LOGO("Brand logo", "logo", forBrand = true),
+    /** target = domain, value = trusted | low | blocked | watch */
+    SOURCE_SITE("Source site", "source", global = true),
+    /** target = brand id, value = "TYPE|model|url|photo|note" */
+    SPOTTED("Spotted post", "spot", global = true),
 }
+
+/** Source-site choices: watch = search this site every crawl. */
+enum class SiteRule(val value: String, val label: String) {
+    WATCH("watch", "Watch for news"),
+    TRUSTED("trusted", "Trusted source"),
+    LOW("low", "Low quality (needs confirmation)"),
+    BLOCKED("blocked", "Block"),
+}
+
+/** What a shared post is about. */
+enum class SpotType(val label: String) { RELEASE("Release"), RUMOR("Rumor"), PROMO("Promo"), EVENT("Event") }
 
 /** One entry in the Suggestions outbox (card or brand fix waiting to be sent in a batch). */
 data class Suggestion(
@@ -28,11 +46,23 @@ data class Suggestion(
 ) {
     val key: String get() = "${if (this.field.forBrand) "brand" else "card"}:$targetId:${this.field.name}"
 
-    /** "card: kanky-nxt-2026 | price: Rp 1.299.000" */
+    /** "card: kanky-nxt-2026 | price: Rp 1.299.000" — the import workflow reads these lines. */
     fun toLine(): String {
-        val kind = if (this.field.forBrand) "brand" else "card"
-        return if (this.field == SuggestField.HIDE_PHOTOS) "$kind: $targetId | hide photos"
-        else "$kind: $targetId | ${this.field.line}: ${value.replace('\n', ' ').trim()}"
+        val v = value.replace('\n', ' ').trim()
+        return when (this.field) {
+            SuggestField.HIDE_PHOTOS -> "card: $targetId | hide photos"
+            SuggestField.SOURCE_SITE -> if (v == "watch") "site: $targetId | watch" else "source: $targetId | $v"
+            SuggestField.SPOTTED -> {
+                val p = v.split('|')
+                buildString {
+                    append("spot: ").append(targetId).append(" | ").append(p.getOrElse(0) { "RELEASE" }.lowercase())
+                    append(" | ").append(p.getOrElse(1) { "" }).append(" | ").append(p.getOrElse(2) { "" })
+                    p.getOrNull(3)?.takeIf { it.isNotBlank() }?.let { append(" | photo: ").append(it) }
+                    p.getOrNull(4)?.takeIf { it.isNotBlank() }?.let { append(" | note: ").append(it) }
+                }
+            }
+            else -> "${if (this.field.forBrand) "brand" else "card"}: $targetId | ${this.field.line}: $v"
+        }
     }
 }
 
@@ -49,8 +79,13 @@ object Suggestions {
                 if (n == null || n < 10_000) null to "Type the price in rupiah, e.g. 499000"
                 else "Rp " + "%,d".format(java.util.Locale.US, n).replace(',', '.') to null
             }
-            SuggestField.LINK, SuggestField.WEBSITE ->
+            SuggestField.LINK, SuggestField.WEBSITE, SuggestField.REFERENCE, SuggestField.BRAND_SOURCE ->
                 if (Regex("""^https?://\S+\.\S+$""").matches(s)) s to null else null to "Paste a full link starting with https://"
+            SuggestField.BRAND_LOGO ->
+                PhotoLinks.normalize(s)?.let { it to null } ?: (null to "Paste a https:// image link or a Google Drive link")
+            SuggestField.SOURCE_SITE ->
+                if (SiteRule.entries.any { it.value == s }) s to null else null to "Pick what to do with this site"
+            SuggestField.SPOTTED -> s to null
             SuggestField.SIZES, SuggestField.BRAND_SIZES -> {
                 val m = Regex("""^(?:EU\s*)?(\d{2}(?:[.,]5)?)\s*(?:-|–|s/?d|sampai|to)\s*(\d{2}(?:[.,]5)?)$""", RegexOption.IGNORE_CASE).find(s)
                 when {
@@ -75,9 +110,11 @@ object Suggestions {
             SuggestField.HIDE_PHOTOS -> setOf(SuggestField.PHOTOS, SuggestField.HIDE_PHOTOS)
             else -> setOf(s.field)
         }
+        // several of these can coexist for one target (each link / post is its own entry)
+        val multi = s.field in setOf(SuggestField.BLOCK, SuggestField.REFERENCE, SuggestField.BRAND_SOURCE, SuggestField.SPOTTED)
         val keep = list.filterNot {
             it.targetId == s.targetId && it.field in clash && it.field.forBrand == s.field.forBrand &&
-                !(s.field == SuggestField.BLOCK && it.value != s.value)
+                !(multi && it.value != s.value)
         }
         return keep + s
     }

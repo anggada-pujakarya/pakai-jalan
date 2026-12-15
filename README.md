@@ -20,6 +20,13 @@ android/               Kotlin + Compose + Material 3 app (min SDK 26, target SDK
 
 ## The app at a glance
 
+- **Radar has three sections:** **Releases** (new shoes and rumors), **Promo** (price drops and changes, discounts, cashback, bundles, plus brand-wide deals grouped into one card) and **Events** (launch events, pop-ups, exhibitions, store openings, ambassadors, community runs), each event with bullet points: what, when, where, featured products, partner, deal terms and coverage.
+- **How a "new release" is decided:** the crawler remembers every brand store's products (`data/state/catalog.json`). A shoe is new the first time it appears in the store (or when the store reports a trustworthy creation date), never because its page was edited. The same memory spots price changes and newly started sales (→ Promo).
+- **Shoe-only:** a card must name a real shoe model (cities, verbs, numbers and promo words are rejected) and, for news cards, show a verified shoe photo. Photos are checked by an open-source image model (CLIP) running free on the crawler; results are cached in `data/state/image_checks.json`.
+- **Confidence on every card:** *Confirmed* (brand store), *Reported* (2+ independent good sources), *Spotted by you*, *Single source*.
+- **Source quality** (`crawler/config/sources.json`): trusted media, normal, *low* (content farms such as the Disway network: they can't make a card on their own) and blocked. Watch sites (Hypebeast, Kompas, Popbela, GNFI, Bandwagon, MerahPutih, Whiteboard Journal, IDN Times) are searched directly every crawl.
+- **Share to Pakai Jalan:** share an Instagram / TikTok / Shopee / web post to the app → pick brand, type (release / rumor / promo / event) and model → it goes into the Suggestions batch and becomes a *Spotted* card on the next crawl; the crawler then looks for store/news confirmation.
+
 - **Headlines** show only brand + shoe model, with one tag: **[RELEASED]**, **[RUMOR]** or **[PROMO]** (a discount or sale seen on the store or in news within 14 days). The tags are also permanent filter chips in Search and the Radar's filter row.
 - **Sort:** *Hot Stuff* (most talked about + searched: articles, publishers, Google searches, recency) or *Newest* (release date, newest first). Release date = first publication on the brand's official store; otherwise a date stated in an article; otherwise the first article that covered it.
 - **10 cards per page** with page buttons at the bottom; changing page jumps to the top, and a ↑ button returns to the top any time.
@@ -27,7 +34,22 @@ android/               Kotlin + Compose + Material 3 app (min SDK 26, target SDK
 - **Sizes:** store size options → the brand's official size guide page → the [size sheet](https://docs.google.com/spreadsheets/d/18VwMefztb-ivmOWuZuhRwqembI1Qkf1GwLluy23LA3g/edit) → sizes suggested in the app. The card says where a fallback size came from.
 - **No AI services:** the crawler uses no Gemini or other paid API. Everything runs on free GitHub Actions.
 
-## Suggestions (price, links, sizes, photos)
+## Suggestions (price, links, sizes, photos, references, sources, logos, spotted posts)
+
+Everything you add goes into one outbox and one GitHub issue per batch. Lines the import workflow understands:
+
+```
+card: <card id> | price: Rp 499.000            card: <card id> | link: https://…
+card: <card id> | sizes: 39-44                  card: <card id> | photos: https://…, drive:<id>
+card: <card id> | hide photos                   card: <card id> | block: https://… (wrong photo)
+card: <card id> | reference: https://…          (another article/post about this shoe)
+brand: <brand id> | website: https://…          brand: <brand id> | sizes: 38-45
+brand: <brand id> | source: https://…           (store collection / feed / sitemap → crawled; Instagram/TikTok/Shopee → profile link)
+brand: <brand id> | logo: https://… or Drive link
+source: <domain> | trusted | normal | low | blocked
+site: <domain> | watch                          (search this site every crawl)
+spot: <brand id> | release|rumor|promo|event | <model or event> | <post link> | photo: <link> | note: <text>
+```
 
 Open a card → **Suggest info** (price, official product link, sizes, the brand's website or size range) or **Fix photos**. Each change shows on your phone right away and goes into **Radar → ⋮ → Suggestions**. Collect as many as you like, then tap **Send all**: one prefilled GitHub issue (`suggest: N updates`) opens, you tap **Submit**, and the import workflow writes everything into `crawler/config/manual_overrides.json` in **one commit**, updates the feed and closes the issue quietly (no bot comment). Only issues opened by the repo owner are applied. A very long outbox is split into parts.
 

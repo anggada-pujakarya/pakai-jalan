@@ -126,7 +126,8 @@ def logo_url_for(brand_id: str, manifest: dict) -> str | None:
 
 def manual_logo_ids() -> set[str]:
     cfg = load_json(BRAND_LOGOS_FILE, {}) or {}
-    return set((cfg.get("logos") or {}).keys())
+    suggested = {bid for bid, ov in (load_overrides().get("brands") or {}).items() if (ov or {}).get("logo")}
+    return set((cfg.get("logos") or {}).keys()) | suggested
 
 
 # ---------------------------------------------------------------------------- overrides
@@ -167,8 +168,20 @@ def apply_overrides(items: list[dict], overrides: dict | None = None) -> list[di
                 it[key] = ov[key]
         if ov.get("materials"):
             it["materials"] = list(ov["materials"])
+        # reference links you added: extra sources on the card (count towards "Reported")
+        refs = [r for r in ov.get("references") or [] if isinstance(r, str) and r.startswith("http")]
+        if refs:
+            have = {s.get("url") for s in it.get("sources") or []}
+            extra = [{"title": "Reference added by you", "publisher": _host(r), "url": r, "published_at": None,
+                      "kind": "reference"} for r in refs if r not in have]
+            it["sources"] = list(it.get("sources") or []) + extra
         out.append(it)
     return out
+
+
+def _host(url: str) -> str:
+    m = re.match(r"^https?://(?:www\.)?([^/]+)", url or "")
+    return m.group(1) if m else url
 
 
 def drive_refs_in_overrides(overrides: dict) -> list[tuple[str, str, int]]:
@@ -218,19 +231,48 @@ def normalize_sizes(raw: str) -> str:
     return s[:60]
 
 
+FEEDISH_RX = re.compile(r"(products\.json|/wp-json/|sitemap.*\.xml|\.atom$|\.rss$|/feed/?$|/collections/)", re.I)
+SOCIAL_RX = re.compile(r"(instagram\.com|tiktok\.com|facebook\.com|x\.com|twitter\.com|youtube\.com|shopee\.co\.id|"
+                       r"tokopedia\.com|linktr\.ee)", re.I)
+
+
 def apply_brand_overrides(registry, overrides: dict | None = None) -> int:
-    """Official websites suggested from the app (manual_overrides.json → brands)."""
+    """Brand fixes suggested from the app (manual_overrides.json → brands): official website and extra
+    sources. A store/feed/sitemap link becomes a crawl endpoint; a social or marketplace link is kept as a
+    profile link (those sites can't be crawled)."""
     overrides = overrides if overrides is not None else load_overrides()
     n = 0
     for bid, ov in (overrides.get("brands") or {}).items():
         b = registry.get(bid)
-        url = (ov or {}).get("official_url")
-        if b is not None and url and url != b.official_url:
+        if b is None:
+            continue
+        ov = ov or {}
+        url = ov.get("official_url")
+        if url and url != b.official_url:
             b.official_url = url
             if b.platform_hint == "news_only":
                 b.platform_hint = "auto"
             n += 1
+        for src in ov.get("sources") or []:
+            if SOCIAL_RX.search(src):
+                if src not in b.social_handles:
+                    b.social_handles = list(b.social_handles) + [src]
+            elif src not in b.crawl_endpoints:
+                b.crawl_endpoints = list(b.crawl_endpoints) + [src]
+                if b.platform_hint == "news_only":
+                    b.platform_hint = "auto"
+            n += 1
     return n
+
+
+def spotted_entries(overrides: dict | None = None, max_age_days: int = 60) -> list[dict]:
+    """Posts you shared to Pakai Jalan (Instagram, TikTok, Shopee, ...), newest first."""
+    from common import days_ago
+
+    overrides = overrides if overrides is not None else load_overrides()
+    out = [s for s in overrides.get("spotted") or [] if isinstance(s, dict) and s.get("brand_id")
+           and (days_ago(s.get("added")) or 0) <= max_age_days]
+    return sorted(out, key=lambda s: s.get("added") or "", reverse=True)
 
 
 def apply_size_fallbacks(items: list[dict], *, sheet_rows: list[dict] | None = None,
@@ -283,6 +325,17 @@ def parse_suggestion_lines(body: str) -> list[dict]:
     out = []
     for raw in (body or "").splitlines():
         line = raw.strip().lstrip("-* ").strip()
+        sp = re.match(r"^spot\s*:\s*([a-z0-9][a-z0-9\-]*)\s*\|\s*(release|rumor|promo|event)\s*\|\s*([^|]+?)\s*\|\s*(https?://\S+)"
+                      r"(?:\s*\|\s*photo:\s*(\S+))?(?:\s*\|\s*note:\s*(.+))?$", line, re.I)
+        if sp:
+            out.append({"kind": "spot", "id": sp.group(1).lower(), "field": "spot",
+                        "value": {"type": sp.group(2).upper(), "model": sp.group(3).strip(), "url": sp.group(4),
+                                  "photo": sp.group(5), "note": (sp.group(6) or "").strip()}})
+            continue
+        src = re.match(r"^(source|site)\s*:\s*([\w.\-]+\.[a-z]{2,})\s*\|\s*(trusted|normal|low|blocked|watch)\s*$", line, re.I)
+        if src:
+            out.append({"kind": "source", "id": src.group(2).lower(), "field": "tier", "value": src.group(3).lower()})
+            continue
         m = re.match(r"^(card|brand)\s*:\s*([a-z0-9][a-z0-9\-]*)\s*\|\s*(.+)$", line, re.I)
         if not m:
             continue
@@ -296,7 +349,8 @@ def parse_suggestion_lines(body: str) -> list[dict]:
         field, value = f.group(1).strip().lower(), f.group(2).strip()
         field = {"website": "official_url", "link": "official_url", "official link": "official_url",
                  "price": "price_idr", "sizes": "sizes", "size": "sizes", "photos": "photos", "photo": "photos",
-                 "block": "block"}.get(field)
+                 "block": "block", "reference": "reference", "ref": "reference", "source": "source",
+                 "logo": "logo"}.get(field)
         if field:
             out.append({"kind": kind, "id": target, "field": field, "value": value})
     return out
@@ -319,12 +373,42 @@ def apply_suggestions(overrides: dict, suggestions: list[dict]) -> list[str]:
     notes = []
     for s in suggestions:
         target, field, value = s["id"], s["field"], s["value"]
+        if s["kind"] == "spot":
+            spotted = overrides.setdefault("spotted", [])
+            if any(x.get("url") == value["url"] for x in spotted):
+                continue
+            from common import today_jakarta
+
+            photo = _photo_ref(value["photo"]) if value.get("photo") else None
+            spotted.append({"brand_id": target, "type": value["type"], "model": value["model"][:80],
+                            "url": value["url"], "photo": photo, "note": value.get("note", "")[:200],
+                            "added": today_jakarta().isoformat()})
+            notes.append(f"spotted {target}: {value['model']}")
+            continue
+        if s["kind"] == "source":
+            if value == "watch":
+                ws = overrides.setdefault("watch_sites", [])
+                if target not in ws:
+                    ws.append(target)
+            else:
+                overrides.setdefault("sources", {})[target] = value
+            notes.append(f"source {target}: {value}")
+            continue
         if s["kind"] == "brand":
             entry = brands.setdefault(target, {})
             if field == "official_url" and re.match(r"^https?://\S+\.\S+", value):
                 entry["official_url"] = value
             elif field == "sizes":
                 entry["sizes"] = normalize_sizes(value)
+            elif field == "source" and re.match(r"^https?://\S+\.\S+", value):
+                srcs = entry.setdefault("sources", [])
+                if value not in srcs:
+                    srcs.append(value)
+            elif field == "logo":
+                ref = _photo_ref(value)
+                if not ref:
+                    continue
+                entry["logo"] = ref
             else:
                 continue
             notes.append(f"brand {target}: {field}")
@@ -356,6 +440,12 @@ def apply_suggestions(overrides: dict, suggestions: list[dict]) -> list[str]:
             entry["price_idr"] = "Rp " + f"{int(digits):,}".replace(",", ".")
         elif field == "sizes":
             entry["sizes_available"] = normalize_sizes(value)
+        elif field == "reference":
+            if not re.match(r"^https?://\S+\.\S+", value):
+                continue
+            refs = entry.setdefault("references", [])
+            if value not in refs:
+                refs.append(value)
         else:
             continue
         notes.append(f"{target}: {field}")

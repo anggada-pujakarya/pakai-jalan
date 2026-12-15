@@ -1,5 +1,6 @@
 package net.pujakarya.pakaijalan
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -43,11 +44,28 @@ class MainActivity : ComponentActivity() {
             }
         }
 
+        handleShare(intent)
         setContent {
             PakaiJalanTheme {
                 val fold by foldState.collectAsStateWithLifecycle()
                 PakaiJalanRoot(viewModel = viewModel, fold = fold)
             }
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleShare(intent)
+    }
+
+    /** Text/link shared from another app → the Spotted dialog. */
+    private fun handleShare(intent: Intent?) {
+        if (intent?.action == Intent.ACTION_SEND && intent.type?.startsWith("text/") == true) {
+            val text = listOfNotNull(intent.getStringExtra(Intent.EXTRA_SUBJECT), intent.getStringExtra(Intent.EXTRA_TEXT))
+                .joinToString(" ")
+            viewModel.onShared(text)
+            intent.action = null // handle once (not again after rotation)
         }
     }
 }

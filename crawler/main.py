@@ -9,6 +9,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import logging
 import os
 import re
@@ -36,11 +37,21 @@ from sources.google_news_rss import (  # noqa: E402
 )
 from textmine import GENERIC_DESCRIPTORS, ID_STOPWORDS  # noqa: E402
 import assets  # noqa: E402
+from catalog import CatalogMemory  # noqa: E402
+from newsintel import (  # noqa: E402
+    EventSighting, SourceTiers, classify_article, domain, event_dates, event_type, featured_products,
+    is_bundle_title, is_junk_model, locations, partners, promo_details,
+)
+from pipeline import events as event_builder  # noqa: E402
+from vision import ShoeVision  # noqa: E402
 from sources.searchability import SuggestClient, headline_density  # noqa: E402
 from textmine import TextMiner  # noqa: E402
 
 log = logging.getLogger("pakai-jalan")
-CRAWLER_VERSION = "1.0.0"
+CRAWLER_VERSION = "1.1.0"
+WATCH_SITE_QUERIES = 8      # curated media sites searched per crawl
+SPOTTED_QUERIES = 10        # models you spotted, searched for confirmation
+SPOTTED_DAYS = 60
 MAX_ARTICLE_AGE_DAYS = 60
 LOGO_CACHE = os.path.join(CACHE_DIR, "logos.json")
 LOGO_MAX_AGE_DAYS = 14
@@ -84,7 +95,12 @@ class Crawler:
         self.logos: dict[str, str] = {}
         n = assets.apply_brand_overrides(self.registry)
         if n:
-            log.info("official websites from suggestions: %d", n)
+            log.info("brand websites/sources from suggestions: %d", n)
+        self.overrides = assets.load_overrides()
+        self.tiers = SourceTiers(overrides=self.overrides)
+        self.catalog = CatalogMemory()
+        self.events: list[EventSighting] = []
+        self.vision: ShoeVision | None = None
 
     # ------------------------------------------------------------------ brands
     def selected_brands(self) -> list[Brand]:
@@ -95,7 +111,7 @@ class Crawler:
         return brands
 
     def crawl_brand_sites(self, brands: list[Brand]) -> list[Candidate]:
-        crawler = BrandCrawler(self.http, self.miner, self.health, self.deadline)
+        crawler = BrandCrawler(self.http, self.miner, self.health, self.deadline, catalog=self.catalog)
         out: list[Candidate] = []
         targets = [b for b in brands if b.crawl_endpoints or (b.official_url and b.platform_hint != "news_only")]
         logo_cache = load_json(LOGO_CACHE, {}) or {}
@@ -164,6 +180,14 @@ class Crawler:
         if not self.args.brands:
             for q, tag in DISCOVERY_QUERIES:
                 queries.append((q, tag, "id", []))
+            # curated media: sneaker / lifestyle outlets that cover local launches properly
+            for site in self.tiers.watch_sites[:WATCH_SITE_QUERIES]:
+                queries.append((f"site:{site} (sepatu OR sneakers OR footwear) lokal when:30d", "curated", "id", []))
+        # shoes you spotted (shared from the app): look for news / store confirmation
+        for sp in self.spotted()[:SPOTTED_QUERIES]:
+            b = self.registry.get(sp.get("brand_id"))
+            if b is not None and sp.get("model"):
+                queries.append((f'"{b.display_prefix}" "{sp["model"]}" when:60d', "spotted", "id", [b.id]))
         self.health.inc("google_news_rss.queries", len(queries))
         for q, tag, loc, ids in queries:
             if self.deadline.expired(reserve=600):
@@ -381,31 +405,48 @@ class Crawler:
         if self.miner.is_listicle(title):
             self._reject("listicle / roundup")
             return None
+        src_url = url or it.gn_url
+        tier = self.tiers.tier(url or it.publisher_url or it.publisher)
+        if tier == "blocked":
+            self._reject("blocked source")
+            return None
         lead = f"{title}. {body[:1500]}"
         iso, display = self.miner.extract_release_date(lead)
         status = self.miner.classify_status(title, body, iso)
-        model = self.miner.extract_model_name(title, prefix, names, body=body, known_models=aliases)
-        model_from = "headline_model" if model else "headline"
-        if not model:
-            signal_text = f"{title} {body[:600]}"
-            has_signal = bool(iso or display) or any(
-                contains_term(signal_text, s) for s in self.miner.release_signals + self.miner.rumor_signals
-            )
-            if not has_signal:
-                self._reject("no release/model signal")
+        catalog_names = self.catalog.names(brand_id) if verdict.brand is not None else []
+        model = self.miner.extract_model_name(title, prefix, names, body=body,
+                                              known_models=list(aliases) + catalog_names[:200])
+        if model and is_junk_model(model, prefix, tuple(names)):
+            self.health.inc("news.junk_model")
+            model = None
+        images = list(getattr(art, "images", []) or []) if art is not None else []
+        kind = classify_article(title, body, has_model=bool(model))
+        if kind in ("event", "deal") and verdict.brand is None:
+            self._reject(f"{kind} by an unverified brand")
+            return None
+        if kind in ("event", "deal"):
+            self.record_event(kind, it, src_url, tier, published, title, body, brand_id, brand_name, is_top,
+                              prefix, names, images)
+            # a launch event that names a real shoe also makes (or supports) that shoe's card
+            if not (model and kind == "event" and status == "CONFIRMED_RELEASE"):
                 return None
-            model = self.miner.headline_name(title, prefix)
+        if not model:
+            self._reject("no shoe model named")
+            return None
+        model_from = "headline_model"
         keys = [prefix] + aliases[:3] + model.split()[1:3]
         rel = relevant_text(body, keys)
-        images = list(getattr(art, "images", []) or []) if art is not None else []
         summary = clean_ws(desc or body[:240])[:240]
         source = Source(
             title=title[:180],
             publisher=it.publisher or (getattr(art, "site_name", "") if art is not None else "") or "",
-            url=url or it.gn_url,
+            url=src_url,
             published_at=published,
             kind="news",
+            tier=tier,
         )
+        recent = (days_ago(published) or 0) <= PROMO_DAYS
+        p_kind, p_note = promo_details(f"{title}. {rel[:600]}") if recent else (None, None)
         return Candidate(
             brand_id=brand_id, brand_name=brand_name, brand_city=city, rank=rank, is_top_100=is_top,
             verified_origin=origin, model_name=model, model_from=model_from,
@@ -417,9 +458,75 @@ class Crawler:
             sizes=self.miner.extract_sizes(rel), price_idr=self.miner.extract_price_idr(rel),
             official_url=(verdict.brand.official_url if verdict.brand else None), sources=[source],
             from_brand_site=False, headline=title,
-            promo=self.miner.is_promo(f"{title} {summary[:200]}") and (days_ago(published) or 0) <= PROMO_DAYS,
+            promo=bool(p_kind) and promo_details(title)[0] is not None,
             release_from_text=bool(iso),
+            promo_note=p_note if promo_details(title)[0] else None,
+            promo_kind=p_kind if promo_details(title)[0] else None,
         )
+
+    # ------------------------------------------------------------------ shared from the app
+    def spotted(self) -> list[dict]:
+        return assets.spotted_entries(self.overrides, SPOTTED_DAYS)
+
+    def spotted_candidates(self) -> list[Candidate]:
+        """Posts you shared to Pakai Jalan become cards (or events) — confirmed later by store or news."""
+        out: list[Candidate] = []
+        for sp in self.spotted():
+            b = self.registry.get(sp["brand_id"])
+            if b is None:
+                continue
+            kind = sp.get("type", "RELEASE")
+            photo = sp.get("photo")
+            if photo and photo.startswith("drive:"):
+                photo = f"https://drive.google.com/thumbnail?id={photo.split(':', 1)[1]}&sz=w1600"
+            images = [photo] if photo else []
+            model = sp.get("model") or ""
+            if kind == "EVENT":
+                self.record_event("event", None, sp["url"], "trusted", sp.get("added"), model, sp.get("note") or "",
+                                  b.id, b.short_name, b.is_top_100, b.display_prefix, [b.name, b.short_name], images,
+                                  spotted=True)
+                continue
+            name = model if model.lower().startswith(b.display_prefix.lower()) else f"{b.display_prefix} {model}"
+            src = Source(title=f"Spotted by you: {model}"[:180], publisher=domain(sp["url"]), url=sp["url"],
+                         published_at=sp.get("added"), kind="spotted", tier="trusted")
+            out.append(Candidate(
+                brand_id=b.id, brand_name=b.short_name, brand_city=b.city, rank=b.rank, is_top_100=b.is_top_100,
+                verified_origin=b.verified_origin, model_name=name, model_from="headline_model",
+                category=self.miner.infer_category(f"{model} {sp.get('note') or ''}", b.category),
+                status="RUMOR" if kind == "RUMOR" else "CONFIRMED_RELEASE", published=sp.get("added"),
+                release_date=sp.get("added") if kind == "RELEASE" else None,
+                rumor_date=sp.get("added") if kind == "RUMOR" else None, summary=sp.get("note") or "",
+                images=images, official_url=b.official_url, sources=[src], headline=name,
+                promo=kind == "PROMO", promo_note=(sp.get("note") or "Spotted promo") if kind == "PROMO" else None,
+                promo_kind="DISCOUNT" if kind == "PROMO" else None,
+            ))
+        return out
+
+    def record_event(self, kind: str, it, url: str, tier: str, published: str | None, title: str, body: str,
+                     brand_id: str, brand_name: str, is_top: bool, prefix: str, names: list[str],
+                     images: list[str], spotted: bool = False) -> None:
+        text = f"{title}. {body[:4000]}"
+        et = event_type(title) or event_type(text) or (("SALE", "Sale") if kind == "deal" else ("NEWS", "Brand event"))
+        if kind == "deal":
+            et = ("SALE", "Sale")
+        year = int((published or today_jakarta().isoformat())[:4])
+        label, start, end = event_dates(text, year)
+        bw = set(re.findall(r"[a-z0-9]+", norm(" ".join(names))))
+        catalog_names = self.catalog.names(brand_id)
+        prices = []
+        for m in re.finditer(r"rp\.?\s*[\d.]{5,}", text, re.I):
+            p = self.miner.extract_price_idr(m.group(0))
+            if p and p not in prices:
+                prices.append(p)
+        self.events.append(EventSighting(
+            kind=kind, brand_id=brand_id, brand_name=brand_name, is_top_100=is_top, title=title,
+            url=url, publisher=(it.publisher if it is not None else domain(url)) or domain(url),
+            published=published, tier=tier, type_code=et[0], type_label=et[1], date_label=label, start=start, end=end,
+            places=locations(text), featured=featured_products(text, prefix, catalog_names, bw),
+            partners=partners(text, bw), deal=promo_details(text)[1], prices=prices[:3],
+            images=self.miner.pick_images(images), spotted=spotted,
+        ))
+        self.health.inc(f"news.{kind}s")
 
     def _reject(self, reason: str) -> None:
         key = re.sub(r":.*$", "", reason)
@@ -483,9 +590,14 @@ class Crawler:
             ref = best_reference_date(merged["release_date"], rumor_date, latest_source, discovered)
             hot, acs, rf = composite(uniq_pubs, sov, search, days_ago(ref))
             sources = [s.to_json() for s in cl.official_sources[:2]]
+            sources += [s.to_json() for c in cl.members for s in c.sources if s.kind == "spotted"][:2]
             sources += [s.to_json() for s in sorted(news, key=lambda s: s.published_at or "", reverse=True)[:12]]
             if merged.get("model_from") == "headline" and builder.is_sentence_like(merged["model_name"], strict=True):
                 self._reject("news title, no shoe model")
+                continue
+            # content farms alone never make a card: they need the store or a better outlet to agree
+            if not cl.has_brand_site and news and all(s.tier == "low" for s in news):
+                self._reject("low-quality source only")
                 continue
             release_out = merged["release_date"] or merged["release_display"]
             promo = bool(merged.get("promo"))
@@ -502,6 +614,10 @@ class Crawler:
                 "headline": builder.clean_headline(merged["model_name"], prefix, COLOR_WORDS,
                                                    (brand.name, brand.short_name) if brand else ()),
                 "tag": builder.item_tag(merged["status"], promo),
+                "rules": builder.RULES_VERSION,
+                "promo_note": merged.get("promo_note"),
+                "promo_kind": merged.get("promo_kind"),
+                "new_arrival": merged.get("new_arrival") or False,
                 "status": merged["status"],
                 "release_date": release_out,
                 "release_source": merged.get("release_source"),
@@ -553,14 +669,23 @@ class Crawler:
                 news_cands = self.news_candidates(rss_items)
             brand_cands = brand_future.result() if brand_future is not None else []
         self.backfill_from_stores(news_cands)
-        all_cands = brand_cands + news_cands
+        all_cands = brand_cands + news_cands + self.spotted_candidates()
         items = self.score(all_cands, prev_items + prev_other)
         degraded = (not self.args.skip_news and len(rss_items) == 0) or len(items) == 0
         carried = builder.carry_over(items, prev_items + prev_other, degraded, self.seen_urls)
         items += carried
         items = assets.apply_overrides(items)
         items = self.finish_items(items)
+        items = self.check_photos(items)
         generated = now_utc_iso()
+        prev_news = load_json(os.path.join(DATA_DIR, "brand_news.json"), {}) or {}
+        news_doc = event_builder.build(
+            self.events, prev_news,
+            image_filter=self.vision.filter_images if self.vision is not None and self.vision.available else None,
+        )
+        for rec in news_doc["events"] + news_doc["deals"]:
+            rec["featured_links"] = event_builder.featured_links(rec, items)
+        brand_news = {"schema_version": builder.SCHEMA_VERSION, "generated_at": generated, **news_doc}
         feed = builder.build_feed(items, generated)
         other = builder.build_other_local(items, generated)
         brands_index = builder.build_brands_index(self.registry, items, generated, self.logos)
@@ -603,6 +728,9 @@ class Crawler:
                 "news_candidates": len(news_cands),
                 "feed_items": feed["count"],
                 "other_local_items": len(other.get("items") or []),
+                "events": len(brand_news["events"]),
+                "deals": len(brand_news["deals"]),
+                "confidence": dict(Counter(i.get("confidence") for i in items)),
                 "other_local_recent": len(other["most_recent"]),
                 "other_local_anticipated": len(other["most_anticipated"]),
                 "carried_over": len(carried),
@@ -620,19 +748,70 @@ class Crawler:
             log.error("validation failed; keeping previous data. First errors: %s", errors[:5])
             builder.write_outputs(*self._previous_outputs(), meta={**meta, "degraded_run": True})
             return 1
-        builder.write_outputs(feed, other, brands_index, pending, meta, sync_assets=self.args.sync_assets)
+        builder.write_outputs(feed, other, brands_index, pending, meta, sync_assets=self.args.sync_assets,
+                              brand_news=brand_news)
+        self.catalog.save()
+        if self.vision is not None:
+            self.vision.save()
         log.info("done in %.0fs: feed=%d other_recent=%d other_anticipated=%d pending=%d", self.deadline.elapsed(),
                  feed["count"], len(other["most_recent"]), len(other["most_anticipated"]), pending["count"])
         return 0
+
+    # ------------------------------------------------------------------ photos
+    def check_photos(self, items: list[dict]) -> list[dict]:
+        """Only shoe photos on shoe cards. News cards need a verified shoe photo; store products whose
+        photos are all non-shoe (hats, bags, gear) are dropped."""
+        self.vision = ShoeVision(self.http, enabled=not getattr(self.args, "no_vision", False))
+        out: list[dict] = []
+        if self.vision.available:
+            urls = [u for it in items for u in (it.get("images") or [])[:4]]
+            urls += [u for s in self.events for u in s.images[:3]]
+            self.vision.check_many(urls, self.deadline)
+        for it in items:
+            kinds = {s.get("kind") for s in it.get("sources") or []}
+            store = "official" in kinds
+            mine = bool(kinds & {"spotted", "reference"})
+            imgs = list(it.get("images") or [])
+            if not store and not mine and not imgs:
+                self._reject("news card without any photo")
+                continue
+            if self.vision.available and imgs:
+                verdict = self.vision.verdict(imgs)
+                if verdict == "no_shoe" and not mine:
+                    self._reject("no shoe in the photos" if not store else "store item is not footwear")
+                    continue
+                if verdict == "unreachable" and not store and not mine:
+                    self._reject("photos can't be checked (site blocks the crawler)")
+                    continue
+                it = dict(it)
+                it["images"] = self.vision.filter_images(imgs)[:3]
+                it["photo_check"] = verdict
+            out.append(it)
+        self.health.inc("vision.checked_new", self.vision.new_checks)
+        return out
 
     # ------------------------------------------------------------------ final touches
     def finish_items(self, items: list[dict]) -> list[dict]:
         """Headline + tag for every card (carried-over ones too), promo expiry, missing sizes."""
         kept = []
         for it in items:
-            official = any(s.get("kind") == "official" for s in it.get("sources") or [])
+            srcs = it.get("sources") or []
+            official = any(s.get("kind") == "official" for s in srcs)
             if not official and builder.is_sentence_like(it.get("model_name", "")):
                 continue  # a news title, not a shoe
+            if it.get("rules", 1) < builder.RULES_VERSION:
+                # carried over from the old rules: apply today's checks
+                brand = self.registry.get(it.get("brand_id"))
+                prefix = brand.display_prefix if brand else it.get("brand_name", "")
+                names = (brand.name, brand.short_name) if brand else ()
+                if not official and is_junk_model(it.get("model_name"), prefix, names):
+                    self._reject("old card: not a shoe model")
+                    continue
+                news = [s for s in srcs if s.get("kind", "news") == "news"]
+                if not official and news and all(self.tiers.tier(s.get("url")) == "low" for s in news):
+                    self._reject("old card: low-quality source only")
+                    continue
+                it["rules"] = builder.RULES_VERSION
             kept.append(it)
         items = kept
         for it in items:
@@ -647,6 +826,8 @@ class Crawler:
             ):
                 tag = builder.item_tag(it.get("status"), False)
             it["tag"] = tag
+        for it in items:
+            it["confidence"] = self.confidence(it)
         missing = sorted({it["brand_id"] for it in items if not it.get("sizes_available")})
         guides = self.size_guides(missing)
         sheet_rows = self.size_sheet_rows()
@@ -654,6 +835,23 @@ class Crawler:
         items = assets.apply_size_fallbacks(items, sheet_rows=sheet_rows, brand_overrides=brand_ov, guides=guides)
         self.health.inc("sizes.filled_fallback", sum(1 for i in items if i.get("sizes_source") not in (None, "official")))
         return items
+
+    def confidence(self, it: dict) -> str:
+        """CONFIRMED (brand store), REPORTED (2+ independent good sources), SPOTTED (shared by you),
+        SINGLE_SOURCE (one article)."""
+        srcs = it.get("sources") or []
+        for s in srcs:
+            if s.get("kind") in ("news", "reference", "spotted"):
+                s["tier"] = "trusted" if s.get("kind") != "news" else self.tiers.tier(s.get("url") or s.get("publisher"))
+        if any(s.get("kind") == "official" for s in srcs):
+            return "CONFIRMED"
+        pubs = {domain(s.get("url") or s.get("publisher")) for s in srcs
+                if s.get("kind") in ("news", "reference") and s.get("tier") != "low"}
+        if len(pubs) >= 2:
+            return "REPORTED"
+        if any(s.get("kind") == "spotted" for s in srcs):
+            return "REPORTED" if pubs else "SPOTTED"
+        return "SINGLE_SOURCE"
 
     def size_sheet_rows(self) -> list[dict]:
         cfg = load_json(assets.SIZE_SHEET_FILE, {}) or {}
@@ -720,6 +918,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--skip-suggest", action="store_true")
     p.add_argument("--sync-assets", action="store_true", help="copy feeds into android/app/src/main/assets/data")
     p.add_argument("--no-write", action="store_true", help="dry run: do not write data/*.json")
+    p.add_argument("--no-vision", action="store_true", help="skip the shoe-photo check (CLIP)")
     p.add_argument("-v", "--verbose", action="store_true")
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,

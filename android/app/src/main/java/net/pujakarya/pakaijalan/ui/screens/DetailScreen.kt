@@ -81,6 +81,8 @@ import net.pujakarya.pakaijalan.ui.components.LabelPill
 import net.pujakarya.pakaijalan.ui.components.MaterialChip
 import net.pujakarya.pakaijalan.ui.components.PhotoFixDialog
 import net.pujakarya.pakaijalan.ui.components.SuggestInfoDialog
+import net.pujakarya.pakaijalan.ui.components.ConfidencePill
+import net.pujakarya.pakaijalan.ui.components.PromoNote
 import net.pujakarya.pakaijalan.ui.components.TaggedTitle
 import net.pujakarya.pakaijalan.ui.components.PakaiTopBar
 import net.pujakarya.pakaijalan.ui.components.Pill
@@ -253,6 +255,15 @@ private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?, onFix
         item.anticipationLabel?.let { LabelPill(it) }
     }
     TaggedTitle(item, MaterialTheme.typography.headlineSmall)
+    item.promoNote?.let { PromoNote(it) }
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        ConfidencePill(item.confidence)
+        Text(
+            item.confidence.explain + if (item.newArrival) " · in the store's New Arrivals" else "",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         OutlinedButton(onClick = onFixPhotos) {
             Icon(Icons.Filled.Edit, contentDescription = null, modifier = Modifier.size(16.dp))

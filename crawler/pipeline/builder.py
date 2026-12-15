@@ -23,6 +23,7 @@ CARRY_OVER_CAP = 160
 
 STATUSES = {"CONFIRMED_RELEASE", "RUMOR"}
 TAGS = {"RELEASED", "RUMOR", "PROMO"}
+RULES_VERSION = 2  # 2 = store memory + shoe-only gate (Dec 2026); older cards are re-checked or dropped
 CATEGORIES = {
     "Formal/Dress", "Sneakers & Running", "Sandal", "Outdoor & Mountain",
     "Safety Shoes", "Football & Futsal", "Basketball",
@@ -171,7 +172,18 @@ def carry_over(new_items: list[dict], previous: list[dict], degraded: bool,
         if it.get("id") in have:
             continue
         urls = [s.get("url") for s in it.get("sources") or [] if s.get("kind", "news") == "news"]
-        if not urls or any(u in seen for u in urls):
+        store_urls = [s.get("url") for s in it.get("sources") or [] if s.get("kind") == "official"]
+        if not urls:
+            # store-only card: a sitemap store is read once per new product, so keep it for the release window
+            # (or the promo window). Cards made by the old rules (edit dates as release dates) are not kept.
+            if it.get("rules", 1) < RULES_VERSION or not store_urls or any(u in seen for u in store_urls):
+                continue
+            promo_only = it.get("tag") == "PROMO" and not it.get("release_date")
+            age = days_ago(it.get("discovered_at") if promo_only else it.get("release_date"))
+            if age is not None and age <= (14 if promo_only else 60):
+                out.append(refresh_recency(dict(it)))
+            continue
+        if any(u in seen for u in urls):
             continue
         age = days_ago(it.get("sort_date"))
         limit = OTHER_CARRY_OVER_DAYS if not it.get("is_top_100") else CARRY_OVER_DAYS
@@ -339,11 +351,18 @@ def build_brands_index(registry, items: list[dict], generated_at: str, logos: di
             "tracked_releases": c["releases"],
             "tracked_rumors": c["rumors"],
         })
-    return {"schema_version": SCHEMA_VERSION, "generated_at": generated_at, "count": len(brands), "brands": brands}
+    # verified brands outside the Top 100 (Other Local): for the app's brand picker (Spotted, suggestions)
+    extra = [{"id": b.id, "name": b.short_name, "city": b.city, "category": b.category, "official_url": b.official_url}
+             for b in sorted(registry.extra, key=lambda b: b.short_name.lower())]
+    return {"schema_version": SCHEMA_VERSION, "generated_at": generated_at, "count": len(brands), "brands": brands,
+            "extra_brands": extra}
 
 
-def write_outputs(feed: dict, other: dict, brands: dict, pending: dict, meta: dict, sync_assets: bool = False) -> None:
+def write_outputs(feed: dict, other: dict, brands: dict, pending: dict, meta: dict, sync_assets: bool = False,
+                  brand_news: dict | None = None) -> None:
     save_json(os.path.join(DATA_DIR, "feed.json"), feed)
+    if brand_news is not None:
+        save_json(os.path.join(DATA_DIR, "brand_news.json"), brand_news)
     save_json(os.path.join(DATA_DIR, "other_local.json"), other)
     save_json(os.path.join(DATA_DIR, "brands_index.json"), brands)
     save_json(os.path.join(DATA_DIR, "pending_review.json"), pending)
@@ -354,7 +373,7 @@ def write_outputs(feed: dict, other: dict, brands: dict, pending: dict, meta: di
 
 def sync_to_assets() -> None:
     os.makedirs(ASSETS_DATA_DIR, exist_ok=True)
-    for name in ("feed.json", "other_local.json", "brands_index.json", "meta.json"):
+    for name in ("feed.json", "other_local.json", "brands_index.json", "meta.json", "brand_news.json"):
         src = os.path.join(DATA_DIR, name)
         if os.path.exists(src):
             shutil.copyfile(src, os.path.join(ASSETS_DATA_DIR, name))

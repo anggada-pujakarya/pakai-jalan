@@ -16,4 +16,8 @@ interface FeedApi {
 
     @GET("meta.json")
     suspend fun meta(): ResponseBody
+
+    /** EVENTS + brand-wide deals (newer feeds only). */
+    @GET("brand_news.json")
+    suspend fun brandNews(): ResponseBody
 }

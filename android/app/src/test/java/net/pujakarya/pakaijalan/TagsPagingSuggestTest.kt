@@ -114,3 +114,42 @@ class TagsPagingSuggestTest {
         assertNull(UpdateInfo.parse("""{"tag_name":"build-3","assets":[]}"""))
     }
 }
+
+class EventsAndEnrichTest {
+    @Test
+    fun parsesBrandNews() {
+        val json = """{"events":[{"id":"e1","kind":"event","brand_id":"kanky","brand_name":"Kanky","title":"Kanky launch event · NXT",
+            "type_label":"Launch event","status":"UPCOMING","date_label":"12–14 Dec 2026","places":["Pondok Indah Mall"],
+            "featured_links":[{"name":"Kanky NXT","item_id":"kanky-nxt-2026"}],"bullets":["What: Launch event","When: 12–14 Dec 2026"],
+            "images":[],"sources":[{"title":"t","publisher":"kompas.com","url":"https://kompas.com/a","tier":"trusted"}]}],
+            "deals":[{"id":"d1","brand_id":"buccheri","brand_name":"Buccheri","title":"Buccheri sale · 3 cities","bullets":["Deal: Up to 50% off"]}]}"""
+        val (events, deals) = net.pujakarya.pakaijalan.domain.FeedParser.parseBrandNews(json)
+        org.junit.Assert.assertEquals(1, events.size)
+        org.junit.Assert.assertEquals("kanky-nxt-2026", events[0].featured[0].itemId)
+        org.junit.Assert.assertEquals("trusted", events[0].sources[0].tier)
+        org.junit.Assert.assertEquals("Buccheri sale · 3 cities", deals[0].title)
+        org.junit.Assert.assertTrue(net.pujakarya.pakaijalan.domain.FeedParser.parseBrandNews(null).first.isEmpty())
+    }
+
+    @Test
+    fun enrichmentLinesMatchTheImporter() {
+        val now = 1L
+        val spot = net.pujakarya.pakaijalan.domain.Suggestion("kanky", net.pujakarya.pakaijalan.domain.SuggestField.SPOTTED,
+            "RELEASE|NXT 02|https://www.instagram.com/p/abc/|https://cdn.x/p.jpg|drops Friday", "Kanky NXT 02", now)
+        org.junit.Assert.assertEquals(
+            "spot: kanky | release | NXT 02 | https://www.instagram.com/p/abc/ | photo: https://cdn.x/p.jpg | note: drops Friday",
+            spot.toLine(),
+        )
+        val site = net.pujakarya.pakaijalan.domain.Suggestion("hypebae.com", net.pujakarya.pakaijalan.domain.SuggestField.SOURCE_SITE, "watch", "", now)
+        org.junit.Assert.assertEquals("site: hypebae.com | watch", site.toLine())
+        val low = site.copy(value = "low")
+        org.junit.Assert.assertEquals("source: hypebae.com | low", low.toLine())
+        val ref = net.pujakarya.pakaijalan.domain.Suggestion("kanky-nxt-2026", net.pujakarya.pakaijalan.domain.SuggestField.REFERENCE, "https://a.id/x", "", now)
+        org.junit.Assert.assertEquals("card: kanky-nxt-2026 | reference: https://a.id/x", ref.toLine())
+        val logo = net.pujakarya.pakaijalan.domain.Suggestion("jovem", net.pujakarya.pakaijalan.domain.SuggestField.BRAND_LOGO, "drive:1AbCdEfGhIjKlMnOpQrStUvWxYz012345", "", now)
+        org.junit.Assert.assertEquals("brand: jovem | logo: drive:1AbCdEfGhIjKlMnOpQrStUvWxYz012345", logo.toLine())
+        // two references for one card both stay
+        val two = net.pujakarya.pakaijalan.domain.Suggestions.upsert(listOf(ref), ref.copy(value = "https://b.id/y"))
+        org.junit.Assert.assertEquals(2, two.size)
+    }
+}

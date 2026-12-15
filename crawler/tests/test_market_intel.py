@@ -1,0 +1,223 @@
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+import assets  # noqa: E402
+from catalog import CatalogMemory, product_key  # noqa: E402
+from newsintel import (  # noqa: E402
+    EventSighting, SourceTiers, classify_article, event_dates, featured_products, is_junk_model, locations,
+    partners, promo_details,
+)
+from pipeline import events as event_builder  # noqa: E402
+from vision import ShoeVision  # noqa: E402
+
+
+# ---------------------------------------------------------------- store memory
+def test_baseline_then_first_appearance_is_the_release(tmp_path):
+    path = str(tmp_path / "catalog.json")
+    day1 = CatalogMemory(path, today="2026-12-01")
+    # first crawl: sitemap-style products without a trustworthy date are the baseline, never "new"
+    o = day1.observe("ardiles", "/products/coventry", name="Ardiles Coventry", price=489800, lastmod="2026-12-01")
+    assert o.first_seen is None and not o.is_release
+    day1.finish_brand("ardiles")
+    day1.save()
+
+    day2 = CatalogMemory(path, today="2026-12-15")
+    # edited page (lastmod moved) is NOT a release
+    o = day2.observe("ardiles", "/products/coventry", name="Ardiles Coventry", price=489800, lastmod="2026-12-15")
+    assert not o.is_release and o.lastmod_changed
+    # a product that was not there before is new today
+    o = day2.observe("ardiles", "/products/helios", name="Ardiles Drive Helios", price=499800)
+    assert o.first_seen == "2026-12-15" and o.appeared_now and o.is_release
+    # an old product indexed late keeps its store date
+    o = day2.observe("ardiles", "/products/old", name="Old", store_date="2025-03-01")
+    assert o.first_seen == "2025-03-01" and not o.is_release
+
+
+def test_price_change_and_new_sale_become_promos(tmp_path):
+    path = str(tmp_path / "catalog.json")
+    m = CatalogMemory(path, today="2026-12-01")
+    m.observe("kanky", "/products/nxt", price=699000, on_sale=True)  # sale already running at baseline
+    m.finish_brand("kanky")
+    m.save()
+    m2 = CatalogMemory(path, today="2026-12-10")
+    o = m2.observe("kanky", "/products/nxt", price=559000, on_sale=True)
+    assert o.price_kind == "PRICE_DROP" and "Rp 699.000 → Rp 559.000" in o.price_note and o.is_promo
+    assert o.sale_started is None  # the sale itself is old
+    m2.observe("kanky", "/products/mizu", price=500000, on_sale=False)
+    m2.save()
+    m3 = CatalogMemory(path, today="2026-12-12")
+    o = m3.observe("kanky", "/products/mizu", price=500000, on_sale=True)
+    assert o.sale_started == "2026-12-12" and o.is_promo
+    o = m3.observe("kanky", "/products/nxt", price=560000, on_sale=True)  # tiny change: still the 12-10 drop
+    assert o.price_kind == "PRICE_DROP"
+
+
+def test_product_key():
+    assert product_key("https://x.id/products/NXT-01?variant=3", "") == "/products/nxt-01"
+    assert product_key(None, "Kanky NXT 01").startswith("t:kanky nxt 01")
+
+
+# ---------------------------------------------------------------- news reading
+def test_source_tiers_cover_subdomains_and_overrides():
+    t = SourceTiers({"trusted": ["hypebeast.com"], "low": ["disway.id"], "watch_sites": ["hypebeast.com"]},
+                    overrides={"sources": {"palpos.disway.id": "blocked"}, "watch_sites": ["popbela.com"]})
+    assert t.tier("https://okinews.disway.id/read/1") == "low"
+    assert t.tier("palpos.disway.id") == "blocked"
+    assert t.tier("https://hypebeast.com/id/2026/12/x") == "trusted"
+    assert t.tier("https://www.example.com/a") == "normal"
+    assert t.watch_sites == ["hypebeast.com", "popbela.com"]
+
+
+def test_city_sales_are_deals_and_ambassador_is_event():
+    assert classify_article("BUCCHERI Makassar Tawarkan Cashback Rp 500 Ribu-Diskon 50%", "", has_model=False) == "deal"
+    assert classify_article("League Perkenalkan Ahok Sebagai Brand Ambassador dan Luncurkan 3 Koleksi Baru", "",
+                            has_model=False) == "event"
+    assert classify_article("Ortuseight Jogosala, The Next Chapter Of Futsal", "", has_model=True) == "product"
+    assert classify_article("Kanky gelar launching event NXT di Pondok Indah Mall", "", has_model=True) == "event"
+
+
+def test_junk_models_are_not_shoes():
+    for m in ("Buccheri Makassar", "Buccheri End", "Buccheri 500", "Carvil Tawarkan", "Ardiles Hadirkan Tiga Seri"):
+        assert is_junk_model(m, m.split()[0]), m
+    for m in ("Kanky NXT SPD 01", "MILLS Hypercharge R26", "Declan Summit", "Ardiles x 2TimesToo"):
+        assert not is_junk_model(m, m.split()[0]), m
+
+
+def test_promo_details():
+    k, n = promo_details("BUCCHERI Tawarkan Cashback Rp 500 Ribu dan Diskon 50% di Kendari")
+    assert k == "CASHBACK" and "50% off" in n and "cashback Rp 500.000" in n
+    k, n = promo_details("Paket bundling: beli 2 gratis 1 kaos kaki")
+    assert k == "BUNDLE" and "bundle" in n.lower()
+    assert promo_details("Kanky rilis NXT") == (None, None)
+
+
+def test_event_facts():
+    text = ("Kanky menggelar launching event Kanky NXT di Pondok Indah Mall, Jakarta pada 12-14 Desember 2026 "
+            "bersama Tirta. Harga Rp 699.000.")
+    label, start, end = event_dates(text, 2026)
+    assert label == "12–14 Dec 2026" and start == "2026-12-12" and end == "2026-12-14"
+    assert locations(text)[:2] == ["Pondok Indah Mall", "Jakarta"]
+    assert featured_products(text, "Kanky", ["Kanky NXT SPD 01"], {"kanky"}) == ["Kanky NXT SPD"] or \
+        featured_products(text, "Kanky", ["Kanky NXT SPD 01"], {"kanky"})[0].startswith("Kanky NXT")
+    assert partners("League menggandeng Ahok sebagai brand ambassador", {"league"}) == ["Ahok"]
+
+
+def _sighting(city, url, day, tier="normal"):
+    return EventSighting(kind="deal", brand_id="buccheri", brand_name="Buccheri", is_top_100=True,
+                         title=f"Buccheri {city} diskon 50%", url=url, publisher=f"news-{city}.id",
+                         published=f"2026-12-{day:02d}", tier=tier, type_code="SALE", type_label="Sale",
+                         places=[city], deal="Up to 50% off, cashback Rp 500.000")
+
+
+def test_city_sales_merge_into_one_deal(monkeypatch):
+    import pipeline.events as ev
+
+    monkeypatch.setattr(ev, "days_ago", lambda d: 0 if d else None)
+    s = [_sighting(c, f"https://n/{i}", 10 + i) for i, c in enumerate(["Makassar", "Medan", "Kendari"])]
+    doc = event_builder.build(s, {})
+    assert len(doc["deals"]) == 1
+    d = doc["deals"][0]
+    assert d["title"] == "Buccheri sale · 3 cities"
+    assert d["bullets"][0] == "Deal: Up to 50% off, cashback Rp 500.000"
+    assert "Where: Makassar, Medan, Kendari" in d["bullets"]
+    # content-farm only → hidden
+    low = event_builder.build([_sighting("Palu", "https://okinews.disway.id/1", 12, tier="low")], {})
+    assert low["deals"] == []
+
+
+# ---------------------------------------------------------------- photos
+def test_vision_verdicts(tmp_path, monkeypatch):
+    import vision
+
+    monkeypatch.setattr(vision, "CACHE_FILE", str(tmp_path / "img.json"))
+
+    class FakeHttp:
+        def request(self, method, url, component, check_robots=True):
+            class R:
+                status_code = 200 if "blocked" not in url else 403
+                content = url.encode()
+            return R()
+
+    v = ShoeVision(FakeHttp(), scorer=lambda blobs: [0.9 if b"shoe" in b else 0.1 for b in blobs])
+    v.check_many(["https://a/shoe.jpg", "https://a/crowd.jpg", "https://a/blocked.jpg"])
+    assert v.verdict(["https://a/crowd.jpg", "https://a/shoe.jpg"]) == "shoe"
+    assert v.verdict(["https://a/crowd.jpg"]) == "no_shoe"
+    assert v.verdict(["https://a/blocked.jpg"]) == "unreachable"
+    assert v.verdict(["https://a/new.jpg"]) == "unknown"
+    assert v.filter_images(["https://a/crowd.jpg", "https://a/shoe.jpg"]) == ["https://a/shoe.jpg"]
+    assert v.filter_images(["https://a/crowd.jpg", "https://a/shoe.jpg"], allow_non_shoe=True)[0] == "https://a/shoe.jpg"
+
+
+# ---------------------------------------------------------------- suggestions: enrich in batch
+def test_enrichment_suggestions_batch():
+    body = (
+        "card: kanky-nxt-2026 | reference: https://hypebeast.com/id/2026/12/kanky-nxt\n"
+        "brand: jovem | source: https://jovem.id/collections/new\n"
+        "brand: jovem | source: https://instagram.com/jovemstudio\n"
+        "brand: jovem | logo: https://drive.google.com/file/d/1AbCdEfGhIjKlMnOpQrStUvWxYz012345/view\n"
+        "source: okinews.disway.id | blocked\n"
+        "site: hypebae.com | watch\n"
+        "spot: kanky | release | NXT 02 | https://www.instagram.com/p/abc/ | photo: https://cdn.x/p.jpg | note: drops Friday\n"
+    )
+    sugg = assets.parse_suggestion_lines(body)
+    assert len(sugg) == 7
+    ov = {"items": {}, "blocked_images": []}
+    assert len(assets.apply_suggestions(ov, sugg)) == 7
+    assert ov["items"]["kanky-nxt-2026"]["references"] == ["https://hypebeast.com/id/2026/12/kanky-nxt"]
+    assert ov["brands"]["jovem"]["sources"] == ["https://jovem.id/collections/new", "https://instagram.com/jovemstudio"]
+    assert ov["brands"]["jovem"]["logo"] == "drive:1AbCdEfGhIjKlMnOpQrStUvWxYz012345"
+    assert ov["sources"] == {"okinews.disway.id": "blocked"} and ov["watch_sites"] == ["hypebae.com"]
+    sp = ov["spotted"][0]
+    assert sp["brand_id"] == "kanky" and sp["type"] == "RELEASE" and sp["model"] == "NXT 02" and sp["note"] == "drops Friday"
+    items = assets.apply_overrides([{"id": "kanky-nxt-2026", "images": [], "sources": []}], ov)
+    assert items[0]["sources"][0]["kind"] == "reference"
+
+
+def test_brand_sources_become_endpoints_or_profiles():
+    from registry import Registry
+
+    reg = Registry()
+    b = reg.get("jovem")
+    assets.apply_brand_overrides(reg, {"brands": {"jovem": {"sources": [
+        "https://jovem.id/collections/new", "https://instagram.com/jovemstudio"]}}})
+    assert "https://jovem.id/collections/new" in b.crawl_endpoints
+    assert "https://instagram.com/jovemstudio" in b.social_handles
+
+
+def test_shopify_store_with_memory(tmp_path):
+    from common import Health
+    from registry import Registry
+    from sources.brand_crawler import BrandCrawler
+    from textmine import TextMiner
+
+    reg = Registry()
+    brand = reg.get("mills")
+
+    def product(handle, title, created, price, ptype="Sepatu", sizes=("40", "41", "42")):
+        return {"handle": handle, "title": title, "product_type": ptype, "tags": [], "created_at": created,
+                "published_at": created, "body_html": "", "images": [],
+                "variants": [{"option1": s, "price": str(price), "compare_at_price": None, "available": True} for s in sizes]}
+
+    payload = {"products": [
+        product("hyper", "MILLS Hypercharge R26", "2026-12-10T10:00:00+07:00", 799000),
+        product("old", "MILLS Old Runner", "2025-01-10T10:00:00+07:00", 499000),
+        product("cap", "MILLS Running Cap", "2026-12-11T10:00:00+07:00", 99000, ptype="Topi", sizes=("All Size",)),
+        product("tee", "MILLS Jersey Training", "2026-12-11T10:00:00+07:00", 199000, ptype="Apparel", sizes=("S", "M", "L")),
+        product("pack", "MILLS Bundle Hypercharge + Socks", "2026-12-12T10:00:00+07:00", 850000),
+    ]}
+
+    class Http:
+        def get_json(self, url, component):
+            return payload if "/collections/" not in url else None
+
+    mem = CatalogMemory(str(tmp_path / "c.json"), today="2026-12-15")
+    bc = BrandCrawler(Http(), TextMiner(reg.keywords), Health(), catalog=mem)
+    out = bc.crawl(brand)
+    names = {c.model_name: c for c in out}
+    assert any("Hypercharge R26" in n for n in names)          # created 5 days ago on the store → release
+    assert not any("Old Runner" in n for n in names)            # old product, no change → nothing
+    assert not any("Cap" in n or "Jersey" in n for n in names)  # not footwear
+    bundle = next(c for n, c in names.items() if "Bundle" in n)
+    assert bundle.promo and bundle.promo_kind == "BUNDLE" and bundle.store_release is False

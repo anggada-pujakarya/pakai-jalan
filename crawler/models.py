@@ -10,7 +10,8 @@ class Source:
     publisher: str
     url: str
     published_at: str | None
-    kind: str = "news"  # "news" | "official"
+    kind: str = "news"  # "news" | "official" | "reference" (added by you) | "spotted" (shared from the app)
+    tier: str = "normal"  # source quality: "trusted" | "normal" | "low"
 
     def to_json(self) -> dict:
         return asdict(self)
@@ -45,3 +46,8 @@ class Candidate:
     headline: str = ""
     promo: bool = False  # discount / sale seen on the store or in a recent article
     release_from_text: bool = False  # release_date was stated in the source (not just its publish date)
+    promo_note: str | None = None  # "Price dropped: Rp 599.000 → Rp 449.000 (−25%)", "Bundle: buy 2 get 15% off"
+    promo_kind: str | None = None  # DISCOUNT | PRICE_DROP | PRICE_UP | CASHBACK | BUNDLE | VOUCHER
+    store_release: bool | None = None  # store product: True = new release, False = promo on an older product
+    new_arrival: bool = False  # listed in the store's own "new arrivals" collection
+    shoe_photo_checked: bool = False

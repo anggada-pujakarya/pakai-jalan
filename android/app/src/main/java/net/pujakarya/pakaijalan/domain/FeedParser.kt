@@ -38,6 +38,34 @@ object FeedParser {
         return r["items"] is JsonArray || (r["most_recent"] is JsonArray && r["most_anticipated"] is JsonArray)
     }
 
+    /** brand_news.json → (events, deals). Missing / old file → empty lists. */
+    fun parseBrandNews(text: String?): Pair<List<BrandNews>, List<BrandNews>> {
+        val r = root(text) ?: return emptyList<BrandNews>() to emptyList()
+        fun list(key: String, kind: NewsKind) = r.arr(key)?.mapNotNull { el ->
+            val o = el as? JsonObject ?: return@mapNotNull null
+            val id = o.str("id") ?: return@mapNotNull null
+            BrandNews(
+                id = id, kind = kind, brandId = o.str("brand_id") ?: "", brandName = o.str("brand_name") ?: "",
+                title = o.str("title") ?: return@mapNotNull null, typeLabel = o.str("type_label") ?: "",
+                status = o.str("status") ?: "REPORTED", dateLabel = o.str("date_label"), sortDate = o.str("sort_date"),
+                places = o.strList("places"),
+                featured = o.arr("featured_links")?.mapNotNull { f ->
+                    val fo = f as? JsonObject ?: return@mapNotNull null
+                    FeaturedLink(fo.str("name") ?: return@mapNotNull null, fo.str("item_id"))
+                } ?: o.strList("featured").map { FeaturedLink(it, null) },
+                bullets = o.strList("bullets"), images = o.strList("images"),
+                sources = o.arr("sources")?.mapNotNull { s ->
+                    val so = s as? JsonObject ?: return@mapNotNull null
+                    val url = so.str("url") ?: return@mapNotNull null
+                    SourceLink(so.str("title") ?: url, so.str("publisher") ?: "", url, so.str("published_at"),
+                        so.str("kind") ?: "news", so.str("tier") ?: "normal")
+                }.orEmpty(),
+                spotted = o.bool("spotted") ?: false,
+            )
+        }.orEmpty()
+        return list("events", NewsKind.EVENT) to list("deals", NewsKind.DEAL)
+    }
+
     /** Other Local list (up to 100). Empty for feeds made before the list existed. */
     fun parseOtherList(text: String?): List<FeedItem> =
         root(text)?.arr("items")?.mapNotNull { (it as? JsonObject)?.let(::parseItem) }.orEmpty()
@@ -79,6 +107,13 @@ object FeedParser {
             )
         }?.sortedBy { it.rank }.orEmpty()
 
+    /** Verified brands outside the Top 100: (id, name). */
+    fun parseExtraBrands(text: String?): List<Pair<String, String>> =
+        root(text)?.arr("extra_brands")?.mapNotNull { el ->
+            val o = el as? JsonObject ?: return@mapNotNull null
+            (o.str("id") ?: return@mapNotNull null) to (o.str("name") ?: return@mapNotNull null)
+        }.orEmpty()
+
     fun parseMeta(text: String?): Meta? {
         val r = root(text) ?: return null
         val stats = r.obj("stats")
@@ -117,6 +152,7 @@ object FeedParser {
                 url = url,
                 publishedAt = s.str("published_at"),
                 kind = s.str("kind") ?: "news",
+                tier = s.str("tier") ?: "normal",
             )
         }.orEmpty()
         val isTop = o.bool("is_top_100") ?: (rank != null)
@@ -152,6 +188,10 @@ object FeedParser {
             sizesSource = o.str("sizes_source"),
             releaseSource = o.str("release_source"),
             otherScore = o.double("other_score") ?: 0.0,
+            confidence = Confidence.from(o.str("confidence") ?: if (sources.any { it.isOfficial }) "CONFIRMED" else null),
+            promoNote = o.str("promo_note"),
+            promoKind = o.str("promo_kind"),
+            newArrival = o.bool("new_arrival") ?: false,
         )
     }
 }

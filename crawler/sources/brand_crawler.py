@@ -6,8 +6,11 @@ from __future__ import annotations
 import re
 import threading
 import xml.etree.ElementTree as ET
+from dataclasses import dataclass, field
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
+from catalog import CatalogMemory, price_int, product_key, rp
+from newsintel import is_bundle_title
 from common import Deadline, Health, HttpClient, clean_ws, days_ago, domain_of, strip_html, to_iso_date
 from models import Candidate, Source
 from registry import Brand
@@ -23,8 +26,35 @@ except Exception:  # pragma: no cover
     feedparser = None
 
 RECENT_DAYS = 180
-MAX_PER_BRAND = 6
-MAX_SITEMAP_PAGES = 6
+MAX_PER_BRAND = 6          # release cards per brand per crawl
+MAX_PROMO_PER_BRAND = 4    # promo (price change / sale) cards per brand per crawl
+MAX_SITEMAP_PAGES = 6      # product pages fetched on a brand's first (baseline) crawl
+MAX_NEW_PAGES = 8          # newly appeared product pages fetched per crawl
+MAX_RECHECK_PAGES = 4      # known pages whose lastmod moved, re-read for price changes
+SHOPIFY_PAGE = 250
+NEW_ARRIVAL_HANDLES = ("new-arrivals", "new-arrival", "new-releases", "new-release", "new-in", "latest", "new")
+# Broad outdoor/apparel brands sell lots of non-shoe gear: their store items need explicit footwear evidence
+GEAR_HEAVY_CATEGORIES = {"Outdoor & Mountain", "Apparel & Footwear"}
+SHOE_SIZE_RX = re.compile(r"(?<![\d.])(3[4-9]|4[0-7])(?:[.,]5)?(?![\d])")
+
+
+@dataclass
+class StoreProduct:
+    """One product as the store lists it (before the store memory decides what's new about it)."""
+    title: str
+    url: str | None
+    images: list[str] = field(default_factory=list)
+    text: str = ""
+    extra_cat_text: str = ""
+    sizes: str | None = None
+    size_values: list[str] = field(default_factory=list)
+    price: str | None = None
+    compare_price: int | None = None
+    on_sale: bool = False
+    store_date: str | None = None   # trustworthy creation/release date reported by the store
+    lastmod: str | None = None      # sitemap lastmod (edit date, NOT a release date)
+    new_arrival: bool = False
+    fetched: bool = True
 CURRENCY_BY_DOMAIN = {"gmt-tokyo.com": "JPY"}
 
 
@@ -48,7 +78,10 @@ def _has_rel(rel, needle: str) -> bool:
 
 
 class BrandCrawler:
-    def __init__(self, http: HttpClient, miner: TextMiner, health: Health, deadline: Deadline | None = None):
+    def __init__(self, http: HttpClient, miner: TextMiner, health: Health, deadline: Deadline | None = None,
+                 catalog: CatalogMemory | None = None):
+        self.catalog = catalog
+        self.today = catalog.today if catalog is not None else None
         self.http = http
         self.miner = miner
         self.health = health
@@ -161,7 +194,8 @@ class BrandCrawler:
 
     # ------------------------------------------------------------------ entry point
     def crawl(self, brand: Brand) -> list[Candidate]:
-        cands: list[Candidate] = []
+        products: list[StoreProduct] = []
+        posts: list[Candidate] = []
         endpoints = list(brand.crawl_endpoints)
         tried_shopify = any("products.json" in e for e in endpoints)
         for ep in endpoints:
@@ -169,26 +203,115 @@ class BrandCrawler:
                 self.health.inc("brand_crawler.skipped_deadline")
                 break
             try:
-                cands.extend(self._dispatch(brand, ep))
+                got = self._dispatch(brand, ep)
             except Exception as exc:  # adapter bug or odd payload → log & continue
                 self.health.error("brand_crawler", f"{type(exc).__name__} {domain_of(ep)}")
-        if not cands and brand.official_url and not tried_shopify and brand.platform_hint != "news_only":
+                continue
+            products += [g for g in got if isinstance(g, StoreProduct)]
+            posts += [g for g in got if isinstance(g, Candidate)]
+        if not products and not posts and brand.official_url and not tried_shopify and brand.platform_hint != "news_only":
             host = urlparse(brand.official_url).netloc
             if host:
-                cands.extend(self._shopify(brand, f"https://{host}/products.json?limit=15", probe=True))
-        # dedupe by official URL, newest first, cap per brand
+                products += self._shopify(brand, f"https://{host}/products.json?limit={SHOPIFY_PAGE}", probe=True)
+        cands = self._decide(brand, products) + posts
+        # dedupe by official URL, newest first; separate caps for releases and promos
         seen: set[str] = set()
         out: list[Candidate] = []
+        n_rel = n_promo = 0
         for c in sorted(cands, key=lambda c: c.published or "", reverse=True):
             key = (c.official_url or c.model_name).lower()
             if key in seen:
                 continue
             seen.add(key)
+            if c.promo and c.store_release is False:
+                if n_promo >= MAX_PROMO_PER_BRAND:
+                    continue
+                n_promo += 1
+            else:
+                if n_rel >= MAX_PER_BRAND:
+                    continue
+                n_rel += 1
             out.append(c)
-        self.health.inc("brand_crawler.candidates", len(out[:MAX_PER_BRAND]))
-        return out[:MAX_PER_BRAND]
+        self.health.inc("brand_crawler.candidates", len(out))
+        return out
 
-    def _dispatch(self, brand: Brand, ep: str) -> list[Candidate]:
+    def _decide(self, brand: Brand, products: list[StoreProduct]) -> list[Candidate]:
+        """Store memory decides: new release (first appearance), promo (price change / new sale), or neither."""
+        out: list[Candidate] = []
+        seen_keys: set[str] = set()
+        for p in products:
+            key = product_key(p.url, p.title)
+            if key in seen_keys:
+                continue
+            seen_keys.add(key)
+            if p.fetched and not self.is_footwear_product(brand, p):
+                self.health.inc("brand_crawler.non_footwear")
+                continue
+            if p.fetched:
+                self._remember(brand, p.title, p.url, p.images)
+            if self.catalog is None:  # no memory (tests / tools): fall back to the store's own dates
+                if p.fetched and self._recent(p.store_date):
+                    out.append(self._product_candidate(brand, p, p.store_date, True, None, None))
+                continue
+            obs = self.catalog.observe(
+                brand.id, key, name=self.miner.clean_product_title(p.title, brand.display_prefix) if p.fetched else p.title,
+                price=price_int(p.price), on_sale=p.on_sale, store_date=p.store_date, lastmod=p.lastmod,
+                fetched=p.fetched,
+            )
+            if not p.fetched:
+                continue
+            release = obs.is_release or (p.new_arrival and obs.first_seen is None)
+            note, kind = None, None
+            if obs.price_note:
+                note, kind = obs.price_note, obs.price_kind
+            elif p.on_sale and (obs.sale_started or release):
+                now = price_int(p.price)
+                if p.compare_price and now and p.compare_price > now:
+                    pct = round(100 * (p.compare_price - now) / p.compare_price)
+                    note = f"Sale: {rp(now)} (was {rp(p.compare_price)}, −{pct}%)"
+                else:
+                    note = "On sale on the official store"
+                kind = "DISCOUNT"
+            if is_bundle_title(p.title) and (release or obs.price_note or obs.sale_started):
+                note = note or "Bundle package on the official store"
+                kind = kind or "BUNDLE"
+                release = False  # a bundle is a deal, not a new shoe
+            if not release and not note:
+                continue
+            first = (obs.first_seen or self.today) if release else None
+            out.append(self._product_candidate(brand, p, first, release, note, kind))
+        if products and self.catalog is not None:
+            self.catalog.finish_brand(brand.id)
+        return out
+
+    def _product_candidate(self, brand: Brand, p: StoreProduct, first_seen: str | None, release: bool,
+                           note: str | None, kind: str | None) -> Candidate:
+        c = self._make(
+            brand, title=p.title, url=p.url or brand.official_url, published=first_seen, text=p.text,
+            images=p.images, sizes=p.sizes, price=p.price, extra_cat_text=p.extra_cat_text, promo=bool(note),
+            release_date=first_seen if release else None, status="CONFIRMED_RELEASE",
+        )
+        c.promo_note, c.promo_kind = note, kind
+        c.store_release = release
+        c.new_arrival = p.new_arrival
+        return c
+
+    def is_footwear_product(self, brand: Brand, p: StoreProduct) -> bool:
+        hay = f"{p.title} {p.extra_cat_text}"
+        shoe_sizes = sum(1 for v in p.size_values if SHOE_SIZE_RX.search(str(v)))
+        if is_bundle_title(p.title) and (shoe_sizes or self.miner.is_footwear_text(hay)):
+            return True  # "shoe + socks" bundle: still a shoe deal
+        if self.miner.is_non_footwear_product(p.title, p.extra_cat_text):
+            return False
+        letter_sizes = sum(1 for v in p.size_values
+                           if re.fullmatch(r"\s*(xx?s|s|m|l|xx?l|\d?xl|all ?size|one ?size)\s*", str(v), re.I))
+        if letter_sizes and not shoe_sizes:
+            return False  # S/M/L/XL → apparel
+        if brand.category in GEAR_HEAVY_CATEGORIES:
+            return bool(shoe_sizes) or self.miner.is_footwear_text(hay) or self.miner.is_footwear_text(p.text[:300])
+        return True
+
+    def _dispatch(self, brand: Brand, ep: str) -> list:
         low = ep.lower()
         if "products.json" in low:
             return self._shopify(brand, ep)
@@ -302,7 +425,31 @@ class BrandCrawler:
                 return True
         return False
 
-    def _shopify(self, brand: Brand, url: str, probe: bool = False) -> list[Candidate]:
+    def _shopify_new_arrivals(self, brand: Brand, base: str) -> set[str]:
+        """Handles in the store's own 'new arrivals' collection (found once, re-checked weekly when absent)."""
+        if self.catalog is None:
+            return set()
+        handle, age = self.catalog.new_arrivals_handle(brand.id)
+        if handle:
+            candidates = [handle]
+        elif age is not None and age < 7:
+            return set()
+        else:
+            candidates = list(NEW_ARRIVAL_HANDLES)
+        for h in candidates:
+            data = self.http.get_json(f"{base}/collections/{h}/products.json?limit=60", "brand_shopify_new")
+            if isinstance(data, dict) and isinstance(data.get("products"), list) and data["products"]:
+                if h != handle:
+                    self.catalog.set_new_arrivals_handle(brand.id, h)
+                return {p.get("handle") for p in data["products"] if isinstance(p, dict) and p.get("handle")}
+        self.catalog.set_new_arrivals_handle(brand.id, None)
+        return set()
+
+    def _shopify(self, brand: Brand, url: str, probe: bool = False) -> list[StoreProduct]:
+        if "limit=" in url:
+            url = re.sub(r"([?&])limit=\d+", rf"\g<1>limit={SHOPIFY_PAGE}", url)
+        else:
+            url = _with_params(url, limit=SHOPIFY_PAGE)
         data = self.http.get_json(url, "brand_shopify")
         if not isinstance(data, dict) or not isinstance(data.get("products"), list):
             if probe:
@@ -311,20 +458,19 @@ class BrandCrawler:
         parsed = urlparse(url)
         base = f"{parsed.scheme}://{parsed.netloc}"
         host = domain_of(url)
-        out: list[Candidate] = []
-        for p in data["products"][:15]:
+        new_handles = self._shopify_new_arrivals(brand, base)
+        out: list[StoreProduct] = []
+        for p in data["products"]:
             if not isinstance(p, dict):
                 continue
             title = clean_ws(p.get("title"))
+            if not title:
+                continue
             ptype = clean_ws(p.get("product_type"))
             tags = p.get("tags") or []
             tags_s = " ".join(tags) if isinstance(tags, list) else str(tags)
-            if not title or self.miner.is_non_footwear_product(title, f"{ptype} {tags_s}"):
-                self.health.inc("brand_shopify.non_footwear")
-                continue
             # first publication on the official store = release date (published_at moves on re-publish)
             dates = [d for d in (to_iso_date(p.get("created_at")), to_iso_date(p.get("published_at"))) if d]
-            published = min(dates) if dates else None
             imgs = []
             for im in p.get("images") or []:
                 if isinstance(im, dict):
@@ -332,22 +478,29 @@ class BrandCrawler:
                     if u:
                         imgs.append(u)
             handle = p.get("handle")
-            purl = f"{base}/products/{handle}" if handle else brand.official_url
-            self._remember(brand, title, purl, imgs)
-            if not self._recent(published):
-                continue
-            body = strip_html(p.get("body_html"))
-            out.append(self._make(
-                brand, title=title, url=purl, published=published, text=f"{body} {ptype} {tags_s}",
-                images=imgs, sizes=self._shopify_sizes(p), price=self._shopify_price(p, host),
-                extra_cat_text=f"{ptype} {tags_s}", promo=self._shopify_on_sale(p),
+            compare = 0
+            size_vals: list[str] = []
+            for v in p.get("variants") or []:
+                if not isinstance(v, dict):
+                    continue
+                try:
+                    compare = max(compare, int(float(v.get("compare_at_price") or 0)))
+                except (TypeError, ValueError):
+                    pass
+                size_vals += [str(v.get(k)) for k in ("option1", "option2", "option3") if v.get(k)]
+            out.append(StoreProduct(
+                title=title, url=f"{base}/products/{handle}" if handle else brand.official_url, images=imgs,
+                text=f"{strip_html(p.get('body_html'))} {ptype} {tags_s}", extra_cat_text=f"{ptype} {tags_s}",
+                sizes=self._shopify_sizes(p), size_values=size_vals, price=self._shopify_price(p, host),
+                compare_price=compare or None, on_sale=self._shopify_on_sale(p),
+                store_date=min(dates) if dates else None, new_arrival=bool(handle and handle in new_handles),
             ))
         self.health.inc("brand_shopify.products", len(out))
         return out
 
     # ------------------------------------------------------------------ WooCommerce Store API
     def _woo_dates(self, base: str) -> dict[str, str]:
-        data = self.http.get_json(f"{base}/wp-json/wp/v2/product?per_page=30&_fields=id,date,link", "brand_woo")
+        data = self.http.get_json(f"{base}/wp-json/wp/v2/product?per_page=60&_fields=id,date,link", "brand_woo")
         out: dict[str, str] = {}
         if isinstance(data, list):
             for row in data:
@@ -355,48 +508,46 @@ class BrandCrawler:
                     out[str(row["id"])] = to_iso_date(row["date"]) or ""
         return out
 
-    def _woo_store(self, brand: Brand, url: str) -> list[Candidate]:
-        data = self.http.get_json(_with_params(url, orderby="date", order="desc"), "brand_woo")
+    def _woo_store(self, brand: Brand, url: str) -> list[StoreProduct]:
+        data = self.http.get_json(_with_params(url, orderby="date", order="desc", per_page=60), "brand_woo")
         if not isinstance(data, list):
             return []
         parsed = urlparse(url)
         base = f"{parsed.scheme}://{parsed.netloc}"
         dates = self._woo_dates(base)
-        out: list[Candidate] = []
-        for p in data[:15]:
+        out: list[StoreProduct] = []
+        for p in data:
             if not isinstance(p, dict):
                 continue
             title = clean_ws(strip_html(p.get("name")))
-            cats = " ".join(clean_ws(c.get("name")) for c in p.get("categories") or [] if isinstance(c, dict))
-            if not title or self.miner.is_non_footwear_product(title, cats):
+            if not title:
                 continue
-            published = dates.get(str(p.get("id")))
+            cats = " ".join(clean_ws(c.get("name")) for c in p.get("categories") or [] if isinstance(c, dict))
             imgs = [u for u in (self._img(i.get("src"), base) for i in p.get("images") or [] if isinstance(i, dict)) if u]
-            self._remember(brand, title, p.get("permalink"), imgs)
-            if not self._recent(published):
-                continue  # no trustworthy date → skip rather than guess
             desc = strip_html(f"{p.get('short_description') or ''} {p.get('description') or ''}")
             sizes_vals: list[str] = []
             for attr in p.get("attributes") or []:
                 if isinstance(attr, dict) and re.search(r"size|ukuran", str(attr.get("name", "")), re.I):
                     sizes_vals += [str(t.get("name")) for t in attr.get("terms") or [] if isinstance(t, dict)]
             price = None
+            compare = None
             pr = p.get("prices") or {}
             on_sale = bool(p.get("on_sale"))
             try:
-                on_sale = on_sale or int(pr.get("regular_price") or 0) > int(pr.get("sale_price") or pr.get("price") or 0) > 0
+                minor = int(pr.get("currency_minor_unit") or 0)
+                reg = int(pr.get("regular_price") or 0) / (10 ** minor)
+                now = int(pr.get("sale_price") or pr.get("price") or 0) / (10 ** minor)
+                on_sale = on_sale or reg > now > 0
+                if (pr.get("currency_code") or "IDR").upper() == "IDR":
+                    if pr.get("price"):
+                        price = format_idr(int(pr["price"]) / (10 ** minor))
+                    compare = int(reg) if reg > now > 0 else None
             except (TypeError, ValueError):
                 pass
-            try:
-                if (pr.get("currency_code") or "IDR").upper() == "IDR" and pr.get("price"):
-                    minor = int(pr.get("currency_minor_unit") or 0)
-                    price = format_idr(int(pr["price"]) / (10 ** minor))
-            except (TypeError, ValueError):
-                price = None
-            out.append(self._make(
-                brand, title=title, url=p.get("permalink") or brand.official_url, published=published,
-                text=desc, images=imgs, sizes=TextMiner.sizes_from_values(sizes_vals), price=price,
-                extra_cat_text=cats, promo=on_sale,
+            out.append(StoreProduct(
+                title=title, url=p.get("permalink") or brand.official_url, images=imgs, text=desc,
+                extra_cat_text=cats, sizes=TextMiner.sizes_from_values(sizes_vals), size_values=sizes_vals,
+                price=price, compare_price=compare, on_sale=on_sale, store_date=dates.get(str(p.get("id"))) or None,
             ))
         self.health.inc("brand_woo.products", len(out))
         return out
@@ -514,7 +665,16 @@ class BrandCrawler:
                 urls.append((loc, lastmod))
         return urls, children
 
-    def _sitemap(self, brand: Brand, url: str) -> list[Candidate]:
+    @staticmethod
+    def _slug_name(url: str) -> str:
+        slug = urlparse(url).path.rstrip("/").split("/")[-1]
+        slug = re.sub(r"\.html?$", "", slug)
+        return " ".join(w for w in re.split(r"[-_]+", slug) if w).title()[:90]
+
+    def _sitemap(self, brand: Brand, url: str) -> list:
+        """Product sitemaps list every product with an EDIT date (lastmod), never a release date. New releases
+        are URLs that were not in the sitemap on earlier crawls; known URLs whose lastmod moved are re-read
+        (a few per run) to catch price changes."""
         text = self.http.get_text(url, "brand_sitemap")
         if not text:
             return []
@@ -525,21 +685,63 @@ class BrandCrawler:
                 sub = self.http.get_text(child, "brand_sitemap")
                 if sub:
                     urls.extend(self._parse_sitemap(sub)[0])
-        dated = [(u, to_iso_date(m)) for u, m in urls if m]
-        recent = [(u, d) for u, d in dated if self._recent(d)]
-        productish = [x for x in recent if re.search(r"/(products?|p|produk|shop|item)/", x[0], re.I)]
-        pick = sorted(productish or recent, key=lambda x: x[1] or "", reverse=True)[:MAX_SITEMAP_PAGES]
-        out = []
-        for page_url, lastmod in pick:
+        productish = [(u, to_iso_date(m) if m else None) for u, m in urls
+                      if re.search(r"/(products?|p|produk|shop|item)/", u, re.I)]
+        if not productish:
+            # a posts sitemap: blog posts announcing releases (dated by lastmod ≈ post date)
+            recent = sorted([(u, to_iso_date(m)) for u, m in urls if m and self._recent(to_iso_date(m))],
+                            key=lambda x: x[1] or "", reverse=True)[:MAX_SITEMAP_PAGES]
+            out = []
+            for u, d in recent:
+                r = self._product_page(brand, u, d)
+                if r is not None:
+                    out.append(r)
+            return out
+        out: list = []
+        mem = self.catalog
+        if mem is None or not mem.has_baseline(brand.id):
+            # First crawl of this brand: everything in the store already existed. Record it all and read a few
+            # pages to learn names and prices; none of it becomes a "new release".
+            if mem is not None:
+                for u, m in productish:
+                    mem.observe(brand.id, product_key(u, ""), name=self._slug_name(u), lastmod=m)
+                mem.finish_brand(brand.id)
+            pick = sorted(productish, key=lambda x: x[1] or "", reverse=True)[:MAX_SITEMAP_PAGES]
+            for u, m in pick:
+                if self.deadline is not None and self.deadline.expired(reserve=420):
+                    break
+                r = self._product_page(brand, u, m)
+                if r is not None:
+                    out.append(r)
+            self.health.inc("brand_sitemap.baseline_urls", len(productish))
+            return out
+        pending = set(mem.pending_fetch(brand.id))
+        new, moved = [], []
+        for u, m in productish:
+            k = product_key(u, "")
+            if not mem.known(brand.id, k) or k in pending:
+                new.append((u, m))
+            else:
+                old = mem.lastmod(brand.id, k)
+                if m and old and old != m:
+                    moved.append((u, m))
+                mem.touch(brand.id, k)
+        fetch_new = new[:MAX_NEW_PAGES]
+        fetch_moved = sorted(moved, key=lambda x: x[1] or "", reverse=True)[:MAX_RECHECK_PAGES]
+        for u, m in new[MAX_NEW_PAGES:]:
+            out.append(StoreProduct(title=self._slug_name(u), url=u, lastmod=m, fetched=False))
+        for u, m in fetch_new + fetch_moved:
             if self.deadline is not None and self.deadline.expired(reserve=420):
                 break
-            c = self._product_page(brand, page_url, lastmod)
-            if c:
-                out.append(c)
-        self.health.inc("brand_sitemap.pages", len(out))
+            r = self._product_page(brand, u, m)
+            if r is not None:
+                out.append(r)
+        self.health.inc("brand_sitemap.new_urls", len(new))
+        self.health.inc("brand_sitemap.rechecked", len(fetch_moved))
         return out
 
-    def _product_page(self, brand: Brand, url: str, lastmod: str | None) -> Candidate | None:
+    def _product_page(self, brand: Brand, url: str, lastmod: str | None):
+        """A product page → StoreProduct; a blog post announcing a release → Candidate; else None."""
         html = self.http.get_text(url, "brand_page")
         if not html:
             return None
@@ -552,6 +754,7 @@ class BrandCrawler:
         imgs: list[str] = []
         price = None
         sizes = None
+        vals: list[str] = []
         release = None
         if product:
             title = clean_ws(product.get("name"))
@@ -581,7 +784,6 @@ class BrandCrawler:
                 art = next((o for o in ld if ld_types(o) & {"article", "newsarticle", "blogposting"}), None)
                 if art or "article" in og_type:
                     t = clean_ws(meta_content(soup, "og:title") or (soup.title.string if soup.title else ""))
-                    body = content_container(soup).get_text(" ")
                     feat = [u for u, _w, _h in og_image_candidates(soup)]
                     return self._post_candidate(brand, t, url, to_iso_date(published_time(soup, ld)) or lastmod,
                                                 str(content_container(soup)), feat) if t else None
@@ -595,20 +797,26 @@ class BrandCrawler:
                     price = format_idr(float(amt))
             except ValueError:
                 pass
-        if not title or self.miner.is_non_footwear_product(title, desc[:200]):
+        if not title:
             return None
         for u, w, h in og_image_candidates(soup):
             ok = self._img(u, base, w, h)
             if ok:
                 imgs.append(ok)
-        published = release or lastmod
-        self._remember(brand, title, url, imgs)
-        return self._make(
-            brand, title=title, url=url, published=published, text=desc, images=imgs, sizes=sizes, price=price,
-            release_date=release,
+        compare = None
+        cmp_amt = meta_content(soup, "product:original_price:amount", "og:original_price:amount")
+        try:
+            compare = int(float(cmp_amt)) if cmp_amt else None
+        except ValueError:
+            compare = None
+        now = price_int(price) or 0
+        return StoreProduct(
+            title=title, url=url, images=imgs, text=desc, sizes=sizes, size_values=vals, price=price,
+            compare_price=compare, on_sale=bool(compare and now and compare > now), store_date=release,
+            lastmod=lastmod,
         )
 
-    def _listing_page(self, brand: Brand, url: str) -> list[Candidate]:
+    def _listing_page(self, brand: Brand, url: str) -> list[StoreProduct]:
         """Collection/category pages: only JSON-LD Product/ItemList entries that carry a date."""
         html = self.http.get_text(url, "brand_listing")
         if not html:
@@ -633,6 +841,6 @@ class BrandCrawler:
                     continue
                 base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
                 imgs = [u for u in (self._img(i, base) for i in ld_images(it)) if u]
-                out.append(self._make(brand, title=name, url=it.get("url") or url, published=published,
-                                      text=strip_html(str(it.get("description") or "")), images=imgs))
+                out.append(StoreProduct(title=name, url=it.get("url") or url, images=imgs,
+                                        text=strip_html(str(it.get("description") or "")), store_date=published))
         return out

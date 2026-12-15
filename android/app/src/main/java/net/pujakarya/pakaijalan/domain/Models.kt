@@ -28,8 +28,47 @@ data class SourceLink(
     val url: String,
     val publishedAt: String?,
     val kind: String,
+    val tier: String = "normal",
 ) {
     val isOfficial: Boolean get() = kind.equals("official", ignoreCase = true)
+}
+
+/** How sure the card is. */
+enum class Confidence(val label: String, val explain: String) {
+    CONFIRMED("Confirmed", "On the brand's official store"),
+    REPORTED("Reported", "Covered by 2+ independent sources"),
+    SPOTTED("Spotted by you", "Shared from your phone; waiting for store or news confirmation"),
+    SINGLE_SOURCE("Single source", "Only one article so far");
+
+    companion object {
+        fun from(raw: String?): Confidence = entries.firstOrNull { it.name.equals(raw?.trim(), ignoreCase = true) } ?: SINGLE_SOURCE
+    }
+}
+
+/** EVENTS (brand events / activations) and brand-wide DEALS. */
+enum class NewsKind { EVENT, DEAL }
+
+data class FeaturedLink(val name: String, val itemId: String?)
+
+data class BrandNews(
+    val id: String,
+    val kind: NewsKind,
+    val brandId: String,
+    val brandName: String,
+    val title: String,
+    val typeLabel: String,
+    /** UPCOMING / ONGOING / PAST / REPORTED */
+    val status: String,
+    val dateLabel: String?,
+    val sortDate: String?,
+    val places: List<String>,
+    val featured: List<FeaturedLink>,
+    val bullets: List<String>,
+    val images: List<String>,
+    val sources: List<SourceLink>,
+    val spotted: Boolean,
+) {
+    val searchText: String by lazy { "$title $brandName $typeLabel ${places.joinToString(" ")} ${featured.joinToString(" ") { it.name }} ${bullets.joinToString(" ")}".lowercase() }
 }
 
 data class Metrics(
@@ -77,6 +116,11 @@ data class FeedItem(
     val sizesSource: String? = null,
     val releaseSource: String? = null,
     val otherScore: Double = 0.0,
+    val confidence: Confidence = Confidence.SINGLE_SOURCE,
+    /** "Price dropped: Rp 599.000 → Rp 449.000 (−25%)", "Bundle: beli 2 gratis 1", ... */
+    val promoNote: String? = null,
+    val promoKind: String? = null,
+    val newArrival: Boolean = false,
 ) {
     /** "[RELEASED] Kanky x Tirta Story Mizu" */
     val title: String get() = "[${tag.label}] $headline"
@@ -136,7 +180,20 @@ data class FeedSnapshot(
     val syncedAtMillis: Long?,
     /** Other Local: up to 100 cards ranked by searches + newest (10 pages x 10). */
     val otherItems: List<FeedItem> = emptyList(),
+    val events: List<BrandNews> = emptyList(),
+    val deals: List<BrandNews> = emptyList(),
+    /** Verified brands outside the Top 100 (id, name). */
+    val extraBrands: List<Pair<String, String>> = emptyList(),
 ) {
+    /** Every verified brand for pickers: Top 100 first, then the others (id, name). */
+    val allBrandChoices: List<Pair<String, String>> by lazy {
+        (brands.map { it.id to it.shortName } + extraBrands + otherLocal.map { it.brandId to it.brandName })
+            .distinctBy { it.first }
+    }
+
+    /** Every PROMO card (Top 100 + other local), once. */
+    val promoItems: List<FeedItem> by lazy { (items + otherLocal).filter { it.tag == ItemTag.PROMO }.distinctBy { it.id } }
+
     /** Other Local list; falls back to the legacy recent/anticipated sections for old feeds. */
     val otherLocal: List<FeedItem> by lazy {
         otherItems.ifEmpty { (otherRecent + otherAnticipated).distinctBy { it.id } }

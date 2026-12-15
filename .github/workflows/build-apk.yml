@@ -40,7 +40,7 @@ jobs:
       - name: Bundle latest data snapshot into app assets
         run: |
           mkdir -p android/app/src/main/assets/data
-          for f in feed other_local brands_index meta; do
+          for f in feed other_local brands_index meta brand_news; do
             if [ -f "data/$f.json" ]; then cp "data/$f.json" "android/app/src/main/assets/data/$f.json"; fi
           done
           ls -la android/app/src/main/assets/data
@@ -116,7 +116,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: Pakai Jalan 1.0.${{ github.run_number }}
+          name: Pakai Jalan 1.1.${{ github.run_number }}
           target_commitish: ${{ github.sha }}
           make_latest: 'true'
           files: dist/pakai-jalan-debug.apk

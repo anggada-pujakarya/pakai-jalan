@@ -39,6 +39,7 @@ class JsonCache(private val context: Context) {
         const val OTHER_LOCAL = "other_local.json"
         const val BRANDS = "brands_index.json"
         const val META = "meta.json"
-        val ALL = listOf(FEED, OTHER_LOCAL, BRANDS, META)
+        const val BRAND_NEWS = "brand_news.json"
+        val ALL = listOf(FEED, OTHER_LOCAL, BRANDS, META, BRAND_NEWS)
     }
 }
