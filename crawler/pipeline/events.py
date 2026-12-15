@@ -15,7 +15,7 @@ DEAL_KEEP_DAYS = 21
 MERGE_WINDOW_DAYS = 21
 MAX_EVENTS = 80
 MAX_DEALS = 60
-RULES = 2  # records made by older rules are rebuilt from scratch
+RULES = 3  # records made by older rules are rebuilt from scratch
 
 
 def _id(*parts: str) -> str:
