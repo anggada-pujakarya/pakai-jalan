@@ -1,4 +1,4 @@
-"""Pakai Jalan app icon: a sneaker outsole print as a slap sticker, over a spray-painted sonar with a halftone sweep.
+"""Pakai Jalan app icon: a sneaker outsole print as a sticker over a sonar with a halftone radar sweep (3 colours).
 
 One source of truth → Android vector drawables (adaptive icon background / foreground / monochrome,
 header mark) + an SVG preview. Run: python3 tools/icon/make_icon.py  (writes into android/app/src/main/res).
@@ -75,8 +75,8 @@ def grain(seed: int = 7, n: int = 140, box=(0, 0, 108, 108), rmin=0.25, rmax=0.7
 
 
 # --------------------------------------------------------------------------- layers (shape dicts)
-# Streetwear take: black wall, spray-painted sonar rings with drips, halftone radar sweep in safety
-# orange, and the outsole print as a slap sticker (acid lime, black tread, white die-cut border, hard shadow).
+# Streetwear take, three colours: black, acid lime, off-white. Halftone radar sweep, clean sonar rings,
+# and the outsole print as a sticker (acid lime, black tread, white die-cut border).
 BLACK = "#0B0B0C"
 ORANGE = "#FF5A1F"
 ACID = "#D7FF1F"
@@ -134,55 +134,40 @@ def drips(r: float = 31.0) -> str:
 
 
 def background() -> list[dict]:
+    """Three colours only: black, acid lime, off-white. Clean rings, halftone sweep, nothing else."""
+    edge = (C + 47 * math.cos(math.radians(LEAD - 90)), C + 47 * math.sin(math.radians(LEAD - 90)))
     return [
         {"d": "M0,0 H108 V108 H0 Z", "fill": BLACK},
-        {"d": grain(), "fill": "#FFFFFF", "alpha": 0.06},
-        # halftone radar sweep + hard leading edge
-        {"d": halftone_sweep(LEAD), "fill": ORANGE},
-        {"d": f"M{C},{C} L{C + 49 * math.cos(math.radians(LEAD - 90)):.2f},{C + 49 * math.sin(math.radians(LEAD - 90)):.2f}",
-         "stroke": ORANGE, "width": 2.6, "cap": "round"},
-        # spray-painted sonar rings (broken like a stencil) + drips off the outer ring
-        {"d": ring_segments(43, [(120, 131), (205, 213), (300, 318)]), "stroke": WHITE, "width": 2.4, "alpha": 0.92, "cap": "round"},
-        {"d": ring_segments(31, [(40, 52), (160, 171), (250, 262)]), "stroke": WHITE, "width": 1.9, "alpha": 0.75, "cap": "round"},
-        {"d": ring_segments(19, [(80, 95), (275, 290)]), "stroke": WHITE, "width": 1.5, "alpha": 0.6, "cap": "round"},
-        {"d": drips(), "fill": WHITE, "alpha": 0.92},
-        # crosshair ticks
-        {"d": f"M{C},4 V12 M{C},96 V104 M4,{C} H12 M96,{C} H104", "stroke": WHITE, "width": 1.6, "alpha": 0.8, "cap": "round"},
+        {"d": halftone_sweep(LEAD, span=90, r_max=47), "fill": ACID},
+        {"d": f"M{C},{C} L{edge[0]:.2f},{edge[1]:.2f}", "stroke": ACID, "width": 2.6, "cap": "round"},
+        {"d": circle(C, C, 42), "stroke": WHITE, "width": 2.2},
+        {"d": circle(C, C, 30), "stroke": WHITE, "width": 1.6, "alpha": 0.55},
+        {"d": circle(C, C, 18), "stroke": WHITE, "width": 1.2, "alpha": 0.35},
     ]
 
 
 def footprint(mono: bool = False) -> list[dict]:
-    """The outsole print as a slap sticker, stamped at an angle (mid-stride)."""
-    group = {"group": True, "rotate": -24, "px": C, "py": C + 1, "tx": 2.0, "ty": -1.0, "scale": 0.86, "children": []}
+    """The outsole print as a sticker: white die-cut border, acid-lime print, black tread."""
+    group = {"group": True, "rotate": -24, "px": C, "py": C + 1, "tx": 1.5, "ty": -0.5, "scale": 0.86, "children": []}
     ch = group["children"]
     if mono:
         ch.append({"d": SOLE, "fill": "#FFFFFF"})
         return [group]
-    # hard drop shadow, die-cut white sticker border, acid-lime print
-    ch.append({"group": True, "rotate": 0, "px": C, "py": C, "tx": 2.6, "ty": 2.6,
-               "children": [{"d": SOLE, "stroke": ORANGE, "width": 6.4, "join": "round"}, {"d": SOLE, "fill": ORANGE}]})
-    ch.append({"d": SOLE, "stroke": WHITE, "width": 6.4, "join": "round"})
+    ch.append({"d": SOLE, "stroke": WHITE, "width": 6.0, "join": "round"})
     ch.append({"d": SOLE, "fill": ACID})
     ch.append({"clip": SOLE, "children": [
         {"clip": FOREFOOT_CLIP, "children": [
-            {"d": herringbone(27.0, 55.5), "stroke": BLACK, "width": 1.25, "join": "round"}]},
+            {"d": herringbone(27.0, 55.5), "stroke": BLACK, "width": 1.3, "join": "round"}]},
         {"d": "M30,56.8 L80,56.8 L80,64.2 L30,64.2 Z", "fill": BLACK},
         {"clip": HEEL_CLIP, "children": [
-            {"d": heel_bars(68.0, 86.5), "stroke": BLACK, "width": 1.3}]},
-        {"d": grain(23, 120, box=(38, 20, 72, 88), rmin=0.2, rmax=0.7), "fill": BLACK, "alpha": 0.9},
+            {"d": heel_bars(68.0, 86.5), "stroke": BLACK, "width": 1.35}]},
     ]})
-    ch.append({"d": SOLE, "stroke": BLACK, "width": 1.7, "join": "round"})
+    ch.append({"d": SOLE, "stroke": BLACK, "width": 1.6, "join": "round"})
     return [group]
 
 
 def blips() -> list[dict]:
-    out = []
-    for (x, y, r) in ((75.5, 32.5, 2.6), (31.0, 71.0, 1.9)):
-        out.append({"d": circle(x, y, r + 1.6), "stroke": WHITE, "width": 1.2})
-        out.append({"d": circle(x, y, r), "fill": ORANGE})
-    # speed streaks behind the step
-    out.append({"d": "M24,41 H34 M21,47 H32 M26,53 H33", "stroke": WHITE, "width": 2.0, "cap": "round", "alpha": 0.9})
-    return out
+    return [{"d": circle(77.0, 30.5, 2.6), "fill": ACID}, {"d": circle(77.0, 30.5, 4.6), "stroke": ACID, "width": 1.0, "alpha": 0.6}]
 
 
 # --------------------------------------------------------------------------- writers
