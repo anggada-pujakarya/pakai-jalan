@@ -1,94 +1,97 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-16",
-  "crawl_count_today": 11,
+  "crawl_count_today": 12,
   "crawl_daily_limit": 12,
   "crawler_version": "1.1.0",
-  "last_crawl_at": "2026-12-16T06:41:34Z",
+  "last_crawl_at": "2026-12-16T08:49:06Z",
   "last_crawl_date_local": "2026-12-16",
-  "duration_seconds": 206.4,
+  "duration_seconds": 208.0,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 363,
-    "brand_site_candidates": 121,
-    "news_candidates": 11,
+    "rss_items": 354,
+    "brand_site_candidates": 123,
+    "news_candidates": 9,
     "feed_items": 36,
-    "other_local_items": 20,
+    "other_local_items": 23,
     "events": 1,
     "deals": 1,
     "confidence": {
-      "CONFIRMED": 61,
+      "CONFIRMED": 65,
       "SINGLE_SOURCE": 1
     },
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 6,
+    "carried_over": 8,
     "pending_review": 0,
     "rejections": {
-      "no footwear context": 155,
-      "blocklisted primary brand": 17,
+      "no footwear context": 153,
       "no identifiable brand": 17,
-      "no shoe model named": 10,
+      "blocklisted primary brand": 15,
       "duplicate colourway / no model name": 10,
+      "no shoe model named": 8,
       "listicle / roundup": 4,
-      "low-quality source only": 4,
-      "no shoe in the photos": 4,
-      "store item is not footwear": 3,
+      "store item is not footwear": 4,
+      "low-quality source only": 3,
+      "no shoe in the photos": 3,
+      "brand not in headline": 2,
       "card without any photo": 2,
       "blocklisted brand in product title": 1,
-      "brand not in headline": 1,
       "photos can't be checked (site blocks the crawler)": 1
     },
     "validation_errors": []
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 174,
-      "article_extractor.errors": 5,
-      "article_extractor.ok": 22,
-      "article_extractor.requests": 26,
-      "article_extractor_retry.errors": 5,
-      "article_extractor_retry.requests": 4,
-      "brand_crawler.candidates": 122,
-      "brand_crawler.non_footwear": 926,
+      "article_extractor.cache_hit": 176,
+      "article_extractor.errors": 8,
+      "article_extractor.ok": 18,
+      "article_extractor.requests": 24,
+      "article_extractor_retry.errors": 6,
+      "article_extractor_retry.requests": 7,
+      "brand_crawler.candidates": 124,
+      "brand_crawler.non_footwear": 924,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
-      "brand_page.requests": 62,
+      "brand_page.errors": 1,
+      "brand_page.requests": 67,
       "brand_shopify.errors": 28,
       "brand_shopify.not_json": 7,
       "brand_shopify.probe_miss": 30,
-      "brand_shopify.products": 4420,
+      "brand_shopify.products": 4416,
       "brand_shopify.requests": 64,
       "brand_shopify_new.requests": 16,
       "brand_sitemap.errors": 27,
-      "brand_sitemap.new_urls": 15,
-      "brand_sitemap.rechecked": 54,
+      "brand_sitemap.new_urls": 19,
+      "brand_sitemap.rechecked": 55,
       "brand_sitemap.requests": 82,
       "brand_woo.products": 112,
       "brand_woo.requests": 16,
       "brand_wp.errors": 3,
       "brand_wp.posts": 0,
-      "brand_wp.requests": 12,
-      "enrich.queries": 7,
+      "brand_wp.requests": 11,
+      "enrich.queries": 5,
       "enrich.store_photos": 1,
-      "gnews_decoder.cache_hit": 321,
-      "gnews_decoder.library_ok": 26,
-      "google_news_rss.dropped_duplicate": 29,
-      "google_news_rss.dropped_old": 982,
-      "google_news_rss.items": 1410,
+      "gnews_decoder.cache_hit": 313,
+      "gnews_decoder.library_ok": 28,
+      "google_news_rss.dropped_duplicate": 25,
+      "google_news_rss.dropped_old": 990,
+      "google_news_rss.items": 1398,
       "google_news_rss.queries": 62,
-      "google_news_rss.requests": 69,
-      "news.deals": 3,
-      "news.junk_model": 4,
-      "pipeline.clusters": 80,
+      "google_news_rss.requests": 67,
+      "news.deals": 5,
+      "news.events": 1,
+      "news.junk_model": 5,
+      "pipeline.clusters": 81,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 0,
-      "suggest.requests": 92,
-      "vision.checked_new": 0
+      "suggest.requests": 91,
+      "vision.checked_new": 14,
+      "vision_fetch.requests": 14
     },
     "top_errors": {
       "article_extractor": [
@@ -109,7 +112,11 @@
           "count": 1
         },
         {
-          "message": "ConnectionError www.detik.com",
+          "message": "HTTP 403 www.merahputih.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 twaslnews1.twaslnews.com",
           "count": 1
         }
       ],
@@ -131,7 +138,17 @@
           "count": 1
         },
         {
-          "message": "ConnectionError www.detik.com",
+          "message": "HTTP 403 www.merahputih.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 twaslnews1.twaslnews.com",
+          "count": 1
+        }
+      ],
+      "brand_page": [
+        {
+          "message": "HTTP 404 hijacksandals.com",
           "count": 1
         }
       ],
@@ -145,11 +162,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 bro.do",
+          "message": "HTTP 404 sepatucompass.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 sepatucompass.com",
+          "message": "HTTP 404 bro.do",
           "count": 1
         },
         {
@@ -183,17 +200,17 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 fladeo.co.id",
+          "message": "HTTP 404 aerostreet.co.id",
           "count": 1
         }
       ],
       "brand_wp": [
         {
-          "message": "HTTP 401 www.carvil.co.id",
+          "message": "HTTP 401 cheetahsafety.com",
           "count": 1
         },
         {
-          "message": "HTTP 401 cheetahsafety.com",
+          "message": "ConnectionError www.carvil.co.id",
           "count": 1
         },
         {
