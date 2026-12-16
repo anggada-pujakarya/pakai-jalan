@@ -1,8 +1,195 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-16T08:49:06Z",
-  "count": 36,
+  "generated_at": "2026-12-16T18:34:48Z",
+  "count": 38,
   "items": [
+    {
+      "id": "jackson-aerion-2026",
+      "brand_id": "jackson-shoes",
+      "brand_name": "Jackson Shoes",
+      "brand_rank": 59,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Jackson Aerion",
+      "headline": "Jackson Aerion",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 799.000 → Rp 1.269.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Hybrid Performance for Running & Training. Aerion adalah sepatu hybrid yang dirancang untuk mendukung kebutuhan running sekaligus training session berintensitas tinggi seperti HYROX, gym training, hingga daily performance workout. Menggabun",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/AERIONBLACK_5.jpg?v=1780046499",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/AERIONBLUEORANGE_5.jpg?v=1780046498",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/AERIONGREEN_5.jpg?v=1780046499"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Super Critical Foam / PEBA"
+      ],
+      "sizes_available": "EU 37 - 45",
+      "price_idr": "Rp 1.269.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jacksonshoes.id/products/jackson-active-aerion-sepatu-sporty-1",
+      "sources": [
+        {
+          "title": "Aerion",
+          "publisher": "jacksonshoes.id",
+          "url": "https://jacksonshoes.id/products/jackson-active-aerion-sepatu-sporty-1",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T18:32:56Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "jackson-forest-2026",
+      "brand_id": "jackson-shoes",
+      "brand_name": "Jackson Shoes",
+      "brand_rank": 59,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Jackson Forest",
+      "headline": "Jackson Forest",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 749.000 → Rp 1.169.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Built to Conquer Every Trail FOREST adalah sepatu trail gunung yang dirancang untuk menghadapi medan ekstrim dengan stabilitas, daya tahan, dan kenyamanan maksimal. Upper berbahan high-strength braided rope memberikan struktur yang kuat sek",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FORESTARMYGREEN-5.jpg?v=1772605437",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FORESTBEIGE-5.jpg?v=1772605437",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FORESTBROWN-5.jpg?v=1772605437"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Waterproof Membrane",
+        "Super Critical Foam / PEBA"
+      ],
+      "sizes_available": "EU 39 - 45",
+      "price_idr": "Rp 1.169.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jacksonshoes.id/products/jackson-active-forest-sepatu-trail-gunung-1",
+      "sources": [
+        {
+          "title": "Forest",
+          "publisher": "jacksonshoes.id",
+          "url": "https://jacksonshoes.id/products/jackson-active-forest-sepatu-trail-gunung-1",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T18:32:56Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "jim-joker-otto-1cg-2026",
+      "brand_id": "jim-joker",
+      "brand_name": "Jim Joker",
+      "brand_rank": 40,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Jim Joker Otto 1CG",
+      "headline": "Jim Joker Otto 1CG",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 399.000 → Rp 489.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Embrace the urban, sporty vibe. Leather sneaker OTTO 1CG dirancang Jim Joker untuk Anda yang sporty dan stylish. Look yang versatile membuat sepatu ini bisa diandalkan di berbagai kesempatan untuk dresscode santai hingga smart casual. Varia",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/OTTO1CGTANE-5.jpg?v=1707377740",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/OTTO1CGTANE-1.jpg?v=1707377740",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/OTTO1CGTANE-2.jpg?v=1707377740"
+      ],
+      "materials": [
+        "Suede / Nubuck",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 40 - 42",
+      "price_idr": "Rp 489.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jimjoker.co.id/products/otto-1cg",
+      "sources": [
+        {
+          "title": "Otto 1CG",
+          "publisher": "jimjoker.co.id",
+          "url": "https://jimjoker.co.id/products/otto-1cg",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T18:32:56Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
+    },
     {
       "id": "910-haze-aegis-prysm-pack-putih-prisma-2026",
       "brand_id": "910-nineten",
@@ -67,7 +254,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -137,44 +324,45 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
     },
     {
-      "id": "jackson-chad-1jg-2026",
+      "id": "jackson-ask-pp-paw-patrol-edition-2026",
       "brand_id": "jackson-shoes",
       "brand_name": "Jackson Shoes",
       "brand_rank": 59,
       "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Jackson Chad 1JG",
-      "headline": "Jackson Chad 1JG",
+      "category": "Sandal",
+      "model_name": "Jackson Ask PP - Paw Patrol Edition",
+      "headline": "Jackson Ask PP",
       "tag": "PROMO",
       "rules": 2,
-      "promo_note": "Sale: Rp 509.000 (was Rp 649.000, −22%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": true,
+      "promo_note": "Price changed: Rp 179.000 → Rp 229.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-08",
-      "release_source": "official_store",
+      "release_date": null,
+      "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-08",
-      "discovered_at": "2026-12-08",
-      "summary": "CHAD 1JG – Retro Looks, Modern Everyday Style Terinspirasi dari siluet sneakers klasik bergaya retro, CHAD 1JG memadukan panel bertekstur mesh dengan detail overlay yang memberikan dimensi pada tampilannya. Kombinasi material PU dan textile",
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Made to Roam. Sandal phylon koleksi terbaru edisi Paw Patrol The Movie. Sandal ASK tersedia dalam tiga pilihan warna yaitu light grey, blue yellow, dan white blue dengan masing-masingnya memiliki design upper yang berbeda. Deskripsi Produk ",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/CHAD1JGBEIGE1.jpg?v=1796698987",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/CHAD1JGBEIGE2.jpg?v=1796698987",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/CHAD1JGBEIGE3.jpg?v=1796698988"
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/ASKPP12LIGHTGREY_6.jpg?v=1789031627",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/ASKPP22BLUEYELLOW_6.jpg?v=1789031627",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/ASKPP32WHITEBLUE_6.jpg?v=1789031627"
       ],
       "materials": [
-        "Engineered Mesh / Knit"
+        "EVA / Phylon",
+        "TPR / PVC"
       ],
-      "sizes_available": "EU 37 - 44",
-      "price_idr": "Rp 509.000",
+      "sizes_available": "EU 34 - 36",
+      "price_idr": "Rp 229.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -187,57 +375,119 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://jacksonshoes.id/products/jackson-chad-1jg-sepatu-sneakers",
+      "official_url": "https://jacksonshoes.id/products/jackson-kids-ask-pp-paw-patrol-edition",
       "sources": [
         {
-          "title": "Chad 1JG",
+          "title": "Ask PP - Paw Patrol Edition",
           "publisher": "jacksonshoes.id",
-          "url": "https://jacksonshoes.id/products/jackson-chad-1jg-sepatu-sneakers",
-          "published_at": "2026-12-08",
+          "url": "https://jacksonshoes.id/products/jackson-kids-ask-pp-paw-patrol-edition",
+          "published_at": null,
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
     },
     {
-      "id": "jackson-duke-1jy-2026",
-      "brand_id": "jackson-shoes",
-      "brand_name": "Jackson Shoes",
-      "brand_rank": 59,
+      "id": "jim-joker-jusa-1cg-2026",
+      "brand_id": "jim-joker",
+      "brand_name": "Jim Joker",
+      "brand_rank": 40,
       "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Jackson Duke 1JY",
-      "headline": "Jackson Duke 1JY",
+      "category": "Formal/Dress",
+      "model_name": "Jim Joker Jusa 1CG",
+      "headline": "Jim Joker Jusa 1CG",
       "tag": "PROMO",
       "rules": 2,
-      "promo_note": "Sale: Rp 629.000 (was Rp 799.000, −21%)",
+      "promo_note": "Price changed: Rp 699.000 → Rp 869.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Comfort you can feel, style you can trust. JUSA 1CG adalah sneakers kasual dengan desain clean dan modern, dirancang untuk pemakaian daily yang nyaman. Upper nubuck leather tampil matte dengan detail perforated pattern di bagian toe box dan",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/JUSA1CGBLACK_5.jpg?v=1771900295",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/JUSA1CGCOFFEE_5.jpg?v=1771900294",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/JUSA1CGTANE_5.jpg?v=1771900295"
+      ],
+      "materials": [
+        "Suede / Nubuck",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 869.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jimjoker.co.id/products/jim-joker-jusa-1cg-sepatu-kasual",
+      "sources": [
+        {
+          "title": "Jusa 1CG",
+          "publisher": "jimjoker.co.id",
+          "url": "https://jimjoker.co.id/products/jim-joker-jusa-1cg-sepatu-kasual",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T18:32:56Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "mills-enermax-dynaplate-white-black-off-white-9100710-2026",
+      "brand_id": "mills",
+      "brand_name": "MILLS",
+      "brand_rank": 13,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "MILLS ENERMAX DYNAPLATE WHITE/BLACK/OFF WHITE 9100710",
+      "headline": "MILLS Enermax Dynaplate",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 329.400 (was Rp 549.000, −40%)",
       "promo_kind": "DISCOUNT",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-08",
-      "release_source": "official_store",
+      "release_date": null,
+      "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-08",
-      "discovered_at": "2026-12-08",
-      "summary": "DUKE 1JY – Built for Every Move Dirancang untuk mendukung aktivitas olahraga dengan desain sporty dan tampilan Full Black yang tegas. DUKE 1JY memiliki siluet dinamis yang menunjang penampilan saat melakukan berbagai gerakan olahraga. Bagia",
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Mills Sepatu Enermax Dynaplate ENERMAX SILO PRODUCT Sepatu running dengan cushioning outsole lebih empuk dan nyaman dari kategori ENERMAX, kali ini memiliki konsep sepatu yang lebih berwarna untuk membangkitkan gairah berlari yang lebih men",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/DUKE1JYFULLBLACK-1.jpg?v=1796710882",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/DUKE1JYFULLBLACK-2.jpg?v=1796710882",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/DUKE1JYFULLBLACK-3.jpg?v=1796710882"
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/5304-9100710_-_white_black_off_white.png?v=1746505251",
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/5304-9100710_-_white_black_off_white-1.png?v=1746505251",
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/5304-9100710_-_white_black_off_white-4.png?v=1746505251"
       ],
       "materials": [
-        "Synthetic / Vegan Leather",
         "Engineered Mesh / Knit",
-        "EVA / Phylon"
+        "EVA / Phylon",
+        "TPR / PVC"
       ],
-      "sizes_available": "EU 39 - 45",
-      "price_idr": "Rp 629.000",
+      "sizes_available": "EU 36 - 44",
+      "price_idr": "Rp 329.400",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -250,80 +500,18 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://jacksonshoes.id/products/jackson-duke-1jy-sepatu-sporty",
+      "official_url": "https://mills.co.id/products/mills-sepatu-lari-running-shoes-enermax-dynaplate-white-black-off-white-9100710",
       "sources": [
         {
-          "title": "Duke 1JY",
-          "publisher": "jacksonshoes.id",
-          "url": "https://jacksonshoes.id/products/jackson-duke-1jy-sepatu-sporty",
-          "published_at": "2026-12-08",
+          "title": "MILLS SEPATU LARI RUNNING SHOES ENERMAX DYNAPLATE WHITE/BLACK/OFF WHITE 9100710",
+          "publisher": "mills.co.id",
+          "url": "https://mills.co.id/products/mills-sepatu-lari-running-shoes-enermax-dynaplate-white-black-off-white-9100710",
+          "published_at": null,
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "jackson-kovi-1jg-2026",
-      "brand_id": "jackson-shoes",
-      "brand_name": "Jackson Shoes",
-      "brand_rank": 59,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Jackson Kovi 1JG",
-      "headline": "Jackson Kovi 1JG",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 509.000 (was Rp 649.000, −22%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-04",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-04",
-      "discovered_at": "2026-12-11",
-      "summary": "KOVI 1JG – Classic Style, Everyday Comfort KOVI 1JG hadir dengan desain low-top sneakers yang menggabungkan sentuhan klasik dan modern dalam tampilan yang clean dan versatile. Menggunakan material PU Leather pada bagian upper dengan detail ",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/KOVI1JGBLACK-1.jpg?v=1796358939",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/KOVI1JGBLACK-2.jpg?v=1796358939",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/KOVI1JGBLACK-3.jpg?v=1796358939"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 37 - 44",
-      "price_idr": "Rp 509.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jacksonshoes.id/products/jackson-kovi-1jg-sepatu-sneakers",
-      "sources": [
-        {
-          "title": "Kovi 1JG",
-          "publisher": "jacksonshoes.id",
-          "url": "https://jacksonshoes.id/products/jackson-kovi-1jg-sepatu-sneakers",
-          "published_at": "2026-12-04",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -393,7 +581,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -460,7 +648,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -527,7 +715,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -594,7 +782,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -656,7 +844,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -716,7 +904,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -788,7 +976,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -850,7 +1038,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -912,7 +1100,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -982,7 +1170,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1052,7 +1240,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1122,7 +1310,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1181,45 +1369,42 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
     },
     {
-      "id": "mills-vastra-fl-off-white-cotton-pink-flare-peach-9110202-2026",
-      "brand_id": "mills",
-      "brand_name": "MILLS",
-      "brand_rank": 13,
-      "brand_city": "Jakarta",
+      "id": "niluh-djelantik-ayu-50mm-wedges-grey-gold-2026",
+      "brand_id": "niluh-djelantik",
+      "brand_name": "Niluh Djelantik",
+      "brand_rank": 30,
+      "brand_city": "Bali",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "MILLS VASTRA FL OFF WHITE/COTTON PINK/FLARE PEACH 9110202",
-      "headline": "MILLS Vastra FL",
-      "tag": "RELEASED",
+      "category": "Formal/Dress",
+      "model_name": "Niluh Djelantik Ayu 50mm Wedges - Grey & Gold",
+      "headline": "Niluh Djelantik Ayu 50mm Wedges",
+      "tag": "PROMO",
       "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
+      "promo_note": "Sale: Rp 975.000 (was Rp 1.950.000, −50%)",
+      "promo_kind": "DISCOUNT",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
+      "release_date": null,
+      "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "VASTRA FL Didesain untuk menemani berbagai aktivitas, mulai dari olahraga ringan hingga penggunaan harian sepatu ini menghadirkan kenyamanan yang bisa diandalkan kapan pun dan di mana pun. SIZE AVAILABLE: 36 - 41 FITTING: REGULER TO WIDE UP",
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Slip-on sandals that are comfortable, Ayu's basic yet classic design goes with just about anything. Once they are yours, the sole made entirely of leather and the leather stitching accents will both develop a lovely patina over the years. A",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/9110202_-_off_white_cotton_pink_flare_peach.png?v=1797319438",
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/9110202_-_off_white_cotton_pink_flare_peach-1.png?v=1797319438",
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/9110202_-_off_white_cotton_pink_flare_peach-2.png?v=1797319438"
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2907copy.jpg?v=1710925995",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2908copy.jpg?v=1710925995",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2910copy.jpg?v=1710925995"
       ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
+      "materials": [],
+      "sizes_available": "EU 36 - 38",
+      "price_idr": "Rp 975.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1232,18 +1417,18 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://mills.co.id/products/mills-sepatu-lari-wanita-women-running-shoes-vastra-fl-off-white-cotton-pink-flare-peach-9110202",
+      "official_url": "https://www.niluhdjelantik.com/products/ayu-50mm-wedges-grey-gold",
       "sources": [
         {
-          "title": "MILLS SEPATU LARI WANITA WOMEN RUNNING SHOES VASTRA FL OFF WHITE/COTTON PINK/FLARE PEACH 9110202",
-          "publisher": "mills.co.id",
-          "url": "https://mills.co.id/products/mills-sepatu-lari-wanita-women-running-shoes-vastra-fl-off-white-cotton-pink-flare-peach-9110202",
-          "published_at": "2026-12-15",
+          "title": "Ayu 50mm Wedges - Grey & Gold",
+          "publisher": "niluhdjelantik.com",
+          "url": "https://www.niluhdjelantik.com/products/ayu-50mm-wedges-grey-gold",
+          "published_at": null,
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1314,7 +1499,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1381,7 +1566,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1450,9 +1635,76 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "rubtrack-mahera-wm-2026",
+      "brand_id": "rubtrack",
+      "brand_name": "Rubtrack",
+      "brand_rank": 73,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Outdoor & Mountain",
+      "model_name": "Rubtrack MAHERA WM",
+      "headline": "Rubtrack Mahera WM",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Melangkah lebih mantap di berbagai medan bersama sepatu outdoor andalan dari Rubtrack. Dirancang khusus untuk kamu yang punya mobilitas tinggi dan jiwa petualang, sepatu ini memadukan ketangguhan performa luar ruang dengan kenyamanan maksim",
+      "images": [
+        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-2.jpg",
+        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-3.jpg",
+        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-6.jpg"
+      ],
+      "materials": [],
+      "sizes_available": "EU 38 - 46",
+      "price_idr": "Rp 249.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://rubtrack.co.id/product/mahera-wm",
+      "sources": [
+        {
+          "title": "MAHERA WM",
+          "publisher": "rubtrack.co.id",
+          "url": "https://rubtrack.co.id/product/mahera-wm",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "MAHERA",
+          "publisher": "rubtrack.co.id",
+          "url": "https://rubtrack.co.id/product/mahera",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T18:32:56Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "size_guide",
       "photo_check": "shoe"
     },
     {
@@ -1520,7 +1772,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1589,7 +1841,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1650,7 +1902,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1711,132 +1963,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "league-axis-w-white-peach-pink-indoor-shoe-women-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 36,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Outdoor & Mountain",
-      "model_name": "League Axis W White/Peach Pink Indoor Shoe Women",
-      "headline": "League Axis W",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-16",
-      "discovered_at": "2026-12-15",
-      "summary": "Exclusive Pre-Order Delivery Dec 7th, 2026 Move fast, stay stable, and own the court with the League Axis Multi-Court Shoes. Designed for badminton, tennis, padel, and other indoor court activities, Axis combines breathable comfort, structu",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-axis-w-whitepeach-pink-sepatu-indoor-wanita-axis-w---i2060226166-1.jpg?v=1794817212",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-axis-w-whitepeach-pink-sepatu-indoor-wanita-axis-w---i2060226166-2.jpg?v=1794817212",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-axis-w-whitepeach-pink-sepatu-indoor-wanita-axis-w---i2060226166-3.jpg?v=1794817212"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 949.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 25.5,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://league-world.com/products/league-axis-w-white-peach-pink-sepatu-indoor-wanita",
-      "sources": [
-        {
-          "title": "Axis W White/Peach Pink Indoor Shoe Women",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-axis-w-white-peach-pink-sepatu-indoor-wanita",
-          "published_at": "2026-11-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T08:48:08Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "league-kinetic-w-putih-merah-muda-azalea-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 36,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "League Kinetic W Putih/Merah Muda Azalea",
-      "headline": "League Kinetic W",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-16",
-      "discovered_at": "2026-12-14",
-      "summary": "Sepatu Lari Wanita League Kinetic W Temukan ritme Anda dan bawa lebih banyak energi ke setiap lari dengan Sepatu Lari Wanita League Kinetic W. Dikembangkan dengan siluet yang terinspirasi dari kecepatan, Kinetic W menggabungkan bagian atas ",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-kinetic-w-whiteazalea-pink-sepatu-running-wanita-kinetic-w---r2022926163-1_d6a51510-d9aa-40fd-ac95-c6c9f505bcdd.jpg?v=1796378376",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-kinetic-w-whiteazalea-pink-sepatu-running-wanita-kinetic-w---r2022926163-2_3344adf3-75d9-4632-a5b8-5126a87e0ca2.jpg?v=1796378377",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-kinetic-w-whiteazalea-pink-sepatu-running-wanita-kinetic-w---r2022926163-3_a6a81f43-6e63-43a2-8a59-e91595f1d485.jpg?v=1796378377"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 799.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 25.5,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://league-world.com/products/league-kinetic-w-white-azalea-pink-sepatu-running-wanita",
-      "sources": [
-        {
-          "title": "Sepatu Lari Wanita Kinetic W Putih/Merah Muda Azalea",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-kinetic-w-white-azalea-pink-sepatu-running-wanita",
-          "published_at": "2026-11-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1978,7 +2105,78 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "league-mothra-w-white-living-coral-running-shoes-women-2026",
+      "brand_id": "league",
+      "brand_name": "League",
+      "brand_rank": 36,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "League Mothra W White/Living Coral Running Shoes Women",
+      "headline": "League Mothra W",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-30",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-30",
+      "discovered_at": "2026-12-17",
+      "summary": "League Mothra W Women’s Running Shoes Move with comfort and confidence in the League Mothra W Women’s Running Shoes. Designed for running and everyday activities, Mothra W features a breathable mesh and synthetic leather upper with ExoSkin ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mothra-w-whiteliving-coral-sepatu-running-wanita-mothra-w---r2021326184-1.jpg?v=1796019133",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mothra-w-whiteliving-coral-sepatu-running-wanita-mothra-w---r2021326184-2.jpg?v=1796019133",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mothra-w-whiteliving-coral-sepatu-running-wanita-mothra-w---r2021326184-3.jpg?v=1796019133"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 37 - 41",
+      "price_idr": "Rp 699.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://league-world.com/products/league-mothra-w-white-living-coral-sepatu-running-wanita",
+      "sources": [
+        {
+          "title": "Mothra W White/Living Coral Running Shoes Women",
+          "publisher": "league-world.com",
+          "url": "https://league-world.com/products/league-mothra-w-white-living-coral-sepatu-running-wanita",
+          "published_at": "2026-11-30",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Mothra W White/Rouge Red Running Shoes Women",
+          "publisher": "league-world.com",
+          "url": "https://league-world.com/products/league-mothra-w-white-rouge-red-sepatu-running-wanita",
+          "published_at": "2026-11-30",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2039,129 +2237,9 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "jim-joker-pure-1bg-coffee-2026",
-      "brand_id": "jim-joker",
-      "brand_name": "Jim Joker",
-      "brand_rank": 40,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Jim Joker Pure 1BG Coffee",
-      "headline": "Jim Joker Pure 1BG",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-12",
-      "discovered_at": "2026-12-05",
-      "summary": "• Sepatu boots warna solid dengan aksen stitching • Nubuck leather upper • Insole sintetis • Outsole sintetis • Tali depan • Round toe Sepatu Jim Joker Pure 1BG merupakan sepatu boots dengan nuansa warna earthy yang di desain untuk kenyaman",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/cea5332d412b4033945d643d72b86701_e5535748-6fb6-4f40-b6a7-5135c502d180.jpg?v=1794450680",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/526739eccbcf4dde9f222947061fe8c0_7496f85c-60ef-44df-9da2-3297ecbd4d46.jpg?v=1794450680",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/1608fc9895f94efab0c5fb1b263e571d_b6aee223-ec3e-408e-bd04-6789cacc1c95.jpg?v=1794450680"
-      ],
-      "materials": [
-        "Suede / Nubuck"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 599.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jimjoker.co.id/products/jim-joker-pure-1bg-coffee",
-      "sources": [
-        {
-          "title": "Jim Joker Pure 1BG Coffee",
-          "publisher": "jimjoker.co.id",
-          "url": "https://jimjoker.co.id/products/jim-joker-pure-1bg-coffee",
-          "published_at": "2026-11-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T08:48:08Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "jim-joker-pure-2cg-black-2026",
-      "brand_id": "jim-joker",
-      "brand_name": "Jim Joker",
-      "brand_rank": 40,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Jim Joker Pure 2CG Black",
-      "headline": "Jim Joker Pure 2CG",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-12",
-      "discovered_at": "2026-12-05",
-      "summary": "• Sneaker kulit detail sole kontras • Nubuck leather upper • Insole tekstil • Rubber outsole • Tali depan • Round toe Sepatu Jim Joker Pure 2CG merupakan sepatu casual dari material Nubuck Leather dengan detail stitching warna senada yang c",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/72693412358240638546ca8e7dbd47a5_7979b17b-b0fd-4bdc-814f-f6355f916c43.jpg?v=1794450988",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/16b8cdc982404e9ba2c7013661c6fe50_356227ff-1d6d-4466-a65b-290f5eed16d9.jpg?v=1794450988",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/b057be26e18d4827a3c9beed4590564b_a628509e-fd63-4654-8f24-e71fc4ec8e39.jpg?v=1794450988"
-      ],
-      "materials": [
-        "Suede / Nubuck"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 489.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jimjoker.co.id/products/jim-joker-pure-2cg-black",
-      "sources": [
-        {
-          "title": "Jim Joker Pure 2CG Black",
-          "publisher": "jimjoker.co.id",
-          "url": "https://jimjoker.co.id/products/jim-joker-pure-2cg-black",
-          "published_at": "2026-11-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T08:48:08Z",
-      "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
     {
@@ -2221,8 +2299,70 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "league-axis-w-white-peach-pink-indoor-shoe-women-2026",
+      "brand_id": "league",
+      "brand_name": "League",
+      "brand_rank": 36,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Outdoor & Mountain",
+      "model_name": "League Axis W White/Peach Pink Indoor Shoe Women",
+      "headline": "League Axis W",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-16",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-16",
+      "discovered_at": "2026-12-15",
+      "summary": "Exclusive Pre-Order Delivery Dec 7th, 2026 Move fast, stay stable, and own the court with the League Axis Multi-Court Shoes. Designed for badminton, tennis, padel, and other indoor court activities, Axis combines breathable comfort, structu",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-axis-w-whitepeach-pink-sepatu-indoor-wanita-axis-w---i2060226166-1.jpg?v=1794817212",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-axis-w-whitepeach-pink-sepatu-indoor-wanita-axis-w---i2060226166-2.jpg?v=1794817212",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-axis-w-whitepeach-pink-sepatu-indoor-wanita-axis-w---i2060226166-3.jpg?v=1794817212"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 949.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://league-world.com/products/league-axis-w-white-peach-pink-sepatu-indoor-wanita",
+      "sources": [
+        {
+          "title": "Axis W White/Peach Pink Indoor Shoe Women",
+          "publisher": "league-world.com",
+          "url": "https://league-world.com/products/league-axis-w-white-peach-pink-sepatu-indoor-wanita",
+          "published_at": "2026-11-16",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T18:32:56Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
       "photo_check": "shoe"
     },
     {
@@ -2291,7 +2431,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2353,7 +2493,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T08:48:08Z",
+      "last_updated": "2026-12-16T18:32:56Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }
