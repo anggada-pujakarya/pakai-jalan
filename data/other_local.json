@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-16T18:34:48Z",
+  "generated_at": "2026-12-16T20:30:38Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
@@ -61,7 +61,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -121,9 +121,78 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 72.5
+    },
+    {
+      "id": "shaddy-bea-smoke-archive-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Bea Smoke Archive",
+      "headline": "Shaddy Bea Smoke Archive",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Genuine leather moccasin with ruffle accent on the back. Equipped with #CloudStep technology to make it more comfortable and soft for your walk.",
+      "images": [
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard4_aef25a65-6666-43c7-b426-cbf1e6a978d8.jpg?v=1740127784&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard1_1365c545-5567-4dfb-8f62-a1a8b61d9041.jpg?v=1740127784&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard4.1_7e2775b3-b43e-4192-b6a3-3dfbb0c67744.jpg?v=1740127863&width=1024"
+      ],
+      "materials": [
+        "Full-Grain Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/bea-smoke-archive",
+      "sources": [
+        {
+          "title": "Bea Smoke Archive",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/bea-smoke-archive",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Belle Black Archive",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/belle-black-archive",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "other_score": 72.5
     },
@@ -186,6 +255,401 @@
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "other_score": 72.5
+    },
+    {
+      "id": "shaddy-ane-argento-archive-2026",
+      "brand_id": "shaddy",
+      "brand_name": "Shaddy",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Shaddy Ane Argento Archive",
+      "headline": "Shaddy Ane Argento Archive",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Experience comfort and style with Ane, a pair of flat shoes crafted for all-day ease. Available in two stunning color options, argento and oro, these flats effortlessly complement any outfit. The charming bow detail on the front adds a play",
+      "images": [
+        "https://shaddyindonesia.com/cdn/shop/files/AneArgento04.jpg?v=1738908646&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/AneArgento01.jpg?v=1738908646&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/AneOro04.jpg?v=1738908678&width=1024"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shaddyindonesia.com/products/ane-argento-archive",
+      "sources": [
+        {
+          "title": "Ane Argento Archive",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/ane-argento-archive",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Ane Oro Archive",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/ane-oro-archive",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-yuki-ocean-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Yuki Ocean",
+      "headline": "Nokha Yuki Ocean",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-16",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-16",
+      "discovered_at": "2026-12-16",
+      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/yuki-ocean/",
+      "sources": [
+        {
+          "title": "Yuki Ocean",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/yuki-ocean/",
+          "published_at": "2026-12-16",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-yuki-sky-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Yuki Sky",
+      "headline": "Nokha Yuki Sky",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-16",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-16",
+      "discovered_at": "2026-12-16",
+      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/yuki-sky/",
+      "sources": [
+        {
+          "title": "Yuki Sky",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/yuki-sky/",
+          "published_at": "2026-12-16",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-yuki-creamy-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Yuki Creamy",
+      "headline": "Nokha Yuki Creamy",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-16",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-16",
+      "discovered_at": "2026-12-16",
+      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-CREAMY-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-CREAMY-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-CREAMY-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/yuki-creamy/",
+      "sources": [
+        {
+          "title": "Yuki Creamy",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/yuki-creamy/",
+          "published_at": "2026-12-16",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-yuki-milky-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Yuki Milky",
+      "headline": "Nokha Yuki Milky",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-12",
+      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/yuki-milky/",
+      "sources": [
+        {
+          "title": "Yuki Milky",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/yuki-milky/",
+          "published_at": "2026-12-12",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-smatra-royal-blue-men-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Smatra Royal Blue Men",
+      "headline": "Nokha Smatra Royal",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-15",
+      "summary": "Smatra adalah sneakers bertali dengan uppers yang memiliki berbagai pilihan warna multitone. Sneakers ini ringan dan empuk, cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Smatra Sneakers : Upper: Vegan Lea",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/smatra-royal-blue-men/",
+      "sources": [
+        {
+          "title": "Smatra Royal Blue Men",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/smatra-royal-blue-men/",
+          "published_at": "2026-12-12",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Smatra Royal Brown Men",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/smatra-royal-brown-men-2/",
+          "published_at": "2026-12-12",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 62.0
     },
     {
       "id": "shaddy-chateu-glacier-archive-2026",
@@ -371,334 +835,6 @@
       "other_score": 62.0
     },
     {
-      "id": "nokha-yuki-ocean-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Yuki Ocean",
-      "headline": "Nokha Yuki Ocean",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-16",
-      "discovered_at": "2026-12-16",
-      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/yuki-ocean/",
-      "sources": [
-        {
-          "title": "Yuki Ocean",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/yuki-ocean/",
-          "published_at": "2026-12-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T18:32:56Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-yuki-sky-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Yuki Sky",
-      "headline": "Nokha Yuki Sky",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-16",
-      "discovered_at": "2026-12-16",
-      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/yuki-sky/",
-      "sources": [
-        {
-          "title": "Yuki Sky",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/yuki-sky/",
-          "published_at": "2026-12-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T18:32:56Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-yuki-creamy-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Yuki Creamy",
-      "headline": "Nokha Yuki Creamy",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-16",
-      "discovered_at": "2026-12-16",
-      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-CREAMY-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-CREAMY-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-CREAMY-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/yuki-creamy/",
-      "sources": [
-        {
-          "title": "Yuki Creamy",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/yuki-creamy/",
-          "published_at": "2026-12-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T18:32:56Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-yuki-milky-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Yuki Milky",
-      "headline": "Nokha Yuki Milky",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-12",
-      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-MILKY-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/yuki-milky/",
-      "sources": [
-        {
-          "title": "Yuki Milky",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/yuki-milky/",
-          "published_at": "2026-12-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T18:32:56Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-smatra-royal-blue-men-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Smatra Royal Blue Men",
-      "headline": "Nokha Smatra Royal",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-15",
-      "summary": "Smatra adalah sneakers bertali dengan uppers yang memiliki berbagai pilihan warna multitone. Sneakers ini ringan dan empuk, cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Smatra Sneakers : Upper: Vegan Lea",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/SMATRA-ROYAL-BLUE-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 39 - 44",
-      "price_idr": "Rp 419.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/smatra-royal-blue-men/",
-      "sources": [
-        {
-          "title": "Smatra Royal Blue Men",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/smatra-royal-blue-men/",
-          "published_at": "2026-12-12",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Smatra Royal Brown Men",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/smatra-royal-brown-men-2/",
-          "published_at": "2026-12-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T18:32:56Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
       "id": "nokha-smatra-origin-men-2026",
       "brand_id": "nokha",
       "brand_name": "Nokha",
@@ -763,126 +899,6 @@
       "other_score": 62.0
     },
     {
-      "id": "shaddy-sora-pine-2026",
-      "brand_id": "shaddy",
-      "brand_name": "Shaddy",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Shaddy Sora Pine",
-      "headline": "Shaddy Sora Pine",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 1.431.000 (was Rp 1.590.000, −10%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "A fresh take on the classic fisherman sandal. SORA blends structure and softness with its intricate upper detailing and easy, breathable design. Crafted for everyday wear with just the right amount of charm, it’s available in two versatile ",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_e56918af-cfcc-4837-9b91-137ecb7e0c20.jpg?v=1754295320",
-        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_e8929740-ca39-4ddf-9481-55a0e32dbfc5.jpg?v=1754295320",
-        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_b8d01774-bc93-4191-bc2b-bcedddf7e9bd.jpg?v=1754295320"
-      ],
-      "materials": [],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 1.431.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://shaddyindonesia.com/products/sora-pine",
-      "sources": [
-        {
-          "title": "Sora Pine",
-          "publisher": "shaddyindonesia.com",
-          "url": "https://shaddyindonesia.com/products/sora-pine",
-          "published_at": "2026-12-15",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:57:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
-      "id": "shaddy-lume-ink-2026",
-      "brand_id": "shaddy",
-      "brand_name": "Shaddy",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Shaddy Lume Ink",
-      "headline": "Shaddy Lume",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 1.436.500 (was Rp 1.690.000, −15%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
-      "summary": "Effortless ease with a touch of texture. LUME is our open-toe slingback sandal designed for all-day comfort and subtle charm. Featuring a wrinkle-finish upper for a soft, lived-in feel, LUME slips on with ease and stays secure with a clean ",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard4_62c1eed8-0ec2-42ff-92d6-ad67513af0df.jpg?v=1754296214",
-        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard1_f0b7e1ed-2122-4c8b-a3cc-99f12d91658f.jpg?v=1754296213",
-        "https://cdn.shopify.com/s/files/1/0831/5512/4524/files/Artboard2_e7629ff5-e06b-48b8-a228-afdf5bf969d0.jpg?v=1754296213"
-      ],
-      "materials": [],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 1.436.500",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://shaddyindonesia.com/products/lume-ink",
-      "sources": [
-        {
-          "title": "Lume Ink",
-          "publisher": "shaddyindonesia.com",
-          "url": "https://shaddyindonesia.com/products/lume-ink",
-          "published_at": "2026-12-15",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-15T16:57:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 62.0
-    },
-    {
       "id": "andre-anthony-como-pull-up-dark-brown-2026",
       "brand_id": "andre-anthony",
       "brand_name": "Andre Anthony",
@@ -936,7 +952,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -998,7 +1014,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1067,11 +1083,141 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 57.5
+    },
+    {
+      "id": "patris-valora-sepatu-flatshoes-wanita-2026",
+      "brand_id": "patris",
+      "brand_name": "Patris",
+      "brand_rank": "Other Local",
+      "brand_city": "Bogor",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Patris Valora Sepatu Flatshoes Wanita",
+      "headline": "Patris Valora",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-22",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-23",
+      "discovered_at": "2026-12-07",
+      "summary": "Valora is a timeless choice for polished everyday looks, It features a classic Mary Jane design with a glossy cap detail, bringing elegance to office wear and semi-formal occasions. Flats new",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/12_dba7db95-44fb-488b-895d-9c76ec6fa076.jpg?v=1792997127",
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/6_c27592dd-a8fa-4c42-8fb3-7aef45b233b2.jpg?v=1792997127",
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/3_37d0b8fc-003b-40c8-ab4b-fd7222d3e485.jpg?v=1792997127"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": "EU 37 - 41",
+      "price_idr": "Rp 259.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://patris.co.id/products/patris-valora-sepatu-flatshoes-wanita",
+      "sources": [
+        {
+          "title": "PATRIS Valora Sepatu Flatshoes Wanita",
+          "publisher": "patris.co.id",
+          "url": "https://patris.co.id/products/patris-valora-sepatu-flatshoes-wanita",
+          "published_at": "2026-10-23",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "PATRIS Elara Sepatu Flatshoes Wanita",
+          "publisher": "patris.co.id",
+          "url": "https://patris.co.id/products/patris-elara-sepatu-flatshoes-wanita",
+          "published_at": "2026-10-23",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 32.0
+    },
+    {
+      "id": "patris-aveline-sepatu-flatshoes-wanita-2026",
+      "brand_id": "patris",
+      "brand_name": "Patris",
+      "brand_rank": "Other Local",
+      "brand_city": "Bogor",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Patris Aveline Sepatu Flatshoes Wanita",
+      "headline": "Patris Aveline",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-22",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-22",
+      "discovered_at": "2026-12-07",
+      "summary": "Avaline is designed to accompany you from morning to night. It features a distinctive, modern Mary Jane silhouette, accented with an elegant buckle strap. Flats new",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_10_e08ffad3-f238-4e82-b15f-ac3510f562a5.jpg?v=1792724891",
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_4_b511f92a-82ad-47a3-8c67-57d038904cb7.jpg?v=1792724891",
+        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_7_9df2a4f7-20c9-469d-a427-d591adbefee7.jpg?v=1792724891"
+      ],
+      "materials": [],
+      "sizes_available": "EU 37 - 41",
+      "price_idr": "Rp 259.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://patris.co.id/products/patris-aveline-sepatu-flatshoes-wanita",
+      "sources": [
+        {
+          "title": "PATRIS Aveline Sepatu Flatshoes Wanita",
+          "publisher": "patris.co.id",
+          "url": "https://patris.co.id/products/patris-aveline-sepatu-flatshoes-wanita",
+          "published_at": "2026-10-22",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T20:29:36Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 32.0
     },
     {
       "id": "cekhas-juliette-black-flat-shoes-genuine-leather-the-tactile-collectio-2026",
@@ -1137,7 +1283,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1208,137 +1354,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "patris-valora-sepatu-flatshoes-wanita-2026",
-      "brand_id": "patris",
-      "brand_name": "Patris",
-      "brand_rank": "Other Local",
-      "brand_city": "Bogor",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Patris Valora Sepatu Flatshoes Wanita",
-      "headline": "Patris Valora",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-22",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-23",
-      "discovered_at": "2026-12-07",
-      "summary": "Valora is a timeless choice for polished everyday looks, It features a classic Mary Jane design with a glossy cap detail, bringing elegance to office wear and semi-formal occasions. Flats new",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/12_dba7db95-44fb-488b-895d-9c76ec6fa076.jpg?v=1792997127",
-        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/6_c27592dd-a8fa-4c42-8fb3-7aef45b233b2.jpg?v=1792997127",
-        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/3_37d0b8fc-003b-40c8-ab4b-fd7222d3e485.jpg?v=1792997127"
-      ],
-      "materials": [
-        "Suede / Nubuck"
-      ],
-      "sizes_available": "EU 37 - 41",
-      "price_idr": "Rp 259.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://patris.co.id/products/patris-valora-sepatu-flatshoes-wanita",
-      "sources": [
-        {
-          "title": "PATRIS Valora Sepatu Flatshoes Wanita",
-          "publisher": "patris.co.id",
-          "url": "https://patris.co.id/products/patris-valora-sepatu-flatshoes-wanita",
-          "published_at": "2026-10-23",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "PATRIS Elara Sepatu Flatshoes Wanita",
-          "publisher": "patris.co.id",
-          "url": "https://patris.co.id/products/patris-elara-sepatu-flatshoes-wanita",
-          "published_at": "2026-10-23",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T18:32:56Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "other_score": 32.0
-    },
-    {
-      "id": "patris-aveline-sepatu-flatshoes-wanita-2026",
-      "brand_id": "patris",
-      "brand_name": "Patris",
-      "brand_rank": "Other Local",
-      "brand_city": "Bogor",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Patris Aveline Sepatu Flatshoes Wanita",
-      "headline": "Patris Aveline",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-22",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-22",
-      "discovered_at": "2026-12-07",
-      "summary": "Avaline is designed to accompany you from morning to night. It features a distinctive, modern Mary Jane silhouette, accented with an elegant buckle strap. Flats new",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_10_e08ffad3-f238-4e82-b15f-ac3510f562a5.jpg?v=1792724891",
-        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_4_b511f92a-82ad-47a3-8c67-57d038904cb7.jpg?v=1792724891",
-        "https://cdn.shopify.com/s/files/1/0756/4653/3951/files/WEBSITE_7_9df2a4f7-20c9-469d-a427-d591adbefee7.jpg?v=1792724891"
-      ],
-      "materials": [],
-      "sizes_available": "EU 37 - 41",
-      "price_idr": "Rp 259.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://patris.co.id/products/patris-aveline-sepatu-flatshoes-wanita",
-      "sources": [
-        {
-          "title": "PATRIS Aveline Sepatu Flatshoes Wanita",
-          "publisher": "patris.co.id",
-          "url": "https://patris.co.id/products/patris-aveline-sepatu-flatshoes-wanita",
-          "published_at": "2026-10-22",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1347,7 +1363,7 @@
   ],
   "most_recent": [
     {
-      "id": "shaddy-chateu-glacier-archive-2026",
+      "id": "shaddy-bea-smoke-archive-2026",
       "brand_id": "shaddy",
       "brand_name": "Shaddy",
       "brand_rank": "Other Local",
@@ -1355,8 +1371,8 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "Shaddy Chateu Glacier Archive",
-      "headline": "Shaddy Chateu Glacier Archive",
+      "model_name": "Shaddy Bea Smoke Archive",
+      "headline": "Shaddy Bea Smoke Archive",
       "tag": "RELEASED",
       "rules": 2,
       "promo_note": null,
@@ -1368,38 +1384,49 @@
       "rumor_date": null,
       "sort_date": "2026-12-17",
       "discovered_at": "2026-12-17",
-      "summary": "Shaddy – Flat Shoes Wanita (Minor Production) This product is classified as minor production because it has very small defects that do not affect comfort when worn. It remains lightweight, simple, and comfortable for everyday use with Shadd",
+      "summary": "Genuine leather moccasin with ruffle accent on the back. Equipped with #CloudStep technology to make it more comfortable and soft for your walk.",
       "images": [
-        "https://shaddyindonesia.com/cdn/shop/files/Chateuglacier4.jpg?v=1752216348&width=1024",
-        "https://shaddyindonesia.com/cdn/shop/files/Chateuglacier1.jpg?v=1752216348&width=1024"
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard4_aef25a65-6666-43c7-b426-cbf1e6a978d8.jpg?v=1740127784&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard1_1365c545-5567-4dfb-8f62-a1a8b61d9041.jpg?v=1740127784&width=1024",
+        "https://shaddyindonesia.com/cdn/shop/files/Artboard4.1_7e2775b3-b43e-4192-b6a3-3dfbb0c67744.jpg?v=1740127863&width=1024"
       ],
-      "materials": [],
+      "materials": [
+        "Full-Grain Leather"
+      ],
       "sizes_available": null,
       "price_idr": null,
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
         "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
         "article_count_score": 0.0,
         "recency_factor": 1.0,
         "brand_site_confirmed": true,
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://shaddyindonesia.com/products/chateu-glacier-archive",
+      "official_url": "https://shaddyindonesia.com/products/bea-smoke-archive",
       "sources": [
         {
-          "title": "Chateu Glacier Archive",
+          "title": "Bea Smoke Archive",
           "publisher": "shaddyindonesia.com",
-          "url": "https://shaddyindonesia.com/products/chateu-glacier-archive",
+          "url": "https://shaddyindonesia.com/products/bea-smoke-archive",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Belle Black Archive",
+          "publisher": "shaddyindonesia.com",
+          "url": "https://shaddyindonesia.com/products/belle-black-archive",
           "published_at": "2026-12-17",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1461,7 +1488,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1520,7 +1547,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1581,7 +1608,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1706,7 +1733,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1778,7 +1805,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-16T18:32:56Z",
+      "last_updated": "2026-12-16T20:29:36Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
