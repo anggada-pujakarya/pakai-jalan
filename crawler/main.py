@@ -12,6 +12,7 @@ import argparse
 from collections import Counter
 import logging
 import os
+import datetime as dt
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -313,6 +314,55 @@ class Crawler:
                     self.health.inc("enrich.articles")
         self.health.inc("enrich.queries", len(done))
         return extra
+
+    ARCHIVE_DAYS = 90
+    ARCHIVE_MAX = 1500
+
+    def update_archive(self, items: list[dict], events: list[dict], deals: list[dict], today: str) -> None:
+        """data/archive.json: every card and event/deal seen in the last 90 days, so older ones stay searchable
+        in the app after they leave Radar. Each entry keeps its last-seen date."""
+        path = os.path.join(DATA_DIR, "archive.json")
+        prev = load_json(path, {}) or {}
+        cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=self.ARCHIVE_DAYS)).isoformat()
+
+        def merge(old: list[dict], new: list[dict]) -> list[dict]:
+            by_id = {e.get("id"): e for e in old if e.get("id") and (e.get("last_seen") or "") >= cutoff}
+            for e in new:
+                if not e.get("id"):
+                    continue
+                c = dict(e)
+                if isinstance(c.get("summary"), str):
+                    c["summary"] = c["summary"][:400]
+                c["first_seen"] = (by_id.get(e["id"]) or {}).get("first_seen") or today
+                c["last_seen"] = today
+                by_id[e["id"]] = c
+            out = sorted(by_id.values(), key=lambda e: (e.get("last_seen") or "", e.get("sort_date") or ""), reverse=True)
+            return out[: self.ARCHIVE_MAX]
+
+        # the footwear gate applies to old entries too
+        old_items = [e for e in prev.get("items", []) if not self.miner.is_non_footwear_product(e.get("headline") or "")]
+        doc = {"schema_version": "1.0.0", "updated": today, "days": self.ARCHIVE_DAYS,
+               "items": merge(old_items, items), "events": merge(prev.get("events", []), events),
+               "deals": merge(prev.get("deals", []), deals)}
+        save_json(path, doc)
+
+    LETTER_SIZES_RX = re.compile(r"^\s*((xx?s|s|m|l|xx?l|\d?xl|all ?size|one ?size|free ?size)\s*[,/-]?\s*)+$", re.I)
+
+    def footwear_only(self, items: list[dict]) -> list[dict]:
+        """Last gate: only shoes, sandals & boots reach the app (no shirts, caps, bags... even from shoe brands)."""
+        kept = []
+        for it in items:
+            head = it.get("headline") or ""
+            sizes = it.get("sizes_available") or ""
+            if it.get("tag") != "PROMO" or not it.get("promo_kind") == "BUNDLE":
+                if self.miner.is_non_footwear_product(head, it.get("model_name") or ""):
+                    self._reject("not footwear (title)")
+                    continue
+                if sizes and self.LETTER_SIZES_RX.match(sizes):
+                    self._reject("not footwear (S/M/L sizes)")
+                    continue
+            kept.append(it)
+        return kept
 
     def host_crawled_logos(self) -> None:
         """Copy crawled logos into data/logos as square white PNGs (manual logos are never touched)."""
@@ -698,6 +748,7 @@ class Crawler:
         items += carried
         items = assets.apply_overrides(items)
         items = self.finish_items(items)
+        items = self.footwear_only(items)
         items = self.check_photos(items)
         for it in items:  # price history from store memory (official store cards)
             ph = self.catalog.price_history(it.get("brand_id"), it.get("official_url"))
@@ -720,6 +771,8 @@ class Crawler:
             activity = BrandActivity()
             activity.observe(items, news_doc["events"] + news_doc["deals"], today_iso)
             activity.save(today_iso)
+        if not self.args.brands:
+            self.update_archive(feed["items"] + other["items"], news_doc["events"], news_doc["deals"], today_iso)
         self.discovered.save()
         if self.discovered.added:
             log.info("new brands joined: %s", ", ".join(self.discovered.added))

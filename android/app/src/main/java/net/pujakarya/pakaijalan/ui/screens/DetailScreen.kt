@@ -49,6 +49,8 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.material3.TextButton
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -392,6 +394,23 @@ private fun ScoreBreakdown(item: FeedItem) {
             ScoreBar("Searchability", fmt(m.searchability), (m.searchability / 100.0).toFloat(), MaterialTheme.colorScheme.primary)
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             ScoreBar("Composite hot score", fmt(m.hotScore), (m.hotScore / 100.0).toFloat(), accents.hot)
+            var why by remember { mutableStateOf(false) }
+            TextButton(onClick = { why = !why }, contentPadding = PaddingValues(0.dp)) {
+                Text(if (why) "Hide how it's scored" else "How is this scored?")
+            }
+            if (why) {
+                Text(
+                    "The hot score (0–100) measures buzz, not quality. It adds up four things:\n" +
+                        "• Article count — up to 35 pts: how many different sites wrote about it (8 or more = full).\n" +
+                        "• Share of voice — up to 30 pts: more outlets than other shoes, the brand's own site confirms it, " +
+                        "and more mentions this week than earlier this month.\n" +
+                        "• Searchability — up to 20 pts: people google this exact model, and headlines use its exact name.\n" +
+                        "• Freshness — up to 15 pts: out (or coming) in the last 2 weeks = full; older drops get less.\n" +
+                        "Each bar above shows its own 0–100 score before it's scaled to those points.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
         }
     }
 }

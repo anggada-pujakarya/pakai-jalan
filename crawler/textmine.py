@@ -66,6 +66,10 @@ EXTRA_NON_FOOTWEAR = [
     "lanyard", "dompet", "wallet", "masker", "botol", "bottle", "handuk", "towel", "poster", "gift box", "kotak sepatu",
     "conditioner", "shoe cleaner", "cleaning kit", "semir", "shoe polish", "tali sepatu", "shoelace",
     "ankle brace", "knee pad", "deker", "penyangga", "decker", "shin guard", "sarung tangan", "glove",
+    # apparel & accessories some shoe brands also sell (e.g. "VAIA Maurice Shirt")
+    "shirt", "tee", "polo", "sweater", "sweatshirt", "crewneck", "cardigan", "outer", "outerwear", "vest", "rompi",
+    "windbreaker", "parka", "trousers", "chino", "jogger pants", "cap", "hat", "beanie", "bucket hat", "tote",
+    "backpack", "ransel", "sling bag", "waist bag", "apron", "sarung", "pajama", "piyama", "underwear", "boxer",
 ]
 ACRONYM_STOP = {
     "TKDN", "UMKM", "SNI", "BUMN", "RI", "JNE", "IKM", "DKI", "PT", "CV", "CEO", "IG", "TV", "USD", "IDR", "SD",

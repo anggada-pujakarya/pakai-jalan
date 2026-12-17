@@ -24,4 +24,8 @@ interface FeedApi {
     /** GET IT BIG brand guide (big-size index). */
     @GET("bigsize_index.json")
     suspend fun bigGuide(): ResponseBody
+
+    /** Cards and events seen in the last 90 days (for search and brand pages). */
+    @GET("archive.json")
+    suspend fun archive(): ResponseBody
 }

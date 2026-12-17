@@ -207,7 +207,21 @@ data class FeedSnapshot(
     val top100Update: Top100Update? = null,
     /** Logos of verified brands outside the Top 100 (dropped into the Drive folder). */
     val extraLogos: Map<String, String> = emptyMap(),
+    /** Last 90 days of cards / events (archive.json), including ones no longer on Radar. */
+    val archiveItems: List<FeedItem> = emptyList(),
+    val archiveNews: List<BrandNews> = emptyList(),
 ) {
+    /** Search & brand pages: today's cards first, then older ones from the 90-day archive. */
+    val searchItems: List<FeedItem> by lazy {
+        val now = allItems.map { it.id }.toSet()
+        allItems + archiveItems.filter { it.id !in now }
+    }
+
+    /** Ids of cards that are only in the archive (no longer on Radar). */
+    val archivedIds: Set<String> by lazy { (allItems.map { it.id }.toSet()).let { now -> archiveItems.map { it.id }.filter { it !in now }.toSet() } }
+
+    /** Every event & deal from the last 90 days (current ones first). */
+    val allNews: List<BrandNews> by lazy { (events + deals + archiveNews).distinctBy { it.id } }
     /** Radar "All local": Top 100 + every other verified local brand, once. */
     val radarItems: List<FeedItem> by lazy { (items + otherLocal).distinctBy { it.id } }
     /** Every verified brand for pickers: Top 100 first, then the others (id, name). */
@@ -227,7 +241,8 @@ data class FeedSnapshot(
     /** Every tracked item once (other-local sections may overlap when the pool is small). */
     val allItems: List<FeedItem> by lazy { (items + otherItems + otherRecent + otherAnticipated).distinctBy { it.id } }
 
-    fun findItem(id: String?): FeedItem? = if (id == null) null else allItems.firstOrNull { it.id == id }
+    fun findItem(id: String?): FeedItem? =
+        if (id == null) null else allItems.firstOrNull { it.id == id } ?: archiveItems.firstOrNull { it.id == id }
 
     fun brandName(id: String?): String? =
         brands.firstOrNull { it.id == id }?.shortName ?: allBrandChoices.firstOrNull { it.first == id }?.second

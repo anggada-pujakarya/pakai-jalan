@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilledTonalIconButton
@@ -22,6 +23,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import net.pujakarya.pakaijalan.ui.share.ShareStoryDialog
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
@@ -71,18 +77,34 @@ fun ReleaseCard(
             ) {
                 StatusBadge(item, today)
             }
-            FilledTonalIconButton(
-                onClick = onToggleBookmark,
-                modifier = Modifier.align(Alignment.TopEnd).padding(6.dp),
-                colors = IconButtonDefaults.filledTonalIconButtonColors(
-                    containerColor = scheme.surface.copy(alpha = 0.9f),
-                    contentColor = if (bookmarked) accents.hot else scheme.onSurface,
-                ),
-            ) {
-                Icon(
-                    imageVector = if (bookmarked) Icons.Filled.Bookmark else Icons.Outlined.BookmarkBorder,
-                    contentDescription = if (bookmarked) "Remove from watchlist" else "Add to watchlist",
-                )
+            var sharing by remember(item.id) { mutableStateOf(false) }
+            Row(Modifier.align(Alignment.TopEnd).padding(6.dp)) {
+                // Share to Story, same style as Save
+                FilledTonalIconButton(
+                    onClick = { sharing = true },
+                    colors = IconButtonDefaults.filledTonalIconButtonColors(
+                        containerColor = scheme.surface.copy(alpha = 0.9f),
+                        contentColor = scheme.onSurface,
+                    ),
+                ) {
+                    Icon(Icons.Filled.Share, contentDescription = "Share to Story")
+                }
+                FilledTonalIconButton(
+                    onClick = onToggleBookmark,
+                    colors = IconButtonDefaults.filledTonalIconButtonColors(
+                        containerColor = scheme.surface.copy(alpha = 0.9f),
+                        contentColor = if (bookmarked) accents.hot else scheme.onSurface,
+                    ),
+                ) {
+                    Icon(
+                        imageVector = if (bookmarked) Icons.Filled.Bookmark else Icons.Outlined.BookmarkBorder,
+                        contentDescription = if (bookmarked) "Remove from watchlist" else "Add to watchlist",
+                    )
+                }
+            }
+            if (sharing) {
+                val brandLine = if (item.isTop100) "${item.brandName} · Top 100 ${item.rankBadge}" else "${item.brandName} · ${item.brandCity} · local brand"
+                ShareStoryDialog(item = item, brandLine = brandLine, onDismiss = { sharing = false })
             }
         }
         Column(

@@ -17,6 +17,12 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.NotificationsActive
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.Icon
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
@@ -156,7 +162,11 @@ fun MySizePanel(
                     if (alerts.enabled && footCm in alerts.cm) {
                         Text("Size alert on for ${cmText(footCm)} cm", style = MonoSmall, color = LocalAccents.current.confirmed)
                     } else {
-                        TextButton(onClick = { onAlert(footCm) }) { Text("Alert me about new drops for ${cmText(footCm)} cm") }
+                        FilledTonalButton(onClick = { onAlert(footCm) }, modifier = Modifier.fillMaxWidth()) {
+                            Icon(Icons.Filled.NotificationsActive, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Spacer(Modifier.width(8.dp))
+                            Text("Alert me about new drops for ${cmText(footCm)} cm")
+                        }
                     }
                 }
             }

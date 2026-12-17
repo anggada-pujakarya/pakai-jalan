@@ -60,10 +60,10 @@ fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
     val accents = LocalAccents.current
     val scheme = MaterialTheme.colorScheme
     val entry = snap.brands.firstOrNull { it.id == brandId }
-    val cards = remember(snap.radarItems, brandId) {
-        FeedFilters.sort(snap.radarItems.filter { it.brandId == brandId }, SortOrder.NEWEST)
+    val cards = remember(snap.searchItems, brandId) {
+        FeedFilters.sort(snap.searchItems.filter { it.brandId == brandId }, SortOrder.NEWEST)
     }
-    val news = remember(snap.events, snap.deals, brandId) { (snap.events + snap.deals).filter { it.brandId == brandId } }
+    val news = remember(snap.allNews, brandId) { snap.allNews.filter { it.brandId == brandId } }
     val name = entry?.name ?: snap.brandName(brandId) ?: cards.firstOrNull()?.brandName ?: brandId
     val city = entry?.city ?: cards.firstOrNull()?.brandCity
     val big = snap.bigGuide.brand(brandId)
@@ -155,10 +155,12 @@ fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
                 }
                 if (cards.isEmpty()) {
                     item(key = "none") {
-                        Text("No cards yet — new drops show up here after the next update.", style = MaterialTheme.typography.bodyMedium)
+                        Text("No cards in the last 90 days — new drops show up here after the next update.", style = MaterialTheme.typography.bodyMedium)
                     }
                 }
-                items(cards, key = { "bp-${it.id}" }) { item -> BrandCardRow(item) { openId = item.id } }
+                items(cards, key = { "bp-${it.id}" }) { item ->
+                    BrandCardRow(item, archived = item.id in snap.archivedIds) { openId = item.id }
+                }
             }
         }
     }
@@ -166,7 +168,7 @@ fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun BrandCardRow(item: FeedItem, onOpen: () -> Unit) {
+private fun BrandCardRow(item: FeedItem, archived: Boolean, onOpen: () -> Unit) {
     val scheme = MaterialTheme.colorScheme
     val accents = LocalAccents.current
     OutlinedCard(shape = RoundedCornerShape(14.dp), modifier = Modifier.fillMaxWidth().clickable(onClick = onOpen)) {
@@ -177,6 +179,7 @@ private fun BrandCardRow(item: FeedItem, onOpen: () -> Unit) {
                 item.priceIdr?.let { Text(it, style = MonoSmall, color = scheme.onSurfaceVariant) }
                 item.sizesAvailable?.let { Text(it, style = MonoSmall, color = scheme.onSurfaceVariant) }
                 PriceHistory.dropFromPeak(item)?.let { Pill("▼$it%", accents.hotContainer, accents.hot) }
+                if (archived) Pill("ARCHIVE", scheme.surfaceVariant, scheme.onSurfaceVariant)
             }
         }
     }

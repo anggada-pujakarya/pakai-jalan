@@ -48,6 +48,9 @@ enum class AppTab(val label: String) {
     SEARCH("Search"),
 }
 
+/** Top 100 activity filter. */
+enum class DirActivity(val label: String) { ALL("All"), RELEASED("Released"), PROMO("Promo"), EVENTS("Events") }
+
 /** GET IT BIG views: the cards, the big-size brand guide, or "my foot is __ cm". */
 enum class BigMode(val label: String) { CARDS("Cards"), GUIDE("Brand guide"), MY_SIZE("My size") }
 
@@ -92,6 +95,8 @@ data class UiControls(
     val updateAvailable: UpdateInfo? = null,
     val directoryQuery: String = "",
     val directoryTier: Int? = null,
+    /** Top 100: only brands with released cards / promos / events in the last 90 days. */
+    val directoryActivity: DirActivity = DirActivity.ALL,
     val directoryCategory: String? = null,
     val showLegacy: Boolean = true,
     val selectedItemId: String? = null,
@@ -328,6 +333,8 @@ class MainViewModel(
     fun setDirectoryQuery(q: String) = controls.update { it.copy(directoryQuery = q) }
 
     fun setDirectoryTier(tier: Int?) = controls.update { it.copy(directoryTier = tier) }
+
+    fun setDirectoryActivity(a: DirActivity) = controls.update { it.copy(directoryActivity = a) }
 
     fun setDirectoryCategory(category: String?) = controls.update { it.copy(directoryCategory = category) }
 

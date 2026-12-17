@@ -40,7 +40,7 @@ jobs:
       - name: Bundle latest data snapshot into app assets
         run: |
           mkdir -p android/app/src/main/assets/data
-          for f in feed other_local brands_index meta brand_news bigsize_index; do
+          for f in feed other_local brands_index meta brand_news bigsize_index archive; do
             if [ -f "data/$f.json" ]; then cp "data/$f.json" "android/app/src/main/assets/data/$f.json"; fi
           done
           ls -la android/app/src/main/assets/data

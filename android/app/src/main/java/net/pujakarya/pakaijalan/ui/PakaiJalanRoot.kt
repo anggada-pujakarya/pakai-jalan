@@ -48,6 +48,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import java.time.LocalDate
 import net.pujakarya.pakaijalan.domain.FoldInfo
+import net.pujakarya.pakaijalan.ui.components.AppMark
 import net.pujakarya.pakaijalan.ui.components.LocalBigGuide
 import net.pujakarya.pakaijalan.ui.components.LocalOpenBrand
 import net.pujakarya.pakaijalan.ui.components.SizeAlertsDialog
@@ -223,15 +224,6 @@ private fun AppRail(current: AppTab, onSelect: (AppTab) -> Unit) {
 
 @Composable
 private fun RailLogo() {
-    val accents = LocalAccents.current
-    Surface(
-        shape = RoundedCornerShape(14.dp),
-        color = MaterialTheme.colorScheme.primary,
-        contentColor = MaterialTheme.colorScheme.onPrimary,
-        modifier = Modifier.padding(top = 8.dp).size(44.dp),
-    ) {
-        Box(contentAlignment = Alignment.Center) {
-            Text("PJ", style = MonoBadge, color = accents.hot)
-        }
-    }
+    // the app icon (unfolded / tablet navigation rail)
+    AppMark(modifier = Modifier.padding(top = 8.dp), size = 44.dp)
 }

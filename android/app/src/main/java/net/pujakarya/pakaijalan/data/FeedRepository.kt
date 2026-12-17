@@ -38,6 +38,7 @@ class FeedRepository(
         val merged = files.toMutableMap()
         if (merged[JsonCache.BRANDS] == null) merged[JsonCache.BRANDS] = bundled[JsonCache.BRANDS]
         if (merged[JsonCache.BIG_GUIDE] == null) merged[JsonCache.BIG_GUIDE] = bundled[JsonCache.BIG_GUIDE]
+        if (merged[JsonCache.ARCHIVE] == null) merged[JsonCache.ARCHIVE] = bundled[JsonCache.ARCHIVE]
         _snapshot.value = build(merged, origin, if (useCache) cache.lastSyncMillis else null)
     }
 
@@ -52,6 +53,7 @@ class FeedRepository(
                 // optional: a feed made before EVENTS existed has no brand_news.json
                 val news = async { runCatching { api.brandNews().use { it.string() } }.getOrNull() }
                 val guide = async { runCatching { api.bigGuide().use { it.string() } }.getOrNull() }
+                val archive = async { runCatching { api.archive().use { it.string() } }.getOrNull() }
                 mapOf(
                     JsonCache.FEED to feed.await(),
                     JsonCache.OTHER_LOCAL to other.await(),
@@ -60,6 +62,8 @@ class FeedRepository(
                     JsonCache.BRAND_NEWS to news.await(),
                     JsonCache.BIG_GUIDE to (guide.await() ?: cache.readCached(JsonCache.BIG_GUIDE)
                         ?: cache.readBundled(JsonCache.BIG_GUIDE)),
+                    JsonCache.ARCHIVE to (archive.await() ?: cache.readCached(JsonCache.ARCHIVE)
+                        ?: cache.readBundled(JsonCache.ARCHIVE)),
                 )
             }
             require(FeedParser.isFeedDocument(files[JsonCache.FEED])) { "feed.json is not a valid feed" }
@@ -88,6 +92,8 @@ class FeedRepository(
             bigGuide = BigGuide.parse(files[JsonCache.BIG_GUIDE]),
             top100Update = FeedParser.parseTop100Update(files[JsonCache.BRANDS]),
             extraLogos = FeedParser.parseExtraLogos(files[JsonCache.BRANDS]),
+            archiveItems = FeedParser.parseFeed(files[JsonCache.ARCHIVE]),
+            archiveNews = FeedParser.parseBrandNews(files[JsonCache.ARCHIVE]).let { it.first + it.second },
             brands = FeedParser.parseBrands(files[JsonCache.BRANDS]),
             meta = FeedParser.parseMeta(files[JsonCache.META]),
             origin = origin,

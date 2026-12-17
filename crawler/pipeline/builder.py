@@ -394,7 +394,7 @@ def write_outputs(feed: dict, other: dict, brands: dict, pending: dict, meta: di
 
 def sync_to_assets() -> None:
     os.makedirs(ASSETS_DATA_DIR, exist_ok=True)
-    for name in ("feed.json", "other_local.json", "brands_index.json", "meta.json", "brand_news.json", "bigsize_index.json"):
+    for name in ("feed.json", "other_local.json", "brands_index.json", "meta.json", "brand_news.json", "bigsize_index.json", "archive.json"):
         src = os.path.join(DATA_DIR, name)
         if os.path.exists(src):
             shutil.copyfile(src, os.path.join(ASSETS_DATA_DIR, name))

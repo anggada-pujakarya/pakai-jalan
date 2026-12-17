@@ -53,7 +53,7 @@ fun SearchScreen(
 ) {
     val query = state.controls.searchQuery
     val tag = state.controls.searchTag
-    val all = state.snapshot.allItems
+    val all = state.snapshot.searchItems // today's cards + the last 90 days
     val results = remember(all, query, tag) { SearchEngine.search(all, query, tag) }
     val brandHits = remember(state.snapshot.brands, query) { SearchEngine.searchBrands(state.snapshot.brands, query) }
     val watchItems = remember(all, state.watchlist) { all.filter { it.id in state.watchlist } }
