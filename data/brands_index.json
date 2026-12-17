@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-17T15:15:40Z",
+  "generated_at": "2026-12-17T16:09:34Z",
   "count": 100,
   "brands": [
     {
@@ -296,7 +296,7 @@
       "category": "Formal/Dress",
       "city": "Bandung",
       "status": "active",
-      "official_url": "https://www.gmt-tokyo.com/pages/jalansriwijaya",
+      "official_url": "https://fortunashoes.co.id",
       "instagram_url": "https://www.instagram.com/fortuna_shoes_indonesia",
       "logo_url": "https://raw.githubusercontent.com/anggada-pujakarya/pakai-jalan/main/data/logos/jalan-sriwijaya.png?v=863388c3",
       "social_handles": [
@@ -517,7 +517,7 @@
       "category": "Formal/Dress",
       "city": "Bandung",
       "status": "active",
-      "official_url": null,
+      "official_url": "https://linktr.ee/winson.shoemaker",
       "instagram_url": "https://www.instagram.com/winsonshoemaker",
       "logo_url": "https://raw.githubusercontent.com/anggada-pujakarya/pakai-jalan/main/data/logos/winson-shoemaker.png?v=c93dfb67",
       "social_handles": [
@@ -2000,7 +2000,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "akross",
@@ -2008,7 +2009,8 @@
       "city": "Indonesia",
       "category": "Outdoor & Mountain",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "amble-footwear",
@@ -2016,7 +2018,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "andre-anthony",
@@ -2024,7 +2027,8 @@
       "city": "Multi-Kota",
       "category": "Formal/Dress",
       "official_url": "https://andreanthony.co.id",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "avtech",
@@ -2032,7 +2036,8 @@
       "city": "Jakarta",
       "category": "Outdoor & Mountain",
       "official_url": "https://avtechindonesia.com",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "azcost",
@@ -2040,7 +2045,8 @@
       "city": "Bandung",
       "category": "Safety Shoes",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "bavito",
@@ -2048,7 +2054,8 @@
       "city": "Multi-Kota",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "berrybenka",
@@ -2056,15 +2063,17 @@
       "city": "Jakarta",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "biggeri",
       "name": "Biggeri",
       "city": "Bandung",
       "category": "Sandal",
-      "official_url": null,
-      "discovered": false
+      "official_url": "https://www.tokopedia.com/biggeri",
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "blue-marlin-safety",
@@ -2072,7 +2081,17 @@
       "city": "Indonesia",
       "category": "Safety Shoes",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
+    },
+    {
+      "id": "malkazio-bossindo",
+      "name": "Bossindo",
+      "city": "Kab. Bandung",
+      "category": "Formal/Dress",
+      "official_url": "https://www.blibli.com/cari/bossindo",
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "bradleys-footwear",
@@ -2080,7 +2099,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "bull-safety-footwear",
@@ -2088,7 +2108,8 @@
       "city": "Multi-Kota",
       "category": "Safety Shoes",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "cekhas",
@@ -2096,7 +2117,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": "https://cekhasofficial.com",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "chiel",
@@ -2104,7 +2126,8 @@
       "city": "Multi-Kota",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "dakkar-projects",
@@ -2112,7 +2135,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "dianable",
@@ -2120,7 +2144,8 @@
       "city": "Jakarta",
       "category": "Formal/Dress",
       "official_url": "https://www.dianableofficial.com",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "fins-footwear",
@@ -2128,7 +2153,8 @@
       "city": "Multi-Kota",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "footstep-footwear",
@@ -2136,7 +2162,8 @@
       "city": "Bandung",
       "category": "Sneakers & Running",
       "official_url": "https://www.footstepfootwear.com",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "fordza",
@@ -2144,15 +2171,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
-    },
-    {
-      "id": "fortuna-shoes",
-      "name": "Fortuna Shoes",
-      "city": "Bandung",
-      "category": "Formal/Dress",
-      "official_url": "https://fortunashoes.co.id",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "getzke",
@@ -2160,7 +2180,8 @@
       "city": "Tangerang",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "hanz",
@@ -2168,7 +2189,8 @@
       "city": "Multi-Kota",
       "category": "Football & Futsal",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "humm3r-footwear",
@@ -2176,7 +2198,8 @@
       "city": "Bandung",
       "category": "Outdoor & Mountain",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "imperium-footwear",
@@ -2184,7 +2207,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "isabel-adelia",
@@ -2192,7 +2216,8 @@
       "city": "Bogor",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "jovem",
@@ -2200,7 +2225,8 @@
       "city": "Multi-Kota",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "koku-footwear",
@@ -2208,7 +2234,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": "https://www.koku.co.id",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "lace-lynelle",
@@ -2216,7 +2243,8 @@
       "city": "Jakarta",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "logic",
@@ -2224,15 +2252,8 @@
       "city": "Multi-Kota",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
-    },
-    {
-      "id": "malkazio-bossindo",
-      "name": "Malkazio",
-      "city": "Kab. Bandung",
-      "category": "Formal/Dress",
-      "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "mandys-shoes",
@@ -2240,7 +2261,8 @@
       "city": "Multi-Kota",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "mercure-footwear",
@@ -2248,7 +2270,8 @@
       "city": "Bandung",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "minen-leather",
@@ -2256,7 +2279,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "moofeat-footwear",
@@ -2264,7 +2288,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "nokha",
@@ -2272,7 +2297,8 @@
       "city": "Bandung",
       "category": "Sneakers & Running",
       "official_url": "https://nokha.co",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "parabellum",
@@ -2280,7 +2306,8 @@
       "city": "Jakarta",
       "category": "Outdoor & Mountain",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "patris",
@@ -2288,7 +2315,8 @@
       "city": "Bogor",
       "category": "Formal/Dress",
       "official_url": "https://patris.co.id",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "paulmay",
@@ -2296,7 +2324,8 @@
       "city": "Jakarta",
       "category": "Formal/Dress",
       "official_url": "https://www.paulmay.co.id",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "peavolk",
@@ -2304,7 +2333,8 @@
       "city": "Bandung",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "prodigo-footwear",
@@ -2312,7 +2342,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "prof-barnets",
@@ -2320,7 +2351,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": "https://bootsofina.com/craftsmen/prof-barnets",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "quadrun-footwear",
@@ -2328,7 +2360,8 @@
       "city": "Bandung",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "saba-footwear",
@@ -2336,7 +2369,8 @@
       "city": "Bandung",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "sage-footwear",
@@ -2344,7 +2378,8 @@
       "city": "Multi-Kota",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "santalum",
@@ -2352,7 +2387,8 @@
       "city": "Jakarta",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "seba-shoes",
@@ -2360,7 +2396,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "shaddy",
@@ -2368,7 +2405,8 @@
       "city": "Jakarta",
       "category": "Formal/Dress",
       "official_url": "https://shaddyindonesia.com",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "starkia",
@@ -2376,7 +2414,8 @@
       "city": "Multi-Kota",
       "category": "Football & Futsal",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "suedehead-shoes",
@@ -2384,7 +2423,8 @@
       "city": "Bali",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "tahura-boots",
@@ -2392,7 +2432,8 @@
       "city": "Bandung",
       "category": "Formal/Dress",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "thanksinsomnia",
@@ -2400,7 +2441,8 @@
       "city": "Tangerang Selatan",
       "category": "Sneakers & Running",
       "official_url": "https://www.shopthanksinsomnia.com",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "thunderbear",
@@ -2408,7 +2450,8 @@
       "city": "Multi-Kota",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "vaia",
@@ -2416,7 +2459,8 @@
       "city": "Jakarta",
       "category": "Formal/Dress",
       "official_url": "https://vaia.co.id",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "venom-footwear",
@@ -2424,7 +2468,8 @@
       "city": "Bandung",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "viking-safety-shoes",
@@ -2432,7 +2477,8 @@
       "city": "Multi-Kota",
       "category": "Safety Shoes",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "wadasu-footwear",
@@ -2440,7 +2486,8 @@
       "city": "Kab. Bandung",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "wander-etc",
@@ -2448,7 +2495,8 @@
       "city": "Jakarta",
       "category": "Formal/Dress",
       "official_url": "https://www.wander-etc.com",
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "word-division",
@@ -2456,7 +2504,8 @@
       "city": "Bandung",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "xpreme",
@@ -2464,7 +2513,8 @@
       "city": "Multi-Kota",
       "category": "Sneakers & Running",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     },
     {
       "id": "zars",
@@ -2472,7 +2522,8 @@
       "city": "Multi-Kota",
       "category": "Football & Futsal",
       "official_url": null,
-      "discovered": false
+      "discovered": false,
+      "logo_url": null
     }
   ]
 }
