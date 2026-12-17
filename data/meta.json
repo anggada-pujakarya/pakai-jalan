@@ -1,19 +1,19 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-17",
-  "crawl_count_today": 12,
+  "crawl_count_today": 13,
   "crawl_daily_limit": 12,
   "crawler_version": "1.1.0",
-  "last_crawl_at": "2026-12-17T16:09:34Z",
+  "last_crawl_at": "2026-12-17T16:17:56Z",
   "last_crawl_date_local": "2026-12-17",
-  "duration_seconds": 382.1,
+  "duration_seconds": 432.9,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 59,
-    "rss_items": 438,
+    "rss_items": 440,
     "brand_site_candidates": 125,
-    "news_candidates": 10,
+    "news_candidates": 12,
     "feed_items": 42,
     "other_local_items": 27,
     "events": 1,
@@ -27,16 +27,16 @@
     "carried_over": 14,
     "pending_review": 5,
     "rejections": {
-      "no footwear context": 146,
-      "no identifiable brand": 22,
+      "no footwear context": 143,
+      "no identifiable brand": 23,
       "blocklisted primary brand": 20,
       "store item is not footwear": 9,
       "no shoe model named": 8,
       "listicle / roundup": 5,
+      "low-quality source only": 4,
       "duplicate colourway / no model name": 4,
+      "no shoe in the photos": 4,
       "brand not in headline": 3,
-      "low-quality source only": 3,
-      "no shoe in the photos": 3,
       "card without any photo": 2,
       "blocklisted brand in product title": 1,
       "photos can't be checked (site blocks the crawler)": 1
@@ -45,55 +45,59 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 188,
+      "article_extractor.cache_hit": 194,
       "article_extractor.errors": 7,
-      "article_extractor.ok": 7,
-      "article_extractor.requests": 14,
+      "article_extractor.ok": 1,
+      "article_extractor.requests": 8,
       "article_extractor.title_mismatch": 3,
       "article_extractor_retry.errors": 7,
       "article_extractor_retry.requests": 7,
       "brand_crawler.candidates": 126,
-      "brand_crawler.non_footwear": 918,
+      "brand_crawler.non_footwear": 923,
       "brand_feed.errors": 1,
       "brand_feed.requests": 3,
       "brand_listing.errors": 4,
       "brand_listing.requests": 14,
-      "brand_logo.found": 100,
+      "brand_logo.errors": 2,
+      "brand_logo.found": 113,
+      "brand_logo.hosted": 13,
+      "brand_logo.requests": 12,
+      "brand_logo_host.requests": 13,
       "brand_page.errors": 3,
-      "brand_page.requests": 61,
-      "brand_shopify.errors": 25,
-      "brand_shopify.not_json": 17,
+      "brand_page.requests": 59,
+      "brand_shopify.errors": 26,
+      "brand_shopify.not_json": 16,
       "brand_shopify.probe_miss": 37,
       "brand_shopify.products": 4461,
-      "brand_shopify.requests": 62,
+      "brand_shopify.requests": 61,
       "brand_shopify_new.requests": 17,
       "brand_sitemap.errors": 26,
       "brand_sitemap.new_urls": 25,
-      "brand_sitemap.rechecked": 52,
+      "brand_sitemap.rechecked": 50,
       "brand_sitemap.requests": 71,
-      "brand_woo.errors": 3,
-      "brand_woo.not_json": 2,
+      "brand_woo.errors": 4,
+      "brand_woo.not_json": 1,
       "brand_woo.products": 60,
-      "brand_woo.requests": 10,
-      "brand_wp.errors": 5,
-      "brand_wp.not_json": 5,
+      "brand_woo.requests": 9,
+      "brand_wp.errors": 4,
+      "brand_wp.not_json": 6,
       "brand_wp.posts": 0,
       "brand_wp.requests": 9,
       "enrich.articles": 1,
-      "enrich.queries": 5,
+      "enrich.queries": 7,
       "enrich.store_photos": 1,
-      "gnews_decoder.cache_hit": 419,
-      "gnews_decoder.library_ok": 4,
+      "gnews_decoder.cache_hit": 424,
+      "gnews_decoder.library_ok": 1,
       "google_news_rss.dropped_duplicate": 26,
-      "google_news_rss.dropped_old": 988,
-      "google_news_rss.items": 1477,
+      "google_news_rss.dropped_old": 985,
+      "google_news_rss.items": 1483,
       "google_news_rss.queries": 76,
-      "google_news_rss.requests": 81,
-      "pipeline.clusters": 94,
+      "google_news_rss.requests": 83,
+      "pipeline.clusters": 96,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 1,
-      "suggest.requests": 104,
+      "suggest.requests": 107,
       "vision.checked_new": 0
     },
     "top_errors": {
@@ -107,7 +111,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 403 www.merahputih.com",
+          "message": "HTTP 403 radarpalembang.disway.id",
           "count": 1
         },
         {
@@ -115,7 +119,7 @@
           "count": 1
         },
         {
-          "message": "HTTP 403 radarpalembang.disway.id",
+          "message": "HTTP 403 www.merahputih.com",
           "count": 1
         },
         {
@@ -129,19 +133,19 @@
           "count": 2
         },
         {
-          "message": "HTTP 403 www.merahputih.com",
-          "count": 1
-        },
-        {
           "message": "HTTP 403 www.unpad.ac.id",
           "count": 1
         },
         {
-          "message": "HTTP 403 okinews.disway.id",
+          "message": "HTTP 403 www.merahputih.com",
           "count": 1
         },
         {
           "message": "HTTP 403 radarpalembang.disway.id",
+          "count": 1
+        },
+        {
+          "message": "HTTP 403 okinews.disway.id",
           "count": 1
         },
         {
@@ -166,6 +170,16 @@
         },
         {
           "message": "ConnectionError adorableprojects.store",
+          "count": 1
+        }
+      ],
+      "brand_logo": [
+        {
+          "message": "HTTP 508 www.koku.co.id",
+          "count": 1
+        },
+        {
+          "message": "ConnectionError avtechindonesia.com",
           "count": 1
         }
       ],
@@ -237,15 +251,15 @@
           "count": 1
         },
         {
+          "message": "ConnectTimeout www.koku.co.id",
+          "count": 1
+        },
+        {
           "message": "ConnectionError avtechindonesia.com",
           "count": 1
         }
       ],
       "brand_wp": [
-        {
-          "message": "HTTP 401 www.carvil.co.id",
-          "count": 1
-        },
         {
           "message": "ConnectTimeout www.ventela.com",
           "count": 1
