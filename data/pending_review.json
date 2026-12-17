@@ -1,7 +1,18 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-17T06:41:51Z",
+  "generated_at": "2026-12-17T08:44:23Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+    {
+      "name": "Marketing Supervisor Bagus",
+      "reason": "ownership not stated explicitly",
+      "evidence": "Itu yang ingin kami tunjukkan lewat aktivasi ini,\" kata Brand Marketing Supervisor Bagus Group Danael dalam keterangan tertulis yang diterima Kompas.com, Rabu (17/12/2026).",
+      "title": "TAROT & CLEANSE Masih Berlanjut hingga 18 Desember 2026, Bisa Disambangi Sepulang Kerja",
+      "publisher": "Biz Kompas",
+      "url": "https://biz.kompas.com/read/2026/12/17/143440428/tarot-cleanse-masih-berlanjut-hingga-18-desember-2026-bisa-disambangi-sepulang",
+      "published_at": "2026-12-17",
+      "spotted_at": "2026-12-17"
+    }
+  ]
 }
