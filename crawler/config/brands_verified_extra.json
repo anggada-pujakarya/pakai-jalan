@@ -376,7 +376,7 @@
     },
     {
       "id": "fordza",
-      "name": "Fordza (Fordza Giovane)",
+      "name": "Fordza",
       "category": "Formal/Dress",
       "city": "Bandung",
       "status": "active",
@@ -391,7 +391,8 @@
         "Sepatu Fordza",
         "Fordza Boots"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "short_name": "Fordza"
     },
     {
       "id": "prodigo-footwear",
@@ -881,7 +882,8 @@
         "Footstep Footwear",
         "Sepatu Footstep"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "short_name": "Footstep Footwear"
     },
     {
       "id": "akross",
@@ -927,27 +929,6 @@
       "rss_locale": "id+en",
       "short_name": "WANDER .etc",
       "source_note": "Jakarta Fashion Week designer list; Universal Works: Indonesian shoe brand"
-    },
-    {
-      "id": "fortuna-shoes",
-      "name": "Fortuna Shoes / Jalan Sriwijaya",
-      "category": "Formal/Dress",
-      "city": "Bandung",
-      "status": "active",
-      "platform_hint": "news_only",
-      "official_url": "https://fortunashoes.co.id",
-      "crawl_endpoints": [],
-      "social_handles": [
-        "@fortuna_shoes_indonesia"
-      ],
-      "alias_keywords": [
-        "Fortuna Shoes",
-        "Jalan Sriwijaya",
-        "Sepatu Fortuna"
-      ],
-      "rss_locale": "id+en",
-      "short_name": "Fortuna Shoes",
-      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
     },
     {
       "id": "quadrun-footwear",
@@ -1042,21 +1023,21 @@
     },
     {
       "id": "malkazio-bossindo",
-      "name": "Malkazio / Bossindo",
+      "name": "Bossindo",
       "category": "Formal/Dress",
       "city": "Kab. Bandung",
       "status": "active",
       "platform_hint": "news_only",
-      "official_url": null,
+      "official_url": "https://www.blibli.com/cari/bossindo",
       "crawl_endpoints": [],
       "social_handles": [],
       "alias_keywords": [
-        "Malkazio",
         "Bossindo",
-        "Sepatu Bossindo"
+        "Sepatu Bossindo",
+        "Malkazio"
       ],
       "rss_locale": "id",
-      "short_name": "Malkazio",
+      "short_name": "Bossindo",
       "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
     },
     {
@@ -1066,7 +1047,7 @@
       "city": "Bandung",
       "status": "active",
       "platform_hint": "news_only",
-      "official_url": null,
+      "official_url": "https://www.tokopedia.com/biggeri",
       "crawl_endpoints": [],
       "social_handles": [],
       "alias_keywords": [
@@ -1145,7 +1126,8 @@
       "alias_keywords": [
         "Blue Marlin Safety",
         "Sepatu Safety Blue Marlin",
-        "Blue Marlin Camel"
+        "Blue Marlin Camel",
+        "Blue Marlin"
       ],
       "rss_locale": "id",
       "short_name": "Blue Marlin Safety",

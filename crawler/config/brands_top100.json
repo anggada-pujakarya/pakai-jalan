@@ -38,7 +38,7 @@
     {
       "rank": 2,
       "id": "sepatu-compass",
-      "name": "Compass (Sepatu Compass)",
+      "name": "Compass",
       "category": "Sneakers & Running",
       "city": "Bandung",
       "status": "active",
@@ -59,7 +59,8 @@
         "Compass Legasi",
         "sepatucompass"
       ],
-      "rss_locale": "id+en"
+      "rss_locale": "id+en",
+      "short_name": "Compass"
     },
     {
       "rank": 3,
@@ -366,12 +367,12 @@
     {
       "rank": 15,
       "id": "jalan-sriwijaya",
-      "name": "Jalan Sriwijaya / Fortuna Shoes",
+      "name": "Jalan Sriwijaya",
       "category": "Formal/Dress",
       "city": "Bandung",
       "status": "active",
       "platform_hint": "shopify",
-      "official_url": "https://www.gmt-tokyo.com/pages/jalansriwijaya",
+      "official_url": "https://fortunashoes.co.id",
       "crawl_endpoints": [
         "https://www.gmt-tokyo.com/collections/jalan-sriwijaya/products.json?limit=15"
       ],
@@ -385,7 +386,8 @@
         "Fortuna Shoes Bandung",
         "Jalan Sriwijaya Shoes"
       ],
-      "rss_locale": "id+en"
+      "rss_locale": "id+en",
+      "short_name": "Jalan Sriwijaya"
     },
     {
       "rank": 16,
@@ -561,7 +563,7 @@
     {
       "rank": 23,
       "id": "aza-wear",
-      "name": "AZA (AZA Wear / DBL)",
+      "name": "AZA Wear",
       "category": "Basketball",
       "city": "Surabaya",
       "status": "active",
@@ -582,7 +584,8 @@
         "AZA Run",
         "AZA AD3"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "short_name": "AZA"
     },
     {
       "rank": 24,
@@ -633,12 +636,12 @@
     {
       "rank": 26,
       "id": "winson-shoemaker",
-      "name": "Winson Shoemaker / Midas Bootmaker",
+      "name": "Winson Shoemaker",
       "category": "Formal/Dress",
       "city": "Bandung",
       "status": "active",
       "platform_hint": "news_only",
-      "official_url": null,
+      "official_url": "https://linktr.ee/winson.shoemaker",
       "crawl_endpoints": [],
       "social_handles": [
         "@winsonshoemaker",
@@ -650,7 +653,8 @@
         "Winson Bandung",
         "Midas x Skolyx"
       ],
-      "rss_locale": "id+en"
+      "rss_locale": "id+en",
+      "short_name": "Winson Shoemaker"
     },
     {
       "rank": 27,
@@ -842,7 +846,7 @@
     {
       "rank": 35,
       "id": "porto-x",
-      "name": "Porto / Porto X",
+      "name": "Porto X",
       "category": "Sandal",
       "city": "Jakarta",
       "status": "active",
@@ -863,7 +867,8 @@
         "Porto Recovery Sandal",
         "Porto Kyro"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "short_name": "Porto"
     },
     {
       "rank": 36,
@@ -914,7 +919,7 @@
     {
       "rank": 38,
       "id": "geoff-max",
-      "name": "Geoff Max (GMX)",
+      "name": "Geoff Max",
       "category": "Sneakers & Running",
       "city": "Bandung",
       "status": "active",
@@ -931,7 +936,8 @@
         "GMX Footwear",
         "Geoff Max Bandung"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "short_name": "Geoff Max"
     },
     {
       "rank": 39,
@@ -1097,7 +1103,7 @@
     {
       "rank": 46,
       "id": "shop-at-blow",
-      "name": "Shop at Blow (BLOW)",
+      "name": "Shop at Blow",
       "category": "Formal/Dress",
       "city": "Multi-Kota",
       "status": "active",
@@ -1116,7 +1122,8 @@
         "Sepatu Blow",
         "BLOW Footwear"
       ],
-      "rss_locale": "id+en"
+      "rss_locale": "id+en",
+      "short_name": "Shop at Blow"
     },
     {
       "rank": 47,
@@ -1368,7 +1375,7 @@
     {
       "rank": 58,
       "id": "heiden-heritage",
-      "name": "Heiden Heritage (HRTG)",
+      "name": "Heiden Heritage",
       "category": "Sneakers & Running",
       "city": "Multi-Kota",
       "status": "active",
@@ -1387,7 +1394,8 @@
         "HRTG Sneakers",
         "Heiden Aegis"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "short_name": "Heiden Heritage"
     },
     {
       "rank": 59,
@@ -1862,7 +1870,7 @@
     {
       "rank": 80,
       "id": "the-little-things-she-needs",
-      "name": "The Little Things She Needs (TLTSN)",
+      "name": "The Little Things She Needs",
       "category": "Formal/Dress",
       "city": "Jakarta",
       "status": "active",
@@ -1881,7 +1889,8 @@
         "Sepatu TLTSN",
         "TLTSN Indonesia"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "short_name": "TLTSN"
     },
     {
       "rank": 81,
@@ -2288,7 +2297,7 @@
     {
       "rank": 100,
       "id": "dragonfly",
-      "name": "Dragonfly (Sepatu Capung)",
+      "name": "Dragonfly",
       "category": "Sneakers & Running",
       "city": "Multi-Kota",
       "status": "legacy",
@@ -2301,7 +2310,8 @@
         "Sepatu Capung",
         "Dragonfly Shoes Indonesia"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "short_name": "Dragonfly"
     }
   ]
 }

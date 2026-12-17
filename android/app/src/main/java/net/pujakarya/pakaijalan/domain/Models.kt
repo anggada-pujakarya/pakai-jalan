@@ -205,6 +205,8 @@ data class FeedSnapshot(
     val bigGuide: BigGuide = BigGuide.EMPTY,
     /** Latest monthly Top 100 re-rank (24th of each month). */
     val top100Update: Top100Update? = null,
+    /** Logos of verified brands outside the Top 100 (dropped into the Drive folder). */
+    val extraLogos: Map<String, String> = emptyMap(),
 ) {
     /** Radar "All local": Top 100 + every other verified local brand, once. */
     val radarItems: List<FeedItem> by lazy { (items + otherLocal).distinctBy { it.id } }
@@ -234,8 +236,8 @@ data class FeedSnapshot(
         brands.mapNotNull { b -> b.logoUrl?.let { b.id to it } }.toMap()
     }
 
-    /** Logo for a Top 100 brand (from brands_index.json), or null → monogram. */
-    fun logoFor(brandId: String?): String? = brandId?.let { logos[it] }
+    /** Logo for any tracked brand (from brands_index.json), or null → monogram. */
+    fun logoFor(brandId: String?): String? = brandId?.let { logos[it] ?: extraLogos[it] }
 
     companion object {
         val EMPTY = FeedSnapshot(emptyList(), emptyList(), emptyList(), emptyList(), null, SnapshotOrigin.EMPTY, null)

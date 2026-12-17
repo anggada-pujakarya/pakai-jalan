@@ -110,6 +110,14 @@ object FeedParser {
             )
         }?.sortedBy { it.rank }.orEmpty()
 
+    /** brands_index.json → logos of the verified brands outside the Top 100. */
+    fun parseExtraLogos(text: String?): Map<String, String> =
+        root(text)?.arr("extra_brands")?.mapNotNull { el ->
+            val o = el as? JsonObject ?: return@mapNotNull null
+            val url = o.str("logo_url")?.takeIf { it.startsWith("https://") } ?: return@mapNotNull null
+            (o.str("id") ?: return@mapNotNull null) to url
+        }.orEmpty().toMap()
+
     /** brands_index.json → latest monthly re-rank, if one ran. */
     fun parseTop100Update(text: String?): Top100Update? {
         val u = root(text)?.obj("top100_update") ?: return null

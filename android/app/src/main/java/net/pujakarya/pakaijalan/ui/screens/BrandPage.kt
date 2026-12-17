@@ -24,7 +24,13 @@ import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import java.time.LocalDate
+import net.pujakarya.pakaijalan.domain.UpdateSchedule
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -66,8 +72,32 @@ fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
         entry?.instagramUrl?.let { add("Instagram" to it) }
         big?.where?.forEach { add(it) }
     }.distinctBy { it.second }
-    Dialog(onDismissRequest = { vm.openBrand(null) }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+    // A card opened from here stays inside the brand page: Back (or ✕) returns to this list,
+    // and closing the page returns to wherever it was opened from (Top 100, a card, GET IT BIG).
+    var openId by rememberSaveable(brandId) { mutableStateOf<String?>(null) }
+    val opened = openId?.let { id -> snap.findItem(id) }
+    Dialog(
+        onDismissRequest = { if (openId != null) openId = null else vm.openBrand(null) },
+        properties = DialogProperties(usePlatformDefaultWidth = false),
+    ) {
         Surface(Modifier.fillMaxSize(), color = scheme.background) {
+            if (opened != null) {
+                DetailScreen(
+                    item = opened,
+                    bookmarked = opened.id in state.watchlist,
+                    today = LocalDate.now(UpdateSchedule.JAKARTA),
+                    showBack = true,
+                    tabletopHingePx = null,
+                    bottomPadding = 0.dp,
+                    onClose = { openId = null },
+                    onToggleBookmark = { vm.toggleBookmark(opened.id) },
+                    logoUrl = snap.logoFor(opened.brandId),
+                    hasLocalFix = opened.id in state.fixes,
+                    onSaveFix = { fix -> vm.saveFix(opened.id, fix) },
+                    onSuggest = vm::suggest,
+                )
+                return@Surface
+            }
             LazyColumn(
                 contentPadding = PaddingValues(16.dp),
                 verticalArrangement = Arrangement.spacedBy(10.dp),
@@ -75,7 +105,7 @@ fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
             ) {
                 item(key = "head") {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        BrandLogo(name = name, logoUrl = entry?.logoUrl, size = 56.dp)
+                        BrandLogo(name = name, logoUrl = snap.logoFor(brandId), size = 56.dp)
                         Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
                             Text(name, style = MaterialTheme.typography.titleLarge, maxLines = 2)
                             Text(
@@ -128,7 +158,7 @@ fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
                         Text("No cards yet — new drops show up here after the next update.", style = MaterialTheme.typography.bodyMedium)
                     }
                 }
-                items(cards, key = { "bp-${it.id}" }) { item -> BrandCardRow(item) { vm.openItem(item.id) } }
+                items(cards, key = { "bp-${it.id}" }) { item -> BrandCardRow(item) { openId = item.id } }
             }
         }
     }

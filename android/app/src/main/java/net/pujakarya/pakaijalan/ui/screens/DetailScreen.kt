@@ -73,6 +73,7 @@ import net.pujakarya.pakaijalan.domain.SuggestField
 import net.pujakarya.pakaijalan.domain.Suggestion
 import net.pujakarya.pakaijalan.domain.FeedItem
 import net.pujakarya.pakaijalan.ui.components.LocalBigGuide
+import net.pujakarya.pakaijalan.ui.share.ShareStoryDialog
 import net.pujakarya.pakaijalan.ui.components.LocalOpenBrand
 import net.pujakarya.pakaijalan.domain.PriceHistory
 import net.pujakarya.pakaijalan.domain.ReleaseStatus
@@ -277,6 +278,16 @@ private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?, onFix
             Icon(Icons.Filled.AddComment, contentDescription = null, modifier = Modifier.size(16.dp))
             Spacer(Modifier.width(6.dp))
             Text("Suggest info")
+        }
+        var sharing by remember(item.id) { mutableStateOf(false) }
+        OutlinedButton(onClick = { sharing = true }) {
+            Icon(Icons.Filled.Share, contentDescription = null, modifier = Modifier.size(16.dp))
+            Spacer(Modifier.width(6.dp))
+            Text("Share to Story")
+        }
+        if (sharing) {
+            val brandLine = if (item.isTop100) "${item.brandName} · Top 100 ${item.rankBadge}" else "${item.brandName} · ${item.brandCity} · local brand"
+            ShareStoryDialog(item = item, brandLine = brandLine, onDismiss = { sharing = false })
         }
     }
     TimelineRow(item, today)

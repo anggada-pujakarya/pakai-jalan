@@ -45,7 +45,9 @@ def test_logo_prefers_apple_touch_icon_then_header_logo_then_favicon_service():
 
 def test_logo_skipped_for_reseller_subpages_and_missing_sites():
     reg, bc = crawler({})
-    assert bc.fetch_logo(reg.get("jalan-sriwijaya")) is None  # gmt-tokyo.com/pages/... is a retailer page
+    b = reg.get("jalan-sriwijaya")
+    b.official_url = "https://www.gmt-tokyo.com/pages/jalansriwijaya"
+    assert bc.fetch_logo(b) is None  # gmt-tokyo.com/pages/... is a retailer page
     assert bc.fetch_logo(reg.get("onderhoud-handmade")) is None  # no website
 
 

@@ -87,6 +87,7 @@ class FeedRepository(
             extraBrands = FeedParser.parseExtraBrands(files[JsonCache.BRANDS]),
             bigGuide = BigGuide.parse(files[JsonCache.BIG_GUIDE]),
             top100Update = FeedParser.parseTop100Update(files[JsonCache.BRANDS]),
+            extraLogos = FeedParser.parseExtraLogos(files[JsonCache.BRANDS]),
             brands = FeedParser.parseBrands(files[JsonCache.BRANDS]),
             meta = FeedParser.parseMeta(files[JsonCache.META]),
             origin = origin,

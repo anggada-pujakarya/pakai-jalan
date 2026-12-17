@@ -2,4 +2,6 @@
 <!-- Downloaded app updates handed to Android's package installer -->
 <paths>
     <cache-path name="updates" path="updates/" />
+    <!-- Instagram Story cards -->
+    <cache-path name="share" path="share/" />
 </paths>

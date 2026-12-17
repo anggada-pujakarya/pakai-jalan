@@ -12,6 +12,8 @@
         <intent>
             <action android:name="android.support.customtabs.action.CustomTabsService" />
         </intent>
+        <!-- Share to Instagram Story: is Instagram installed? -->
+        <package android:name="com.instagram.android" />
         <intent>
             <action android:name="android.intent.action.VIEW" />
             <data android:scheme="https" />

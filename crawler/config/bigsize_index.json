@@ -12,63 +12,1283 @@
     "outdoor": "Outdoor, hiking & sandals"
   },
   "brands": [
-    {"id": "ortuseight", "name": "Ortuseight", "group": "athletic", "max_eu": 48, "range": "46–48 ready stock (running); 46 futsal, court, lifestyle", "buy": ["RTW"], "models": "Hyperblast 3.0 (35–48), Jogosala, Vector Bandeja, Brussels (to 46)", "price": "Rp279k–2.5jt", "where": [["ortuseight.com", "https://www.ortuseight.com/id"], ["Shopee", "https://shopee.co.id/ortuseightofficialshop"], ["Tokopedia", "https://www.tokopedia.com/ortuseightofficial"], ["topscore.id", "https://topscore.id"]], "note": "Ignore marketplace \"Ortuseight 47–48\" futsal listings: counterfeit."},
-    {"id": "kanky", "name": "Kanky", "group": "athletic", "max_eu": 48, "range": "46–48 ready stock (basketball); 46 sportstyle", "buy": ["RTW"], "models": "Dynakill basketball (39–48); EXC-01/02, Vectra, Story Fuji (to 46)", "price": "Rp239k–795k", "where": [["kanky.com", "https://www.kanky.com"], ["Shopee", "https://shopee.co.id/sepatukanky"]], "note": "Size chart in cm on each product page."},
-    {"id": "ballerbro", "name": "Ballerbro", "group": "athletic", "max_eu": 48, "range": "46–48 ready stock (Koleksi Big Size)", "buy": ["RTW"], "models": "BB5, BB1, BB Krewz, BB2, BB3 (36–48)", "price": "Rp259k–999k", "where": [["Big Size collection", "https://ballerbro.com/categories/41483/koleksi-big-size"], ["Shopee", "https://shopee.co.id/ballerbro_id"]], "note": "Site may say \"Ada Stok\" while the size shows Stok: 0 — check the size itself.", "cm": [[46, 28.5, "foot"], [46, 30.0, "insole"]]},
-    {"id": "league", "name": "League", "group": "athletic", "max_eu": 48, "range": "46 widely in stock; 47–48 on 10–13 models", "buy": ["RTW"], "models": "Vecto, Kumo 2, Fothra, Dabrok trail, Terra, Kripton", "price": "Rp175k–999k", "where": [["Size 46 collection", "https://league-world.com/en/collections/footwear-size-46"], ["All footwear", "https://league-world.com/en/collections/footwear"]], "note": "Shop-by-size stops at 46; 47–48 are in the full footwear list. Sells out often.", "cm": [[46, 30.0, "foot"], [46, 31.0, "insole"]]},
-    {"id": "ardiles", "name": "Ardiles", "group": "athletic", "max_eu": 47, "range": "46–47 ready stock (basketball); 48 on chart only", "buy": ["RTW"], "models": "Optima basketball (35–47)", "price": "Rp376k–680k", "where": [["ardiles.co.id", "https://www.ardiles.co.id"], ["Shopee", "https://shopee.co.id/ardilesofficial"]], "note": "Optima runs small: EU 47 = 29.0 cm foot.", "cm": [[46, 28.5, "foot"], [46, 29.0, "insole"], [47, 29.0, "foot"], [48, 29.5, "foot"]]},
-    {"id": "aza-wear", "name": "AZA Wear", "group": "athletic", "max_eu": 47, "range": "46–47 ready stock (basketball), sells out", "buy": ["RTW"], "models": "Fundamental 3.0, DBL Play 2.0, AD3 (36–47)", "price": "Rp498k–789k", "where": [["azawear.com", "https://azawear.com"], ["jacksonshoes.id", "https://jacksonshoes.id"]], "note": "Back-in-stock alert on the webstore."},
-    {"id": "910-nineten", "name": "910 Nineten", "group": "athletic", "max_eu": 46, "range": "46 ready stock (road & trail running)", "buy": ["RTW"], "models": "Aurorun Stride, Haze Strike/Tempo, Hiroshi, Yuza Matterhorn 2.0", "price": "Rp438k–1.99jt", "where": [["910.id", "https://910.id"], ["Shopee", "https://shopee.co.id/910sportswear"]], "note": "EU 47 not selectable on the official site."},
-    {"id": "mills", "name": "MILLS", "group": "athletic", "max_eu": 46, "range": "46 ready stock (running & sportstyle)", "buy": ["RTW"], "models": "Enermax Nanoknit, Horizon, Treximo, Echo, Specter", "price": "Rp263k–1.79jt", "where": [["mills.co.id", "https://mills.co.id"], ["Shopee", "https://shopee.co.id/mills_official"]], "note": "Generous EU 46.", "cm": [[46, 30.6, "cm"]]},
-    {"id": "specs", "name": "SPECS", "group": "athletic", "max_eu": 46, "range": "46 ready stock (futsal, football, lifestyle)", "buy": ["RTW"], "models": "Lightspeed Reborn, Illuzion 4, Velocity Pure 2, Reacto Deviant FG, 104 NX", "price": "Rp265k–1.09jt", "where": [["specs.id", "https://www.specs.id"], ["sporti.id", "https://sporti.id"]], "note": "Check sports dealers for stock per size."},
-    {"id": "spotec", "name": "Spotec", "group": "athletic", "max_eu": 46, "range": "46 ready stock; 47 on chart only", "buy": ["RTW"], "models": "Tanuki (37–46), running, badminton, basketball", "price": "Rp330k–700k", "where": [["spotec.co.id", "https://www.spotec.co.id"], ["Shopee", "https://shopee.co.id/spotecofficial"]]},
-    {"id": "fyc-footwear", "name": "FYC Footwear", "group": "athletic", "max_eu": 47, "range": "46–47 drops (big-size program since 2018)", "buy": ["RTW"], "models": "Vulcanized skate & casual (chart 34–47)", "price": "Rp395k–649k", "where": [["Sepatu ukuran besar", "https://fycfootwear.com/pages/sepatu-ukuran-besar"]], "note": "Classic/Pro/Offbeat stop at 45; big sizes come in drops."},
-    {"id": "piero", "name": "Piero", "group": "athletic", "max_eu": 46, "range": "46 now and then", "buy": ["RTW"], "models": "Jogger V54 (39–46), Royale", "price": "from ~Rp300k", "where": [["sportaways.com", "https://sportaways.com"]], "note": "Rare EU 46 restocks; watch multi-brand sports stores."},
-    {"id": "unerd-footwear", "name": "Unerd Footwear", "group": "athletic", "max_eu": 46, "range": "46 on some collabs only", "buy": ["RTW"], "models": "x Medy Renaldy (to 46), Quantum", "where": [["unerd.co.id", "https://www.unerd.co.id"]], "note": "Core line mostly stops at 45."},
-    {"id": "footstep-footwear", "name": "Footstep Footwear", "group": "leather", "max_eu": 49, "range": "46–49 ready stock (Big Size Series)", "buy": ["RTW"], "models": "Legacy, Wirken, Alaska, Hugo (45–49); Eleanor chukka (39–49)", "price": "Rp276k–600k", "where": [["Big Size Series", "https://www.footstepfootwear.com/products/934396/big-size-series"], ["Shopee", "https://shopee.co.id/footstep_footwear"]], "note": "Best mainstream ready stock for EU 48–49. Publishes width: 10.2 cm (46) to 11.5 cm (49)."},
-    {"id": "brodo", "name": "Brodo", "group": "leather", "max_eu": 47, "range": "46 across sneakers/running/futsal; 47 on some boots", "buy": ["RTW"], "models": "Calcio, Ace Neptune/Nova/Tango, VTG V.2, Krakatau 2.0, Mezzala; Ventura EZ, Signore EZ (to 47)", "price": "Rp347k–1.4jt", "where": [["bro.do", "https://www.bro.do"], ["Shopee", "https://shopee.co.id/brodoofficialstore"]], "note": "EU 46 differs by model: 29.5 cm (VTG V.2, Signore EZ) to 30.2 cm (Calcio). Wide feet: size up on Calcio.", "cm": [[46, 29.5, "cm"], [46, 30.2, "cm"]]},
-    {"id": "mario-minardi", "name": "Mario Minardi", "group": "leather", "max_eu": 50, "range": "46–47 ready stock (some); 46–50+ made to order & bespoke", "buy": ["RTW", "MTO", "BESPOKE"], "models": "Oxford, Derby, Loafers, Boots, leather sneakers; 3D-scanned bespoke", "price": "Rp1.45jt–4jt; bespoke by quote", "where": [["Bespoke", "https://mariominardi.com/bespoke"], ["Blibli", "https://www.blibli.com/merchant/mario-minardi-flagship-store/MAM-70411"]], "note": "Made to order 8–10 weeks, bespoke 12–16 weeks.", "cm": [[46, 31.0, "cm"]]},
-    {"id": "buccheri", "name": "Buccheri", "group": "leather", "max_eu": 47, "range": "46–47 ready stock (Altezza Big Size 45–47)", "buy": ["RTW"], "models": "Men's formal, loafers; Altezza Big Size", "price": "Rp549k–1.12jt", "where": [["Men", "https://buccheri.com/collections/men"]], "note": "Runs small: EU 46 = 29.2 cm, EU 47 = 29.8 cm.", "cm": [[46, 29.2, "cm"], [47, 29.8, "cm"]]},
-    {"id": "prabu-indonesia", "name": "Prabu Indonesia", "group": "leather", "max_eu": 47, "range": "46–47 ready stock (sells out)", "buy": ["RTW"], "models": "Cala 2.1 (39–47), Arjuna 2.1, Rinto, Ashtabrata", "price": "Rp749k–1.6jt", "where": [["prabu.id", "https://www.prabu.id"]], "note": "Runs big: EU 46 = 31.0 cm.", "cm": [[46, 31.0, "cm"]]},
-    {"id": "koku-footwear", "name": "Koku Footwear", "group": "leather", "max_eu": 48, "range": "46–48 pre-order / made to order", "buy": ["PO", "MTO"], "models": "Luthor, Javier, Kratos, Lennox boots; Edward, Alex", "price": "Rp1.15jt–1.59jt (+~100k big size)", "where": [["koku.co.id", "https://www.koku.co.id"], ["Shopee", "https://shopee.co.id/kokufootwear"]], "note": "Ready stock 39–45; 46 = 30.0–30.5 cm.", "cm": [[46, 30.0, "cm"]]},
-    {"id": "nappa-milano", "name": "Nappa Milano", "group": "leather", "max_eu": 46, "range": "46 ready stock / pre-order (men)", "buy": ["RTW", "PO"], "models": "Luther Penny, Damian Penny, brogue boots", "price": "Rp609k–989k", "where": [["nappamilano.id", "https://nappamilano.id"]], "note": "Loafers can be 5–6 week pre-order. Women's stop at 42."},
-    {"id": "bradleys-footwear", "name": "Bradleys Footwear", "group": "leather", "max_eu": 47, "range": "46–47 pre-order (PO Khusus)", "buy": ["PO"], "models": "Arthur, Morrison, Hoobs boots; Velior, Collins", "price": "Rp470k–699k", "where": [["Tokopedia", "https://www.tokopedia.com/bradleysofficial"]]},
-    {"id": "portee-goods", "name": "Portee Goods", "group": "leather", "max_eu": 47, "range": "46–47 now and then", "buy": ["RTW"], "models": "Mono Germany Trainer (46), derby (47)", "price": "Rp400k–1.6jt", "where": [["porteegoods.com", "https://www.porteegoods.com"]], "note": "Core catalog 38–45."},
-    {"id": "quadrun-footwear", "name": "QuadRun Footwear", "group": "jumbo", "max_eu": 52, "range": "46–50 (to 52) ready stock & pre-order", "buy": ["RTW", "PO"], "models": "Komba, Truvast, Gooze sneakers; Mover, Mooner formal; Natura boots", "price": "Rp284k–450k", "where": [["Shopee", "https://shopee.co.id/quadrun_official"], ["Tokopedia", "https://www.tokopedia.com/quadrun"]], "note": "Chart with length and width: 46 = 30.5 × 11 cm … 50 = 32.5 × 13 cm.", "cm": [[46, 30.5, "insole"], [50, 32.5, "insole"]]},
-    {"id": "mercure-footwear", "name": "Mercure Footwear", "group": "jumbo", "max_eu": 52, "range": "46–50 (to 52) ready stock & pre-order", "buy": ["RTW", "PO"], "models": "Running, school canvas, formal, sandals; insoles 44–52", "price": "Rp290k–630k", "where": [["Shopee", "https://shopee.co.id/mercure.footwear"], ["Blibli", "https://www.blibli.com/merchant/mercure-footwear/MEF-70079"]]},
-    {"id": "dakkar-projects", "name": "Dakkar Projects", "group": "jumbo", "max_eu": 52, "range": "46–50 (to 52) pre-order & ready stock", "buy": ["PO", "RTW"], "models": "Poseidon, Swift pantofel; Comby, Hooligan sneakers; Flint boots", "price": "Rp300k–430k", "where": [["Tokopedia", "https://www.tokopedia.com/dakkar-projects"]], "note": "Not Safety Jogger Dakar.", "cm": [[46, 30.5, "insole"], [48, 31.5, "insole"], [50, 32.5, "insole"]]},
-    {"id": "humm3r-footwear", "name": "Humm3r Footwear", "group": "jumbo", "max_eu": 52, "range": "46–50 (to 52) ready stock & pre-order", "buy": ["RTW", "PO"], "models": "Wagon, Qoresh, Colombus boots; Runzo sneakers; Gurkha slip-on", "price": "Rp200k–519k", "where": [["Shopee", "https://shopee.co.id/humm3rfootwearofficialstore"]], "note": "Strong in big hiking and touring boots."},
-    {"id": "venom-footwear", "name": "Venom Footwear", "group": "jumbo", "max_eu": 52, "range": "46–50 (to 52) pre-order & ready stock", "buy": ["PO", "RTW"], "models": "Levant, Bhumb sneakers; Geely slip-on; Azero, Boston boots", "price": "Rp210k–599k", "where": [["Tokopedia", "https://www.tokopedia.com/venomfootwear-287"]], "note": "Often ships as pre-order."},
-    {"id": "malkazio-bossindo", "name": "Malkazio / Bossindo", "group": "jumbo", "max_eu": 48, "range": "46–48 ready stock (men)", "buy": ["RTW"], "models": "Morgan PDH, Oxford X-01; Tamino sneakers; Baraka, Rossis sandals", "price": "Rp296k–422k", "where": [["Tokopedia", "https://www.tokopedia.com/sepatu-distromurah"]], "note": "Runs long: 46 = 31 cm, 47 = 32, 48 = 33 (sandals 1 cm shorter). Women's stop at 45.", "cm": [[46, 31.0, "cm"], [47, 32.0, "cm"], [48, 33.0, "cm"]]},
-    {"id": "biggeri", "name": "Biggeri", "group": "jumbo", "max_eu": 48, "range": "46–48 ready stock", "buy": ["RTW"], "models": "Leather flip-flops (44–47), wide slides (45–48), pantofel (44–47)", "price": "Rp135k–199k", "where": [["Shopee", "https://shopee.co.id/search?keyword=biggeri"]], "note": "Budget wide sandals up to EU 48."},
-    {"id": "wadasu-footwear", "name": "Wadasu Footwear", "group": "jumbo", "max_eu": 47, "range": "46–47 ready stock", "buy": ["RTW"], "models": "School & casual sneakers (39–47)", "price": "Rp189k–199k", "where": [["Shopee", "https://shopee.co.id/search?keyword=wadasu"]]},
-    {"id": "azcost", "name": "Azcost", "group": "jumbo", "max_eu": 48, "range": "46–48 ready stock", "buy": ["RTW"], "models": "Rambo leather safety & trekking boots (44–48)", "where": [["Tokopedia", "https://www.tokopedia.com/search?q=azcost"]]},
-    {"id": "sagara-bootmaker", "name": "Sagara Bootmaker", "group": "artisan", "max_eu": 47.5, "range": "46–47.5 made to order; split sizes", "buy": ["RTW", "MTO"], "models": "Cordmaster monkey boots, service & M-43 boots", "price": "Rp4.3jt–7.7jt", "where": [["sagarabootmaker.com", "https://sagarabootmaker.com"], ["Sizing guide", "https://sagarabootmaker.com/pages/boot-care-sizing-guide"]], "note": "4–6 months made to order. Split sizes delivered (left 47 / right 46)."},
-    {"id": "junkard-company", "name": "Junkard Company", "group": "artisan", "max_eu": 47, "range": "46–47 made to order; widths D–EEE", "buy": ["MTO"], "models": "Service boots, monkey boots, Chelsea zip", "where": [["Made to order", "https://junkardcompany.com/made-to-order/"], ["Size guide", "https://junkardcompany.com/size-guide/"]], "note": "EU 47 ≈ US 13. 3–4 months."},
-    {"id": "txture", "name": "TXTURE", "group": "artisan", "max_eu": 48, "range": "46 on chart; 47–48 custom by inquiry; widths D–EEE", "buy": ["RTW", "MTO"], "models": "Warhorse, French Brodequin, Chelsea, loafers", "where": [["Size & lasts", "https://txtureboots.com/size/"]], "note": "Clear last and girth tables (girth up to 29.8 cm at EU 46).", "cm": [[46, 29.9, "foot"]]},
-    {"id": "briselblack-bootmakers", "name": "Briselblack", "group": "artisan", "max_eu": 46, "range": "46 ready stock (The Seventh); 47+ by inquiry", "buy": ["RTW", "MTO"], "models": "The Seventh Chelsea, side-zip, jodhpur, engineer boots", "where": [["briselblack.com", "https://www.briselblack.com"]], "note": "EU 46 = UK 11 / US 12; size down 0.5 from Brannock."},
-    {"id": "onderhoud-handmade", "name": "Onderhoud Handmade", "group": "artisan", "max_eu": 46, "range": "up to 46 (lottery)", "buy": ["LOTTERY"], "models": "Boondockers, service & lineman boots", "where": [["Instagram", "https://www.instagram.com/onderhoud.handmade"]], "note": "Runs 2–3 sizes large: EU 46 fits about US 13.5–14 Brannock."},
-    {"id": "fortuna-shoes", "name": "Fortuna Shoes / Jalan Sriwijaya", "group": "artisan", "max_eu": 46, "range": "46 in catalog + custom sizes by inquiry", "buy": ["MTO"], "models": "Hand-welted oxfords, split-toes, loafers, boots", "where": [["fortunashoes.co.id", "https://fortunashoes.co.id"]], "note": "No online cart: showroom / inquiry."},
-    {"id": "renav-goods-co", "name": "Renav Goods Co.", "group": "artisan", "max_eu": 50, "range": "46–50 bespoke / custom last", "buy": ["BESPOKE", "MTO"], "models": "Service, engineer, monkey boots", "where": [["Instagram", "https://www.instagram.com/renavgoodsco"]], "note": "Good for very wide feet and EU 48–50 builds."},
-    {"id": "winson-shoemaker", "name": "Winson Shoemaker / Midas", "group": "artisan", "max_eu": 50, "range": "46–50 bespoke", "buy": ["BESPOKE", "MTO"], "models": "Bespoke oxfords & wholecuts; Midas Vanquish boots", "price": "Rp5jt–10jt+", "where": [["Links", "https://linktr.ee/winson.shoemaker"]], "note": "Lasts made to your foot. 3–4+ months."},
-    {"id": "lavio-footwear", "name": "Lavio Footwear", "group": "safety", "max_eu": 48, "range": "46–48 pre-order (10 days) & ready stock", "buy": ["PO", "RTW"], "models": "BIG SIZE JUMBO 44–48: Gradient High, Elektra, Geneva Low, Pascal", "price": "Rp265k–400k", "where": [["lavio.id", "https://www.lavio.id"]]},
-    {"id": "cheetah-safety", "name": "Cheetah Safety", "group": "safety", "max_eu": 47, "range": "46–47 (Extreme Size pre-order; stock on monotaro.id)", "buy": ["PO", "RTW"], "models": "Rebound, Revolution, Vulcan safety boots (SNI)", "price": "Rp379k–879k", "where": [["monotaro.id", "https://www.monotaro.id/k/store/safety%20shoes%20size%2047"], ["Tokopedia", "https://www.tokopedia.com/cheetah-safety-official"]]},
-    {"id": "safety-ranger", "name": "Safety Ranger", "group": "safety", "max_eu": 47, "range": "46–47 ready stock (BIG SIZE models)", "buy": ["RTW"], "models": "Bima, Nakula, Kaca, Raksasha, Hanoman", "price": "Rp413k–560k", "where": [["sr-online.id", "https://sr-online.id"]], "note": "Wider outsole."},
-    {"id": "dr-osha", "name": "Dr. OSHA", "group": "safety", "max_eu": 46, "range": "46 ready stock + 5–7 day factory PO", "buy": ["RTW", "PO"], "models": "Viper, Paradise, Elite, Commando, Arizona", "price": "Rp429k–1.12jt", "where": [["Size 46 in stock", "https://www.safetyshoe.com/product-category/low-cut/?stock_status=in_stock&filter_size=46"]]},
-    {"id": "kent-safety-shoes", "name": "Kent Safety", "group": "safety", "max_eu": 47, "range": "46–47 pre-order / B2B", "buy": ["PO"], "models": "Borneo, Java, Celebes, Papua (SNI)", "price": "Rp350k–763k", "where": [["monotaro.id", "https://www.monotaro.id/k/store/Kent%20Safety%20Shoes"]], "note": "Not U-Power Kent."},
-    {"id": "krisbow", "name": "Krisbow", "group": "safety", "max_eu": 46, "range": "46 ready stock", "buy": ["RTW"], "models": "Chronos, Orion 4in", "price": "Rp395k–701k", "where": [["ruparupa.com", "https://www.ruparupa.com/p/krisbow-ukuran-46-chronos-sepatu-pengaman-hitam.html"]], "cm": [[46, 30.5, "insole"]]},
-    {"id": "ap-boots", "name": "AP Boots", "group": "safety", "max_eu": 46, "range": "46 (AP Safety S5 only)", "buy": ["RTW"], "models": "AP Safety S5 PVC steel-toe", "price": "Rp215k–262k", "where": [["Shopee", "https://shopee.co.id/apbootsofficial"]], "note": "Farm boots stop at 43–44.", "cm": [[46, 32.5, "outsole"]]},
-    {"id": "blue-marlin-safety", "name": "Blue Marlin Safety", "group": "safety", "max_eu": 47, "range": "46–47 ready stock (Camel JUMBO SIZE)", "buy": ["RTW"], "models": "Camel, Beetle, OX", "price": "Rp260k–507k", "where": [["monotaro.id", "https://www.monotaro.id"]]},
-    {"id": "eiger-adventure", "name": "EIGER Adventure", "group": "outdoor", "max_eu": 46, "range": "46 on some men's shoes", "buy": ["RTW"], "models": "Pulse Man, Bambara, Cloudrun 2.0, Cayman, Natoas, Creek Bottom GTX (40–46)", "price": "Rp653k–2.75jt", "where": [["eigeradventure.com", "https://www.eigeradventure.com"]], "note": "All sandals stop at 45. \"Sandal Eiger 46–48\" listings are fake."},
-    {"id": "consina", "name": "Consina", "group": "outdoor", "max_eu": 46, "range": "46 (Arctic trail running)", "buy": ["RTW"], "models": "Arctic (37–46)", "price": "Rp516k–645k", "where": [["consina.com", "https://www.consina.com"]], "note": "Hiking boots and sandals stop at 44–45."},
-    {"id": "hijack-sandals", "name": "Hijack Sandals", "group": "outdoor", "max_eu": 46, "range": "46 on some models", "buy": ["RTW"], "models": "Manic, Atlas (46 = 29.5 cm), Alley Size 4", "price": "Rp334k–749k", "where": [["hijacksandals.com", "https://hijacksandals.com"]], "cm": [[46, 29.5, "cm"]]},
-    {"id": "porto-x", "name": "Porto X", "group": "outdoor", "max_eu": 46, "range": "45/46 dual size", "buy": ["RTW"], "models": "Gio clogs & sandals, Oscar, Verner slides", "price": "from Rp299k", "where": [["Tokopedia", "https://www.tokopedia.com/portox"]], "note": "Size down 1. Gio has a 16 cm wide toe box."},
-    {"id": "swallow", "name": "Swallow", "group": "outdoor", "max_eu": 48, "range": "Jumbo Size 12 (≈ EU 45–48)", "buy": ["RTW"], "models": "Classic, Onyx, Sun Swallow flip-flops", "price": "Rp23k–31k", "where": [["swallowfootwear.com", "https://www.swallowfootwear.com"]], "note": "Size 12 = 30.0–30.5 cm outsole.", "cm": [[47, 30.5, "outsole"]]}
+    {
+      "id": "ortuseight",
+      "name": "Ortuseight",
+      "group": "athletic",
+      "max_eu": 48,
+      "range": "46–48 ready stock (running); 46 futsal, court, lifestyle",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Hyperblast 3.0 (35–48), Jogosala, Vector Bandeja, Brussels (to 46)",
+      "price": "Rp279k–2.5jt",
+      "where": [
+        [
+          "ortuseight.com",
+          "https://www.ortuseight.com/id"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/ortuseightofficialshop"
+        ],
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/ortuseightofficial"
+        ],
+        [
+          "topscore.id",
+          "https://topscore.id"
+        ]
+      ],
+      "note": "Ignore marketplace \"Ortuseight 47–48\" futsal listings: counterfeit."
+    },
+    {
+      "id": "kanky",
+      "name": "Kanky",
+      "group": "athletic",
+      "max_eu": 48,
+      "range": "46–48 ready stock (basketball); 46 sportstyle",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Dynakill basketball (39–48); EXC-01/02, Vectra, Story Fuji (to 46)",
+      "price": "Rp239k–795k",
+      "where": [
+        [
+          "kanky.com",
+          "https://www.kanky.com"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/sepatukanky"
+        ]
+      ],
+      "note": "Size chart in cm on each product page."
+    },
+    {
+      "id": "ballerbro",
+      "name": "Ballerbro",
+      "group": "athletic",
+      "max_eu": 48,
+      "range": "46–48 ready stock (Koleksi Big Size)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "BB5, BB1, BB Krewz, BB2, BB3 (36–48)",
+      "price": "Rp259k–999k",
+      "where": [
+        [
+          "Big Size collection",
+          "https://ballerbro.com/categories/41483/koleksi-big-size"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/ballerbro_id"
+        ]
+      ],
+      "note": "Site may say \"Ada Stok\" while the size shows Stok: 0 — check the size itself.",
+      "cm": [
+        [
+          46,
+          28.5,
+          "foot"
+        ],
+        [
+          46,
+          30.0,
+          "insole"
+        ]
+      ]
+    },
+    {
+      "id": "league",
+      "name": "League",
+      "group": "athletic",
+      "max_eu": 48,
+      "range": "46 widely in stock; 47–48 on 10–13 models",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Vecto, Kumo 2, Fothra, Dabrok trail, Terra, Kripton",
+      "price": "Rp175k–999k",
+      "where": [
+        [
+          "Size 46 collection",
+          "https://league-world.com/en/collections/footwear-size-46"
+        ],
+        [
+          "All footwear",
+          "https://league-world.com/en/collections/footwear"
+        ]
+      ],
+      "note": "Shop-by-size stops at 46; 47–48 are in the full footwear list. Sells out often.",
+      "cm": [
+        [
+          46,
+          30.0,
+          "foot"
+        ],
+        [
+          46,
+          31.0,
+          "insole"
+        ]
+      ]
+    },
+    {
+      "id": "ardiles",
+      "name": "Ardiles",
+      "group": "athletic",
+      "max_eu": 47,
+      "range": "46–47 ready stock (basketball); 48 on chart only",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Optima basketball (35–47)",
+      "price": "Rp376k–680k",
+      "where": [
+        [
+          "ardiles.co.id",
+          "https://www.ardiles.co.id"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/ardilesofficial"
+        ]
+      ],
+      "note": "Optima runs small: EU 47 = 29.0 cm foot.",
+      "cm": [
+        [
+          46,
+          28.5,
+          "foot"
+        ],
+        [
+          46,
+          29.0,
+          "insole"
+        ],
+        [
+          47,
+          29.0,
+          "foot"
+        ],
+        [
+          48,
+          29.5,
+          "foot"
+        ]
+      ]
+    },
+    {
+      "id": "aza-wear",
+      "name": "AZA Wear",
+      "group": "athletic",
+      "max_eu": 47,
+      "range": "46–47 ready stock (basketball), sells out",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Fundamental 3.0, DBL Play 2.0, AD3 (36–47)",
+      "price": "Rp498k–789k",
+      "where": [
+        [
+          "azawear.com",
+          "https://azawear.com"
+        ],
+        [
+          "jacksonshoes.id",
+          "https://jacksonshoes.id"
+        ]
+      ],
+      "note": "Back-in-stock alert on the webstore."
+    },
+    {
+      "id": "910-nineten",
+      "name": "910 Nineten",
+      "group": "athletic",
+      "max_eu": 46,
+      "range": "46 ready stock (road & trail running)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Aurorun Stride, Haze Strike/Tempo, Hiroshi, Yuza Matterhorn 2.0",
+      "price": "Rp438k–1.99jt",
+      "where": [
+        [
+          "910.id",
+          "https://910.id"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/910sportswear"
+        ]
+      ],
+      "note": "EU 47 not selectable on the official site."
+    },
+    {
+      "id": "mills",
+      "name": "MILLS",
+      "group": "athletic",
+      "max_eu": 46,
+      "range": "46 ready stock (running & sportstyle)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Enermax Nanoknit, Horizon, Treximo, Echo, Specter",
+      "price": "Rp263k–1.79jt",
+      "where": [
+        [
+          "mills.co.id",
+          "https://mills.co.id"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/mills_official"
+        ]
+      ],
+      "note": "Generous EU 46.",
+      "cm": [
+        [
+          46,
+          30.6,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "specs",
+      "name": "SPECS",
+      "group": "athletic",
+      "max_eu": 46,
+      "range": "46 ready stock (futsal, football, lifestyle)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Lightspeed Reborn, Illuzion 4, Velocity Pure 2, Reacto Deviant FG, 104 NX",
+      "price": "Rp265k–1.09jt",
+      "where": [
+        [
+          "specs.id",
+          "https://www.specs.id"
+        ],
+        [
+          "sporti.id",
+          "https://sporti.id"
+        ]
+      ],
+      "note": "Check sports dealers for stock per size."
+    },
+    {
+      "id": "spotec",
+      "name": "Spotec",
+      "group": "athletic",
+      "max_eu": 46,
+      "range": "46 ready stock; 47 on chart only",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Tanuki (37–46), running, badminton, basketball",
+      "price": "Rp330k–700k",
+      "where": [
+        [
+          "spotec.co.id",
+          "https://www.spotec.co.id"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/spotecofficial"
+        ]
+      ]
+    },
+    {
+      "id": "fyc-footwear",
+      "name": "FYC Footwear",
+      "group": "athletic",
+      "max_eu": 47,
+      "range": "46–47 drops (big-size program since 2018)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Vulcanized skate & casual (chart 34–47)",
+      "price": "Rp395k–649k",
+      "where": [
+        [
+          "Sepatu ukuran besar",
+          "https://fycfootwear.com/pages/sepatu-ukuran-besar"
+        ]
+      ],
+      "note": "Classic/Pro/Offbeat stop at 45; big sizes come in drops."
+    },
+    {
+      "id": "piero",
+      "name": "Piero",
+      "group": "athletic",
+      "max_eu": 46,
+      "range": "46 now and then",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Jogger V54 (39–46), Royale",
+      "price": "from ~Rp300k",
+      "where": [
+        [
+          "sportaways.com",
+          "https://sportaways.com"
+        ]
+      ],
+      "note": "Rare EU 46 restocks; watch multi-brand sports stores."
+    },
+    {
+      "id": "unerd-footwear",
+      "name": "Unerd Footwear",
+      "group": "athletic",
+      "max_eu": 46,
+      "range": "46 on some collabs only",
+      "buy": [
+        "RTW"
+      ],
+      "models": "x Medy Renaldy (to 46), Quantum",
+      "where": [
+        [
+          "unerd.co.id",
+          "https://www.unerd.co.id"
+        ]
+      ],
+      "note": "Core line mostly stops at 45."
+    },
+    {
+      "id": "footstep-footwear",
+      "name": "Footstep Footwear",
+      "group": "leather",
+      "max_eu": 49,
+      "range": "46–49 ready stock (Big Size Series)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Legacy, Wirken, Alaska, Hugo (45–49); Eleanor chukka (39–49)",
+      "price": "Rp276k–600k",
+      "where": [
+        [
+          "Big Size Series",
+          "https://www.footstepfootwear.com/products/934396/big-size-series"
+        ],
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/footstepfootwear"
+        ]
+      ],
+      "note": "Best mainstream ready stock for EU 48–49. Publishes width: 10.2 cm (46) to 11.5 cm (49)."
+    },
+    {
+      "id": "brodo",
+      "name": "Brodo",
+      "group": "leather",
+      "max_eu": 47,
+      "range": "46 across sneakers/running/futsal; 47 on some boots",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Calcio, Ace Neptune/Nova/Tango, VTG V.2, Krakatau 2.0, Mezzala; Ventura EZ, Signore EZ (to 47)",
+      "price": "Rp347k–1.4jt",
+      "where": [
+        [
+          "bro.do",
+          "https://www.bro.do"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/brodoofficialstore"
+        ]
+      ],
+      "note": "EU 46 differs by model: 29.5 cm (VTG V.2, Signore EZ) to 30.2 cm (Calcio). Wide feet: size up on Calcio.",
+      "cm": [
+        [
+          46,
+          29.5,
+          "cm"
+        ],
+        [
+          46,
+          30.2,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "mario-minardi",
+      "name": "Mario Minardi",
+      "group": "leather",
+      "max_eu": 50,
+      "range": "46–47 ready stock (some); 46–50+ made to order & bespoke",
+      "buy": [
+        "RTW",
+        "MTO",
+        "BESPOKE"
+      ],
+      "models": "Oxford, Derby, Loafers, Boots, leather sneakers; 3D-scanned bespoke",
+      "price": "Rp1.45jt–4jt; bespoke by quote",
+      "where": [
+        [
+          "Bespoke",
+          "https://mariominardi.com/bespoke"
+        ],
+        [
+          "Blibli",
+          "https://www.blibli.com/merchant/mario-minardi-flagship-store/MAM-70411"
+        ]
+      ],
+      "note": "Made to order 8–10 weeks, bespoke 12–16 weeks.",
+      "cm": [
+        [
+          46,
+          31.0,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "buccheri",
+      "name": "Buccheri",
+      "group": "leather",
+      "max_eu": 47,
+      "range": "46–47 ready stock (Altezza Big Size 45–47)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Men's formal, loafers; Altezza Big Size",
+      "price": "Rp549k–1.12jt",
+      "where": [
+        [
+          "Men",
+          "https://buccheri.com/collections/men"
+        ]
+      ],
+      "note": "Runs small: EU 46 = 29.2 cm, EU 47 = 29.8 cm.",
+      "cm": [
+        [
+          46,
+          29.2,
+          "cm"
+        ],
+        [
+          47,
+          29.8,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "prabu-indonesia",
+      "name": "Prabu Indonesia",
+      "group": "leather",
+      "max_eu": 47,
+      "range": "46–47 ready stock (sells out)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Cala 2.1 (39–47), Arjuna 2.1, Rinto, Ashtabrata",
+      "price": "Rp749k–1.6jt",
+      "where": [
+        [
+          "prabu.id",
+          "https://www.prabu.id"
+        ]
+      ],
+      "note": "Runs big: EU 46 = 31.0 cm.",
+      "cm": [
+        [
+          46,
+          31.0,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "koku-footwear",
+      "name": "Koku Footwear",
+      "group": "leather",
+      "max_eu": 48,
+      "range": "46–48 pre-order / made to order",
+      "buy": [
+        "PO",
+        "MTO"
+      ],
+      "models": "Luthor, Javier, Kratos, Lennox boots; Edward, Alex",
+      "price": "Rp1.15jt–1.59jt (+~100k big size)",
+      "where": [
+        [
+          "koku.co.id",
+          "https://www.koku.co.id"
+        ],
+        [
+          "Shopee",
+          "https://shopee.co.id/kokufootwear"
+        ]
+      ],
+      "note": "Ready stock 39–45; 46 = 30.0–30.5 cm.",
+      "cm": [
+        [
+          46,
+          30.0,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "nappa-milano",
+      "name": "Nappa Milano",
+      "group": "leather",
+      "max_eu": 46,
+      "range": "46 ready stock / pre-order (men)",
+      "buy": [
+        "RTW",
+        "PO"
+      ],
+      "models": "Luther Penny, Damian Penny, brogue boots",
+      "price": "Rp609k–989k",
+      "where": [
+        [
+          "nappamilano.id",
+          "https://nappamilano.id"
+        ]
+      ],
+      "note": "Loafers can be 5–6 week pre-order. Women's stop at 42."
+    },
+    {
+      "id": "bradleys-footwear",
+      "name": "Bradleys Footwear",
+      "group": "leather",
+      "max_eu": 47,
+      "range": "46–47 pre-order (PO Khusus)",
+      "buy": [
+        "PO"
+      ],
+      "models": "Arthur, Morrison, Hoobs boots; Velior, Collins",
+      "price": "Rp470k–699k",
+      "where": [
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/bradleysofficial"
+        ]
+      ]
+    },
+    {
+      "id": "portee-goods",
+      "name": "Portee Goods",
+      "group": "leather",
+      "max_eu": 47,
+      "range": "46–47 now and then",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Mono Germany Trainer (46), derby (47)",
+      "price": "Rp400k–1.6jt",
+      "where": [
+        [
+          "porteegoods.com",
+          "https://www.porteegoods.com"
+        ]
+      ],
+      "note": "Core catalog 38–45."
+    },
+    {
+      "id": "quadrun-footwear",
+      "name": "QuadRun Footwear",
+      "group": "jumbo",
+      "max_eu": 52,
+      "range": "46–50 (to 52) ready stock & pre-order",
+      "buy": [
+        "RTW",
+        "PO"
+      ],
+      "models": "Komba, Truvast, Gooze sneakers; Mover, Mooner formal; Natura boots",
+      "price": "Rp284k–450k",
+      "where": [
+        [
+          "Shopee",
+          "https://shopee.co.id/quadrun_official"
+        ],
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/quadrun"
+        ]
+      ],
+      "note": "Chart with length and width: 46 = 30.5 × 11 cm … 50 = 32.5 × 13 cm.",
+      "cm": [
+        [
+          46,
+          30.5,
+          "insole"
+        ],
+        [
+          50,
+          32.5,
+          "insole"
+        ]
+      ]
+    },
+    {
+      "id": "mercure-footwear",
+      "name": "Mercure Footwear",
+      "group": "jumbo",
+      "max_eu": 52,
+      "range": "46–50 (to 52) ready stock & pre-order",
+      "buy": [
+        "RTW",
+        "PO"
+      ],
+      "models": "Running, school canvas, formal, sandals; insoles 44–52",
+      "price": "Rp290k–630k",
+      "where": [
+        [
+          "Shopee",
+          "https://shopee.co.id/mercure.footwear"
+        ],
+        [
+          "Blibli",
+          "https://www.blibli.com/merchant/mercure-footwear/MEF-70079"
+        ]
+      ]
+    },
+    {
+      "id": "dakkar-projects",
+      "name": "Dakkar Projects",
+      "group": "jumbo",
+      "max_eu": 52,
+      "range": "46–50 (to 52) pre-order & ready stock",
+      "buy": [
+        "PO",
+        "RTW"
+      ],
+      "models": "Poseidon, Swift pantofel; Comby, Hooligan sneakers; Flint boots",
+      "price": "Rp300k–430k",
+      "where": [
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/dakkar-projects"
+        ]
+      ],
+      "note": "Not Safety Jogger Dakar.",
+      "cm": [
+        [
+          46,
+          30.5,
+          "insole"
+        ],
+        [
+          48,
+          31.5,
+          "insole"
+        ],
+        [
+          50,
+          32.5,
+          "insole"
+        ]
+      ]
+    },
+    {
+      "id": "humm3r-footwear",
+      "name": "Humm3r Footwear",
+      "group": "jumbo",
+      "max_eu": 52,
+      "range": "46–50 (to 52) ready stock & pre-order",
+      "buy": [
+        "RTW",
+        "PO"
+      ],
+      "models": "Wagon, Qoresh, Colombus boots; Runzo sneakers; Gurkha slip-on",
+      "price": "Rp200k–519k",
+      "where": [
+        [
+          "Shopee",
+          "https://shopee.co.id/humm3rfootwearofficialstore"
+        ]
+      ],
+      "note": "Strong in big hiking and touring boots."
+    },
+    {
+      "id": "venom-footwear",
+      "name": "Venom Footwear",
+      "group": "jumbo",
+      "max_eu": 52,
+      "range": "46–50 (to 52) pre-order & ready stock",
+      "buy": [
+        "PO",
+        "RTW"
+      ],
+      "models": "Levant, Bhumb sneakers; Geely slip-on; Azero, Boston boots",
+      "price": "Rp210k–599k",
+      "where": [
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/venomfootwear-287"
+        ]
+      ],
+      "note": "Often ships as pre-order."
+    },
+    {
+      "id": "malkazio-bossindo",
+      "name": "Bossindo",
+      "group": "jumbo",
+      "max_eu": 48,
+      "range": "46–48 ready stock (men)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Morgan PDH, Oxford X-01; Tamino sneakers; Baraka, Rossis sandals",
+      "price": "Rp296k–422k",
+      "where": [
+        [
+          "Blibli",
+          "https://www.blibli.com/cari/bossindo"
+        ]
+      ],
+      "note": "Runs long: 46 = 31 cm, 47 = 32, 48 = 33 (sandals 1 cm shorter). Women's stop at 45. Also sold as Malkazio.",
+      "cm": [
+        [
+          46,
+          31.0,
+          "cm"
+        ],
+        [
+          47,
+          32.0,
+          "cm"
+        ],
+        [
+          48,
+          33.0,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "biggeri",
+      "name": "Biggeri",
+      "group": "jumbo",
+      "max_eu": 48,
+      "range": "46–48 ready stock",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Leather flip-flops (44–47), wide slides (45–48), pantofel (44–47)",
+      "price": "Rp135k–199k",
+      "where": [
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/biggeri"
+        ]
+      ],
+      "note": "Budget wide sandals up to EU 48."
+    },
+    {
+      "id": "wadasu-footwear",
+      "name": "Wadasu Footwear",
+      "group": "jumbo",
+      "max_eu": 47,
+      "range": "46–47 ready stock",
+      "buy": [
+        "RTW"
+      ],
+      "models": "School & casual sneakers (39–47)",
+      "price": "Rp189k–199k",
+      "where": [
+        [
+          "Shopee",
+          "https://shopee.co.id/search?keyword=wadasu"
+        ]
+      ]
+    },
+    {
+      "id": "azcost",
+      "name": "Azcost",
+      "group": "jumbo",
+      "max_eu": 48,
+      "range": "46–48 ready stock",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Rambo leather safety & trekking boots (44–48)",
+      "where": [
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/search?q=azcost"
+        ]
+      ]
+    },
+    {
+      "id": "sagara-bootmaker",
+      "name": "Sagara Bootmaker",
+      "group": "artisan",
+      "max_eu": 47.5,
+      "range": "46–47.5 made to order; split sizes",
+      "buy": [
+        "RTW",
+        "MTO"
+      ],
+      "models": "Cordmaster monkey boots, service & M-43 boots",
+      "price": "Rp4.3jt–7.7jt",
+      "where": [
+        [
+          "sagarabootmaker.com",
+          "https://sagarabootmaker.com"
+        ],
+        [
+          "Sizing guide",
+          "https://sagarabootmaker.com/pages/boot-care-sizing-guide"
+        ]
+      ],
+      "note": "4–6 months made to order. Split sizes delivered (left 47 / right 46)."
+    },
+    {
+      "id": "junkard-company",
+      "name": "Junkard Company",
+      "group": "artisan",
+      "max_eu": 47,
+      "range": "46–47 made to order; widths D–EEE",
+      "buy": [
+        "MTO"
+      ],
+      "models": "Service boots, monkey boots, Chelsea zip",
+      "where": [
+        [
+          "Made to order",
+          "https://junkardcompany.com/made-to-order/"
+        ],
+        [
+          "Size guide",
+          "https://junkardcompany.com/size-guide/"
+        ]
+      ],
+      "note": "EU 47 ≈ US 13. 3–4 months."
+    },
+    {
+      "id": "txture",
+      "name": "TXTURE",
+      "group": "artisan",
+      "max_eu": 48,
+      "range": "46 on chart; 47–48 custom by inquiry; widths D–EEE",
+      "buy": [
+        "RTW",
+        "MTO"
+      ],
+      "models": "Warhorse, French Brodequin, Chelsea, loafers",
+      "where": [
+        [
+          "Size & lasts",
+          "https://txtureboots.com/size/"
+        ]
+      ],
+      "note": "Clear last and girth tables (girth up to 29.8 cm at EU 46).",
+      "cm": [
+        [
+          46,
+          29.9,
+          "foot"
+        ]
+      ]
+    },
+    {
+      "id": "briselblack-bootmakers",
+      "name": "Briselblack",
+      "group": "artisan",
+      "max_eu": 46,
+      "range": "46 ready stock (The Seventh); 47+ by inquiry",
+      "buy": [
+        "RTW",
+        "MTO"
+      ],
+      "models": "The Seventh Chelsea, side-zip, jodhpur, engineer boots",
+      "where": [
+        [
+          "briselblack.com",
+          "https://www.briselblack.com"
+        ]
+      ],
+      "note": "EU 46 = UK 11 / US 12; size down 0.5 from Brannock."
+    },
+    {
+      "id": "onderhoud-handmade",
+      "name": "Onderhoud Handmade",
+      "group": "artisan",
+      "max_eu": 46,
+      "range": "up to 46 (lottery)",
+      "buy": [
+        "LOTTERY"
+      ],
+      "models": "Boondockers, service & lineman boots",
+      "where": [
+        [
+          "Instagram",
+          "https://www.instagram.com/onderhoud.handmade"
+        ]
+      ],
+      "note": "Runs 2–3 sizes large: EU 46 fits about US 13.5–14 Brannock."
+    },
+    {
+      "id": "jalan-sriwijaya",
+      "name": "Jalan Sriwijaya",
+      "group": "artisan",
+      "max_eu": 46,
+      "range": "46 in catalog + custom sizes by inquiry",
+      "buy": [
+        "MTO"
+      ],
+      "models": "Hand-welted oxfords, split-toes, loafers, boots",
+      "where": [
+        [
+          "fortunashoes.co.id",
+          "https://fortunashoes.co.id"
+        ]
+      ],
+      "note": "No online cart: showroom / inquiry."
+    },
+    {
+      "id": "renav-goods-co",
+      "name": "Renav Goods Co.",
+      "group": "artisan",
+      "max_eu": 50,
+      "range": "46–50 bespoke / custom last",
+      "buy": [
+        "BESPOKE",
+        "MTO"
+      ],
+      "models": "Service, engineer, monkey boots",
+      "where": [
+        [
+          "Instagram",
+          "https://www.instagram.com/renavgoodsco"
+        ]
+      ],
+      "note": "Good for very wide feet and EU 48–50 builds."
+    },
+    {
+      "id": "winson-shoemaker",
+      "name": "Winson Shoemaker",
+      "group": "artisan",
+      "max_eu": 50,
+      "range": "46–50 bespoke",
+      "buy": [
+        "BESPOKE",
+        "MTO"
+      ],
+      "models": "Bespoke oxfords & wholecuts; Midas Vanquish boots",
+      "price": "Rp5jt–10jt+",
+      "where": [
+        [
+          "Links",
+          "https://linktr.ee/winson.shoemaker"
+        ]
+      ],
+      "note": "Lasts made to your foot. 3–4+ months. Also makes Midas boots."
+    },
+    {
+      "id": "lavio-footwear",
+      "name": "Lavio Footwear",
+      "group": "safety",
+      "max_eu": 48,
+      "range": "46–48 pre-order (10 days) & ready stock",
+      "buy": [
+        "PO",
+        "RTW"
+      ],
+      "models": "BIG SIZE JUMBO 44–48: Gradient High, Elektra, Geneva Low, Pascal",
+      "price": "Rp265k–400k",
+      "where": [
+        [
+          "lavio.id",
+          "https://www.lavio.id"
+        ]
+      ]
+    },
+    {
+      "id": "cheetah-safety",
+      "name": "Cheetah Safety",
+      "group": "safety",
+      "max_eu": 47,
+      "range": "46–47 (Extreme Size pre-order; stock on monotaro.id)",
+      "buy": [
+        "PO",
+        "RTW"
+      ],
+      "models": "Rebound, Revolution, Vulcan safety boots (SNI)",
+      "price": "Rp379k–879k",
+      "where": [
+        [
+          "monotaro.id",
+          "https://www.monotaro.id/k/store/safety%20shoes%20size%2047"
+        ],
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/cheetah-safety-official"
+        ]
+      ]
+    },
+    {
+      "id": "safety-ranger",
+      "name": "Safety Ranger",
+      "group": "safety",
+      "max_eu": 47,
+      "range": "46–47 ready stock (BIG SIZE models)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Bima, Nakula, Kaca, Raksasha, Hanoman",
+      "price": "Rp413k–560k",
+      "where": [
+        [
+          "sr-online.id",
+          "https://sr-online.id"
+        ]
+      ],
+      "note": "Wider outsole."
+    },
+    {
+      "id": "dr-osha",
+      "name": "Dr. OSHA",
+      "group": "safety",
+      "max_eu": 46,
+      "range": "46 ready stock + 5–7 day factory PO",
+      "buy": [
+        "RTW",
+        "PO"
+      ],
+      "models": "Viper, Paradise, Elite, Commando, Arizona",
+      "price": "Rp429k–1.12jt",
+      "where": [
+        [
+          "Size 46 in stock",
+          "https://www.safetyshoe.com/product-category/low-cut/?stock_status=in_stock&filter_size=46"
+        ]
+      ]
+    },
+    {
+      "id": "kent-safety-shoes",
+      "name": "Kent Safety",
+      "group": "safety",
+      "max_eu": 47,
+      "range": "46–47 pre-order / B2B",
+      "buy": [
+        "PO"
+      ],
+      "models": "Borneo, Java, Celebes, Papua (SNI)",
+      "price": "Rp350k–763k",
+      "where": [
+        [
+          "monotaro.id",
+          "https://www.monotaro.id/k/store/Kent%20Safety%20Shoes"
+        ]
+      ],
+      "note": "Not U-Power Kent."
+    },
+    {
+      "id": "krisbow",
+      "name": "Krisbow",
+      "group": "safety",
+      "max_eu": 46,
+      "range": "46 ready stock",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Chronos, Orion 4in",
+      "price": "Rp395k–701k",
+      "where": [
+        [
+          "ruparupa.com",
+          "https://www.ruparupa.com/p/krisbow-ukuran-46-chronos-sepatu-pengaman-hitam.html"
+        ]
+      ],
+      "cm": [
+        [
+          46,
+          30.5,
+          "insole"
+        ]
+      ]
+    },
+    {
+      "id": "ap-boots",
+      "name": "AP Boots",
+      "group": "safety",
+      "max_eu": 46,
+      "range": "46 (AP Safety S5 only)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "AP Safety S5 PVC steel-toe",
+      "price": "Rp215k–262k",
+      "where": [
+        [
+          "Shopee",
+          "https://shopee.co.id/apbootsofficial"
+        ]
+      ],
+      "note": "Farm boots stop at 43–44.",
+      "cm": [
+        [
+          46,
+          32.5,
+          "outsole"
+        ]
+      ]
+    },
+    {
+      "id": "blue-marlin-safety",
+      "name": "Blue Marlin Safety",
+      "group": "safety",
+      "max_eu": 47,
+      "range": "46–47 ready stock (Camel JUMBO SIZE)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Camel, Beetle, OX",
+      "price": "Rp260k–507k",
+      "where": [
+        [
+          "monotaro.id",
+          "https://www.monotaro.id"
+        ]
+      ]
+    },
+    {
+      "id": "eiger-adventure",
+      "name": "EIGER Adventure",
+      "group": "outdoor",
+      "max_eu": 46,
+      "range": "46 on some men's shoes",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Pulse Man, Bambara, Cloudrun 2.0, Cayman, Natoas, Creek Bottom GTX (40–46)",
+      "price": "Rp653k–2.75jt",
+      "where": [
+        [
+          "eigeradventure.com",
+          "https://www.eigeradventure.com"
+        ]
+      ],
+      "note": "All sandals stop at 45. \"Sandal Eiger 46–48\" listings are fake."
+    },
+    {
+      "id": "consina",
+      "name": "Consina",
+      "group": "outdoor",
+      "max_eu": 46,
+      "range": "46 (Arctic trail running)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Arctic (37–46)",
+      "price": "Rp516k–645k",
+      "where": [
+        [
+          "consina.com",
+          "https://www.consina.com"
+        ]
+      ],
+      "note": "Hiking boots and sandals stop at 44–45."
+    },
+    {
+      "id": "hijack-sandals",
+      "name": "Hijack Sandals",
+      "group": "outdoor",
+      "max_eu": 46,
+      "range": "46 on some models",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Manic, Atlas (46 = 29.5 cm), Alley Size 4",
+      "price": "Rp334k–749k",
+      "where": [
+        [
+          "hijacksandals.com",
+          "https://hijacksandals.com"
+        ]
+      ],
+      "cm": [
+        [
+          46,
+          29.5,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "porto-x",
+      "name": "Porto X",
+      "group": "outdoor",
+      "max_eu": 46,
+      "range": "45/46 dual size",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Gio clogs & sandals, Oscar, Verner slides",
+      "price": "from Rp299k",
+      "where": [
+        [
+          "Tokopedia",
+          "https://www.tokopedia.com/portox"
+        ]
+      ],
+      "note": "Size down 1. Gio has a 16 cm wide toe box."
+    },
+    {
+      "id": "swallow",
+      "name": "Swallow",
+      "group": "outdoor",
+      "max_eu": 48,
+      "range": "Jumbo Size 12 (≈ EU 45–48)",
+      "buy": [
+        "RTW"
+      ],
+      "models": "Classic, Onyx, Sun Swallow flip-flops",
+      "price": "Rp23k–31k",
+      "where": [
+        [
+          "swallowfootwear.com",
+          "https://www.swallowfootwear.com"
+        ]
+      ],
+      "note": "Size 12 = 30.0–30.5 cm outsole.",
+      "cm": [
+        [
+          47,
+          30.5,
+          "outsole"
+        ]
+      ]
+    }
   ],
   "capped_at_45": {
     "note": "Local brands that stop at EU 45 (or below): not big sizes, even if a listing says 46+.",
-    "brands": ["ventela", "sepatu-compass", "aerostreet", "patrobas", "geoff-max", "pijakbumi", "kodachi", "ando", "declan-studios", "arei-outdoor-gear", "rubtrack", "petrova", "neckermann", "camou", "carvil", "gazzani", "ardifeel", "eastmountside"],
-    "exceptions": {"sepatu-compass": "Size guide says choose 1 size down: Compass EU 45 fits most EU 46 feet.", "rubtrack": "Chart lists 46 (29.3 cm) but product pages stop at 45.", "aerostreet": "EU 46 only on past collabs."}
+    "brands": [
+      "ventela",
+      "sepatu-compass",
+      "aerostreet",
+      "patrobas",
+      "geoff-max",
+      "pijakbumi",
+      "kodachi",
+      "ando",
+      "declan-studios",
+      "arei-outdoor-gear",
+      "rubtrack",
+      "petrova",
+      "neckermann",
+      "camou",
+      "carvil",
+      "gazzani",
+      "ardifeel",
+      "eastmountside"
+    ],
+    "exceptions": {
+      "sepatu-compass": "Size guide says choose 1 size down: Compass EU 45 fits most EU 46 feet.",
+      "rubtrack": "Chart lists 46 (29.3 cm) but product pages stop at 45.",
+      "aerostreet": "EU 46 only on past collabs."
+    }
   },
   "warnings": [
     "Marketplace listings stuffed with \"46 47 48\" are often fakes (Ventela 47, Eiger 47, Ortuseight 48, \"model Brodo 47–50\"). Buy from official stores.",

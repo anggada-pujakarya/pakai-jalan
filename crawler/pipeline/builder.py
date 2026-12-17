@@ -359,7 +359,7 @@ def build_brands_index(registry, items: list[dict], generated_at: str, logos: di
         })
     # verified brands outside the Top 100 (Other Local): for the app's brand picker (Spotted, suggestions)
     extra = [{"id": b.id, "name": b.short_name, "city": b.city, "category": b.category, "official_url": b.official_url,
-              "discovered": b.origin == "article_verified_local"}
+              "discovered": b.origin == "article_verified_local", "logo_url": logo_url_for(b.id, manifest)}
              for b in sorted(registry.extra, key=lambda b: b.short_name.lower())]
     out = {"schema_version": SCHEMA_VERSION, "generated_at": generated_at, "count": len(brands), "brands": brands,
            "extra_brands": extra}

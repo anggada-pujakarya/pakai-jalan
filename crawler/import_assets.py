@@ -55,7 +55,9 @@ def parse_folder_listing(html: str) -> list[tuple[str, str]]:
 
 def scan_drive_folder() -> list[str]:
     """Picks up logos dropped into the shared Drive folder (no config edit needed). A file named
-    after a Top 100 brand becomes that brand's logo; a file not seen before replaces the old one."""
+    after any tracked brand (Top 100, verified or discovered; its name, short name, id, an alias, or
+    a distinctive first word like "Wander" or "Bossindo") becomes that brand's logo; a file not seen
+    before replaces the old one."""
     import re
 
     cfg = load_json(BRAND_LOGOS_FILE, {}) or {}
@@ -73,14 +75,26 @@ def scan_drive_folder() -> list[str]:
     if not files:
         return []
     reg = Registry()
+    try:
+        from discovered import DiscoveredBrands
+        reg.add(DiscoveredBrands().raws())
+    except Exception:  # noqa: BLE001
+        pass
 
     def key(s: str) -> str:
         return re.sub(r"[^a-z0-9]", "", s.lower())
 
-    by_name = {}
-    for b in reg.top100:
-        for k in (b.name, b.short_name, b.id):
-            by_name[key(k)] = b.id
+    by_name: dict[str, str] = {}
+    first_words: dict[str, set[str]] = {}
+    for b in reg.all_brands():
+        for k in [b.name, b.short_name, b.id, *b.alias_keywords]:
+            by_name.setdefault(key(k), b.id)
+        w = key(b.name.split()[0]) if b.name.split() else ""
+        if len(w) >= 5:
+            first_words.setdefault(w, set()).add(b.id)
+    for w, ids in first_words.items():  # "Wander.png" -> WANDER .etc, when no other brand starts with it
+        if len(ids) == 1:
+            by_name.setdefault(w, next(iter(ids)))
     logos = cfg.setdefault("logos", {})
     history = set(cfg.get("seen_file_ids") or []) | {v["drive_file_id"] for v in logos.values()}
     changes = []
