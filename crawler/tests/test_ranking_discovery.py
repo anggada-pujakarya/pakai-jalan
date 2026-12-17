@@ -67,3 +67,19 @@ def test_rerank_needs_two_sources_for_newcomers():
     act.observe([_item(newcomer.id, "only", ["https://one.id/a"])], [], "2026-12-17")
     doc = rerank(reg.all_brands(), act, "2026-12-24")
     assert newcomer.id not in doc["ranks"]
+
+
+def test_price_history_points():
+    from catalog import CatalogMemory
+    mem = CatalogMemory(os.path.join(tempfile.mkdtemp(), "c.json"))
+    url = "https://shop.id/products/runner-x"
+    from catalog import product_key
+    key = product_key(url, "")
+    mem.observe("b", key, name="Runner X", price=500000)
+    mem.today = "2026-12-20"
+    mem.observe("b", key, price=505000)          # < 3 %: no new point
+    mem.today = "2026-12-21"
+    mem.observe("b", key, price=400000)          # drop
+    ph = mem.price_history("b", url)
+    assert [p[1] for p in ph] == [500000, 400000]
+    assert ph[-1][0] == "2026-12-21"

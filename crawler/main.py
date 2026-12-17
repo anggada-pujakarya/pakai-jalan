@@ -698,6 +698,10 @@ class Crawler:
         items = assets.apply_overrides(items)
         items = self.finish_items(items)
         items = self.check_photos(items)
+        for it in items:  # price history from store memory (official store cards)
+            ph = self.catalog.price_history(it.get("brand_id"), it.get("official_url"))
+            if ph:
+                it["price_history"] = ph
         generated = now_utc_iso()
         prev_news = load_json(os.path.join(DATA_DIR, "brand_news.json"), {}) or {}
         news_doc = event_builder.build(

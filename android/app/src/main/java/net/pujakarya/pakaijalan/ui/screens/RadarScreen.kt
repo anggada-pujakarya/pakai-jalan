@@ -26,6 +26,7 @@ import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.material.icons.filled.SearchOff
 import androidx.compose.material3.Badge
+import androidx.compose.material.icons.filled.NotificationsActive
 import androidx.compose.material3.BadgedBox
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -167,6 +168,21 @@ fun RadarScreen(
                                 }
                             }
                             DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+                                DropdownMenuItem(
+                                    text = {
+                                        Text(
+                                            "Updates: ${state.controls.updatesLeft}/3 left today (resets 09:00) · auto 07:00 & 19:00",
+                                            style = MaterialTheme.typography.bodySmall,
+                                        )
+                                    },
+                                    onClick = { menu = false },
+                                    enabled = false,
+                                )
+                                DropdownMenuItem(
+                                    text = { Text("Size alerts" + if (state.controls.alerts.isActive) " · on" else "") },
+                                    leadingIcon = { Icon(Icons.Filled.NotificationsActive, contentDescription = null) },
+                                    onClick = { menu = false; vm.showAlerts(true) },
+                                )
                                 DropdownMenuItem(
                                     text = { Text("Sync log") },
                                     leadingIcon = { Icon(Icons.Filled.History, contentDescription = null) },

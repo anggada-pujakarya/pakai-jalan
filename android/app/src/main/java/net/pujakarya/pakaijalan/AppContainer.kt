@@ -4,6 +4,7 @@ import android.content.Context
 import java.io.File
 import java.util.concurrent.TimeUnit
 import net.pujakarya.pakaijalan.data.FeedRepository
+import net.pujakarya.pakaijalan.data.local.AlertStore
 import net.pujakarya.pakaijalan.data.local.JsonCache
 import net.pujakarya.pakaijalan.data.local.LocalFixStore
 import net.pujakarya.pakaijalan.data.local.SuggestionStore
@@ -63,4 +64,5 @@ class AppContainer(context: Context) {
     val syncLog = SyncLogStore(appContext)
     val suggestions = SuggestionStore(appContext)
     val updates = UpdateManager(appContext, httpClient)
+    val alertStore = AlertStore(appContext)
 }

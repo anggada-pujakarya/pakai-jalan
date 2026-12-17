@@ -22,6 +22,7 @@ RELEASE_WINDOW_DAYS = 60    # a store product stays a "new release" this long af
 PROMO_WINDOW_DAYS = 14      # price changes / sales that started this recently are PROMO cards
 OLD_INDEX_DAYS = 30         # a "new" URL whose store date is older than this is an old product, re-indexed
 PRICE_CHANGE_MIN = 0.03     # ignore rounding noise below 3 %
+PRICE_HISTORY_POINTS = 12   # price points kept per product
 MAX_ITEMS_PER_BRAND = 900
 FORGET_AFTER_DAYS = 200
 
@@ -143,11 +144,19 @@ class CatalogMemory:
                 it.pop("q", None)
             elif appeared_now:
                 it["q"] = 1  # new URL not fetched yet: fetch it on a later run
-            # price history
+            # price history: "ph" = [[date, price], ...], a point each time the price moves >= 3 %
             if price:
                 old_p = it.get("p")
+                ph = it.setdefault("ph", [])
+                if not ph:
+                    ph.append([it.get("f") or self.today if not old_p else self.today, old_p or price])
                 if old_p and abs(price - old_p) / old_p >= PRICE_CHANGE_MIN:
                     it["pp"], it["pc"] = old_p, self.today
+                    if ph[-1][0] == self.today:
+                        ph[-1][1] = price
+                    else:
+                        ph.append([self.today, price])
+                    del ph[:-PRICE_HISTORY_POINTS]
                 it["p"] = price
             price_note = price_kind = None
             if it.get("pc") and (days_ago(it["pc"]) or 99) <= PROMO_WINDOW_DAYS and it.get("pp") and it.get("p"):
@@ -167,6 +176,14 @@ class CatalogMemory:
                 else:
                     it.pop("o", None)
             return Observation(it.get("f"), appeared_now, price_note, price_kind, sale_started, lastmod_changed)
+
+    def price_history(self, brand_id: str, url: str | None) -> list[list] | None:
+        """[[date, price], ...] for a store product (by its page URL), oldest first; None if unknown."""
+        if not url:
+            return None
+        it = ((self.brands.get(brand_id) or {}).get("items") or {}).get(product_key(url, ""))
+        ph = (it or {}).get("ph")
+        return [list(p) for p in ph] if ph else None
 
     def touch(self, brand_id: str, key: str) -> None:
         """Seen again (without reading the page): keep it from being forgotten."""

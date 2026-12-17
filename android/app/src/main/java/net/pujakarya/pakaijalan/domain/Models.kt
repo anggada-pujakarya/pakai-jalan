@@ -116,6 +116,8 @@ data class FeedItem(
     val tag: ItemTag = if (status == ReleaseStatus.RUMOR) ItemTag.RUMOR else ItemTag.RELEASED,
     val sizesSource: String? = null,
     val releaseSource: String? = null,
+    /** Store price points (date, rupiah), oldest first — from the crawler's store memory. */
+    val priceHistory: List<Pair<String, Long>> = emptyList(),
     val otherScore: Double = 0.0,
     val confidence: Confidence = Confidence.SINGLE_SOURCE,
     /** "Price dropped: Rp 599.000 → Rp 449.000 (−25%)", "Bundle: beli 2 gratis 1", ... */

@@ -28,6 +28,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import java.time.LocalDate
 import net.pujakarya.pakaijalan.domain.FeedItem
+import net.pujakarya.pakaijalan.domain.PriceHistory
 import net.pujakarya.pakaijalan.ui.theme.LocalAccents
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -106,6 +107,13 @@ fun ReleaseCard(
                 HotScorePill(item.metrics.hotScore)
                 ArticlesPill(item.metrics.articleCount)
                 item.sizesAvailable?.let { SizePill(it) }
+                PriceHistory.dropFromPeak(item)?.let { pct ->
+                    Pill(
+                        if (PriceHistory.atLowest(item)) "▼$pct% · LOWEST" else "▼$pct%",
+                        accents.hotContainer,
+                        accents.hot,
+                    )
+                }
             }
             if (item.materials.isNotEmpty()) {
                 FlowRow(

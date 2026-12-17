@@ -34,6 +34,9 @@ import net.pujakarya.pakaijalan.domain.SyncReport
 import net.pujakarya.pakaijalan.domain.RadarFilters
 import net.pujakarya.pakaijalan.domain.SortOrder
 import net.pujakarya.pakaijalan.domain.StatusFilter
+import net.pujakarya.pakaijalan.domain.SizeAlertSettings
+import net.pujakarya.pakaijalan.domain.SnapshotOrigin
+import net.pujakarya.pakaijalan.data.local.AlertStore
 import net.pujakarya.pakaijalan.domain.RadarScope
 import retrofit2.HttpException
 
@@ -76,6 +79,12 @@ data class UiControls(
     val bigMin: Int = 45,
     val bigSort: SortOrder = SortOrder.HOT,
     val bigMode: BigMode = BigMode.CARDS,
+    val alerts: SizeAlertSettings = SizeAlertSettings(),
+    val alertsOpen: Boolean = false,
+    /** Manual updates left today (3 a day, reset 09:00 Jakarta). */
+    val updatesLeft: Int = 3,
+    /** Brand page open (brand id). */
+    val brandPageId: String? = null,
     /** Foot length for "My size" (cm). */
     val footCm: Double = 30.0,
     val update: UpdateUi = UpdateUi.Hidden,
@@ -108,6 +117,7 @@ class MainViewModel(
     private val syncLogStore: SyncLogStore,
     private val suggestionStore: SuggestionStore,
     private val updates: UpdateManager,
+    private val alertStore: AlertStore,
 ) : ViewModel() {
 
     private val controls = MutableStateFlow(UiControls(syncLog = syncLogStore.load()))
@@ -126,10 +136,11 @@ class MainViewModel(
     fun onAppForeground() {
         if (session.onForeground(System.currentTimeMillis())) {
             controls.update {
-                UiControls(syncLog = it.syncLog, updateAvailable = it.updateAvailable, sharedText = it.sharedText)
+                UiControls(syncLog = syncLogStore.load(), updateAvailable = it.updateAvailable, sharedText = it.sharedText)
             }
-            refresh(auto = true)
         }
+        // no update on open: data comes from the 07:00 / 19:00 automatic updates (or the 3 manual ones a day)
+        controls.update { it.copy(syncLog = syncLogStore.load()) }
     }
 
     val state: StateFlow<UiState> =
@@ -143,9 +154,12 @@ class MainViewModel(
     init {
         viewModelScope.launch {
             repository.loadLocal()
-            refresh(auto = true)
+            // the very first launch has only the bundled snapshot: one free update
+            if (repository.snapshot.value.origin != SnapshotOrigin.CACHE && syncLogStore.load().isEmpty()) refresh(auto = true)
             quietUpdateCheck()
         }
+        viewModelScope.launch { alertStore.settings.collect { s -> controls.update { it.copy(alerts = s) } } }
+        viewModelScope.launch { alertStore.updatesLeft.collect { n -> controls.update { it.copy(updatesLeft = n) } } }
     }
 
     // ------------------------------------------------------------------ app updates
@@ -217,6 +231,15 @@ class MainViewModel(
         if (controls.value.isRefreshing) return
         controls.update { it.copy(isRefreshing = true) }
         viewModelScope.launch {
+            if (!auto && !alertStore.tryUseUpdate()) {
+                controls.update {
+                    it.copy(
+                        isRefreshing = false,
+                        message = "You've used today's 3 updates — more at 09:00. Automatic updates run at 07:00 and 19:00.",
+                    )
+                }
+                return@launch
+            }
             val before = repository.snapshot.value
             val result = repository.refresh()
             val error = result.exceptionOrNull()
@@ -314,6 +337,25 @@ class MainViewModel(
 
     fun closeDetail() = controls.update { it.copy(selectedItemId = null) }
 
+    // ------------------------------------------------------------------ size alerts
+    fun saveAlerts(s: SizeAlertSettings) {
+        viewModelScope.launch {
+            // cards already in the feed don't alert: only new ones from now on
+            alertStore.markSeen(repository.snapshot.value.radarItems.map { it.id })
+            alertStore.save(s)
+        }
+    }
+
+    fun showAlerts(show: Boolean) = controls.update { it.copy(alertsOpen = show) }
+
+    // ------------------------------------------------------------------ brand pages
+    fun openBrand(brandId: String?) = controls.update { it.copy(brandPageId = brandId) }
+
+    /** From a notification or a brand page: open one card on Radar. */
+    fun openItem(itemId: String) = controls.update {
+        it.copy(tab = AppTab.RADAR, brandPageId = null, selectedItemId = itemId)
+    }
+
     fun toggleBookmark(itemId: String) {
         viewModelScope.launch { watchlistStore.toggle(itemId) }
     }
@@ -324,7 +366,7 @@ class MainViewModel(
                 val app = this[ViewModelProvider.AndroidViewModelFactory.APPLICATION_KEY] as PakaiJalanApplication
                 MainViewModel(
                     app.container.repository, app.container.watchlist, app.container.fixes, app.container.syncLog,
-                    app.container.suggestions, app.container.updates,
+                    app.container.suggestions, app.container.updates, app.container.alertStore,
                 )
             }
         }

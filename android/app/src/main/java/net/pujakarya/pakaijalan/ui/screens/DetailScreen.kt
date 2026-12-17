@@ -73,6 +73,8 @@ import net.pujakarya.pakaijalan.domain.SuggestField
 import net.pujakarya.pakaijalan.domain.Suggestion
 import net.pujakarya.pakaijalan.domain.FeedItem
 import net.pujakarya.pakaijalan.ui.components.LocalBigGuide
+import net.pujakarya.pakaijalan.ui.components.LocalOpenBrand
+import net.pujakarya.pakaijalan.domain.PriceHistory
 import net.pujakarya.pakaijalan.domain.ReleaseStatus
 import net.pujakarya.pakaijalan.domain.SourceLink
 import net.pujakarya.pakaijalan.ui.components.BrandBadge
@@ -283,6 +285,10 @@ private fun DetailBody(item: FeedItem, today: LocalDate, logoUrl: String?, onFix
     }
     ScoreBreakdown(item)
     SpecsGrid(item)
+    val openBrand = LocalOpenBrand.current
+    OutlinedButton(onClick = { openBrand(item.brandId) }, modifier = Modifier.fillMaxWidth()) {
+        Text("About ${item.brandName}: links, big sizes & all cards")
+    }
     if (!item.officialUrl.isNullOrBlank()) {
         FilledTonalButton(onClick = { Links.open(context, item.officialUrl) }, modifier = Modifier.fillMaxWidth()) {
             Icon(Icons.Filled.OpenInNew, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -407,6 +413,14 @@ private fun SpecsGrid(item: FeedItem) {
         // GET IT BIG: how big this brand really goes (owner's big-size index)
         val big = guide.brand(item.brandId)
         val bigNote = guide.cardNote(item.brandId)
+        if (item.priceHistory.size >= 2) {
+            val low = PriceHistory.lowest(item)
+            Text(
+                "Price history: " + item.priceHistory.joinToString(" → ") { (day, v) -> "${PriceHistory.rupiah(v)} (${day.drop(5)})" } +
+                    (low?.let { " · lowest seen ${PriceHistory.rupiah(it)}" } ?: ""),
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
         if (bigNote != null) {
             Text(
                 listOfNotNull("Big sizes: $bigNote", big?.note).joinToString(" — "),

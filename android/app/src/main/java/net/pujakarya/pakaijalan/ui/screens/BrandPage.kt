@@ -1,0 +1,153 @@
+package net.pujakarya.pakaijalan.ui.screens
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material3.AssistChip
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedCard
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import net.pujakarya.pakaijalan.domain.BigFit
+import net.pujakarya.pakaijalan.domain.FeedFilters
+import net.pujakarya.pakaijalan.domain.FeedItem
+import net.pujakarya.pakaijalan.domain.PriceHistory
+import net.pujakarya.pakaijalan.domain.SortOrder
+import net.pujakarya.pakaijalan.ui.MainViewModel
+import net.pujakarya.pakaijalan.ui.UiState
+import net.pujakarya.pakaijalan.ui.components.BrandLogo
+import net.pujakarya.pakaijalan.ui.components.Pill
+import net.pujakarya.pakaijalan.ui.theme.LocalAccents
+import net.pujakarya.pakaijalan.ui.theme.MonoSmall
+import net.pujakarya.pakaijalan.util.Links
+
+/** One brand on one page: who they are, links, how big they go, and every card we track. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
+    val snap = state.snapshot
+    val context = LocalContext.current
+    val accents = LocalAccents.current
+    val scheme = MaterialTheme.colorScheme
+    val entry = snap.brands.firstOrNull { it.id == brandId }
+    val cards = remember(snap.radarItems, brandId) {
+        FeedFilters.sort(snap.radarItems.filter { it.brandId == brandId }, SortOrder.NEWEST)
+    }
+    val news = remember(snap.events, snap.deals, brandId) { (snap.events + snap.deals).filter { it.brandId == brandId } }
+    val name = entry?.name ?: snap.brandName(brandId) ?: cards.firstOrNull()?.brandName ?: brandId
+    val city = entry?.city ?: cards.firstOrNull()?.brandCity
+    val big = snap.bigGuide.brand(brandId)
+    val links = buildList {
+        entry?.officialUrl?.let { add("Website" to it) }
+        entry?.instagramUrl?.let { add("Instagram" to it) }
+        big?.where?.forEach { add(it) }
+    }.distinctBy { it.second }
+    Dialog(onDismissRequest = { vm.openBrand(null) }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+        Surface(Modifier.fillMaxSize(), color = scheme.background) {
+            LazyColumn(
+                contentPadding = PaddingValues(16.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.fillMaxSize(),
+            ) {
+                item(key = "head") {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        BrandLogo(name = name, logoUrl = entry?.logoUrl, size = 56.dp)
+                        Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
+                            Text(name, style = MaterialTheme.typography.titleLarge, maxLines = 2)
+                            Text(
+                                listOfNotNull(city, entry?.category).joinToString(" · "),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = scheme.onSurfaceVariant,
+                            )
+                        }
+                        IconButton(onClick = { vm.openBrand(null) }) { Icon(Icons.Filled.Close, contentDescription = "Close") }
+                    }
+                }
+                item(key = "pills") {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        if (entry != null) {
+                            Pill("TOP 100 #${entry.rank}", scheme.primary, scheme.onPrimary)
+                            if (entry.newInTop100) Pill("NEW IN TOP 100", accents.hotContainer, accents.hot)
+                        } else {
+                            Pill("VERIFIED LOCAL", accents.confirmedContainer, accents.confirmed)
+                        }
+                        Pill("${cards.size} CARDS", scheme.surfaceVariant, scheme.onSurfaceVariant)
+                        if (news.isNotEmpty()) Pill("${news.size} EVENTS & DEALS", scheme.surfaceVariant, scheme.onSurfaceVariant)
+                        big?.let { Pill("UP TO ${it.maxLabel}", accents.hotContainer, accents.hot) }
+                    }
+                }
+                big?.let { b ->
+                    item(key = "big") {
+                        Surface(shape = RoundedCornerShape(16.dp), color = scheme.surfaceContainer, modifier = Modifier.fillMaxWidth()) {
+                            Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                                Text("Big sizes", style = MaterialTheme.typography.titleSmall)
+                                Text("${b.range} · ${b.buy.joinToString(" / ") { BigFit.buyLabel(it) }}", style = MaterialTheme.typography.bodySmall)
+                                b.note?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = scheme.onSurfaceVariant) }
+                            }
+                        }
+                    }
+                }
+                if (links.isNotEmpty()) {
+                    item(key = "links") {
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            links.forEach { (label, url) -> AssistChip(onClick = { Links.open(context, url) }, label = { Text(label, maxLines = 1) }) }
+                        }
+                    }
+                }
+                item(key = "radar") {
+                    FilledTonalButton(onClick = { vm.openBrand(null); vm.showBrand(brandId) }, modifier = Modifier.fillMaxWidth()) {
+                        Text("Open on Radar (releases, promos & events)")
+                    }
+                }
+                if (cards.isEmpty()) {
+                    item(key = "none") {
+                        Text("No cards yet — new drops show up here after the next update.", style = MaterialTheme.typography.bodyMedium)
+                    }
+                }
+                items(cards, key = { "bp-${it.id}" }) { item -> BrandCardRow(item) { vm.openItem(item.id) } }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun BrandCardRow(item: FeedItem, onOpen: () -> Unit) {
+    val scheme = MaterialTheme.colorScheme
+    val accents = LocalAccents.current
+    OutlinedCard(shape = RoundedCornerShape(14.dp), modifier = Modifier.fillMaxWidth().clickable(onClick = onOpen)) {
+        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text("[${item.tag.label}] ${item.headline}", style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                (item.releaseDate ?: item.rumorDate)?.let { Text(it, style = MonoSmall, color = scheme.onSurfaceVariant) }
+                item.priceIdr?.let { Text(it, style = MonoSmall, color = scheme.onSurfaceVariant) }
+                item.sizesAvailable?.let { Text(it, style = MonoSmall, color = scheme.onSurfaceVariant) }
+                PriceHistory.dropFromPeak(item)?.let { Pill("▼$it%", accents.hotContainer, accents.hot) }
+            }
+        }
+    }
+}

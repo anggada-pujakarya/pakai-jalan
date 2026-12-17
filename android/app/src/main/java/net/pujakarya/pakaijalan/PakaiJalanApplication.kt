@@ -12,6 +12,8 @@ class PakaiJalanApplication : Application(), ImageLoaderFactory {
     override fun onCreate() {
         super.onCreate()
         container = AppContainer(this)
+        // automatic updates at 07:00 and 19:00 Jakarta time (no update on app open)
+        net.pujakarya.pakaijalan.data.sync.SyncScheduler.ensure(this)
     }
 
     override fun newImageLoader(): ImageLoader =

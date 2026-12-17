@@ -59,8 +59,12 @@ class MainActivity : ComponentActivity() {
         handleShare(intent)
     }
 
-    /** Text/link shared from another app → the Spotted dialog. */
+    /** Text/link shared from another app → the Spotted dialog; a size-alert notification → that card. */
     private fun handleShare(intent: Intent?) {
+        intent?.getStringExtra(net.pujakarya.pakaijalan.data.sync.SizeAlertNotifier.EXTRA_ITEM)?.let { id ->
+            viewModel.openItem(id)
+            intent.removeExtra(net.pujakarya.pakaijalan.data.sync.SizeAlertNotifier.EXTRA_ITEM)
+        }
         if (intent?.action == Intent.ACTION_SEND && intent.type?.startsWith("text/") == true) {
             val text = listOfNotNull(intent.getStringExtra(Intent.EXTRA_SUBJECT), intent.getStringExtra(Intent.EXTRA_TEXT))
                 .joinToString(" ")

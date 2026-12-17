@@ -199,6 +199,12 @@ object FeedParser {
             headline = o.str("headline") ?: model,
             tag = ItemTag.from(o.str("tag"), status),
             sizesSource = o.str("sizes_source"),
+            priceHistory = o.arr("price_history")?.mapNotNull { p ->
+                val a = p as? JsonArray ?: return@mapNotNull null
+                val d = (a.getOrNull(0) as? JsonPrimitive)?.content ?: return@mapNotNull null
+                val v = (a.getOrNull(1) as? JsonPrimitive)?.content?.toLongOrNull() ?: return@mapNotNull null
+                d to v
+            }.orEmpty(),
             releaseSource = o.str("release_source"),
             otherScore = o.double("other_score") ?: 0.0,
             confidence = Confidence.from(o.str("confidence") ?: if (sources.any { it.isOfficial }) "CONFIRMED" else null),

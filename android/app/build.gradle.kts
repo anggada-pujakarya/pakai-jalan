@@ -109,6 +109,8 @@ dependencies {
     implementation("androidx.window:window:1.3.0")
 
     implementation("androidx.datastore:datastore-preferences:1.1.1")
+    // automatic updates at 07:00 / 19:00 + size alerts
+    implementation("androidx.work:work-runtime-ktx:2.10.0")
     implementation("androidx.browser:browser:1.8.0")
 
     implementation("com.squareup.retrofit2:retrofit:2.11.0")

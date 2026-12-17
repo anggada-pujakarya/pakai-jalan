@@ -71,15 +71,17 @@ fun GetItBigScreen(
                         guide = state.snapshot.bigGuide,
                         bottomPadding = bottomPadding,
                         hasCards = { it in withCards },
-                        onCards = vm::showBrand,
+                        onCards = vm::openBrand,
                     )
                     BigMode.MY_SIZE -> MySizePanel(
                         guide = state.snapshot.bigGuide,
                         footCm = state.controls.footCm,
                         onFoot = vm::setFootCm,
+                        alerts = state.controls.alerts,
+                        onAlert = { cm -> vm.saveAlerts(state.controls.alerts.copy(enabled = true, cm = state.controls.alerts.cm + cm)) },
                         bottomPadding = bottomPadding,
                         hasCards = { it in withCards },
-                        onCards = vm::showBrand,
+                        onCards = vm::openBrand,
                     )
                     BigMode.CARDS -> PullToRefreshBox(
                     isRefreshing = state.controls.isRefreshing,

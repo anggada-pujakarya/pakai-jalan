@@ -49,6 +49,9 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import java.time.LocalDate
 import net.pujakarya.pakaijalan.domain.FoldInfo
 import net.pujakarya.pakaijalan.ui.components.LocalBigGuide
+import net.pujakarya.pakaijalan.ui.components.LocalOpenBrand
+import net.pujakarya.pakaijalan.ui.components.SizeAlertsDialog
+import net.pujakarya.pakaijalan.ui.screens.BrandPage
 import net.pujakarya.pakaijalan.ui.screens.DirectoryScreen
 import net.pujakarya.pakaijalan.ui.screens.GetItBigScreen
 import net.pujakarya.pakaijalan.ui.screens.OtherLocalScreen
@@ -125,6 +128,14 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
                 }
             }
         }
+        state.controls.brandPageId?.let { id -> BrandPage(brandId = id, state = state, vm = viewModel) }
+        if (state.controls.alertsOpen) {
+            SizeAlertsDialog(
+                current = state.controls.alerts,
+                onSave = viewModel::saveAlerts,
+                onDismiss = { viewModel.showAlerts(false) },
+            )
+        }
         state.controls.sharedText?.let { shared ->
             SpottedDialog(
                 sharedText = shared,
@@ -154,7 +165,7 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
 
 @Composable
 private fun TabContent(state: UiState, vm: MainViewModel, layout: AdaptiveLayout, bottomPadding: Dp, today: LocalDate) {
-    CompositionLocalProvider(LocalBigGuide provides state.snapshot.bigGuide) {
+    CompositionLocalProvider(LocalBigGuide provides state.snapshot.bigGuide, LocalOpenBrand provides vm::openBrand) {
         TabBody(state, vm, layout, bottomPadding, today)
     }
 }

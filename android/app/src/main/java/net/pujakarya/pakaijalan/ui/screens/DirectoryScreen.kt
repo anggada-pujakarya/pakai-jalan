@@ -121,7 +121,7 @@ fun DirectoryScreen(state: UiState, vm: MainViewModel, bottomPadding: Dp) {
                 }
             }
             items(brands, key = { "brand-${it.id}" }) { brand ->
-                BrandCard(brand = brand, updates = updates[brand.id].orEmpty(), onOpen = { vm.showBrand(brand.id) })
+                BrandCard(brand = brand, updates = updates[brand.id].orEmpty(), onOpen = { vm.openBrand(brand.id) })
             }
         }
     }
@@ -173,7 +173,7 @@ private fun DirectoryFilters(state: UiState, vm: MainViewModel, count: Int) {
                 )
             }
         }
-        Text("$count brands · tap a brand to see its releases, promos & events", style = MonoSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("$count brands · tap a brand for its page: links, big sizes & every card", style = MonoSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
 

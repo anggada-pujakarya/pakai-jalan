@@ -42,6 +42,7 @@ import kotlin.math.roundToInt
 import net.pujakarya.pakaijalan.domain.BigFit
 import net.pujakarya.pakaijalan.domain.BigGuide
 import net.pujakarya.pakaijalan.domain.GuideBrand
+import net.pujakarya.pakaijalan.domain.SizeAlertSettings
 import net.pujakarya.pakaijalan.ui.BigMode
 import net.pujakarya.pakaijalan.ui.theme.LocalAccents
 import net.pujakarya.pakaijalan.ui.theme.MonoSmall
@@ -114,6 +115,8 @@ fun MySizePanel(
     guide: BigGuide,
     footCm: Double,
     onFoot: (Double) -> Unit,
+    alerts: SizeAlertSettings,
+    onAlert: (Double) -> Unit,
     bottomPadding: Dp,
     hasCards: (String) -> Boolean,
     onCards: (String) -> Unit,
@@ -143,6 +146,11 @@ fun MySizePanel(
                     )
                     Text("Measure heel to longest toe, standing, in the evening.", style = MonoSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    if (alerts.enabled && footCm in alerts.cm) {
+                        Text("Size alert on for ${cmText(footCm)} cm", style = MonoSmall, color = LocalAccents.current.confirmed)
+                    } else {
+                        TextButton(onClick = { onAlert(footCm) }) { Text("Alert me about new drops for ${cmText(footCm)} cm") }
+                    }
                 }
             }
         }
@@ -203,7 +211,7 @@ private fun GuideBrandCard(b: GuideBrand, suggestion: String?, hasCards: Boolean
                 }
             }
             if (hasCards) {
-                TextButton(onClick = onCards) { Text("See its cards on Radar") }
+                TextButton(onClick = onCards) { Text("Brand page & cards") }
             }
         }
     }
