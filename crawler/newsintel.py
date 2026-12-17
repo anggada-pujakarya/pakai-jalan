@@ -135,6 +135,65 @@ EVENT_TYPES: list[tuple[str, str, re.Pattern]] = [
         r"\b(fun\s*run|run\s+club|lari\s+bersama|community\s+run|meet\s*(?:and|&|n)\s*greet|workshop|coaching\s+clinic|"
         r"turnamen|tournament|kompetisi|fun\s+walk|gathering|komunitas\s+\w+\s+(?:gelar|adakan))\b", re.I)),
 ]
+# ---- sports: races / fun runs a local brand organises or sponsors; leagues & tournaments it equips
+SPORT_EVENT_RX = re.compile(
+    r"\b(fun\s*run|marathon|maraton|half\s+marathon|trail\s+run\w*|ultra\s*trail|lomba\s+lari|race|\d{1,2}\s?k\s+run|"
+    r"\d{1,2}\s?k\b|run\s+20\d\d|liga|league|turnamen|tournament|kejuaraan|championship|piala|\bcup\b|kompetisi|"
+    r"\bdbl\b|\bibl\b|pro\s+futsal\s+league|\bpfl\b|porprov|\bpon\b|sea\s+games|o2sn|popnas)\b", re.I)
+SPORT_ROLE_RX = re.compile(
+    r"\b(gelar|menggelar|digelar|selenggarakan|menyelenggarakan|diselenggarakan|adakan|mengadakan|sponsor\w*|"
+    r"mensponsori|official\s+(?:partner|sponsor|apparel|footwear|kit|outfitter|ball)|mitra\s+resmi|"
+    r"(?:apparel|sepatu|jersey|kit|seragam|outfitter)\s+resmi|kit\s+partner|presented\s+by|powered\s+by|"
+    r"(?:dukung|mendukung)\s+(?:penuh\s+)?(?:tim|liga|turnamen|ajang|event))\b", re.I)
+# ---- brand news that names no shoe: shown under Events as "Brand news"
+BRAND_NEWS_RX = re.compile(
+    r"\b(kolaborasi|berkolaborasi|collab\w*|ulang\s+tahun|anniversary|hut\s+ke|\d{1,3}\s+tahun\s+berkarya|"
+    r"penghargaan|award|raih|ekspor|export|go\s+international|pasar\s+(?:global|internasional)|ekspansi|"
+    r"buka\s+cabang|cabang\s+baru|gerai\s+baru|toko\s+baru|store\s+baru|flagship|grand\s+opening|"
+    r"brand\s+ambassador|duta\s+merek|rebranding|logo\s+baru|investasi|pendanaan|funding)\b", re.I)
+NEGATIVE_NEWS_RX = re.compile(
+    r"\b(gugat\w*|sengketa|kasus|pailit|pkpu|polisi|tersangka|penipuan|palsu|kw|tiruan|bangkrut|phk|tutup\s+permanen)\b", re.I)
+
+
+def sports_event(title: str, body: str) -> bool:
+    lead = f"{title}. {(body or '')[:1500]}"
+    return bool(SPORT_EVENT_RX.search(title) and SPORT_ROLE_RX.search(lead)) or bool(
+        SPORT_EVENT_RX.search(lead) and SPORT_ROLE_RX.search(title))
+
+
+def brand_news_type(title: str, body: str) -> tuple[str, str] | None:
+    """Event type for brand-level news without a specific shoe, or None."""
+    if NEGATIVE_NEWS_RX.search(title):
+        return None
+    if sports_event(title, body):
+        return ("SPORTS", "Race / league")
+    et = event_type(title)
+    if et:
+        return et
+    if BRAND_NEWS_RX.search(title):
+        return ("BRAND_NEWS", "Brand news")
+    return None
+
+
+# ---- big multi-brand festivals: one card per edition listing every local footwear brand there
+FESTIVALS: list[tuple[str, str, re.Pattern]] = [
+    ("jsd", "Jakarta Sneakers Day", re.compile(r"\b(jakarta\s+sneakers?\s+day|\bjsd\b)", re.I)),
+    ("uss", "USS (Urban Sneaker Society)", re.compile(r"\b(urban\s+sneaker\s+society|\buss\s*20\d\d|uss\s+festival)\b", re.I)),
+    ("brightspot", "Brightspot Market", re.compile(r"\bbrightspot\b", re.I)),
+    ("jakcloth", "Jakcloth", re.compile(r"\bjakcloth\b", re.I)),
+    ("jfw", "Jakarta Fashion Week", re.compile(r"\b(jakarta\s+fashion\s+week|\bjfw\s*20\d\d)\b", re.I)),
+    ("inacraft", "INACRAFT", re.compile(r"\binacraft\b", re.I)),
+    ("kickfest", "Kickfest", re.compile(r"\bkickfest\b", re.I)),
+]
+
+
+def festival_of(title: str) -> tuple[str, str] | None:
+    for code, name, rx in FESTIVALS:
+        if rx.search(title or ""):
+            return code, name
+    return None
+
+
 EVENT_VERBS = re.compile(r"\b(gelar|menggelar|digelar|hadir\s+di|berlangsung|adakan|mengadakan|selenggarakan|diselenggarakan|"
                          r"resmikan|meresmikan|buka|membuka|umumkan|perkenalkan|ajak|hosted|held)\b", re.I)
 DEAL_CONTEXT = re.compile(r"\b(akhir\s+tahun|end\s+of\s+season|year[\s-]end|cabang|gerai|toko|store|outlet|mall|plaza|"
@@ -187,6 +246,8 @@ def classify_article(title: str, body: str, has_model: bool) -> str:
         launch = re.search(r"\b(rilis|luncur\w*|launch\w*|terbaru|new\s+release)\b", title, re.I)
         return "product" if (has_model and launch) else "deal"
     et = title_event or (event_type(lead) if EVENT_VERBS.search(lead) else None)
+    if sports_event(title, body):
+        return "event"
     if et and et[0] in ("LAUNCH_EVENT", "POPUP", "EXHIBITION", "STORE_OPENING", "COMMUNITY", "AMBASSADOR"):
         # "Ortuseight luncurkan Jogosala" is a product; "Ortuseight gelar launching event Jogosala di PIM" is an event
         if not (has_model and not event_type(title) and et[0] != "LAUNCH_EVENT"):
@@ -344,6 +405,7 @@ class EventSighting:
     end: str | None = None
     places: list[str] = field(default_factory=list)
     featured: list[str] = field(default_factory=list)
+    brands: list[str] = field(default_factory=list)  # festivals: local footwear brands taking part
     partners: list[str] = field(default_factory=list)
     deal: str | None = None
     prices: list[str] = field(default_factory=list)

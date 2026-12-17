@@ -42,8 +42,8 @@ from catalog import CatalogMemory  # noqa: E402
 from discovered import DiscoveredBrands  # noqa: E402
 from ranking import BrandActivity, load_ranking  # noqa: E402
 from newsintel import (  # noqa: E402
-    EventSighting, SourceTiers, classify_article, domain, event_dates, event_type, featured_products,
-    is_bundle_title, is_junk_model, locations, partners, promo_details,
+    EventSighting, SourceTiers, brand_news_type, classify_article, domain, event_dates, event_type, featured_products,
+    festival_of, is_bundle_title, is_junk_model, locations, partners, promo_details, sports_event,
 )
 from pipeline import events as event_builder  # noqa: E402
 from vision import ShoeVision  # noqa: E402
@@ -431,8 +431,12 @@ class Crawler:
         desc = (getattr(art, "description", "") or "") if art is not None else ""
         if not body:
             body = f"{it.description} {desc}".strip()
-        verdict = self.verifier.check_article(title, body)
         published = (getattr(art, "published", None) if art is not None else None) or it.published
+        fest = festival_of(title)
+        if fest:
+            images = list(getattr(art, "images", []) or []) if art is not None else []
+            self.note_festival(fest, it, url or it.gn_url, title, body, published, images)
+        verdict = self.verifier.check_article(title, body)
         if verdict.route == "reject":
             self._reject(verdict.reason)
             return None
@@ -489,12 +493,21 @@ class Crawler:
             model = None
         images = list(getattr(art, "images", []) or []) if art is not None else []
         kind = classify_article(title, body, has_model=bool(model))
+        news_type = None
+        if verdict.brand is not None and (verdict.brand_news or (kind == "product" and not model)):
+            # brand-level news with no specific shoe (race it sponsors, new store, collab, anniversary...) → Events
+            news_type = brand_news_type(title, body)
+            if news_type:
+                kind = "event"
+            elif verdict.brand_news:
+                self._reject("no footwear context")
+                return None
         if kind in ("event", "deal") and verdict.brand is None:
             self._reject(f"{kind} by an unverified brand")
             return None
         if kind in ("event", "deal"):
             self.record_event(kind, it, src_url, tier, published, title, body, brand_id, brand_name, is_top,
-                              prefix, names, images)
+                              prefix, names, images, etype=news_type)
             # a launch event that names a real shoe also makes (or supports) that shoe's card
             if not (model and kind == "event" and status == "CONFIRMED_RELEASE"):
                 return None
@@ -572,9 +585,11 @@ class Crawler:
 
     def record_event(self, kind: str, it, url: str, tier: str, published: str | None, title: str, body: str,
                      brand_id: str, brand_name: str, is_top: bool, prefix: str, names: list[str],
-                     images: list[str], spotted: bool = False) -> None:
+                     images: list[str], spotted: bool = False, etype: tuple[str, str] | None = None) -> None:
         text = f"{title}. {body[:4000]}"
-        et = event_type(title) or event_type(text) or (("SALE", "Sale") if kind == "deal" else ("NEWS", "Brand event"))
+        if etype is None and kind == "event" and sports_event(title, body):
+            etype = ("SPORTS", "Race / league")
+        et = etype or event_type(title) or event_type(text) or (("SALE", "Sale") if kind == "deal" else ("NEWS", "Brand event"))
         if kind == "deal":
             et = ("SALE", "Sale")
         year = int((published or today_jakarta().isoformat())[:4])
@@ -599,6 +614,38 @@ class Crawler:
             images=self.miner.pick_images(images), spotted=spotted,
         ))
         self.health.inc(f"news.{kind}s")
+
+    def note_festival(self, fest: tuple[str, str], it, url: str, title: str, body: str, published: str | None,
+                      images: list[str]) -> None:
+        """JSD, USS, Brightspot...: one event card per edition listing every local footwear brand that takes part,
+        with its dates and city (merged across articles and crawls)."""
+        tier = self.tiers.tier(url or it.publisher_url or it.publisher)
+        if tier == "blocked":
+            return
+        text = f"{title}. {body[:12000]}"
+        seen: list[str] = []
+        top = False
+        for mt in self.matcher.mentions(text, context_text=text + " sepatu"):
+            if mt.kind == "blocked":
+                continue
+            b = self.registry.get(mt.brand_id)
+            if b is not None and b.short_name not in seen:
+                seen.append(b.short_name)
+                top = top or b.is_top_100
+        if not seen:
+            self._reject("festival without local footwear brands")
+            return
+        year = int((published or today_jakarta().isoformat())[:4])
+        label, start, end = event_dates(text, year)
+        edition = (start or published or today_jakarta().isoformat())[:4]
+        code, name = fest
+        self.events.append(EventSighting(
+            kind="event", brand_id=f"festival-{code}-{edition}", brand_name=f"{name} {edition}", is_top_100=top,
+            title=title, url=url, publisher=(it.publisher if it is not None else domain(url)) or domain(url),
+            published=published, tier=tier, type_code="FESTIVAL", type_label="Festival", date_label=label,
+            start=start, end=end, places=locations(text), brands=seen, images=self.miner.pick_images(images),
+        ))
+        self.health.inc("news.festivals")
 
     def _reject(self, reason: str) -> None:
         key = re.sub(r":.*$", "", reason)

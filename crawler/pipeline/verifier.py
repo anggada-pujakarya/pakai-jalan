@@ -6,6 +6,7 @@ from dataclasses import dataclass
 
 from common import contains_term, sentences
 from registry import Brand, BrandMatcher, Registry
+from newsintel import brand_news_type
 from textmine import TextMiner
 
 NAME = r"([A-Z][\w&'’\.\-]*(?:\s+[A-Z0-9][\w&'’\.\-]*){0,2})"
@@ -42,6 +43,7 @@ class Verdict:
     unknown_name: str | None = None
     reason: str = ""
     evidence: str = ""
+    brand_news: bool = False  # brand-level news / sports event without footwear words (goes to Events)
 
 
 class Verifier:
@@ -82,6 +84,13 @@ class Verifier:
             if prim.kind == "blocked":
                 return Verdict("reject", reason=f"blocklisted primary brand: {prim.brand_id}")
             if not self.miner.is_footwear_text(text):
+                # a tracked local footwear brand in the headline + a race/league, store opening, collab... → Events
+                in_title_news = any(m.brand_id == prim.brand_id for m in self.matcher.mentions(title, context_text=text))
+                brand = self.registry.get(prim.brand_id)
+                if in_title_news and brand is not None and brand_news_type(title, body):
+                    v = self._route(brand, f"brand news '{prim.text}'")
+                    v.brand_news = True
+                    return v
                 return Verdict("reject", reason="no footwear context")
             in_title = any(m.brand_id == prim.brand_id for m in self.matcher.mentions(title, context_text=text))
             if not in_title:

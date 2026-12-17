@@ -50,6 +50,15 @@ DISCOVERY_QUERIES = [
     # the big local sneaker events: every brand that drops there
     ('("Jakarta Sneakers Day" OR "Urban Sneaker Society" OR "USS 2026" OR "Jakarta Fashion Week" OR Brightspot) '
      '(sepatu OR sneakers OR footwear) lokal when:45d', "discovery_event"),
+    # sports: races a local brand organises/sponsors, leagues & tournaments it equips
+    ('("brand lokal" OR "sepatu lokal" OR "apparel lokal" OR "brand olahraga lokal") '
+     '("fun run" OR marathon OR "lomba lari" OR liga OR turnamen OR "sponsor resmi" OR "official partner" OR "apparel resmi") '
+     'when:45d', "discovery_sports"),
+    ('(Ortuseight OR Specs OR "910 Nineten" OR Mills OR Kanky OR "League sepatu" OR Ardiles OR "AZA" OR Piero OR Spotec) '
+     '(liga OR turnamen OR "fun run" OR marathon OR "sponsor resmi" OR "official partner" OR kejuaraan) when:60d',
+     "discovery_sports_brands"),
+    ('(Jakcloth OR Kickfest OR INACRAFT OR "Jakarta Sneakers Day" OR "Urban Sneaker Society" OR Brightspot) '
+     '(brand OR tenant OR jenama) when:60d', "discovery_festival"),
     # big sizes (GET IT BIG)
     ('("sepatu big size" OR "ukuran jumbo" OR "ukuran besar") (lokal OR Bandung) (rilis OR koleksi OR terbaru) when:60d',
      "discovery_bigsize"),

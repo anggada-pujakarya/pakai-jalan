@@ -56,6 +56,15 @@ class StoreProduct:
     new_arrival: bool = False
     fetched: bool = True
 CURRENCY_BY_DOMAIN = {"gmt-tokyo.com": "JPY"}
+# a new product the store sells as pre-order / coming soon → RUMOR until it's released
+PREORDER_TITLE_RX = re.compile(r"(\bpre[\s-]?order\b|\[\s*PO\s*\]|\(PO\)|^PO\b|\bopen\s+po\b|\bcoming\s+soon\b|"
+                               r"\bsegera\s+(?:hadir|rilis)\b|\bpre[\s-]?launch\b|\blaunching\s+soon\b)", re.I)
+PREORDER_TAG_RX = re.compile(r"\b(pre[\s-]?order|preorder|coming[\s-]soon|upcoming|pre[\s-]?launch)\b", re.I)
+
+
+def is_preorder(p: "StoreProduct") -> bool:
+    return bool(PREORDER_TITLE_RX.search(p.title or "") or PREORDER_TAG_RX.search(p.extra_cat_text or "")
+                or PREORDER_TITLE_RX.search((p.text or "")[:240]))
 
 
 def _with_params(url: str, **params) -> str:
@@ -261,6 +270,16 @@ class BrandCrawler:
             if not p.fetched:
                 continue
             release = obs.is_release or (p.new_arrival and obs.first_seen is None)
+            # pre-order / coming soon: RUMOR while it lasts; when the label goes away it's released
+            mem = ((self.catalog.brands.get(brand.id) or {}).get("items") or {}).get(key)
+            po = is_preorder(p)
+            rumor = False
+            if mem is not None:
+                if po and (release or mem.get("po")):
+                    mem["po"] = 1
+                    rumor = True
+                elif not po and mem.pop("po", None):
+                    release = True  # pre-order is over: now it's a release
             note, kind = None, None
             if obs.price_note:
                 note, kind = obs.price_note, obs.price_kind
@@ -278,6 +297,9 @@ class BrandCrawler:
                 release = False  # a bundle is a deal, not a new shoe
             if not release and not note:
                 continue
+            if rumor:
+                out.append(self._product_candidate(brand, p, obs.first_seen or self.today, False, None, None, rumor=True))
+                continue
             first = (obs.first_seen or self.today) if release else None
             out.append(self._product_candidate(brand, p, first, release, note, kind))
         if products and self.catalog is not None:
@@ -285,11 +307,13 @@ class BrandCrawler:
         return out
 
     def _product_candidate(self, brand: Brand, p: StoreProduct, first_seen: str | None, release: bool,
-                           note: str | None, kind: str | None) -> Candidate:
+                           note: str | None, kind: str | None, rumor: bool = False) -> Candidate:
+        title = PREORDER_TITLE_RX.sub(" ", p.title).strip(" -|·:") or p.title  # "[PO] Luthor Boots" → "Luthor Boots"
         c = self._make(
-            brand, title=p.title, url=p.url or brand.official_url, published=first_seen, text=p.text,
+            brand, title=title, url=p.url or brand.official_url, published=first_seen, text=p.text,
             images=p.images, sizes=p.sizes, price=p.price, extra_cat_text=p.extra_cat_text, promo=bool(note),
-            release_date=first_seen if release else None, status="CONFIRMED_RELEASE",
+            release_date=first_seen if release else None, status="RUMOR" if rumor else "CONFIRMED_RELEASE",
+            release_display="Pre-order / coming soon in the official store" if rumor else None,
         )
         c.promo_note, c.promo_kind = note, kind
         c.store_release = release

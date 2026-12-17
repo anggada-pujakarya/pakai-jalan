@@ -145,6 +145,7 @@ fun MySizePanel(
             Surface(shape = RoundedCornerShape(18.dp), color = MaterialTheme.colorScheme.surfaceContainer) {
                 Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text("My foot is ${cmText(footCm)} cm", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+                    FootScale(footCm = footCm)
                     Slider(
                         value = footCm.toFloat(),
                         onValueChange = { onFoot((it * 2).roundToInt() / 2.0) },

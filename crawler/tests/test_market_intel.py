@@ -244,3 +244,21 @@ def test_merged_deal_keeps_the_biggest_discount(monkeypatch):
     b.deal = "Up to 10% off, cashback Rp 500.000, voucher"
     doc = event_builder.build([a, b], {})
     assert doc["deals"][0]["bullets"][0] == "Deal: Up to 50% off, cashback Rp 500.000"
+
+
+def test_sports_brand_news_and_festivals():
+    from newsintel import brand_news_type, classify_article, festival_of
+    assert brand_news_type("910 Nineten Gelar 910 Run 2026 di GBK", "")[0] == "SPORTS"
+    assert brand_news_type("Ortuseight Jadi Sponsor Resmi Pro Futsal League 2026", "")[0] == "SPORTS"
+    assert brand_news_type("Brodo Rayakan Ulang Tahun ke-16", "")[0] == "BRAND_NEWS"
+    assert brand_news_type("Kasus Sepatu Palsu Compass", "") is None
+    assert classify_article("Specs Jadi Apparel Resmi Liga Futsal Nusantara", "", has_model=False) == "event"
+    assert festival_of("Jakarta Sneakers Day 2027 Hadirkan 200 Brand Lokal")[0] == "jsd"
+    assert festival_of("Ventela Rilis Seri Baru") is None
+
+
+def test_preorder_detection():
+    from sources.brand_crawler import StoreProduct, is_preorder
+    assert is_preorder(StoreProduct(title="[PO] Luthor Boots", url=None))
+    assert is_preorder(StoreProduct(title="Aerion Low", url=None, extra_cat_text="pre-order new"))
+    assert not is_preorder(StoreProduct(title="Aerion Low", url=None, text="Add to cart. Notify me when available"))

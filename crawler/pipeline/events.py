@@ -15,7 +15,7 @@ DEAL_KEEP_DAYS = 21
 MERGE_WINDOW_DAYS = 21
 MAX_EVENTS = 80
 MAX_DEALS = 60
-RULES = 3  # records made by older rules are rebuilt from scratch
+RULES = 4  # records made by older rules are rebuilt from scratch
 
 
 def _id(*parts: str) -> str:
@@ -50,6 +50,8 @@ def _title(kind: str, brand: str, type_label: str, partners: list[str], featured
         tail = f" · {len(places)} cities" if len(places) > 1 else (f" · {places[0]}" if places else "")
         return f"{brand} {what}{tail}"
     label = type_label.lower()
+    if type_label == "Festival":
+        return brand + (f" · {places[0]}" if places else "")
     if partners:
         return f"{brand} {label} · {partners[0]}"
     if featured:
@@ -73,6 +75,8 @@ def _bullets(rec: dict) -> list[str]:
         if rec.get("partners"):
             what += " with " + ", ".join(rec["partners"])
         b.append(f"What: {what}")
+        if rec.get("brands"):
+            b.append(f"Local footwear brands ({len(rec['brands'])}): " + ", ".join(rec["brands"]))
         if rec.get("date_label"):
             b.append(f"When: {rec['date_label']}")
         if rec.get("places"):
@@ -116,7 +120,7 @@ def build(sightings: list[EventSighting], previous: dict, *, image_filter=None) 
                 "id": _id(s.kind, s.brand_id, s.type_code, s.start or s.published or ""),
                 "kind": s.kind, "brand_id": s.brand_id, "brand_name": s.brand_name, "is_top_100": s.is_top_100,
                 "type_code": s.type_code, "type_label": s.type_label, "date_label": None, "start": None, "end": None,
-                "places": [], "featured": [], "partners": [], "deal": None, "prices": [], "images": [],
+                "places": [], "featured": [], "partners": [], "brands": [], "deal": None, "prices": [], "images": [],
                 "sources": [], "first_seen": s.published, "last_seen": s.published, "spotted": False,
             }
             groups.append(target)
@@ -129,8 +133,9 @@ def build(sightings: list[EventSighting], previous: dict, *, image_filter=None) 
         target["first_seen"] = min(filter(None, [target.get("first_seen"), s.published]), default=None)
         if s.date_label and not target.get("date_label"):
             target["date_label"], target["start"], target["end"] = s.date_label, s.start, s.end
+        target.setdefault("brands", [])
         for key, vals in (("places", s.places), ("featured", s.featured), ("partners", s.partners),
-                          ("prices", s.prices), ("images", s.images)):
+                          ("prices", s.prices), ("images", s.images), ("brands", s.brands)):
             for v in vals:
                 if v and v not in target[key]:
                     target[key].append(v)
@@ -149,6 +154,7 @@ def build(sightings: list[EventSighting], previous: dict, *, image_filter=None) 
         if not g.get("spotted") and all(src.get("tier") == "low" for src in g["sources"]):
             continue
         g["places"], g["featured"], g["partners"] = g["places"][:6], g["featured"][:5], g["partners"][:3]
+        g["brands"] = (g.get("brands") or [])[:40]
         g["prices"] = g["prices"][:3]
         if image_filter is not None:
             g["images"] = image_filter(g["images"], allow_non_shoe=True)
