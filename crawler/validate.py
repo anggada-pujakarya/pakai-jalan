@@ -69,6 +69,13 @@ def main() -> int:
     except ImportError:
         print("jsonschema not installed; structural checks only")
     reg = Registry()
+    try:  # brands that joined by themselves + the monthly re-rank, as the crawler sees them
+        from discovered import DiscoveredBrands
+        from ranking import load_ranking
+        reg.add(DiscoveredBrands().raws())
+        reg.apply_ranking(load_ranking().get("ranks") or {})
+    except Exception:  # noqa: BLE001
+        pass
     verifier = Verifier(reg, BrandMatcher(reg), TextMiner(reg.keywords))
     errors += validate_outputs(files["feed.json"], files["other_local.json"], reg, verifier)
     if len(files["brands_index.json"].get("brands", [])) != 100:
@@ -83,8 +90,15 @@ def main() -> int:
             for r in recs:
                 if not r.get("id") or not r.get("title") or not isinstance(r.get("bullets"), list):
                     errors.append(f"brand_news.json: {key} record without id/title/bullets")
-                if reg.get(r.get("brand_id")) is None:
-                    errors.append(f"brand_news.json: unknown brand {r.get('brand_id')}")
+                bid = str(r.get("brand_id") or "")
+                if bid.startswith("festival-"):
+                    # multi-brand festival card: every listed brand must be one we track
+                    names = {b.short_name for b in reg.all_brands()}
+                    bad = [n for n in r.get("brands") or [] if n not in names]
+                    if not r.get("brands") or bad:
+                        errors.append(f"brand_news.json: festival {bid} with unknown brands {bad}")
+                elif reg.get(bid) is None:
+                    errors.append(f"brand_news.json: unknown brand {bid}")
     feed = files["feed.json"]
     other = files["other_local.json"]
     summary = {
