@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-17T16:17:56Z",
+  "generated_at": "2026-12-17T17:43:47Z",
   "count": 100,
   "brands": [
     {
@@ -79,7 +79,7 @@
       "social_handles": [
         "@carvilofficial"
       ],
-      "tracked_releases": 4,
+      "tracked_releases": 7,
       "tracked_rumors": 0,
       "previous_rank": null,
       "new_in_top100": false
@@ -262,7 +262,7 @@
       "social_handles": [
         "@millssportid"
       ],
-      "tracked_releases": 5,
+      "tracked_releases": 6,
       "tracked_rumors": 0,
       "previous_rank": null,
       "new_in_top100": false
@@ -827,7 +827,7 @@
       "social_handles": [
         "@prabu.indonesia"
       ],
-      "tracked_releases": 3,
+      "tracked_releases": 4,
       "tracked_rumors": 0,
       "previous_rank": null,
       "new_in_top100": false
@@ -2085,15 +2085,6 @@
       "logo_url": null
     },
     {
-      "id": "malkazio-bossindo",
-      "name": "Bossindo",
-      "city": "Kab. Bandung",
-      "category": "Formal/Dress",
-      "official_url": "https://www.blibli.com/cari/bossindo",
-      "discovered": false,
-      "logo_url": null
-    },
-    {
       "id": "bradleys-footwear",
       "name": "Bradleys",
       "city": "Bandung",
@@ -2252,6 +2243,15 @@
       "city": "Multi-Kota",
       "category": "Sneakers & Running",
       "official_url": null,
+      "discovered": false,
+      "logo_url": null
+    },
+    {
+      "id": "malkazio-bossindo",
+      "name": "Malkazio",
+      "city": "Kab. Bandung",
+      "category": "Formal/Dress",
+      "official_url": "https://www.blibli.com/cari/malkazio",
       "discovered": false,
       "logo_url": null
     },
