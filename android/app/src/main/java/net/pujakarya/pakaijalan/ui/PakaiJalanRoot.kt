@@ -113,7 +113,7 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
         } else {
             // 10:16 cover screen: classic bottom navigation.
             Scaffold(
-                bottomBar = { AppBottomBar(state.controls.tab, state.watchlist.size, viewModel::selectTab) },
+                bottomBar = { AppBottomBar(state.controls.tab, viewModel::selectTab) },
                 snackbarHost = { SnackbarHost(snackbar) },
                 contentWindowInsets = WindowInsets(0, 0, 0, 0),
                 containerColor = MaterialTheme.colorScheme.background,
