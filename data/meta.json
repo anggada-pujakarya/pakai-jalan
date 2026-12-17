@@ -1,35 +1,35 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-17",
-  "crawl_count_today": 4,
+  "crawl_count_today": 5,
   "crawl_daily_limit": 12,
   "crawler_version": "1.1.0",
-  "last_crawl_at": "2026-12-17T00:37:47Z",
+  "last_crawl_at": "2026-12-17T02:40:14Z",
   "last_crawl_date_local": "2026-12-17",
-  "duration_seconds": 174.1,
+  "duration_seconds": 248.8,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 46,
-    "rss_items": 356,
+    "rss_items": 355,
     "brand_site_candidates": 137,
     "news_candidates": 14,
-    "feed_items": 38,
+    "feed_items": 39,
     "other_local_items": 21,
     "events": 1,
     "deals": 1,
     "confidence": {
-      "CONFIRMED": 78,
+      "CONFIRMED": 77,
       "SINGLE_SOURCE": 1
     },
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 9,
+    "carried_over": 10,
     "pending_review": 0,
     "rejections": {
-      "no footwear context": 155,
-      "no identifiable brand": 16,
-      "blocklisted primary brand": 15,
+      "no footwear context": 154,
+      "no identifiable brand": 17,
+      "blocklisted primary brand": 16,
       "no shoe model named": 10,
       "duplicate colourway / no model name": 10,
       "listicle / roundup": 5,
@@ -45,51 +45,50 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 193,
-      "article_extractor.errors": 4,
-      "article_extractor.ok": 2,
-      "article_extractor.requests": 10,
-      "article_extractor_retry.errors": 4,
-      "article_extractor_retry.requests": 8,
+      "article_extractor.cache_hit": 188,
+      "article_extractor.errors": 5,
+      "article_extractor.ok": 10,
+      "article_extractor.requests": 14,
+      "article_extractor_retry.errors": 5,
+      "article_extractor_retry.requests": 4,
       "brand_crawler.candidates": 138,
-      "brand_crawler.non_footwear": 924,
+      "brand_crawler.non_footwear": 930,
       "brand_feed.requests": 4,
       "brand_listing.errors": 1,
       "brand_listing.requests": 18,
       "brand_logo.found": 100,
-      "brand_page.errors": 3,
       "brand_page.requests": 72,
       "brand_shopify.errors": 28,
       "brand_shopify.not_json": 7,
       "brand_shopify.probe_miss": 30,
-      "brand_shopify.products": 4414,
-      "brand_shopify.requests": 64,
+      "brand_shopify.products": 4417,
+      "brand_shopify.requests": 63,
       "brand_shopify_new.requests": 16,
       "brand_sitemap.errors": 28,
-      "brand_sitemap.new_urls": 39,
+      "brand_sitemap.new_urls": 32,
       "brand_sitemap.rechecked": 56,
-      "brand_sitemap.requests": 82,
+      "brand_sitemap.requests": 81,
       "brand_woo.products": 112,
       "brand_woo.requests": 16,
-      "brand_wp.errors": 3,
+      "brand_wp.errors": 4,
       "brand_wp.posts": 0,
-      "brand_wp.requests": 12,
+      "brand_wp.requests": 11,
       "enrich.articles": 2,
       "enrich.queries": 8,
-      "enrich.store_photos": 1,
-      "gnews_decoder.cache_hit": 337,
+      "enrich.store_photos": 3,
+      "gnews_decoder.cache_hit": 335,
       "gnews_decoder.library_ok": 8,
       "google_news_rss.dropped_duplicate": 28,
-      "google_news_rss.dropped_old": 982,
-      "google_news_rss.items": 1409,
+      "google_news_rss.dropped_old": 980,
+      "google_news_rss.items": 1404,
       "google_news_rss.queries": 62,
       "google_news_rss.requests": 70,
       "news.junk_model": 1,
-      "pipeline.clusters": 97,
+      "pipeline.clusters": 95,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 1,
-      "suggest.requests": 110,
+      "suggest.requests": 108,
       "vision.checked_new": 11,
       "vision_fetch.requests": 11
     },
@@ -106,6 +105,10 @@
         {
           "message": "HTTP 403 kamibijak.merahputih.com",
           "count": 1
+        },
+        {
+          "message": "ConnectionError infobrand.id",
+          "count": 1
         }
       ],
       "article_extractor_retry": [
@@ -120,18 +123,16 @@
         {
           "message": "HTTP 403 kamibijak.merahputih.com",
           "count": 1
+        },
+        {
+          "message": "ConnectionError infobrand.id",
+          "count": 1
         }
       ],
       "brand_listing": [
         {
           "message": "HTTP 402 www.lavio.id",
           "count": 1
-        }
-      ],
-      "brand_page": [
-        {
-          "message": "HTTP 404 hijacksandals.com",
-          "count": 3
         }
       ],
       "brand_shopify": [
@@ -144,10 +145,6 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.ventela.com",
-          "count": 1
-        },
-        {
           "message": "HTTP 404 sepatucompass.com",
           "count": 1
         },
@@ -156,7 +153,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 404 www.ventela.com",
+          "count": 1
+        },
+        {
+          "message": "HTTP 418 bro.do",
           "count": 1
         }
       ],
@@ -170,11 +171,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 400 910.id",
           "count": 1
         },
         {
-          "message": "HTTP 400 910.id",
+          "message": "HTTP 404 aerostreet.co.id",
           "count": 1
         },
         {
@@ -197,6 +198,10 @@
         },
         {
           "message": "HTTP 404 petrova.co.id",
+          "count": 1
+        },
+        {
+          "message": "ConnectionError yumeida.co.id",
           "count": 1
         }
       ]
