@@ -208,7 +208,20 @@ class TextMiner:
                 found.append(label)
         return found
 
+    CM_RANGE_RX = re.compile(r"(?<![\d.])(\d{2}(?:[.,]5)?)\s*(?:-|–|s/?d|sampai|to)\s*(\d{2}(?:[.,]5)?)\s*cm\b", re.I)
+
     def extract_sizes(self, text: str) -> str | None:
+        found = self._extract_sizes(text)
+        if found:
+            return found
+        m = self.CM_RANGE_RX.search(text or "")
+        if m:
+            lo, hi = float(m.group(1).replace(",", ".")), float(m.group(2).replace(",", "."))
+            if 15 <= lo < hi <= 36:
+                return f"CM {m.group(1)} - {m.group(2)}"
+        return None
+
+    def _extract_sizes(self, text: str) -> str | None:
         for i, rx in enumerate(self.size_regexes):
             m = rx.search(text or "")
             if not m:
@@ -244,20 +257,28 @@ class TextMiner:
     def sizes_from_values(values: list[str]) -> str | None:
         """Summarise live variant sizes (e.g. Shopify) into 'EU 39 - 44' or a short list."""
         nums: list[float] = []
+        cms: list[float] = []
         labels: list[str] = []
         for v in values:
             v = str(v).strip()
-            m = re.search(r"(?<![\d.])(3[4-9]|4\d|50)(?:[.,]5)?(?![\d])", v)
+            cm = re.search(r"(?<![\d.])(1[5-9]|2\d|3[0-6])(?:[.,]5)?\s*cm\b", v, re.I)
+            if cm:  # foot length (e.g. "29 cm"), kept as CM so the app can convert it
+                cms.append(float(cm.group(0).lower().replace("cm", "").replace(",", ".").strip()))
+                continue
+            m = re.search(r"(?<![\d.])(3[4-9]|4\d|5[0-2])(?:[.,]5)?(?![\d])", v)
             if m:
                 nums.append(float(m.group(0).replace(",", ".")))
             elif re.fullmatch(r"(XXS|XS|S|M|L|XL|XXL|\d{1,2}(?:\.5)?)", v, re.IGNORECASE):
                 labels.append(v.upper())
+        fmt = lambda x: str(int(x)) if x.is_integer() else str(x)
         if nums:
             nums = sorted(set(nums))
-            fmt = lambda x: str(int(x)) if x.is_integer() else str(x)
             if len(nums) == 1:
                 return f"EU {fmt(nums[0])}"
             return f"EU {fmt(nums[0])} - {fmt(nums[-1])}"
+        if cms:
+            cms = sorted(set(cms))
+            return f"CM {fmt(cms[0])}" if len(cms) == 1 else f"CM {fmt(cms[0])} - {fmt(cms[-1])}"
         if labels:
             uniq = list(dict.fromkeys(labels))
             return ", ".join(uniq[:8])

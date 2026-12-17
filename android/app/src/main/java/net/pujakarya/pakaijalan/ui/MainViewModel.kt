@@ -40,6 +40,7 @@ enum class AppTab(val label: String) {
     RADAR("Radar"),
     OTHER_LOCAL("Other Local"),
     DIRECTORY("Top 100"),
+    BIG("Get It Big"),
     SEARCH("Search"),
 }
 
@@ -67,6 +68,9 @@ data class UiControls(
     val searchQuery: String = "",
     val searchTag: StatusFilter = StatusFilter.ALL,
     val otherSort: SortOrder = SortOrder.HOT,
+    /** GET IT BIG: smallest "largest size" shown (EU 45 = 29 cm) and sort. */
+    val bigMin: Int = 45,
+    val bigSort: SortOrder = SortOrder.HOT,
     val update: UpdateUi = UpdateUi.Hidden,
     /** Newer app version spotted by the quiet daily check (shows a dot on the menu). */
     val updateAvailable: UpdateInfo? = null,
@@ -280,6 +284,10 @@ class MainViewModel(
     fun consumeShared() = controls.update { it.copy(sharedText = null) }
 
     fun setOtherSort(sort: SortOrder) = controls.update { it.copy(otherSort = sort) }
+
+    fun setBigMin(min: Int) = controls.update { it.copy(bigMin = min) }
+
+    fun setBigSort(sort: SortOrder) = controls.update { it.copy(bigSort = sort) }
 
     fun setDirectoryQuery(q: String) = controls.update { it.copy(directoryQuery = q) }
 

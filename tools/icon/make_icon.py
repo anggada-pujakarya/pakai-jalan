@@ -107,7 +107,7 @@ def halftone_sweep(lead: float, span: float = 95.0, r_max: float = 49.0, step: f
         x = C - r_max
         while x <= C + r_max:
             dx, dy = x - C, y - C
-            dist = math.hypot(dx, dy)
+            dist = max(abs(dx), abs(dy))  # square radar: dots fill out to the tile edge
             if 4 < dist <= r_max:
                 ang = (math.degrees(math.atan2(dy, dx)) + 90) % 360
                 behind = (lead - ang) % 360
@@ -133,16 +133,26 @@ def drips(r: float = 31.0) -> str:
     return " ".join(out)
 
 
+def rsquare(h: float, r: float) -> str:
+    """Rounded square centred on the canvas, half-size h, corner radius r."""
+    a, b = C - h, C + h
+    return (f"M{a + r:.2f},{a:.2f} H{b - r:.2f} A{r},{r} 0 0,1 {b:.2f},{a + r:.2f} V{b - r:.2f} "
+            f"A{r},{r} 0 0,1 {b - r:.2f},{b:.2f} H{a + r:.2f} A{r},{r} 0 0,1 {a:.2f},{b - r:.2f} "
+            f"V{a + r:.2f} A{r},{r} 0 0,1 {a + r:.2f},{a:.2f} Z")
+
+
 def background() -> list[dict]:
-    """Three colours only: black, acid lime, off-white. Clean rings, halftone sweep, nothing else."""
-    edge = (C + 47 * math.cos(math.radians(LEAD - 90)), C + 47 * math.sin(math.radians(LEAD - 90)))
+    """Three colours only: black, acid lime, off-white. Square sonar frames, halftone sweep, nothing else."""
+    ux, uy = math.cos(math.radians(LEAD - 90)), math.sin(math.radians(LEAD - 90))
+    reach = 47 / max(abs(ux), abs(uy))  # sweep arm runs to the square edge
+    edge = (C + reach * ux, C + reach * uy)
     return [
         {"d": "M0,0 H108 V108 H0 Z", "fill": BLACK},
         {"d": halftone_sweep(LEAD, span=90, r_max=47), "fill": ACID},
         {"d": f"M{C},{C} L{edge[0]:.2f},{edge[1]:.2f}", "stroke": ACID, "width": 2.6, "cap": "round"},
-        {"d": circle(C, C, 42), "stroke": WHITE, "width": 2.2},
-        {"d": circle(C, C, 30), "stroke": WHITE, "width": 1.6, "alpha": 0.55},
-        {"d": circle(C, C, 18), "stroke": WHITE, "width": 1.2, "alpha": 0.35},
+        {"d": rsquare(31.5, 7.0), "stroke": WHITE, "width": 2.2},
+        {"d": rsquare(22.0, 5.0), "stroke": WHITE, "width": 1.6, "alpha": 0.55},
+        {"d": rsquare(12.5, 3.0), "stroke": WHITE, "width": 1.2, "alpha": 0.35},
     ]
 
 
@@ -191,7 +201,7 @@ def _svg_shape(s: dict, defs: list[str], counter: list[int]) -> str:
     return f'<path d="{s["d"]}" fill="{s["fill"]}" fill-opacity="{a}"/>'
 
 
-def svg(layers: list[dict], size: int = 108, view: tuple = (0, 0, 108, 108), mask_circle: bool = False) -> str:
+def svg(layers: list[dict], size: int = 108, view: tuple = (0, 0, 108, 108), mask_circle: bool = False) -> str:  # noqa: E501
     defs: list[str] = []
     counter = [0]
     body = "".join(_svg_shape(s, defs, counter) for s in layers)
@@ -238,7 +248,6 @@ def main() -> None:
     files = {
         "ic_launcher_background.xml": vector(bg, "Asphalt + sonar rings + radar sweep"),
         "ic_launcher_foreground.xml": vector(fg, "Sneaker outsole print + radar blips"),
-        "ic_launcher_monochrome.xml": vector(footprint(mono=True), "Themed-icon silhouette"),
         # header mark: the visible (safe-zone) part of the adaptive icon, as one drawable
         "ic_brand_mark.xml": vector(bg + fg, "Header app mark", size_dp=48, viewport=72, offset=18),
     }

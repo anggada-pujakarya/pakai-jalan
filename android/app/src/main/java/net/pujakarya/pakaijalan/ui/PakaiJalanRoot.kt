@@ -22,9 +22,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.FormatListNumbered
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Storefront
+import androidx.compose.material.icons.filled.Straighten
 import androidx.compose.material.icons.filled.TrackChanges
-import androidx.compose.material3.Badge
-import androidx.compose.material3.BadgedBox
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -49,6 +48,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import java.time.LocalDate
 import net.pujakarya.pakaijalan.domain.FoldInfo
 import net.pujakarya.pakaijalan.ui.screens.DirectoryScreen
+import net.pujakarya.pakaijalan.ui.screens.GetItBigScreen
 import net.pujakarya.pakaijalan.ui.screens.OtherLocalScreen
 import net.pujakarya.pakaijalan.ui.screens.RadarScreen
 import net.pujakarya.pakaijalan.ui.screens.SearchScreen
@@ -67,6 +67,7 @@ private fun AppTab.icon(): ImageVector = when (this) {
     AppTab.RADAR -> Icons.Filled.TrackChanges
     AppTab.OTHER_LOCAL -> Icons.Filled.Storefront
     AppTab.DIRECTORY -> Icons.Filled.FormatListNumbered
+    AppTab.BIG -> Icons.Filled.Straighten
     AppTab.SEARCH -> Icons.Filled.Search
 }
 
@@ -100,7 +101,7 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
             // Inner 4:3 screen: navigation rail keeps the limited height for content.
             val navBottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
             Row(Modifier.fillMaxSize()) {
-                AppRail(current = state.controls.tab, watchCount = state.watchlist.size, onSelect = viewModel::selectTab)
+                AppRail(current = state.controls.tab, onSelect = viewModel::selectTab)
                 Box(Modifier.weight(1f).fillMaxHeight()) {
                     TabContent(state, viewModel, layout, bottomPadding = navBottom, today = today)
                     SnackbarHost(
@@ -155,29 +156,25 @@ private fun TabContent(state: UiState, vm: MainViewModel, layout: AdaptiveLayout
         AppTab.RADAR -> RadarScreen(state, vm, layout, bottomPadding, today)
         AppTab.OTHER_LOCAL -> OtherLocalScreen(state, vm, layout, bottomPadding, today)
         AppTab.DIRECTORY -> DirectoryScreen(state, vm, bottomPadding)
+        AppTab.BIG -> GetItBigScreen(state, vm, layout, bottomPadding, today)
         AppTab.SEARCH -> SearchScreen(state, vm, layout, bottomPadding, today)
     }
 }
 
+/** Plain tab icons: no counters (the Search count was distracting). */
 @Composable
-private fun TabIcon(tab: AppTab, watchCount: Int) {
-    if (tab == AppTab.SEARCH && watchCount > 0) {
-        BadgedBox(badge = { Badge { Text("$watchCount") } }) {
-            Icon(tab.icon(), contentDescription = tab.label)
-        }
-    } else {
-        Icon(tab.icon(), contentDescription = tab.label)
-    }
+private fun TabIcon(tab: AppTab) {
+    Icon(tab.icon(), contentDescription = tab.label)
 }
 
 @Composable
-private fun AppBottomBar(current: AppTab, watchCount: Int, onSelect: (AppTab) -> Unit) {
+private fun AppBottomBar(current: AppTab, onSelect: (AppTab) -> Unit) {
     NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
         AppTab.entries.forEach { tab ->
             NavigationBarItem(
                 selected = current == tab,
                 onClick = { onSelect(tab) },
-                icon = { TabIcon(tab, watchCount) },
+                icon = { TabIcon(tab) },
                 label = { Text(tab.label, maxLines = 1) },
             )
         }
@@ -185,7 +182,7 @@ private fun AppBottomBar(current: AppTab, watchCount: Int, onSelect: (AppTab) ->
 }
 
 @Composable
-private fun AppRail(current: AppTab, watchCount: Int, onSelect: (AppTab) -> Unit) {
+private fun AppRail(current: AppTab, onSelect: (AppTab) -> Unit) {
     NavigationRail(
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
         header = { RailLogo() },
@@ -195,7 +192,7 @@ private fun AppRail(current: AppTab, watchCount: Int, onSelect: (AppTab) -> Unit
             NavigationRailItem(
                 selected = current == tab,
                 onClick = { onSelect(tab) },
-                icon = { TabIcon(tab, watchCount) },
+                icon = { TabIcon(tab) },
                 label = { Text(tab.label, maxLines = 1) },
             )
             Spacer(Modifier.height(6.dp))
