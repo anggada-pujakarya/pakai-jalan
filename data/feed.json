@@ -1,8 +1,135 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-17T18:17:42Z",
-  "count": 41,
+  "generated_at": "2026-12-17T21:46:27Z",
+  "count": 47,
   "items": [
+    {
+      "id": "mills-hypercharge-r26-2026",
+      "brand_id": "mills",
+      "brand_name": "MILLS",
+      "brand_rank": 13,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "MILLS Hypercharge R26",
+      "headline": "MILLS Hypercharge R26",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-24",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-10-27",
+      "discovered_at": "2026-12-18",
+      "summary": "Mengupasi kelebihan Mills Hypercharge R26 yang hits di kalangan pelari.",
+      "images": [
+        "https://media.suara.com/pictures/1200x675/2026/10/27/23651-mills-hypercharge-r26.webp",
+        "https://media.suara.com/pictures/653x366/2026/10/27/38232-mills-hypercharge-r26.jpg",
+        "https://media.suara.com/pictures/653x366/2026/09/09/73445-mills-hypercharge-26.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Carbon Plate"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 2,
+        "unique_publishers": 2,
+        "share_of_voice_score": 30.0,
+        "searchability_score": 73.3,
+        "hot_score": 38.4,
+        "article_count_score": 8.8,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://mills.co.id",
+      "sources": [
+        {
+          "title": "Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya",
+          "publisher": "Suara.com",
+          "url": "https://www.suara.com/lifestyle/2026/10/27/085741/sepatu-mills-hypercharge-r26-cocok-untuk-lari-apa-intip-teknologi-harga-dan-ulasannya",
+          "published_at": "2026-10-27",
+          "kind": "news",
+          "tier": "trusted"
+        },
+        {
+          "title": "MILLS Rilis Koleksi Musim Panas 2027 'Next Inheritance' dan Sepatu Lari Hypercharge R27",
+          "publisher": "MataMata.com",
+          "url": "https://www.matamata.com/news/2026/10/24/100000/mills-rilis-koleksi-musim-panas-2027-next-inheritance-dan-sepatu-lari-hypercharge-r27",
+          "published_at": "2026-10-24",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-17T21:45:10Z",
+      "confidence": "REPORTED",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "piero-woltemade-2026",
+      "brand_id": "piero",
+      "brand_name": "Piero",
+      "brand_rank": 39,
+      "brand_city": "Yogyakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Piero Woltemade",
+      "headline": "Piero Woltemade",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-11",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-12-11",
+      "discovered_at": "2026-12-18",
+      "summary": "Nick Woltemade mencetak gol keenamnya dalam 17 laga bersama Juventus, sementara Alessandro del Piero memuji pemahaman permainan striker Jerman itu.",
+      "images": [
+        "https://m.dongqiudi.com/_zb/img/vcg/VCG31N2308311142-m.jpg",
+        "https://m.dongqiudi.com/_zb/img/vcg/VCG31N2308311142.jpg",
+        "https://m.dongqiudi.com/_zb/og/50001040-50000517.png"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 35.0,
+        "searchability_score": 37.3,
+        "hot_score": 37.3,
+        "article_count_score": 4.4,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": false,
+        "mentions_7d": 1,
+        "mentions_30d": 1
+      },
+      "official_url": null,
+      "sources": [
+        {
+          "title": "Woltemade kembali bersinar di Juventus, Del Piero sebutnya pemain istimewa",
+          "publisher": "懂球帝",
+          "url": "https://m.dongqiudi.com/id/news/398191",
+          "published_at": "2026-12-11",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-17T21:45:10Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
     {
       "id": "jackson-aerion-2026",
       "brand_id": "jackson-shoes",
@@ -60,7 +187,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -129,7 +256,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -197,7 +324,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -264,7 +391,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -340,7 +467,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -408,7 +535,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -476,7 +603,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -543,7 +670,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -605,7 +732,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -672,7 +799,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -748,7 +875,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -821,7 +948,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -888,7 +1015,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -955,7 +1082,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1031,7 +1158,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -1103,7 +1230,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1111,6 +1238,73 @@
         [
           "2026-12-17",
           799000
+        ]
+      ]
+    },
+    {
+      "id": "sagara-x-nbdn-yardmaster-2026",
+      "brand_id": "sagara-bootmaker",
+      "brand_name": "Sagara Bootmaker",
+      "brand_rank": 16,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Sagara X NBDN - Yardmaster",
+      "headline": "Sagara X NBDN Yardmaster",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "I’ve known Hamzah for quite some time now. What started as a simple introduction eventually grew into a good friendship. We’ve shared plenty of conversations, stories, and probably a few crazy ideas along the way. At some point, we thought ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_1_74327361-5193-4a6e-8e73-b0724396fa04.jpg?v=1797536993",
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_2_68e02c60-7f54-484d-9d8f-7f402625f897.jpg?v=1797536993",
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_10_befde63b-d055-4994-b9d7-b7658d0e6879.jpg?v=1797536993"
+      ],
+      "materials": [
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": "EU 40 - 45",
+      "price_idr": "Rp 11.825.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://sagarabootmaker.com/products/sagara-x-nbdn-yardmaster",
+      "sources": [
+        {
+          "title": "Sagara X NBDN - Yardmaster",
+          "publisher": "sagarabootmaker.com",
+          "url": "https://sagarabootmaker.com/products/sagara-x-nbdn-yardmaster",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-17T21:45:10Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          11825000
         ]
       ]
     },
@@ -1246,7 +1440,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T17:42:21Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1313,7 +1507,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1389,7 +1583,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1465,7 +1659,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1541,7 +1735,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1606,7 +1800,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1671,7 +1865,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1748,7 +1942,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1898,7 +2092,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T15:14:25Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1973,7 +2167,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2052,6 +2246,131 @@
       "photo_check": "shoe"
     },
     {
+      "id": "sagara-squadron-leather-patches-2026",
+      "brand_id": "sagara-bootmaker",
+      "brand_name": "Sagara Bootmaker",
+      "brand_rank": 16,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Sagara Squadron Leather Patches",
+      "headline": "Sagara Squadron",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "Some merchandise and whatnot from us. Squadron Leather Patches that you can sew onto your fav jacket, bag, or any military-inspired clothing. It was a reissue from our 2017 Operation Skull And Bombs campaign. Leather Patches Accessories",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_9_0ef28ea1-5cd5-4e2a-a13d-5de99b292733.jpg?v=1797534771"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 258.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://sagarabootmaker.com/products/sagara-squadron-leather-patches",
+      "sources": [
+        {
+          "title": "Sagara Squadron Leather Patches",
+          "publisher": "sagarabootmaker.com",
+          "url": "https://sagarabootmaker.com/products/sagara-squadron-leather-patches",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-17T21:45:10Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          258000
+        ]
+      ]
+    },
+    {
+      "id": "sagara-x-siege-incense-holder-2026",
+      "brand_id": "sagara-bootmaker",
+      "brand_name": "Sagara Bootmaker",
+      "brand_rank": 16,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Sagara X Siege - Incense Holder",
+      "headline": "Sagara X Siege Incense Holder",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "I met Mas Gaguk in 2016. At first, I thought he was just another grumpy Javanese old guy. Well, I was totally wrong. Turns out he’s actually a friendly funny guy, with a little bit of “Bad Boy” attitude. Haha. Since he’s older than most of ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_2_33bcf3be-fba2-45f1-9151-9894ac901d83.jpg?v=1797534557",
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_4_3063772d-c7de-4c5e-b98b-8a37059cf574.jpg?v=1797534558"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 2.924.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://sagarabootmaker.com/products/sagara-x-siege-incense-holder",
+      "sources": [
+        {
+          "title": "Sagara X Siege - Incense Holder",
+          "publisher": "sagarabootmaker.com",
+          "url": "https://sagarabootmaker.com/products/sagara-x-siege-incense-holder",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-17T21:45:10Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          2924000
+        ]
+      ]
+    },
+    {
       "id": "910-haze-aegis-prysm-pack-putih-prisma-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
@@ -2115,7 +2434,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2191,7 +2510,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2259,7 +2578,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2328,7 +2647,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2389,7 +2708,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2466,6 +2785,62 @@
       "photo_check": "shoe"
     },
     {
+      "id": "specs-cup-ix-2019",
+      "brand_id": "specs",
+      "brand_name": "Specs",
+      "brand_rank": 7,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Football & Futsal",
+      "model_name": "Specs Cup IX",
+      "headline": "Specs Cup IX",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2019-07-21",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2019-07-21",
+      "discovered_at": "2026-12-18",
+      "summary": "Kemenangan kembali diraih oleh Tim Futsal PON Papua dan berhak lolos ke babak delapan besar setelah berhasil mengalahkan Tim Futsal Gastro Medan dengan skor 4-2…",
+      "images": [
+        "https://www.papua.go.id/storage/files/news/1563971859.IMG-20190722-WA0065.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 15.0,
+        "searchability_score": 58.3,
+        "hot_score": 22.8,
+        "article_count_score": 4.4,
+        "recency_factor": 0.15,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.specs.id",
+      "sources": [
+        {
+          "title": "Tim Futsal PON Papua Lolos 8 Besar Turnamen Rafhely Specs Cup IX 2019",
+          "publisher": "Pemerintah Provinsi Papua",
+          "url": "https://www.papua.go.id/index.php/view-detail-berita-6711/tim-futsal-pon-papua-lolos-8-besar-turnamen-rafhely-specs-cup-ix-2019.html",
+          "published_at": "2019-07-21",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-17T21:45:10Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
       "id": "league-fothra-m-green-pale-aqua-running-shoe-men-2026",
       "brand_id": "league",
       "brand_name": "League",
@@ -2531,7 +2906,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2608,7 +2983,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2676,7 +3051,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -2737,7 +3112,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2814,7 +3189,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2882,7 +3257,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T18:16:58Z",
+      "last_updated": "2026-12-17T21:45:10Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }
