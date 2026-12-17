@@ -2,6 +2,8 @@
 <resources>
     <color name="launcher_bg">#0F172A</color>
     <color name="launcher_accent">#FF3D7F</color>
+    <!-- Base colour of the app icon (asphalt black); the launch splash uses it too -->
+    <color name="icon_base">#0B0B0C</color>
     <color name="window_bg_light">#F5F6F8</color>
     <color name="window_bg_dark">#0B0F14</color>
 </resources>
