@@ -9,6 +9,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.withContext
 import net.pujakarya.pakaijalan.data.local.JsonCache
 import net.pujakarya.pakaijalan.data.remote.FeedApi
+import net.pujakarya.pakaijalan.domain.BigGuide
 import net.pujakarya.pakaijalan.domain.FeedParser
 import net.pujakarya.pakaijalan.domain.FeedSnapshot
 import net.pujakarya.pakaijalan.domain.SnapshotOrigin
@@ -36,6 +37,7 @@ class FeedRepository(
         // Directory falls back to the bundled list if the cache never stored one
         val merged = files.toMutableMap()
         if (merged[JsonCache.BRANDS] == null) merged[JsonCache.BRANDS] = bundled[JsonCache.BRANDS]
+        if (merged[JsonCache.BIG_GUIDE] == null) merged[JsonCache.BIG_GUIDE] = bundled[JsonCache.BIG_GUIDE]
         _snapshot.value = build(merged, origin, if (useCache) cache.lastSyncMillis else null)
     }
 
@@ -49,12 +51,15 @@ class FeedRepository(
                 val meta = async { api.meta().use { it.string() } }
                 // optional: a feed made before EVENTS existed has no brand_news.json
                 val news = async { runCatching { api.brandNews().use { it.string() } }.getOrNull() }
+                val guide = async { runCatching { api.bigGuide().use { it.string() } }.getOrNull() }
                 mapOf(
                     JsonCache.FEED to feed.await(),
                     JsonCache.OTHER_LOCAL to other.await(),
                     JsonCache.BRANDS to brands.await(),
                     JsonCache.META to meta.await(),
                     JsonCache.BRAND_NEWS to news.await(),
+                    JsonCache.BIG_GUIDE to (guide.await() ?: cache.readCached(JsonCache.BIG_GUIDE)
+                        ?: cache.readBundled(JsonCache.BIG_GUIDE)),
                 )
             }
             require(FeedParser.isFeedDocument(files[JsonCache.FEED])) { "feed.json is not a valid feed" }
@@ -80,6 +85,8 @@ class FeedRepository(
             events = events,
             deals = deals,
             extraBrands = FeedParser.parseExtraBrands(files[JsonCache.BRANDS]),
+            bigGuide = BigGuide.parse(files[JsonCache.BIG_GUIDE]),
+            top100Update = FeedParser.parseTop100Update(files[JsonCache.BRANDS]),
             brands = FeedParser.parseBrands(files[JsonCache.BRANDS]),
             meta = FeedParser.parseMeta(files[JsonCache.META]),
             origin = origin,

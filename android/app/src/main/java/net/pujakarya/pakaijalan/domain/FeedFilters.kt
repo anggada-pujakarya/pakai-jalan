@@ -62,7 +62,11 @@ object Categories {
     }
 }
 
+/** Radar opens on every verified local brand; Top 100 narrows it to the ranked brands. */
+enum class RadarScope(val label: String) { ALL_LOCAL("All local"), TOP_100("Top 100") }
+
 data class RadarFilters(
+    val scope: RadarScope = RadarScope.ALL_LOCAL,
     val category: String = Categories.ALL,
     val status: StatusFilter = StatusFilter.ALL,
     val sort: SortOrder = SortOrder.HOT,
@@ -86,7 +90,8 @@ object FeedFilters {
     fun apply(items: List<FeedItem>, f: RadarFilters): List<FeedItem> {
         val filtered = items.filter { item ->
             Categories.matches(f.category, item.category) && f.status.matches(item) &&
-                (f.brandId == null || item.brandId == f.brandId)
+                (f.brandId == null || item.brandId == f.brandId) &&
+                (f.brandId != null || f.scope == RadarScope.ALL_LOCAL || item.isTop100)
         }
         return sort(filtered, f.sort)
     }

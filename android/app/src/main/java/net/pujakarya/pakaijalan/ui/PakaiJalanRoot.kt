@@ -36,6 +36,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -47,6 +48,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import java.time.LocalDate
 import net.pujakarya.pakaijalan.domain.FoldInfo
+import net.pujakarya.pakaijalan.ui.components.LocalBigGuide
 import net.pujakarya.pakaijalan.ui.screens.DirectoryScreen
 import net.pujakarya.pakaijalan.ui.screens.GetItBigScreen
 import net.pujakarya.pakaijalan.ui.screens.OtherLocalScreen
@@ -152,6 +154,13 @@ fun PakaiJalanRoot(viewModel: MainViewModel, fold: FoldInfo?) {
 
 @Composable
 private fun TabContent(state: UiState, vm: MainViewModel, layout: AdaptiveLayout, bottomPadding: Dp, today: LocalDate) {
+    CompositionLocalProvider(LocalBigGuide provides state.snapshot.bigGuide) {
+        TabBody(state, vm, layout, bottomPadding, today)
+    }
+}
+
+@Composable
+private fun TabBody(state: UiState, vm: MainViewModel, layout: AdaptiveLayout, bottomPadding: Dp, today: LocalDate) {
     when (state.controls.tab) {
         AppTab.RADAR -> RadarScreen(state, vm, layout, bottomPadding, today)
         AppTab.OTHER_LOCAL -> OtherLocalScreen(state, vm, layout, bottomPadding, today)

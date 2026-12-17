@@ -61,6 +61,7 @@ object FeedParser {
                         so.str("kind") ?: "news", so.str("tier") ?: "normal")
                 }.orEmpty(),
                 spotted = o.bool("spotted") ?: false,
+                isTop100 = o.bool("is_top_100") ?: false,
             )
         }.orEmpty()
         return list("events", NewsKind.EVENT) to list("deals", NewsKind.DEAL)
@@ -104,8 +105,20 @@ object FeedParser {
                 trackedReleases = o.int("tracked_releases") ?: 0,
                 trackedRumors = o.int("tracked_rumors") ?: 0,
                 logoUrl = o.str("logo_url")?.takeIf { it.startsWith("https://") },
+                previousRank = o.int("previous_rank"),
+                newInTop100 = o.bool("new_in_top100") ?: false,
             )
         }?.sortedBy { it.rank }.orEmpty()
+
+    /** brands_index.json → latest monthly re-rank, if one ran. */
+    fun parseTop100Update(text: String?): Top100Update? {
+        val u = root(text)?.obj("top100_update") ?: return null
+        fun pairs(key: String, rankKey: String) = u.arr(key)?.mapNotNull { el ->
+            val o = el as? JsonObject ?: return@mapNotNull null
+            (o.str("name") ?: return@mapNotNull null) to (o.int(rankKey) ?: return@mapNotNull null)
+        }.orEmpty()
+        return Top100Update(u.str("month") ?: return null, u.str("date"), pairs("promoted", "rank"), pairs("demoted", "old_rank"))
+    }
 
     /** Verified brands outside the Top 100: (id, name). */
     fun parseExtraBrands(text: String?): List<Pair<String, String>> =

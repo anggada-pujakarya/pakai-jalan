@@ -11,8 +11,8 @@ from textmine import TextMiner
 NAME = r"([A-Z][\w&'’\.\-]*(?:\s+[A-Z0-9][\w&'’\.\-]*){0,2})"
 # Keyword parts are case-insensitive (scoped flags); the brand NAME itself must be capitalised.
 UNKNOWN_PATTERNS = [
-    re.compile(r"(?i:brand|merek|jenama|label)\s+(?i:sepatu\s+|sandal\s+|sneakers?\s+|alas kaki\s+)?"
-               r"(?i:lokal\s+)?(?i:asal\s+\w+\s+)?" + NAME),
+    re.compile(r"(?i:brand|merek|jenama|label)\s+(?i:fesyen\s+|fashion\s+|footwear\s+)?(?i:sepatu\s+|sandal\s+|sneakers?\s+|alas kaki\s+)?"
+               r"(?i:lokal\s+)?(?i:asal\s+\w+\s*,?\s+)?" + NAME),
     re.compile(NAME + r"\s*,?\s*(?i:merupakan\s+|adalah\s+|sebuah\s+|yakni\s+)?(?i:brand|merek|jenama)\s+"
                r"(?i:sepatu\s+|sandal\s+|sneakers?\s+|alas kaki\s+)?(?i:lokal)"),
     re.compile(r"(?i:sepatu|sandal|sneakers?)\s+(?i:lokal\s+)?" + NAME + r"\s*,?\s*(?i:brand|merek|jenama)\s+(?i:lokal)"),

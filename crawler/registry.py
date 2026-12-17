@@ -35,6 +35,7 @@ class Brand:
     short_name: str = ""
     display_prefix: str = ""
     patterns: list[tuple[str, bool]] = field(default_factory=list)  # (alias, strong)
+    origin: str | None = None  # "article_verified_local" for brands the crawler discovered itself
 
     @property
     def tier(self) -> int | None:
@@ -44,7 +45,9 @@ class Brand:
 
     @property
     def verified_origin(self) -> str:
-        return "top_100_verified" if self.is_top_100 else "verified_watchlist"
+        if self.is_top_100:
+            return "top_100_verified"
+        return self.origin or "verified_watchlist"
 
 
 def derive_short_name(name: str) -> str:
@@ -112,6 +115,7 @@ class Registry:
             rss_locale=raw.get("rss_locale", "id"),
             rank=raw.get("rank") if is_top else None,
             is_top_100=is_top,
+            origin=raw.get("origin"),
         )
         b.short_name = raw.get("short_name") or derive_short_name(b.name)
         b.display_prefix = raw.get("display_prefix") or PREFIX_OVERRIDES.get(b.id) or derive_prefix(b.short_name)
@@ -125,6 +129,30 @@ class Registry:
             pats.append((alias, _is_strong_alias(alias, b.short_name)))
         b.patterns = pats
         return b
+
+    def add(self, raws: list[dict]) -> int:
+        """Add brands found by the crawler (discovered.py); ids already tracked are skipped."""
+        n = 0
+        for raw in raws:
+            if raw["id"] in self._by_id:
+                continue
+            b = self._mk(raw, False)
+            self.extra.append(b)
+            self._by_id[b.id] = b
+            n += 1
+        return n
+
+    def apply_ranking(self, ranks: dict[str, int]) -> None:
+        """Monthly re-rank (ranking.py): Top 100 membership and ranks come from data/state/top100_ranking.json."""
+        if not ranks:
+            return
+        everyone = self.top100 + self.extra
+        for b in everyone:
+            r = ranks.get(b.id)
+            b.is_top_100 = r is not None
+            b.rank = r
+        self.top100 = sorted((b for b in everyone if b.is_top_100), key=lambda b: b.rank or 999)
+        self.extra = [b for b in everyone if not b.is_top_100]
 
     def all_brands(self) -> list[Brand]:
         return self.top100 + self.extra

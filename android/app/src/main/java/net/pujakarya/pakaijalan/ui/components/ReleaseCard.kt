@@ -41,6 +41,8 @@ fun ReleaseCard(
     onToggleBookmark: () -> Unit,
     modifier: Modifier = Modifier,
     logoUrl: String? = null,
+    /** Extra context line (e.g. GET IT BIG fit note). */
+    note: String? = null,
 ) {
     val scheme = MaterialTheme.colorScheme
     val accents = LocalAccents.current
@@ -91,6 +93,9 @@ fun ReleaseCard(
                 BrandBadge(item)
             }
             TaggedTitle(item = item, style = MaterialTheme.typography.titleMedium, maxLines = 2)
+            note?.let {
+                Text(it, style = MaterialTheme.typography.bodySmall, color = scheme.onSurfaceVariant, maxLines = 2)
+            }
             item.promoNote?.let { PromoNote(it) }
             item.anticipationLabel?.let { LabelPill(it) }
             FlowRow(

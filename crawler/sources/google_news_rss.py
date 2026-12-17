@@ -41,6 +41,18 @@ DISCOVERY_QUERIES = [
      '(rumor OR bocoran OR "segera rilis" OR teaser OR "coming soon") when:60d', "discovery_rumor"),
     ('("sepatu buatan Indonesia" OR "brand lokal asal Bandung" OR "pengrajin sepatu") '
      '(rilis OR koleksi OR meluncurkan) when:30d', "discovery_origin"),
+    # wording used by lifestyle media for small labels ("jenama lokal", "label asal Indonesia")
+    ('("jenama lokal" OR "label asal Indonesia" OR "footwear label" OR "label sepatu") '
+     '(sepatu OR sneakers OR footwear OR boots) when:30d', "discovery_label"),
+    # drops that only exist as PO / restock / exclusive releases
+    ('("sepatu lokal" OR "brand lokal" OR "sneakers lokal") '
+     '(restock OR "PO dibuka" OR "pre-order" OR "exclusive release" OR "limited edition") when:30d', "discovery_drop"),
+    # the big local sneaker events: every brand that drops there
+    ('("Jakarta Sneakers Day" OR "Urban Sneaker Society" OR "USS 2026" OR "Jakarta Fashion Week" OR Brightspot) '
+     '(sepatu OR sneakers OR footwear) lokal when:45d', "discovery_event"),
+    # big sizes (GET IT BIG)
+    ('("sepatu big size" OR "ukuran jumbo" OR "ukuran besar") (lokal OR Bandung) (rilis OR koleksi OR terbaru) when:60d',
+     "discovery_bigsize"),
 ]
 
 

@@ -72,6 +72,7 @@ import net.pujakarya.pakaijalan.domain.LocalFix
 import net.pujakarya.pakaijalan.domain.SuggestField
 import net.pujakarya.pakaijalan.domain.Suggestion
 import net.pujakarya.pakaijalan.domain.FeedItem
+import net.pujakarya.pakaijalan.ui.components.LocalBigGuide
 import net.pujakarya.pakaijalan.domain.ReleaseStatus
 import net.pujakarya.pakaijalan.domain.SourceLink
 import net.pujakarya.pakaijalan.ui.components.BrandBadge
@@ -400,8 +401,19 @@ private fun ScoreBar(label: String, value: String, fraction: Float, color: Color
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun SpecsGrid(item: FeedItem) {
+    val guide = LocalBigGuide.current
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Text("Specs", style = MaterialTheme.typography.titleSmall)
+        // GET IT BIG: how big this brand really goes (owner's big-size index)
+        val big = guide.brand(item.brandId)
+        val bigNote = guide.cardNote(item.brandId)
+        if (bigNote != null) {
+            Text(
+                listOfNotNull("Big sizes: $bigNote", big?.note).joinToString(" — "),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             SpecTile(
                 Icons.Filled.Straighten,

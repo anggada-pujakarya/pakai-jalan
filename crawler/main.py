@@ -38,6 +38,8 @@ from sources.google_news_rss import (  # noqa: E402
 from textmine import GENERIC_DESCRIPTORS, ID_STOPWORDS  # noqa: E402
 import assets  # noqa: E402
 from catalog import CatalogMemory  # noqa: E402
+from discovered import DiscoveredBrands  # noqa: E402
+from ranking import BrandActivity, load_ranking  # noqa: E402
 from newsintel import (  # noqa: E402
     EventSighting, SourceTiers, classify_article, domain, event_dates, event_type, featured_products,
     is_bundle_title, is_junk_model, locations, partners, promo_details,
@@ -49,7 +51,7 @@ from textmine import TextMiner  # noqa: E402
 
 log = logging.getLogger("pakai-jalan")
 CRAWLER_VERSION = "1.1.0"
-WATCH_SITE_QUERIES = 8      # curated media sites searched per crawl
+WATCH_SITE_QUERIES = 14     # curated media sites searched per crawl
 SPOTTED_QUERIES = 10        # models you spotted, searched for confirmation
 SPOTTED_DAYS = 60
 MAX_ARTICLE_AGE_DAYS = 60
@@ -84,6 +86,11 @@ class Crawler:
         self.deadline = Deadline(args.max_minutes)
         self.health = Health()
         self.registry = Registry()
+        # brands that joined by themselves (an article stated they are Indonesian) + the monthly Top 100 re-rank
+        self.discovered = DiscoveredBrands()
+        self.registry.add(self.discovered.raws())
+        self.ranking = load_ranking()
+        self.registry.apply_ranking(self.ranking.get("ranks") or {})
         self.matcher = BrandMatcher(self.registry)
         self.miner = TextMiner(self.registry.keywords)
         self.verifier = Verifier(self.registry, self.matcher, self.miner)
@@ -402,6 +409,16 @@ class Crawler:
             origin, prefix, aliases, default_cat = "article_verified_local", name, [name], "Sneakers & Running"
             names = [name]
             city = next((c.title() for c in self.miner.cities if contains_term(verdict.evidence, c)), "Indonesia")
+            # joins automatically: searched like any other brand from the next crawl on
+            if not self.miner.is_listicle(title):
+                known = {b.short_name.lower() for b in self.registry.all_brands()} | {
+                    b.name.lower() for b in self.registry.all_brands()}
+                bid = self.discovered.record(
+                    name, known_ids=set(self.registry._by_id), known_names=known, city=city, category=default_cat,
+                    evidence=verdict.evidence or "", url=url or it.gn_url, published=published,
+                    today=today_jakarta().isoformat())
+                if bid:
+                    brand_id = bid
         if self.miner.is_listicle(title):
             self._reject("listicle / roundup")
             return None
@@ -692,7 +709,16 @@ class Crawler:
         brand_news = {"schema_version": builder.SCHEMA_VERSION, "generated_at": generated, **news_doc}
         feed = builder.build_feed(items, generated)
         other = builder.build_other_local(items, generated)
-        brands_index = builder.build_brands_index(self.registry, items, generated, self.logos)
+        # activity log for the monthly Top 100 re-rank + brands that joined this run
+        today_iso = today_jakarta().isoformat()
+        if not self.args.brands:
+            activity = BrandActivity()
+            activity.observe(items, news_doc["events"] + news_doc["deals"], today_iso)
+            activity.save(today_iso)
+        self.discovered.save()
+        if self.discovered.added:
+            log.info("new brands joined: %s", ", ".join(self.discovered.added))
+        brands_index = builder.build_brands_index(self.registry, items, generated, self.logos, ranking=self.ranking)
         pending = {
             "schema_version": builder.SCHEMA_VERSION,
             "generated_at": generated,

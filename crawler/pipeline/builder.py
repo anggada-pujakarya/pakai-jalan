@@ -320,7 +320,8 @@ def instagram_url(handle: str | None) -> str | None:
     return f"https://www.instagram.com/{h}" if h and " " not in h else None
 
 
-def build_brands_index(registry, items: list[dict], generated_at: str, logos: dict[str, str] | None = None) -> dict:
+def build_brands_index(registry, items: list[dict], generated_at: str, logos: dict[str, str] | None = None,
+                       ranking: dict | None = None) -> dict:
     from assets import load_logo_manifest, logo_url_for
 
     logos = logos or {}
@@ -331,6 +332,9 @@ def build_brands_index(registry, items: list[dict], generated_at: str, logos: di
     for it in items:
         c = counts.setdefault(it["brand_id"], {"releases": 0, "rumors": 0})
         c["releases" if it["status"] == "CONFIRMED_RELEASE" else "rumors"] += 1
+    ranking = ranking or {}
+    prev_ranks = ranking.get("previous_ranks") or {}
+    promoted = {p["id"] for p in ranking.get("promoted") or []}
     brands = []
     for b in registry.top100:
         c = counts.get(b.id, {"releases": 0, "rumors": 0})
@@ -350,12 +354,22 @@ def build_brands_index(registry, items: list[dict], generated_at: str, logos: di
             "social_handles": b.social_handles,
             "tracked_releases": c["releases"],
             "tracked_rumors": c["rumors"],
+            "previous_rank": prev_ranks.get(b.id),
+            "new_in_top100": b.id in promoted,
         })
     # verified brands outside the Top 100 (Other Local): for the app's brand picker (Spotted, suggestions)
-    extra = [{"id": b.id, "name": b.short_name, "city": b.city, "category": b.category, "official_url": b.official_url}
+    extra = [{"id": b.id, "name": b.short_name, "city": b.city, "category": b.category, "official_url": b.official_url,
+              "discovered": b.origin == "article_verified_local"}
              for b in sorted(registry.extra, key=lambda b: b.short_name.lower())]
-    return {"schema_version": SCHEMA_VERSION, "generated_at": generated_at, "count": len(brands), "brands": brands,
-            "extra_brands": extra}
+    out = {"schema_version": SCHEMA_VERSION, "generated_at": generated_at, "count": len(brands), "brands": brands,
+           "extra_brands": extra}
+    if ranking.get("ranks"):
+        out["top100_update"] = {
+            "month": ranking.get("month"), "date": ranking.get("generated_at"),
+            "promoted": [{"id": p["id"], "name": p["name"], "rank": p["rank"]} for p in ranking.get("promoted") or []],
+            "demoted": [{"id": d["id"], "name": d["name"], "old_rank": d["old_rank"]} for d in ranking.get("demoted") or []],
+        }
+    return out
 
 
 def write_outputs(feed: dict, other: dict, brands: dict, pending: dict, meta: dict, sync_assets: bool = False,
@@ -367,13 +381,18 @@ def write_outputs(feed: dict, other: dict, brands: dict, pending: dict, meta: di
     save_json(os.path.join(DATA_DIR, "brands_index.json"), brands)
     save_json(os.path.join(DATA_DIR, "pending_review.json"), pending)
     save_json(os.path.join(DATA_DIR, "meta.json"), meta)
+    # GET IT BIG reference (big-size brand guide), edited in crawler/config/bigsize_index.json
+    guide = load_json(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config",
+                                   "bigsize_index.json"), None)
+    if guide:
+        save_json(os.path.join(DATA_DIR, "bigsize_index.json"), guide)
     if sync_assets:
         sync_to_assets()
 
 
 def sync_to_assets() -> None:
     os.makedirs(ASSETS_DATA_DIR, exist_ok=True)
-    for name in ("feed.json", "other_local.json", "brands_index.json", "meta.json", "brand_news.json"):
+    for name in ("feed.json", "other_local.json", "brands_index.json", "meta.json", "brand_news.json", "bigsize_index.json"):
         src = os.path.join(DATA_DIR, name)
         if os.path.exists(src):
             shutil.copyfile(src, os.path.join(ASSETS_DATA_DIR, name))

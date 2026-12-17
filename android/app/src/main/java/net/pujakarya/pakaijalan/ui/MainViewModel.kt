@@ -34,6 +34,7 @@ import net.pujakarya.pakaijalan.domain.SyncReport
 import net.pujakarya.pakaijalan.domain.RadarFilters
 import net.pujakarya.pakaijalan.domain.SortOrder
 import net.pujakarya.pakaijalan.domain.StatusFilter
+import net.pujakarya.pakaijalan.domain.RadarScope
 import retrofit2.HttpException
 
 enum class AppTab(val label: String) {
@@ -43,6 +44,9 @@ enum class AppTab(val label: String) {
     BIG("Get It Big"),
     SEARCH("Search"),
 }
+
+/** GET IT BIG views: the cards, the big-size brand guide, or "my foot is __ cm". */
+enum class BigMode(val label: String) { CARDS("Cards"), GUIDE("Brand guide"), MY_SIZE("My size") }
 
 /** Radar sections. */
 enum class RadarSection(val label: String) { RELEASES("Releases"), PROMO("Promo"), EVENTS("Events") }
@@ -71,6 +75,9 @@ data class UiControls(
     /** GET IT BIG: smallest "largest size" shown (EU 45 = 29 cm) and sort. */
     val bigMin: Int = 45,
     val bigSort: SortOrder = SortOrder.HOT,
+    val bigMode: BigMode = BigMode.CARDS,
+    /** Foot length for "My size" (cm). */
+    val footCm: Double = 30.0,
     val update: UpdateUi = UpdateUi.Hidden,
     /** Newer app version spotted by the quiet daily check (shows a dot on the menu). */
     val updateAvailable: UpdateInfo? = null,
@@ -250,6 +257,8 @@ class MainViewModel(
 
     fun setCategory(category: String) = controls.update { it.copy(filters = it.filters.copy(category = category)) }
 
+    fun setRadarScope(scope: RadarScope) = controls.update { it.copy(filters = it.filters.copy(scope = scope)) }
+
     fun setStatus(status: StatusFilter) = controls.update { it.copy(filters = it.filters.copy(status = status)) }
 
     fun setSort(sort: SortOrder) = controls.update { it.copy(filters = it.filters.copy(sort = sort)) }
@@ -288,6 +297,10 @@ class MainViewModel(
     fun setBigMin(min: Int) = controls.update { it.copy(bigMin = min) }
 
     fun setBigSort(sort: SortOrder) = controls.update { it.copy(bigSort = sort) }
+
+    fun setBigMode(mode: BigMode) = controls.update { it.copy(bigMode = mode) }
+
+    fun setFootCm(cm: Double) = controls.update { it.copy(footCm = cm) }
 
     fun setDirectoryQuery(q: String) = controls.update { it.copy(directoryQuery = q) }
 

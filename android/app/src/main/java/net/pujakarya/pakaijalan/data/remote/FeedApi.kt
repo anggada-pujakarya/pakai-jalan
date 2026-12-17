@@ -20,4 +20,8 @@ interface FeedApi {
     /** EVENTS + brand-wide deals (newer feeds only). */
     @GET("brand_news.json")
     suspend fun brandNews(): ResponseBody
+
+    /** GET IT BIG brand guide (big-size index). */
+    @GET("bigsize_index.json")
+    suspend fun bigGuide(): ResponseBody
 }

@@ -31,6 +31,10 @@ import net.pujakarya.pakaijalan.ui.components.PakaiTopBar
 import net.pujakarya.pakaijalan.ui.components.RefreshAction
 import net.pujakarya.pakaijalan.ui.components.SectionHeader
 import net.pujakarya.pakaijalan.ui.components.SortMenu
+import net.pujakarya.pakaijalan.ui.BigMode
+import net.pujakarya.pakaijalan.ui.components.BigGuideList
+import net.pujakarya.pakaijalan.ui.components.BigModeChips
+import net.pujakarya.pakaijalan.ui.components.MySizePanel
 import net.pujakarya.pakaijalan.ui.components.syncSubtitle
 
 /** GET IT BIG: every Radar + Other Local card listed up to EU 45–50 (29–35 cm), 10 per page. */
@@ -60,7 +64,24 @@ fun GetItBigScreen(
                     subtitle = syncSubtitle(state.snapshot),
                     actions = { RefreshAction(state.controls.isRefreshing) { vm.refresh() } },
                 )
-                PullToRefreshBox(
+                BigModeChips(mode = state.controls.bigMode, onMode = vm::setBigMode)
+                val withCards = remember(all) { all.map { it.brandId }.toSet() }
+                when (state.controls.bigMode) {
+                    BigMode.GUIDE -> BigGuideList(
+                        guide = state.snapshot.bigGuide,
+                        bottomPadding = bottomPadding,
+                        hasCards = { it in withCards },
+                        onCards = vm::showBrand,
+                    )
+                    BigMode.MY_SIZE -> MySizePanel(
+                        guide = state.snapshot.bigGuide,
+                        footCm = state.controls.footCm,
+                        onFoot = vm::setFootCm,
+                        bottomPadding = bottomPadding,
+                        hasCards = { it in withCards },
+                        onCards = vm::showBrand,
+                    )
+                    BigMode.CARDS -> PullToRefreshBox(
                     isRefreshing = state.controls.isRefreshing,
                     onRefresh = { vm.refresh() },
                     modifier = Modifier.fillMaxSize(),
@@ -77,13 +98,15 @@ fun GetItBigScreen(
                         onBookmark = vm::toggleBookmark,
                         keyPrefix = "big",
                         resetKey = "$min-$sort",
+                        note = { state.snapshot.bigGuide.cardNote(it.brandId) },
                         header = {
                             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 Row(verticalAlignment = Alignment.CenterVertically) {
                                     SectionHeader(
                                         title = "Big feet, sorted",
                                         counter = "${items.size}",
-                                        subtitle = "Listed up to EU 45–50 (29–35 cm) · $withSizes of ${all.size} cards list sizes",
+                                        subtitle = "Listed up to EU 45–50 (29–35 cm) · $withSizes of ${all.size} cards list sizes · " +
+                                            "see Brand guide & My size for brands that go big",
                                         modifier = Modifier.weight(1f),
                                     )
                                     SortMenu(current = sort, onSelect = vm::setBigSort)
@@ -111,6 +134,7 @@ fun GetItBigScreen(
                             )
                         },
                     )
+                }
                 }
             }
         },

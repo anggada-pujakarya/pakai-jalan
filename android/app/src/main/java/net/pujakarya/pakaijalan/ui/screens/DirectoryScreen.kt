@@ -29,6 +29,7 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.OpenInNew
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.SearchOff
+import androidx.compose.material3.AssistChip
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -49,6 +50,10 @@ import androidx.compose.ui.unit.dp
 import net.pujakarya.pakaijalan.domain.BrandDirectory
 import net.pujakarya.pakaijalan.domain.BrandEntry
 import net.pujakarya.pakaijalan.domain.Categories
+import net.pujakarya.pakaijalan.domain.FeedFilters
+import net.pujakarya.pakaijalan.domain.FeedItem
+import net.pujakarya.pakaijalan.domain.SortOrder
+import net.pujakarya.pakaijalan.domain.Top100Update
 import net.pujakarya.pakaijalan.ui.MainViewModel
 import net.pujakarya.pakaijalan.ui.UiState
 import net.pujakarya.pakaijalan.ui.components.BrandLogo
@@ -66,6 +71,10 @@ fun DirectoryScreen(state: UiState, vm: MainViewModel, bottomPadding: Dp) {
     val c = state.controls
     val brands = remember(state.snapshot.brands, c.directoryQuery, c.directoryTier, c.directoryCategory, c.showLegacy) {
         BrandDirectory.filter(state.snapshot.brands, c.directoryQuery, c.directoryTier, c.directoryCategory, c.showLegacy)
+    }
+    // Each brand's cards (releases, rumors, promos), newest first — shown on its row
+    val updates = remember(state.snapshot.radarItems) {
+        FeedFilters.sort(state.snapshot.radarItems, SortOrder.NEWEST).groupBy { it.brandId }
     }
     // Scroll position survives tab switches for the whole session
     val gridState = remember {
@@ -89,8 +98,22 @@ fun DirectoryScreen(state: UiState, vm: MainViewModel, bottomPadding: Dp) {
             verticalArrangement = Arrangement.spacedBy(12.dp),
             modifier = Modifier.fillMaxSize(),
         ) {
+            state.snapshot.top100Update?.let { up ->
+                if (up.promoted.isNotEmpty() || up.demoted.isNotEmpty()) {
+                    item(key = "dir-rerank", span = { GridItemSpan(maxLineSpan) }) { RerankBanner(up) }
+                }
+            }
             item(key = "dir-filters", span = { GridItemSpan(maxLineSpan) }) {
                 DirectoryFilters(state, vm, brands.size)
+            }
+            if (c.directoryQuery.isNotBlank()) {
+                item(key = "dir-cards", span = { GridItemSpan(maxLineSpan) }) {
+                    AssistChip(
+                        onClick = { vm.searchFor(c.directoryQuery) },
+                        label = { Text("See every card matching \"${c.directoryQuery.trim()}\"") },
+                        leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null, modifier = Modifier.size(18.dp)) },
+                    )
+                }
             }
             if (brands.isEmpty()) {
                 item(key = "dir-empty", span = { GridItemSpan(maxLineSpan) }) {
@@ -98,7 +121,7 @@ fun DirectoryScreen(state: UiState, vm: MainViewModel, bottomPadding: Dp) {
                 }
             }
             items(brands, key = { "brand-${it.id}" }) { brand ->
-                BrandCard(brand = brand, onOpen = { vm.showBrand(brand.id) })
+                BrandCard(brand = brand, updates = updates[brand.id].orEmpty(), onOpen = { vm.showBrand(brand.id) })
             }
         }
     }
@@ -150,13 +173,36 @@ private fun DirectoryFilters(state: UiState, vm: MainViewModel, count: Int) {
                 )
             }
         }
-        Text("$count brands · tap a brand to see its releases & rumors", style = MonoSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("$count brands · tap a brand to see its releases, promos & events", style = MonoSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
+}
+
+/** "Top 100 updated on the 24th": who joined and who dropped. */
+@Composable
+private fun RerankBanner(up: Top100Update) {
+    val accents = LocalAccents.current
+    Surface(shape = RoundedCornerShape(18.dp), color = accents.hotContainer, modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text("Top 100 re-ranked · ${up.date ?: up.month}", style = MaterialTheme.typography.titleSmall, color = accents.hot)
+            if (up.promoted.isNotEmpty()) {
+                Text("In: " + up.promoted.joinToString { "${it.first} #${it.second}" }, style = MaterialTheme.typography.bodySmall)
+            }
+            if (up.demoted.isNotEmpty()) {
+                Text(
+                    "Out (still on Radar & Other Local): " + up.demoted.joinToString { it.first },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Text("Recalculated every 24th from 90 days of releases, news & events.", style = MonoSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
     }
 }
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun BrandCard(brand: BrandEntry, onOpen: () -> Unit) {
+private fun BrandCard(brand: BrandEntry, updates: List<FeedItem>, onOpen: () -> Unit) {
     val context = LocalContext.current
     val accents = LocalAccents.current
     val scheme = MaterialTheme.colorScheme
@@ -179,16 +225,31 @@ private fun BrandCard(brand: BrandEntry, onOpen: () -> Unit) {
                 )
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Pill("#${brand.rank}", scheme.primary, scheme.onPrimary)
+                    if (brand.newInTop100) {
+                        Pill("NEW IN TOP 100", accents.hotContainer, accents.hot)
+                    } else {
+                        brand.rankMove?.takeIf { it != 0 }?.let { mv ->
+                            Pill(if (mv > 0) "▲$mv" else "▼${-mv}", scheme.surfaceVariant, scheme.onSurfaceVariant)
+                        }
+                    }
                     Pill("TIER ${brand.tier}", scheme.surfaceVariant, scheme.onSurfaceVariant)
                     if (brand.isLegacy) {
                         Pill("LEGACY", scheme.surfaceVariant, scheme.onSurfaceVariant)
                     } else {
                         Pill("ACTIVE", accents.confirmedContainer, accents.confirmed)
                     }
-                    val tracked = brand.trackedReleases + brand.trackedRumors
-                    if (tracked > 0) {
-                        Pill("$tracked TRACKED", accents.hotContainer, accents.hot)
+                    if (updates.isNotEmpty()) {
+                        Pill("${updates.size} UPDATE${if (updates.size == 1) "" else "S"}", accents.hotContainer, accents.hot)
                     }
+                }
+                updates.firstOrNull()?.let { latest ->
+                    Text(
+                        "Latest: [${latest.tag.label}] ${latest.headline}",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = scheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
                 }
             }
             val link = BrandDirectory.primaryLink(brand)

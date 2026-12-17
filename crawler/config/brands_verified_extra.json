@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-17",
   "verified_origin_tag": "verified_watchlist",
   "supported_platforms": [
     "shopify",
@@ -318,9 +318,11 @@
       "category": "Formal/Dress",
       "city": "Bandung",
       "status": "active",
-      "platform_hint": "news_only",
-      "official_url": null,
-      "crawl_endpoints": [],
+      "platform_hint": "wordpress",
+      "official_url": "https://www.koku.co.id",
+      "crawl_endpoints": [
+        "https://www.koku.co.id/wp-json/wc/store/v1/products?per_page=15"
+      ],
       "social_handles": [
         "@kokufootwear"
       ],
@@ -867,17 +869,287 @@
       "id": "footstep-footwear",
       "name": "Footstep Footwear",
       "category": "Sneakers & Running",
-      "city": "Multi-Kota",
+      "city": "Bandung",
       "status": "active",
-      "platform_hint": "news_only",
-      "official_url": null,
-      "crawl_endpoints": [],
+      "platform_hint": "sitemap",
+      "official_url": "https://www.footstepfootwear.com",
+      "crawl_endpoints": [
+        "https://www.footstepfootwear.com/sitemap.xml"
+      ],
       "social_handles": [],
       "alias_keywords": [
         "Footstep Footwear",
         "Sepatu Footstep"
       ],
       "rss_locale": "id"
+    },
+    {
+      "id": "akross",
+      "name": "Akross",
+      "category": "Outdoor & Mountain",
+      "city": "Indonesia",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@akross.world"
+      ],
+      "alias_keywords": [
+        "Akross",
+        "Akross World",
+        "Sepatu Akross"
+      ],
+      "rss_locale": "id",
+      "short_name": "Akross",
+      "source_note": "Hypebeast / Merahputih: local outdoor-wear footwear label"
+    },
+    {
+      "id": "wander-etc",
+      "name": "WANDER .etc",
+      "category": "Formal/Dress",
+      "city": "Jakarta",
+      "status": "active",
+      "platform_hint": "sitemap",
+      "official_url": "https://www.wander-etc.com",
+      "crawl_endpoints": [
+        "https://www.wander-etc.com/sitemap.xml"
+      ],
+      "social_handles": [
+        "@wander___etc"
+      ],
+      "alias_keywords": [
+        "WANDER .etc",
+        "Wander etc",
+        "Wander Footwear",
+        "WANDER.etc"
+      ],
+      "rss_locale": "id+en",
+      "short_name": "WANDER .etc",
+      "source_note": "Jakarta Fashion Week designer list; Universal Works: Indonesian shoe brand"
+    },
+    {
+      "id": "fortuna-shoes",
+      "name": "Fortuna Shoes / Jalan Sriwijaya",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": "https://fortunashoes.co.id",
+      "crawl_endpoints": [],
+      "social_handles": [
+        "@fortuna_shoes_indonesia"
+      ],
+      "alias_keywords": [
+        "Fortuna Shoes",
+        "Jalan Sriwijaya",
+        "Sepatu Fortuna"
+      ],
+      "rss_locale": "id+en",
+      "short_name": "Fortuna Shoes",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "quadrun-footwear",
+      "name": "QuadRun Footwear",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "QuadRun",
+        "QuadRun Footwear",
+        "Quadrun Big Size"
+      ],
+      "rss_locale": "id",
+      "short_name": "QuadRun",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "mercure-footwear",
+      "name": "Mercure Footwear",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Mercure Footwear",
+        "Sepatu Mercure"
+      ],
+      "rss_locale": "id",
+      "short_name": "Mercure Footwear",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "dakkar-projects",
+      "name": "Dakkar Projects",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Dakkar Projects",
+        "Dakkar Project"
+      ],
+      "rss_locale": "id",
+      "short_name": "Dakkar Projects",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026); not Safety Jogger Dakar"
+    },
+    {
+      "id": "humm3r-footwear",
+      "name": "Humm3r Footwear",
+      "category": "Outdoor & Mountain",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Humm3r",
+        "Humm3r Footwear"
+      ],
+      "rss_locale": "id",
+      "short_name": "Humm3r",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "venom-footwear",
+      "name": "Venom Footwear",
+      "category": "Sneakers & Running",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Venom Footwear",
+        "Sepatu Venom"
+      ],
+      "rss_locale": "id",
+      "short_name": "Venom Footwear",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "malkazio-bossindo",
+      "name": "Malkazio / Bossindo",
+      "category": "Formal/Dress",
+      "city": "Kab. Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Malkazio",
+        "Bossindo",
+        "Sepatu Bossindo"
+      ],
+      "rss_locale": "id",
+      "short_name": "Malkazio",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "biggeri",
+      "name": "Biggeri",
+      "category": "Sandal",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Biggeri",
+        "Sandal Biggeri"
+      ],
+      "rss_locale": "id",
+      "short_name": "Biggeri",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "wadasu-footwear",
+      "name": "Wadasu Footwear",
+      "category": "Sneakers & Running",
+      "city": "Kab. Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Wadasu",
+        "Wadasu Footwear"
+      ],
+      "rss_locale": "id",
+      "short_name": "Wadasu",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "azcost",
+      "name": "Azcost",
+      "category": "Safety Shoes",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Azcost",
+        "Azcost Boots"
+      ],
+      "rss_locale": "id",
+      "short_name": "Azcost",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "bradleys-footwear",
+      "name": "Bradleys Footwear",
+      "category": "Formal/Dress",
+      "city": "Bandung",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Bradleys Footwear",
+        "Bradleys Boots",
+        "Sepatu Bradleys"
+      ],
+      "rss_locale": "id",
+      "short_name": "Bradleys",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
+    },
+    {
+      "id": "blue-marlin-safety",
+      "name": "Blue Marlin Safety",
+      "category": "Safety Shoes",
+      "city": "Indonesia",
+      "status": "active",
+      "platform_hint": "news_only",
+      "official_url": null,
+      "crawl_endpoints": [],
+      "social_handles": [],
+      "alias_keywords": [
+        "Blue Marlin Safety",
+        "Sepatu Safety Blue Marlin",
+        "Blue Marlin Camel"
+      ],
+      "rss_locale": "id",
+      "short_name": "Blue Marlin Safety",
+      "source_note": "Indonesian Big-Size Footwear Index (Dec 2026)"
     }
   ]
 }

@@ -68,6 +68,7 @@ import net.pujakarya.pakaijalan.domain.ListPosition
 import net.pujakarya.pakaijalan.domain.Paging
 import net.pujakarya.pakaijalan.domain.SessionMemory
 import net.pujakarya.pakaijalan.domain.RadarFilters
+import net.pujakarya.pakaijalan.domain.RadarScope
 import net.pujakarya.pakaijalan.domain.StatusFilter
 import net.pujakarya.pakaijalan.ui.AdaptiveLayout
 import net.pujakarya.pakaijalan.ui.ListDetailLayout
@@ -103,20 +104,25 @@ fun RadarScreen(
     val filters = state.controls.filters
     val section = state.controls.radarSection
     val releaseFilters = if (filters.status == StatusFilter.PROMO) filters.copy(status = StatusFilter.ALL) else filters
-    val items = remember(state.snapshot.items, releaseFilters) {
-        FeedFilters.apply(state.snapshot.items.filter { it.tag != ItemTag.PROMO }, releaseFilters)
+    // All local = Top 100 + every other verified local brand; Top 100 narrows it (a brand filter always wins)
+    val topOnly = filters.scope == RadarScope.TOP_100 && filters.brandId == null
+    val items = remember(state.snapshot.radarItems, releaseFilters) {
+        FeedFilters.apply(state.snapshot.radarItems.filter { it.tag != ItemTag.PROMO }, releaseFilters)
     }
     val promoItems = remember(state.snapshot.promoItems, filters) {
         FeedFilters.sort(
-            state.snapshot.promoItems.filter { Categories.matches(filters.category, it.category) && (filters.brandId == null || it.brandId == filters.brandId) },
+            state.snapshot.promoItems.filter {
+                Categories.matches(filters.category, it.category) && (filters.brandId == null || it.brandId == filters.brandId) &&
+                    (!topOnly || it.isTop100)
+            },
             filters.sort,
         )
     }
-    val events = remember(state.snapshot.events, filters.brandId) {
-        state.snapshot.events.filter { filters.brandId == null || it.brandId == filters.brandId }
+    val events = remember(state.snapshot.events, filters.brandId, topOnly) {
+        state.snapshot.events.filter { (filters.brandId == null || it.brandId == filters.brandId) && (!topOnly || it.isTop100) }
     }
-    val deals = remember(state.snapshot.deals, filters.brandId) {
-        state.snapshot.deals.filter { filters.brandId == null || it.brandId == filters.brandId }
+    val deals = remember(state.snapshot.deals, filters.brandId, topOnly) {
+        state.snapshot.deals.filter { (filters.brandId == null || it.brandId == filters.brandId) && (!topOnly || it.isTop100) }
     }
     val positionKey = SessionMemory.key("radar", section, if (section == RadarSection.RELEASES) releaseFilters else filters)
     val selected = state.snapshot.findItem(state.controls.selectedItemId)
@@ -189,6 +195,11 @@ fun RadarScreen(
                     section = section,
                     counts = Triple(items.size, promoItems.size + deals.size, events.size),
                     onSelect = vm::setRadarSection,
+                )
+                RadarScopeRow(
+                    scope = filters.scope,
+                    brandFiltered = filters.brandId != null,
+                    onSelect = vm::setRadarScope,
                 )
                 PullToRefreshBox(
                     isRefreshing = state.controls.isRefreshing,
@@ -320,6 +331,7 @@ fun FeedGrid(
     keyPrefix: String = "feed",
     resetKey: String = "",
     maxPages: Int = Int.MAX_VALUE,
+    note: (FeedItem) -> String? = { null },
 ) {
     PagedGrid(
         items = items, key = { "$keyPrefix-${it.id}" }, positionKey = positionKey, position = position,
@@ -334,6 +346,7 @@ fun FeedGrid(
             onClick = { onOpen(item.id) },
             onToggleBookmark = { onBookmark(item.id) },
             logoUrl = state.snapshot.logoFor(item.brandId),
+            note = note(item),
         )
     }
 }
@@ -408,6 +421,28 @@ fun <T> PagedGrid(
     }
 }
 
+/** All local | Top 100, shown above every Radar section. */
+@Composable
+private fun RadarScopeRow(scope: RadarScope, brandFiltered: Boolean, onSelect: (RadarScope) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        RadarScope.entries.forEach { s ->
+            FilterChip(
+                selected = scope == s && !brandFiltered,
+                onClick = { onSelect(s) },
+                label = { Text(s.label, maxLines = 1) },
+                enabled = !brandFiltered,
+            )
+        }
+        if (brandFiltered) {
+            Text("One brand", style = MonoSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun RadarFilterBar(filters: RadarFilters, brandName: String?, resultCount: Int, vm: MainViewModel) {
@@ -444,7 +479,8 @@ private fun RadarFilterBar(filters: RadarFilters, brandName: String?, resultCoun
             SortMenu(current = filters.sort, onSelect = vm::setSort)
         }
         Text(
-            "$resultCount new releases & rumors from the Top 100 verified Indonesian brands · 10 per page",
+            "$resultCount new releases & rumors · " +
+                (if (filters.scope == RadarScope.TOP_100) "Top 100 brands" else "every verified Indonesian brand") + " · 10 per page",
             style = MonoSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

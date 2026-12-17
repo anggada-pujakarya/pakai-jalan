@@ -67,6 +67,7 @@ data class BrandNews(
     val images: List<String>,
     val sources: List<SourceLink>,
     val spotted: Boolean,
+    val isTop100: Boolean = false,
 ) {
     val searchText: String by lazy { "$title $brandName $typeLabel ${places.joinToString(" ")} ${featured.joinToString(" ") { it.name }} ${bullets.joinToString(" ")}".lowercase() }
 }
@@ -154,8 +155,14 @@ data class BrandEntry(
     val trackedReleases: Int,
     val trackedRumors: Int,
     val logoUrl: String? = null,
+    /** Rank before the latest monthly re-rank (null = was not in the Top 100 or never re-ranked). */
+    val previousRank: Int? = null,
+    val newInTop100: Boolean = false,
 ) {
     val isLegacy: Boolean get() = status.equals("legacy", ignoreCase = true)
+
+    /** +3 = climbed 3 places at the last re-rank. */
+    val rankMove: Int? get() = previousRank?.let { it - rank }
     val searchText: String by lazy {
         normalizeForSearch("$name $shortName $category $city $status ${socialHandles.joinToString(" ")} tier $tier")
     }
@@ -169,6 +176,14 @@ data class Meta(
 )
 
 enum class SnapshotOrigin { EMPTY, BUNDLED, CACHE, NETWORK }
+
+/** Monthly Top 100 re-rank summary: who joined (name, rank) and who dropped (name, old rank). */
+data class Top100Update(
+    val month: String,
+    val date: String?,
+    val promoted: List<Pair<String, Int>>,
+    val demoted: List<Pair<String, Int>>,
+)
 
 data class FeedSnapshot(
     val items: List<FeedItem>,
@@ -184,7 +199,13 @@ data class FeedSnapshot(
     val deals: List<BrandNews> = emptyList(),
     /** Verified brands outside the Top 100 (id, name). */
     val extraBrands: List<Pair<String, String>> = emptyList(),
+    /** GET IT BIG brand guide (big-size index). */
+    val bigGuide: BigGuide = BigGuide.EMPTY,
+    /** Latest monthly Top 100 re-rank (24th of each month). */
+    val top100Update: Top100Update? = null,
 ) {
+    /** Radar "All local": Top 100 + every other verified local brand, once. */
+    val radarItems: List<FeedItem> by lazy { (items + otherLocal).distinctBy { it.id } }
     /** Every verified brand for pickers: Top 100 first, then the others (id, name). */
     val allBrandChoices: List<Pair<String, String>> by lazy {
         (brands.map { it.id to it.shortName } + extraBrands + otherLocal.map { it.brandId to it.brandName })
@@ -204,7 +225,8 @@ data class FeedSnapshot(
 
     fun findItem(id: String?): FeedItem? = if (id == null) null else allItems.firstOrNull { it.id == id }
 
-    fun brandName(id: String?): String? = brands.firstOrNull { it.id == id }?.shortName
+    fun brandName(id: String?): String? =
+        brands.firstOrNull { it.id == id }?.shortName ?: allBrandChoices.firstOrNull { it.first == id }?.second
 
     private val logos: Map<String, String> by lazy {
         brands.mapNotNull { b -> b.logoUrl?.let { b.id to it } }.toMap()
