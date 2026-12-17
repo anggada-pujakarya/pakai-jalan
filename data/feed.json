@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-17T02:40:14Z",
-  "count": 39,
+  "generated_at": "2026-12-17T04:41:11Z",
+  "count": 40,
   "items": [
     {
       "id": "jackson-aerion-2026",
@@ -60,7 +60,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -123,7 +123,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -185,7 +185,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -254,7 +254,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -324,7 +324,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -386,7 +386,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -448,9 +448,69 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "junkard-derby-navvy-plain-toe-2026",
+      "brand_id": "junkard-company",
+      "brand_name": "Junkard Company",
+      "brand_rank": 74,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Junkard DERBY NAVVY PLAIN TOE",
+      "headline": "Junkard Derby Navvy Plain Toe",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Leather Choose : Pull Up – Black Lining : Full Lining Toe Box Lining : Structured Toe Hardware / Eyelets Color : Gun Metal Extras / Speedhook : No Hook Shoelast : SC Last Construction Method : Handwelted-Goodyear Welt Type : Flatwelt 270 De",
+      "images": [
+        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03939.webp",
+        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03938.webp",
+        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03937.webp"
+      ],
+      "materials": [
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://junkardcompany.com/product/derby-navvy-plain-toe/",
+      "sources": [
+        {
+          "title": "DERBY NAVVY PLAIN TOE",
+          "publisher": "junkardcompany.com",
+          "url": "https://junkardcompany.com/product/derby-navvy-plain-toe/",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-17T04:39:39Z",
+      "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
     {
@@ -511,7 +571,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -581,7 +641,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -648,7 +708,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -715,7 +775,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -782,7 +842,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -844,7 +904,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -1038,7 +1098,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1100,7 +1160,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1170,7 +1230,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1240,7 +1300,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1310,7 +1370,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1369,7 +1429,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1428,7 +1488,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1499,7 +1559,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1706,7 +1766,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1843,7 +1903,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1912,7 +1972,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1973,7 +2033,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2034,7 +2094,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2176,7 +2236,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2247,7 +2307,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2308,7 +2368,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2370,7 +2430,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -2431,7 +2491,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2502,7 +2562,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2564,7 +2624,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-17T02:39:08Z",
+      "last_updated": "2026-12-17T04:39:39Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }
