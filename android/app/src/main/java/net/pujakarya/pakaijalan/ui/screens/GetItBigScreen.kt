@@ -72,6 +72,7 @@ fun GetItBigScreen(
                         bottomPadding = bottomPadding,
                         hasCards = { it in withCards },
                         onCards = vm::openBrand,
+                        logoFor = { state.snapshot.logoFor(it) },
                     )
                     BigMode.MY_SIZE -> MySizePanel(
                         guide = state.snapshot.bigGuide,
@@ -82,6 +83,7 @@ fun GetItBigScreen(
                         bottomPadding = bottomPadding,
                         hasCards = { it in withCards },
                         onCards = vm::openBrand,
+                        logoFor = { state.snapshot.logoFor(it) },
                     )
                     BigMode.CARDS -> PullToRefreshBox(
                     isRefreshing = state.controls.isRefreshing,

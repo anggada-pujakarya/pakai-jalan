@@ -127,7 +127,8 @@ class Crawler:
 
         def job(b: Brand) -> list[Candidate]:
             cands = crawler.crawl(b) if b in targets else []
-            if b.is_top_100:
+            # every brand with its own website gets a logo (Top 100 and the other verified brands)
+            if b.is_top_100 or b.official_url:
                 hit = logo_cache.get(b.id) or {}
                 age = days_ago(hit.get("ts"))
                 if hit.get("url") and age is not None and age <= LOGO_MAX_AGE_DAYS:
@@ -145,7 +146,7 @@ class Crawler:
                     self.logos[b.id] = logo
             return cands
 
-        jobs = [b for b in brands if b in targets or b.is_top_100]
+        jobs = [b for b in brands if b in targets or b.is_top_100 or b.official_url]
         with ThreadPoolExecutor(max_workers=6) as pool:
             futs = {pool.submit(job, b): b for b in jobs}
             for fut in as_completed(futs):

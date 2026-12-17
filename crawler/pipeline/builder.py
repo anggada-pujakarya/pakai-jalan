@@ -327,7 +327,8 @@ def build_brands_index(registry, items: list[dict], generated_at: str, logos: di
     logos = logos or {}
     manifest = load_logo_manifest()
     prev = load_json(os.path.join(DATA_DIR, "brands_index.json"), {}) or {}
-    prev_logos = {b.get("id"): b.get("logo_url") for b in prev.get("brands", []) if b.get("logo_url")}
+    prev_logos = {b.get("id"): b.get("logo_url") for b in prev.get("brands", []) + prev.get("extra_brands", [])
+                  if b.get("logo_url")}
     counts: dict[str, dict[str, int]] = {}
     for it in items:
         c = counts.setdefault(it["brand_id"], {"releases": 0, "rumors": 0})
@@ -359,7 +360,8 @@ def build_brands_index(registry, items: list[dict], generated_at: str, logos: di
         })
     # verified brands outside the Top 100 (Other Local): for the app's brand picker (Spotted, suggestions)
     extra = [{"id": b.id, "name": b.short_name, "city": b.city, "category": b.category, "official_url": b.official_url,
-              "discovered": b.origin == "article_verified_local", "logo_url": logo_url_for(b.id, manifest)}
+              "discovered": b.origin == "article_verified_local",
+              "logo_url": logo_url_for(b.id, manifest) or logos.get(b.id) or prev_logos.get(b.id)}
              for b in sorted(registry.extra, key=lambda b: b.short_name.lower())]
     out = {"schema_version": SCHEMA_VERSION, "generated_at": generated_at, "count": len(brands), "brands": brands,
            "extra_brands": extra}

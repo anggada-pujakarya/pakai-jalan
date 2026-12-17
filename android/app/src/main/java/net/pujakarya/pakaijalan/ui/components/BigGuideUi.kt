@@ -69,7 +69,13 @@ private fun euText(v: Double): String = "EU " + if (v % 1.0 == 0.0) v.toInt().to
 
 /** The big-size brand guide: 52 local brands grouped by type, biggest sizes first. */
 @Composable
-fun BigGuideList(guide: BigGuide, bottomPadding: Dp, hasCards: (String) -> Boolean, onCards: (String) -> Unit) {
+fun BigGuideList(
+    guide: BigGuide,
+    bottomPadding: Dp,
+    hasCards: (String) -> Boolean,
+    onCards: (String) -> Unit,
+    logoFor: (String) -> String? = { null },
+) {
     if (guide.isEmpty) {
         EmptyState(Icons.Filled.Info, "Guide not loaded yet", "Pull to refresh on Cards, then come back.")
         return
@@ -104,7 +110,7 @@ fun BigGuideList(guide: BigGuide, bottomPadding: Dp, hasCards: (String) -> Boole
             }
         }
         items(brands, key = { "g-${it.id}" }) { b ->
-            GuideBrandCard(b, suggestion = null, hasCards = hasCards(b.id), onCards = { onCards(b.id) })
+            GuideBrandCard(b, suggestion = null, hasCards = hasCards(b.id), onCards = { onCards(b.id) }, logoUrl = logoFor(b.id))
         }
     }
 }
@@ -120,6 +126,7 @@ fun MySizePanel(
     bottomPadding: Dp,
     hasCards: (String) -> Boolean,
     onCards: (String) -> Unit,
+    logoFor: (String) -> String? = { null },
 ) {
     val matches = remember(guide, footCm) { BigFit.match(guide, footCm) }
     val fitting = matches.filter { it.fits }
@@ -161,7 +168,8 @@ fun MySizePanel(
                 m.brand.buy.contains("BESPOKE") -> "Made to your foot"
                 else -> "Goes up to ${m.brand.maxLabel} · no cm chart, check before buying"
             }
-            GuideBrandCard(m.brand, suggestion = line, hasCards = hasCards(m.brand.id), onCards = { onCards(m.brand.id) })
+            GuideBrandCard(m.brand, suggestion = line, hasCards = hasCards(m.brand.id), onCards = { onCards(m.brand.id) },
+                logoUrl = logoFor(m.brand.id))
         }
         if (fitting.isEmpty()) {
             item(key = "none") {
@@ -174,7 +182,7 @@ fun MySizePanel(
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun GuideBrandCard(b: GuideBrand, suggestion: String?, hasCards: Boolean, onCards: () -> Unit) {
+private fun GuideBrandCard(b: GuideBrand, suggestion: String?, hasCards: Boolean, onCards: () -> Unit, logoUrl: String? = null) {
     val context = LocalContext.current
     val accents = LocalAccents.current
     val scheme = MaterialTheme.colorScheme
@@ -182,7 +190,7 @@ private fun GuideBrandCard(b: GuideBrand, suggestion: String?, hasCards: Boolean
     OutlinedCard(onClick = { open = !open }, shape = RoundedCornerShape(18.dp), modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                BrandLogo(name = b.name, logoUrl = null, size = 32.dp)
+                BrandLogo(name = b.name, logoUrl = logoUrl, size = 32.dp)
                 Column(Modifier.weight(1f)) {
                     Text(b.name, style = MaterialTheme.typography.titleSmall, maxLines = 1)
                     Text(b.range, style = MaterialTheme.typography.bodySmall, color = scheme.onSurfaceVariant, maxLines = if (open) 4 else 1)
