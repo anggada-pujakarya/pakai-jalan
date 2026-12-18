@@ -958,7 +958,14 @@
         "Piero Jogger",
         "Piero Sneakers"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "exclude_phrases": [
+        "del piero",
+        "alessandro piero",
+        "piero della",
+        "piero ferrari",
+        "piero hincapie"
+      ]
     },
     {
       "rank": 40,

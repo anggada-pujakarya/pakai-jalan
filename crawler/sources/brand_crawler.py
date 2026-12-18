@@ -56,6 +56,15 @@ class StoreProduct:
     new_arrival: bool = False
     fetched: bool = True
 CURRENCY_BY_DOMAIN = {"gmt-tokyo.com": "JPY"}
+# Prices as an Indonesian shopper sees them. Shopify Markets stores keep a separate, higher international price
+# list: a US runner asking in Indonesian got Sagara's Cordmaster at Rp 9.270.800 instead of the Rp 5.390.000 shown
+# in Indonesia (tested on a GitHub runner, Dec 2026). These cookies (they override the session's
+# localization=US) plus the query below select the Indonesia market every time.
+ID_MARKET_COOKIES = {"localization": "ID", "cart_currency": "IDR"}
+
+
+def id_market(url: str) -> str:
+    return _with_params(url, country="ID", currency="IDR")
 # a new product the store sells as pre-order / coming soon → RUMOR until it's released
 PREORDER_TITLE_RX = re.compile(r"(\bpre[\s-]?order\b|\[\s*PO\s*\]|\(PO\)|^PO\b|\bopen\s+po\b|\bcoming\s+soon\b|"
                                r"\bsegera\s+(?:hadir|rilis)\b|\bpre[\s-]?launch\b|\blaunching\s+soon\b)", re.I)
@@ -461,7 +470,8 @@ class BrandCrawler:
         else:
             candidates = list(NEW_ARRIVAL_HANDLES)
         for h in candidates:
-            data = self.http.get_json(f"{base}/collections/{h}/products.json?limit=60", "brand_shopify_new")
+            data = self.http.get_json(id_market(f"{base}/collections/{h}/products.json?limit=60"), "brand_shopify_new",
+                                      cookies=ID_MARKET_COOKIES)
             if isinstance(data, dict) and isinstance(data.get("products"), list) and data["products"]:
                 if h != handle:
                     self.catalog.set_new_arrivals_handle(brand.id, h)
@@ -474,7 +484,7 @@ class BrandCrawler:
             url = re.sub(r"([?&])limit=\d+", rf"\g<1>limit={SHOPIFY_PAGE}", url)
         else:
             url = _with_params(url, limit=SHOPIFY_PAGE)
-        data = self.http.get_json(url, "brand_shopify")
+        data = self.http.get_json(id_market(url), "brand_shopify", cookies=ID_MARKET_COOKIES)
         if not isinstance(data, dict) or not isinstance(data.get("products"), list):
             if probe:
                 self.health.inc("brand_shopify.probe_miss")

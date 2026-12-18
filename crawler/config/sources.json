@@ -53,7 +53,17 @@
     "telkomsel.com",
     "olx.co.id"
   ],
-  "blocked": [],
+  "blocked": [
+    "dongqiudi.com",
+    "m.dongqiudi.com",
+    "sina.com.cn",
+    "sohu.com",
+    "163.com",
+    "qq.com",
+    "baidu.com",
+    "weibo.com",
+    "zhihu.com"
+  ],
   "watch_sites": [
     "hypebeast.com",
     "kompas.com",

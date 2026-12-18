@@ -209,7 +209,7 @@ def test_shopify_store_with_memory(tmp_path):
     ]}
 
     class Http:
-        def get_json(self, url, component):
+        def get_json(self, url, component, **kw):
             return payload if "/collections/" not in url else None
 
     mem = CatalogMemory(str(tmp_path / "c.json"), today="2026-12-15")
@@ -262,3 +262,52 @@ def test_preorder_detection():
     assert is_preorder(StoreProduct(title="[PO] Luthor Boots", url=None))
     assert is_preorder(StoreProduct(title="Aerion Low", url=None, extra_cat_text="pre-order new"))
     assert not is_preorder(StoreProduct(title="Aerion Low", url=None, text="Add to cart. Notify me when available"))
+
+
+def test_name_collisions_and_addons():
+    from registry import BrandMatcher, Registry
+    from textmine import TextMiner
+    reg = Registry()
+    m = BrandMatcher(reg)
+    t = "Woltemade kembali bersinar di Juventus, Del Piero sebutnya pemain istimewa sepatu"
+    assert not [x for x in m.mentions(t, context_text=t) if x.brand_id == "piero"]
+    ok = "Piero rilis sepatu lari Jogger V54 terbaru"
+    assert [x for x in m.mentions(ok, context_text=ok) if x.brand_id == "piero"]
+    tm = TextMiner(reg.keywords)
+    assert tm.is_non_footwear_product("Sagara X Siege - Incense Holder")
+    assert tm.is_non_footwear_product("Sagara UPPER - Horween Waxed Flesh")
+    assert not tm.is_non_footwear_product("Sagara X NBDN - Yardmaster")
+    assert not tm.is_non_footwear_product("Ventela Public Upper Black")
+
+
+def test_price_version_reset_is_not_a_drop(tmp_path):
+    from catalog import CatalogMemory, product_key
+    mem = CatalogMemory(str(tmp_path / "c.json"), today="2026-12-17")
+    key = product_key("https://s.id/products/x", "")
+    mem.observe("b", key, name="X Boots", price=11825000)
+    it = mem.brands["b"]["items"][key]
+    it["pv"] = 1  # stored by the old (international-price) reader
+    mem.today = "2026-12-18"
+    obs = mem.observe("b", key, price=5912500)
+    assert not obs.price_note and it["p"] == 5912500 and it["ph"] == [["2026-12-18", 5912500]]
+
+
+def test_shopify_asks_for_indonesia_market(tmp_path):
+    from sources.brand_crawler import BrandCrawler
+    from catalog import CatalogMemory
+    from registry import Registry
+    from textmine import TextMiner
+    from common import Health
+    seen = []
+
+    class Http:
+        def get_json(self, url, component, **kw):
+            seen.append((url, kw.get("cookies")))
+            return {"products": []}
+
+    reg = Registry()
+    brand = reg.get("sagara-bootmaker")
+    BrandCrawler(Http(), TextMiner(reg.keywords), Health(), catalog=CatalogMemory(str(tmp_path / "c.json"), today="2026-12-18")).crawl(brand)
+    shop = [s for s in seen if "products.json" in s[0]]
+    assert shop and all("country=ID" in u and "currency=IDR" in u and c == {"localization": "ID", "cart_currency": "IDR"}
+                        for u, c in shop)

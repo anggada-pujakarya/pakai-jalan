@@ -209,6 +209,7 @@ class HttpClient:
         headers: dict | None = None,
         data: Any = None,
         params: dict | None = None,
+        cookies: dict | None = None,
         timeout: tuple[float, float] | None = None,
         allow_redirects: bool = True,
     ) -> "requests.Response | None":
@@ -229,6 +230,7 @@ class HttpClient:
                 headers=headers,
                 data=data,
                 params=params,
+                cookies=cookies,
                 timeout=timeout or self.timeout,
                 allow_redirects=allow_redirects,
             )

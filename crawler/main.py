@@ -38,7 +38,7 @@ from sources.google_news_rss import (  # noqa: E402
 )
 from textmine import GENERIC_DESCRIPTORS, ID_STOPWORDS  # noqa: E402
 import assets  # noqa: E402
-from catalog import CatalogMemory  # noqa: E402
+from catalog import CatalogMemory, rp  # noqa: E402
 from discovered import DiscoveredBrands  # noqa: E402
 from ranking import BrandActivity, load_ranking  # noqa: E402
 from newsintel import (  # noqa: E402
@@ -79,6 +79,10 @@ def relevant_text(body: str, keys: list[str]) -> str:
         take.update({i - 1, i, i + 1, i + 2})
     picked = " ".join(sents[i] for i in sorted(take) if 0 <= i < len(sents))
     return picked or body[:1500]
+
+
+# CJK, Hangul, Thai, Arabic, Cyrillic, Hebrew, Devanagari letters
+FOREIGN_SCRIPT_RX = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0e00-\u0e7f\u0600-\u06ff\u0400-\u04ff\u0590-\u05ff\u0900-\u097f]")
 
 
 class Crawler:
@@ -340,13 +344,41 @@ class Crawler:
             return out[: self.ARCHIVE_MAX]
 
         # the footwear gate applies to old entries too
-        old_items = [e for e in prev.get("items", []) if not self.miner.is_non_footwear_product(e.get("headline") or "")]
+        old_items = self.sane_sources(
+            [e for e in prev.get("items", []) if not self.miner.is_non_footwear_product(e.get("headline") or "")])
         doc = {"schema_version": "1.0.0", "updated": today, "days": self.ARCHIVE_DAYS,
                "items": merge(old_items, items), "events": merge(prev.get("events", []), events),
                "deals": merge(prev.get("deals", []), deals)}
         save_json(path, doc)
 
     LETTER_SIZES_RX = re.compile(r"^\s*((xx?s|s|m|l|xx?l|\d?xl|all ?size|one ?size|free ?size)\s*[,/-]?\s*)+$", re.I)
+
+    def bad_source(self, s: dict) -> bool:
+        return bool(FOREIGN_SCRIPT_RX.search(f"{s.get('publisher') or ''} {s.get('title') or ''}")) or \
+            self.tiers.tier(s.get("url") or s.get("publisher") or "") == "blocked"
+
+    def sane_sources(self, items: list[dict]) -> list[dict]:
+        """Drops foreign/blocked sources, and news cards whose articles never actually name the brand
+        (e.g. 'Del Piero' read as the brand Piero). Applies to carried-over and archived cards too."""
+        kept = []
+        for it in items:
+            srcs = it.get("sources") or []
+            good = [s for s in srcs if not self.bad_source(s)]
+            if srcs and not good:
+                self._reject("foreign/blocked source")
+                continue
+            news = [s for s in good if s.get("kind") == "news"]
+            if news and len(news) == len(good) and not it.get("official_url"):
+                bid = it.get("brand_id")
+                named = any(m.brand_id == bid for s in news
+                            for m in self.matcher.mentions(s.get("title") or "", context_text=f"{s.get('title')} sepatu"))
+                if not named:
+                    self._reject("brand not named in source")
+                    continue
+            if len(good) != len(srcs):
+                it = {**it, "sources": good}
+            kept.append(it)
+        return kept
 
     def footwear_only(self, items: list[dict]) -> list[dict]:
         """Last gate: only shoes, sandals & boots reach the app (no shirts, caps, bags... even from shoe brands)."""
@@ -432,6 +464,13 @@ class Crawler:
         if not body:
             body = f"{it.description} {desc}".strip()
         published = (getattr(art, "published", None) if art is not None else None) or it.published
+        # Indonesian / English news only: a Chinese, Thai, Arabic... outlet or headline is not about local shoes
+        if FOREIGN_SCRIPT_RX.search(f"{it.publisher or ''} {title}"):
+            self._reject("foreign-language source")
+            return None
+        if self.tiers.tier(url or it.publisher_url or it.publisher) == "blocked":
+            self._reject("blocked source")
+            return None
         fest = festival_of(title)
         if fest:
             images = list(getattr(art, "images", []) or []) if art is not None else []
@@ -795,9 +834,12 @@ class Crawler:
         items += carried
         items = assets.apply_overrides(items)
         items = self.finish_items(items)
-        items = self.footwear_only(items)
+        items = self.sane_sources(self.footwear_only(items))
         items = self.check_photos(items)
-        for it in items:  # price history from store memory (official store cards)
+        for it in items:  # current price + history from store memory (official store cards, incl. carried-over ones)
+            cur = self.catalog.current_price(it.get("brand_id"), it.get("official_url"))
+            if cur:
+                it["price_idr"] = rp(cur)
             ph = self.catalog.price_history(it.get("brand_id"), it.get("official_url"))
             if ph:
                 it["price_history"] = ph

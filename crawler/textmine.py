@@ -70,7 +70,15 @@ EXTRA_NON_FOOTWEAR = [
     "shirt", "tee", "polo", "sweater", "sweatshirt", "crewneck", "cardigan", "outer", "outerwear", "vest", "rompi",
     "windbreaker", "parka", "trousers", "chino", "jogger pants", "cap", "hat", "beanie", "bucket hat", "tote",
     "backpack", "ransel", "sling bag", "waist bag", "apron", "sarung", "pajama", "piyama", "underwear", "boxer",
+    # shoe care & accessories, custom-order add-ons, home goods (e.g. "Sagara Squadron Leather Patches",
+    # "Sagara X Siege Incense Holder", "Sagara OUTSOLE - Vibram", "CONSTRUCTION - Norvegese")
+    "patch", "patches", "incense", "holder", "candle", "lanyard", "pin", "sticker", "poster", "mug", "tumbler",
+    "shoe tree", "shoetree", "shoe horn", "shoehorn", "shoe care", "polish", "semir", "wax", "brush", "sikat",
+    "cleaner", "deodorizer", "care kit", "dubbin", "conditioner", "laces", "tali sepatu", "shoelace", "insole",
+    "outsole", "midsole", "construction", "leather swatch", "gift card", "voucher",
 ]
+# custom-order option pages: "Sagara UPPER - Horween…", "OUTSOLE - Vibram", "CONSTRUCTION - Norvegese"
+ADDON_TITLE_RX = re.compile(r"\b(UPPER|OUTSOLE|MIDSOLE|INSOLE|CONSTRUCTION|LEATHER|LINING|HEEL|TOE ?CAP|EYELETS?|HARDWARE|LACES)\s*[-–:]")
 ACRONYM_STOP = {
     "TKDN", "UMKM", "SNI", "BUMN", "RI", "JNE", "IKM", "DKI", "PT", "CV", "CEO", "IG", "TV", "USD", "IDR", "SD",
     "SMP", "SMA", "HUT", "UMR", "PON", "KONI", "PSSI", "DPR", "OJK", "BPOM", "MUI", "WIB", "FIFA", "AFF", "NBA",
@@ -134,6 +142,8 @@ class TextMiner:
     def is_non_footwear_product(self, title: str, extra: str = "") -> bool:
         """True when a product title/type names a non-footwear item and no footwear word."""
         hay = f"{title} {extra}"
+        if ADDON_TITLE_RX.search(title or ""):
+            return True
         if not find_terms(hay, self.non_footwear):
             return False
         return not self.is_footwear_text(title)

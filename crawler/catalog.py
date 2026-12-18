@@ -23,6 +23,7 @@ PROMO_WINDOW_DAYS = 14      # price changes / sales that started this recently a
 OLD_INDEX_DAYS = 30         # a "new" URL whose store date is older than this is an old product, re-indexed
 PRICE_CHANGE_MIN = 0.03     # ignore rounding noise below 3 %
 PRICE_HISTORY_POINTS = 12   # price points kept per product
+PRICE_VERSION = 2           # bump when the way prices are read changes: old prices are replaced, not "changed"
 MAX_ITEMS_PER_BRAND = 900
 FORGET_AFTER_DAYS = 200
 
@@ -145,6 +146,13 @@ class CatalogMemory:
             elif appeared_now:
                 it["q"] = 1  # new URL not fetched yet: fetch it on a later run
             # price history: "ph" = [[date, price], ...], a point each time the price moves >= 3 %
+            if price and it.get("pv") != PRICE_VERSION:
+                # prices read a new way (e.g. Indonesia market instead of the international list): start over,
+                # so the switch isn't mistaken for a price drop
+                it["p"], it["ph"], it["pv"] = price, [[self.today, price]], PRICE_VERSION
+                it.pop("pp", None)
+                it.pop("pc", None)
+                price = None
             if price:
                 old_p = it.get("p")
                 ph = it.setdefault("ph", [])
@@ -176,6 +184,13 @@ class CatalogMemory:
                 else:
                     it.pop("o", None)
             return Observation(it.get("f"), appeared_now, price_note, price_kind, sale_started, lastmod_changed)
+
+    def current_price(self, brand_id: str, url: str | None) -> int | None:
+        """Latest price the store showed for this product (Indonesia market), if known."""
+        if not url:
+            return None
+        it = ((self.brands.get(brand_id) or {}).get("items") or {}).get(product_key(url, ""))
+        return (it or {}).get("p") or None
 
     def price_history(self, brand_id: str, url: str | None) -> list[list] | None:
         """[[date, price], ...] for a store product (by its page URL), oldest first; None if unknown."""

@@ -36,6 +36,7 @@ class Brand:
     display_prefix: str = ""
     patterns: list[tuple[str, bool]] = field(default_factory=list)  # (alias, strong)
     origin: str | None = None  # "article_verified_local" for brands the crawler discovered itself
+    exclude_phrases: list[str] = field(default_factory=list)  # e.g. "del piero" for Piero
 
     @property
     def tier(self) -> int | None:
@@ -116,6 +117,7 @@ class Registry:
             rank=raw.get("rank") if is_top else None,
             is_top_100=is_top,
             origin=raw.get("origin"),
+            exclude_phrases=[p.lower() for p in raw.get("exclude_phrases") or []],
         )
         b.short_name = raw.get("short_name") or derive_short_name(b.name)
         b.display_prefix = raw.get("display_prefix") or PREFIX_OVERRIDES.get(b.id) or derive_prefix(b.short_name)
@@ -196,6 +198,20 @@ class BrandMatcher:
     def has_footwear_context(self, text: str) -> bool:
         return any(contains_term(text, t) for t in self.footwear_terms)
 
+    # surname particles only (not Indonesian "di"/"de"/"la", which are everyday words)
+    NAME_PARTICLE = re.compile(r"(?:\b(?:del|della|delle|dos|das|van|von|der|den|bin|binti|mac|mc)\s+)$", re.I)
+
+    def _person_name(self, text: str, s: int, e: int, bid: str) -> bool:
+        """'Del Piero', 'van League'…: the alias is a surname, not the brand. Plus per-brand exclusions."""
+        before = text[max(0, s - 12): s]
+        if self.NAME_PARTICLE.search(before):
+            return True
+        b = self.registry.get(bid) if hasattr(self, "registry") else None
+        if b is not None and b.exclude_phrases:
+            window = text[max(0, s - 40): e + 40].lower()
+            return any(p in window for p in b.exclude_phrases)
+        return False
+
     def mentions(self, text: str, context_text: str | None = None) -> list[Mention]:
         """All non-overlapping mentions. Weak (bare-word) aliases need footwear context
         either within ±80 chars or anywhere in `context_text` (e.g. the article body)."""
@@ -208,6 +224,8 @@ class BrandMatcher:
             for m in rx.finditer(text):
                 s, e = m.span()
                 if any(not (e <= ts or s >= te) for ts, te in taken):
+                    continue
+                if self._person_name(text, s, e, bid):
                     continue
                 if not strong:
                     window = text[max(0, s - 80): e + 80]
