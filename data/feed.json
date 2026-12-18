@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T14:41:44Z",
-  "count": 48,
+  "generated_at": "2026-12-18T20:21:12Z",
+  "count": 50,
   "items": [
     {
       "id": "mills-hypercharge-r26-2026",
@@ -68,7 +68,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "REPORTED",
       "photo_check": "shoe"
     },
@@ -278,6 +278,83 @@
       ]
     },
     {
+      "id": "aza-dash-running-shoes-super-critical-foam-pink-lime-2026",
+      "brand_id": "aza-wear",
+      "brand_name": "AZA",
+      "brand_rank": 23,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "AZA Dash Running Shoes Super Critical Foam - Pink Lime",
+      "headline": "AZA Dash",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price dropped: Rp 565.000 → Rp 502.200 (−11%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "summary": "AZA DASH hadir dengan konsep comfy daily running. Tampilan style sporty casual dipadu dengan clean dan modern look, didesain untuk mendukung aktivitas lari rutin harianmu. Bagian upper AZA DASH menggunakan material flying triangle nylon mes",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0294/9575/4796/files/sizechart_1__jpg.jpg?v=1782290831",
+        "https://cdn.shopify.com/s/files/1/0294/9575/4796/files/New_Project_-_2026-08-07T113156.631.jpg?v=1786418809"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Ripstop / Cordura / Nylon",
+        "Super Critical Foam / PEBA",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 45",
+      "price_idr": "Rp 502.200",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://azawear.com/products/aza-dash-white-neon-green-shoes-white",
+      "sources": [
+        {
+          "title": "AZA Dash Running Shoes Super Critical Foam - White Lime",
+          "publisher": "azawear.com",
+          "url": "https://azawear.com/products/aza-dash-white-neon-green-shoes-white",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "AZA Dash Running Shoes Super Critical Foam - Pink Lime",
+          "publisher": "azawear.com",
+          "url": "https://azawear.com/products/aza-dash-neon-pink-lime-shoes-pink",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T20:20:02Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          502200
+        ]
+      ]
+    },
+    {
       "id": "carvil-origin-low-ct-2026",
       "brand_id": "carvil",
       "brand_name": "Carvil",
@@ -333,7 +410,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -341,82 +418,6 @@
         [
           "2026-12-18",
           99000
-        ]
-      ]
-    },
-    {
-      "id": "carvil-sekolah-anak-isac-02-st-2026",
-      "brand_id": "carvil",
-      "brand_name": "Carvil",
-      "brand_rank": 4,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "Carvil Sekolah Anak Isac-02 ST",
-      "headline": "Carvil Sekolah Isac-02 ST",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 227.400 (was Rp 329.000, −31%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-04",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-04",
-      "discovered_at": "2026-12-05",
-      "summary": "👟 Carvil Sepatu Anak – Nyaman, Ringan, dan Stylish untuk Si Kecil! Temani setiap langkah si kecil ke sekolah dan saat bermain dengan Carvil Sepatu Anak . Didesain khusus dengan teknologi terkini dan bahan berkualitas tinggi, sepatu ini memb",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ISAC-02STBLACKBLACK_0.jpg?v=1796369499",
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ISAC-02STBLACKBLACK_5.jpg?v=1796369499",
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ISAC-02STBLACKBLACK_1.jpg?v=1796369498"
-      ],
-      "materials": [
-        "EVA / Phylon",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 35 - 38",
-      "price_idr": "Rp 227.400",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://carvilshop.com/products/carvil-sepatu-sekolah-anak-isac-02-st",
-      "sources": [
-        {
-          "title": "Carvil Sepatu Sekolah Anak Isac-02 ST",
-          "publisher": "carvilshop.com",
-          "url": "https://carvilshop.com/products/carvil-sepatu-sekolah-anak-isac-02-st",
-          "published_at": "2026-12-04",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Carvil Sepatu Sekolah Anak Isac-01",
-          "publisher": "carvilshop.com",
-          "url": "https://carvilshop.com/products/carvil-sepatu-sekolah-anak-isac-01",
-          "published_at": "2026-12-04",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T14:40:25Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          227400
         ]
       ]
     },
@@ -478,7 +479,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -613,7 +614,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -650,7 +651,7 @@
         "EVA / Phylon",
         "TPR / PVC"
       ],
-      "sizes_available": "EU 36",
+      "sizes_available": "EU 36 - 39",
       "price_idr": "Rp 329.400",
       "metrics": {
         "article_count": 0,
@@ -675,7 +676,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -742,7 +743,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -818,7 +819,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -891,7 +892,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -958,7 +959,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1025,7 +1026,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1101,13 +1102,81 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
         [
           "2026-12-18",
           999000
+        ]
+      ]
+    },
+    {
+      "id": "prabu-andra-all-black-2026",
+      "brand_id": "prabu-indonesia",
+      "brand_name": "Prabu Indonesia",
+      "brand_rank": 41,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Prabu Andra All Black",
+      "headline": "Prabu Andra",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 1.099.000 (was Rp 1.199.000, −8%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "summary": "Outsole Andra menggunakan Thermoplastic Control Rubber (TCR) yang merupakan teknologi terbaru di industri persepatuan. Teknologi ini menggabungkan keunggulan dua material yaitu sol karet yang pakem dan sol EVA yang ringan. Teknologi ini mem",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/products/square1_5eeffbf1-8b99-4c89-bb57-d40f0460d7b8.jpg?v=1755239178",
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/products/square2_5.jpg?v=1755239178",
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/products/square3_74c997bd-a87a-41b5-a969-3c77e801ae22.jpg?v=1755239178"
+      ],
+      "materials": [
+        "Suede / Nubuck",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 40 - 44",
+      "price_idr": "Rp 1.099.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.prabu.id/products/andra-all-black",
+      "sources": [
+        {
+          "title": "Andra All Black",
+          "publisher": "prabu.id",
+          "url": "https://www.prabu.id/products/andra-all-black",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T20:20:02Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          1099000
         ]
       ]
     },
@@ -1173,7 +1242,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1240,7 +1309,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1248,6 +1317,73 @@
         [
           "2026-12-18",
           6875000
+        ]
+      ]
+    },
+    {
+      "id": "shop-at-blow-blow-maven-ballet-flats-shoes-blwf-0025-2026",
+      "brand_id": "shop-at-blow",
+      "brand_name": "Shop at Blow",
+      "brand_rank": 46,
+      "brand_city": "Multi-Kota",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "BLOW Maven Ballet Flats Shoes BLWF 0025",
+      "headline": "BLOW Maven Ballet",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 179.900 (was Rp 199.000, −10%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "summary": "BLWF 0025 MAVEN BALLET FLATS Details Product type: Ballet Flats Material: Natural PU Composition: Insole: PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/036596c5-5ca4-11f0-adc6-5ea86d750972.jpg?v=1752052006",
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/048c5004-5ca4-11f0-adc6-5ea86d750972.jpg?v=1752052006",
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/058cff71-5ca4-11f0-adc6-5ea86d750972.jpg?v=1752052006"
+      ],
+      "materials": [
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 37",
+      "price_idr": "Rp 179.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shopatblow.com/products/blow-maven-crossover-ballerinas-flats-shoes-blwf-0025",
+      "sources": [
+        {
+          "title": "Blow Maven Ballet Flats Shoes BLWF 0025",
+          "publisher": "shopatblow.com",
+          "url": "https://shopatblow.com/products/blow-maven-crossover-ballerinas-flats-shoes-blwf-0025",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T20:20:02Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          179900
         ]
       ]
     },
@@ -1307,7 +1443,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1450,7 +1586,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1517,7 +1653,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1525,6 +1661,73 @@
         [
           "2026-12-18",
           198450
+        ]
+      ]
+    },
+    {
+      "id": "carvil-gecko-low-ct-2026",
+      "brand_id": "carvil",
+      "brand_name": "Carvil",
+      "brand_rank": 4,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sandal",
+      "model_name": "Carvil Gecko Low-CT",
+      "headline": "Carvil Gecko Low-CT",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 99.000 (was Rp 275.000, −64%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "summary": "Carvil Sepatu Pria – Ringan, Trendy & Nyaman Dipakai Seharian! Ingin tampil keren dan kasual tanpa mengorbankan kenyamanan ? Sneakers Low Cut Carvil adalah pilihan terbaik buat kamu yang aktif dan ingin tetap fashionable di setiap kesempata",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/GeckoLow.png?v=1782284063",
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/GECKO-BLACKWHITE5.jpg?v=1782284063",
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/GECKO-BLACKWHITE4.jpg?v=1782284063"
+      ],
+      "materials": [
+        "Canvas"
+      ],
+      "sizes_available": "EU 37",
+      "price_idr": "Rp 99.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://carvilshop.com/products/carvil-sepatu-pria-gecko-low-ct",
+      "sources": [
+        {
+          "title": "Carvil Sepatu Pria Gecko Low-CT",
+          "publisher": "carvilshop.com",
+          "url": "https://carvilshop.com/products/carvil-sepatu-pria-gecko-low-ct",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T20:20:02Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          99000
         ]
       ]
     },
@@ -1593,7 +1796,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1669,7 +1872,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1745,7 +1948,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1810,7 +2013,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2009,7 +2212,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2086,7 +2289,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2236,7 +2439,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2244,81 +2447,6 @@
         [
           "2026-12-18",
           409900
-        ]
-      ]
-    },
-    {
-      "id": "prabu-celia-brown-2026",
-      "brand_id": "prabu-indonesia",
-      "brand_name": "Prabu Indonesia",
-      "brand_rank": 41,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Prabu Celia Brown",
-      "headline": "Prabu Celia",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 799.000 (was Rp 849.000, −6%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-10",
-      "summary": "Celia adalah Slip On women warna brown, berbahan semi aniline real cowhide leather, cocok untuk Formal, Business, daily work. Cocok dipadukan dengan straight leg, wide leg, cigarette pants. Upper : Semi aniline real cowhide leather Insole :",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/DSC05087.jpg?v=1796876036",
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/DSC05099.jpg?v=1796876036",
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/DSC05112.jpg?v=1796876036"
-      ],
-      "materials": [
-        "Suede / Nubuck"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 799.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.prabu.id/products/celia-brown",
-      "sources": [
-        {
-          "title": "Celia Brown",
-          "publisher": "prabu.id",
-          "url": "https://www.prabu.id/products/celia-brown",
-          "published_at": "2026-12-10",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Celia Black",
-          "publisher": "prabu.id",
-          "url": "https://www.prabu.id/products/celia-black",
-          "published_at": "2026-12-10",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T14:40:25Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          799000
         ]
       ]
     },
@@ -2445,7 +2573,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2520,7 +2648,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2596,7 +2724,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2664,7 +2792,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2733,7 +2861,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2794,7 +2922,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2922,7 +3050,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -2992,7 +3120,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3069,7 +3197,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3137,7 +3265,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -3198,7 +3326,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3275,7 +3403,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3343,7 +3471,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T14:40:25Z",
+      "last_updated": "2026-12-18T20:20:02Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }

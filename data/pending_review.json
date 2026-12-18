@@ -1,19 +1,9 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T14:41:44Z",
+  "generated_at": "2026-12-18T20:21:12Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 5,
+  "count": 4,
   "items": [
-    {
-      "name": "Marketing Supervisor Bagus",
-      "reason": "ownership not stated explicitly",
-      "evidence": "Itu yang ingin kami tunjukkan lewat aktivasi ini,\" kata Brand Marketing Supervisor Bagus Group Danael dalam keterangan tertulis yang diterima Kompas.com, Rabu (17/12/2026).",
-      "title": "TAROT & CLEANSE Masih Berlanjut hingga 18 Desember 2026, Bisa Disambangi Sepulang Kerja",
-      "publisher": "Biz Kompas",
-      "url": "https://biz.kompas.com/read/2026/12/17/143440428/tarot-cleanse-masih-berlanjut-hingga-18-desember-2026-bisa-disambangi-sepulang",
-      "published_at": "2026-12-17",
-      "spotted_at": "2026-12-18"
-    },
     {
       "name": "USS 2025",
       "reason": "ownership not stated explicitly",
@@ -22,7 +12,7 @@
       "publisher": "Kumparan.com",
       "url": "https://kumparan.com/jendela-dunia/daftar-brand-uss-2025-yang-akan-hadir-di-event-streetwear-terbesar-indonesia-268ABHXuaQl",
       "published_at": "2026-12-15",
-      "spotted_at": "2026-12-18"
+      "spotted_at": "2026-12-19"
     },
     {
       "name": "Asia Tenggara",
@@ -32,7 +22,7 @@
       "publisher": "Radar Malang",
       "url": "https://radarmalang.jawapos.com/lifestyle/2611110024/uss-2026-hadirkan-300-lebih-brand-streetwear-lokal-berkolaborasi-dengan-merek-asia-tenggara",
       "published_at": "2026-11-11",
-      "spotted_at": "2026-12-18"
+      "spotted_at": "2026-12-19"
     },
     {
       "name": "Angkat Potensi",
@@ -42,7 +32,7 @@
       "publisher": "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia",
       "url": "https://ekraf.go.id/berita/uss-2026-hadirkan-350-brand-angkat-potensi-jenama-lokal-ke-pasar",
       "published_at": "2026-11-10",
-      "spotted_at": "2026-12-18"
+      "spotted_at": "2026-12-19"
     },
     {
       "name": "Bagi",
@@ -52,7 +42,7 @@
       "publisher": "Medcom.id",
       "url": "https://www.medcom.id/nasional/daerah/0kpq6V7K-weekend-di-jakarta-makin-seru-ada-5-event-menarik-yang-sayang-dilewatkan",
       "published_at": "2026-11-07",
-      "spotted_at": "2026-12-18"
+      "spotted_at": "2026-12-19"
     }
   ]
 }
