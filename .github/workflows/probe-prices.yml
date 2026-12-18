@@ -11,22 +11,24 @@ jobs:
       - run: |
           cd crawler && python3 - <<'PY'
           import requests
-          from common import USER_AGENT
+          from common import USER_AGENT, HttpClient, Health, Deadline
           base = "https://sagarabootmaker.com"
-          def run(label, url, **kw):
-              s = requests.Session(); s.headers["User-Agent"] = USER_AGENT
-              s.get(base + "/robots.txt")  # like the crawler: session picks up localization=US first
-              d = s.get(url, timeout=30, **kw).json()
-              prods = d.get("products") or [d.get("product") or d]
-              for p in prods:
+          U = base + "/products.json?limit=250"
+          def price(d):
+              for p in (d or {}).get("products", []):
                   if p.get("handle") == "cordmaster-arborwax-burgundy":
-                      print(label, sorted({v["price"] for v in p["variants"]}))
+                      return sorted({v["price"] for v in p["variants"]})
+          def fresh(**hdr):
+              s = requests.Session(); s.headers.update({"User-Agent": USER_AGENT, **hdr}); return s
           ck = {"localization": "ID", "cart_currency": "IDR"}
-          run("list plain        ", base + "/products.json?limit=250")
-          run("list param        ", base + "/products.json?limit=250&country=ID&currency=IDR")
-          run("list cookies      ", base + "/products.json?limit=250", cookies=ck)
-          run("list cookies+param", base + "/products.json?limit=250&country=ID&currency=IDR", cookies=ck)
-          run("list hdr cookie   ", base + "/products.json?limit=250", headers={"Cookie": "localization=ID; cart_currency=IDR"})
-          run("coll cookies+param", base + "/collections/all/products.json?limit=250&country=ID&currency=IDR", cookies=ck)
-          run("js cookies        ", base + "/products/cordmaster-arborwax-burgundy.js", cookies=ck)
+          for rnd in range(2):
+              print(rnd, "UA only           ", price(fresh().get(U).json()))
+              print(rnd, "UA + AL id        ", price(fresh(**{"Accept-Language": "id-ID,id;q=0.9,en-US;q=0.7,en;q=0.6"}).get(U).json()))
+              print(rnd, "UA + AL id + ck   ", price(fresh(**{"Accept-Language": "id-ID,id;q=0.9,en-US;q=0.7,en;q=0.6"}).get(U + "&country=ID&currency=IDR", cookies=ck).json()))
+              h = HttpClient(Health(), Deadline(600))
+              print(rnd, "HttpClient        ", price(h.get_json(U, "p")), h.session.cookies.get("localization"))
+              print(rnd, "HttpClient same+ck", price(h.session.get(U + "&country=ID&currency=IDR", cookies=ck).json()))
+              h2 = HttpClient(Health(), Deadline(600))
+              print(rnd, "HttpClient new+ck ", price(h2.session.get(U + "&country=ID&currency=IDR", cookies=ck).json()))
+              r = fresh().get(base + "/robots.txt"); print(rnd, "robots set-cookie ", r.headers.get("set-cookie", "")[:200])
           PY
