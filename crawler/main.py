@@ -345,7 +345,8 @@ class Crawler:
 
         # the footwear gate applies to old entries too
         old_items = self.sane_sources(
-            [e for e in prev.get("items", []) if not self.miner.is_non_footwear_product(e.get("headline") or "")])
+            [e for e in prev.get("items", [])
+             if not self.miner.is_non_footwear_product(e.get("headline") or "", e.get("model_name") or "")])
         doc = {"schema_version": "1.0.0", "updated": today, "days": self.ARCHIVE_DAYS,
                "items": merge(old_items, items), "events": merge(prev.get("events", []), events),
                "deals": merge(prev.get("deals", []), deals)}
