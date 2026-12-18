@@ -4,21 +4,22 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r crawler/requirements.txt || pip install -q requests beautifulsoup4 lxml
       - run: |
-          H=https://sagarabootmaker.com
-          P=cordmaster-arborwax-burgundy
-          UA='Mozilla/5.0 (Linux; Android 14) PakaiJalanBot'
-          price() { python3 -c "import sys,json;d=json.load(sys.stdin);p=d.get('product',d);v=p['variants'];print(min(float(x['price']) if isinstance(x['price'],str) else x['price']/100 for x in v))" 2>/dev/null || echo ERR; }
-          echo "json plain:            $(curl -s -A "$UA" "$H/products/$P.json" | price)"
-          echo "json ?country=ID:      $(curl -s -A "$UA" "$H/products/$P.json?country=ID&currency=IDR" | price)"
-          echo "json cookie ID:        $(curl -s -A "$UA" -H 'Cookie: localization=ID; cart_currency=IDR' "$H/products/$P.json" | price)"
-          echo "json cookie+param:     $(curl -s -A "$UA" -H 'Cookie: localization=ID; cart_currency=IDR' "$H/products/$P.json?country=ID&currency=IDR" | price)"
-          echo "js plain:              $(curl -s -A "$UA" "$H/products/$P.js" | price)"
-          echo "js cookie+param:       $(curl -s -A "$UA" -H 'Cookie: localization=ID; cart_currency=IDR' "$H/products/$P.js?country=ID&currency=IDR" | price)"
-          echo "list cookie+param:     $(curl -s -A "$UA" -H 'Cookie: localization=ID; cart_currency=IDR' "$H/products.json?limit=250&country=ID&currency=IDR" | python3 -c "import sys,json;d=json.load(sys.stdin);print([min(float(v['price']) for v in p['variants']) for p in d['products'] if p['handle']=='$P'])")"
-          echo "id-subfolder json:     $(curl -s -A "$UA" "$H/id/products/$P.json" | price)"
-          echo "en-id subfolder json:  $(curl -s -A "$UA" "$H/en-id/products/$P.json" | price)"
-          echo "page meta:"; curl -s -A "$UA" -H 'Cookie: localization=ID; cart_currency=IDR' "$H/products/$P?country=ID" | grep -oE '(og:price:amount|"price":|product:price:amount)[^,<]{0,40}' | head -5
-          echo "page meta plain:"; curl -s -A "$UA" "$H/products/$P" | grep -oE '(og:price:amount|product:price:amount)[^<]{0,40}' | head -3
-          echo "localization:"; curl -s -A "$UA" "$H/browsing_context_suggestions.json" | head -c 600; echo
-          curl -s -A "$UA" "$H/meta.json" | head -c 400; echo
+          cd crawler && python3 - <<'PY'
+          import json
+          from common import HttpClient, Health, Deadline
+          h = HttpClient(Health(), Deadline(600))
+          want = {"cordmaster-arborwax-burgundy", "sagara-x-nbdn-yardmaster"}
+          for page in (1, 2):
+              d = h.get_json(f"https://sagarabootmaker.com/products.json?limit=250&page={page}", "probe")
+              for p in (d or {}).get("products", []):
+                  if p["handle"] in want:
+                      print(page, p["handle"], [(v.get("title"), v.get("price"), v.get("compare_at_price")) for v in p["variants"]][:12])
+          print("cookies:", h.session.cookies.get_dict())
+          d = h.get_json("https://sagarabootmaker.com/products/cordmaster-arborwax-burgundy.js", "probe")
+          print("js:", sorted({v["price"] for v in d["variants"]}) if d else None)
+          PY
