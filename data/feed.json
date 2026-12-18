@@ -1,8 +1,77 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T07:50:39Z",
-  "count": 43,
+  "generated_at": "2026-12-18T14:41:44Z",
+  "count": 48,
   "items": [
+    {
+      "id": "mills-hypercharge-r26-2026",
+      "brand_id": "mills",
+      "brand_name": "MILLS",
+      "brand_rank": 13,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "MILLS Hypercharge R26",
+      "headline": "MILLS Hypercharge R26",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-24",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-10-27",
+      "discovered_at": "2026-12-18",
+      "summary": "Mengupasi kelebihan Mills Hypercharge R26 yang hits di kalangan pelari.",
+      "images": [
+        "https://media.suara.com/pictures/1200x675/2026/10/27/23651-mills-hypercharge-r26.webp",
+        "https://media.suara.com/pictures/653x366/2026/10/27/38232-mills-hypercharge-r26.jpg",
+        "https://media.suara.com/pictures/653x366/2026/09/09/73445-mills-hypercharge-26.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Carbon Plate"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 2,
+        "unique_publishers": 2,
+        "share_of_voice_score": 30.0,
+        "searchability_score": 73.3,
+        "hot_score": 38.4,
+        "article_count_score": 8.8,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://mills.co.id",
+      "sources": [
+        {
+          "title": "Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya",
+          "publisher": "Suara.com",
+          "url": "https://www.suara.com/lifestyle/2026/10/27/085741/sepatu-mills-hypercharge-r26-cocok-untuk-lari-apa-intip-teknologi-harga-dan-ulasannya",
+          "published_at": "2026-10-27",
+          "kind": "news",
+          "tier": "trusted"
+        },
+        {
+          "title": "MILLS Rilis Koleksi Musim Panas 2027 'Next Inheritance' dan Sepatu Lari Hypercharge R27",
+          "publisher": "MataMata.com",
+          "url": "https://www.matamata.com/news/2026/10/24/100000/mills-rilis-koleksi-musim-panas-2027-next-inheritance-dan-sepatu-lari-hypercharge-r27",
+          "published_at": "2026-10-24",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T14:40:25Z",
+      "confidence": "REPORTED",
+      "photo_check": "shoe"
+    },
     {
       "id": "jackson-aerion-2026",
       "brand_id": "jackson-shoes",
@@ -264,7 +333,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -340,7 +409,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -409,7 +478,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -544,7 +613,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -606,7 +675,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -673,7 +742,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -749,7 +818,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -822,7 +891,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -858,8 +927,8 @@
       "summary": "ROVE MULES BLACK ROVE Mules reimagine classic footwear through a lens of exploration and individuality. Defined by fluid lines, distinctive asymmetric paneling, and subtle metal accents, the design offers a fresh departure from the expected",
       "images": [
         "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/Rove_Arc_Slide_1-8.png?v=1797492390",
-        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20261209154645905_4414563369.png?v=1797401340",
-        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20261209154645909_4991816225.png?v=1797401342"
+        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/Rove_Arc_Slide_2-8.png?v=1797583235",
+        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/Rove_Arc_Slide_3-8_1.png?v=1797583235"
       ],
       "materials": [
         "Full-Grain Leather"
@@ -889,7 +958,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -956,7 +1025,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1032,7 +1101,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -1104,7 +1173,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1171,7 +1240,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1179,6 +1248,73 @@
         [
           "2026-12-18",
           6875000
+        ]
+      ]
+    },
+    {
+      "id": "shop-at-blow-blow-nora-sandal-wanita-yxbl-0006-2026",
+      "brand_id": "shop-at-blow",
+      "brand_name": "Shop at Blow",
+      "brand_rank": 46,
+      "brand_city": "Multi-Kota",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sandal",
+      "model_name": "BLOW Nora Sandal Wanita YXBL 0006",
+      "headline": "BLOW Nora",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "YXBL 0006 NORA SANDAL WANITA Details Color Family : Black, White Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole : Rubber ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06982.jpg?v=1797583976",
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06995.jpg?v=1797584097",
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06998.jpg?v=1797584010"
+      ],
+      "materials": [
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 40",
+      "price_idr": "Rp 369.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shopatblow.com/products/blow-nora-sandal-wanita-yxbl-0006",
+      "sources": [
+        {
+          "title": "Blow Nora Sandal Wanita YXBL 0006",
+          "publisher": "shopatblow.com",
+          "url": "https://shopatblow.com/products/blow-nora-sandal-wanita-yxbl-0006",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T14:40:25Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          369000
         ]
       ]
     },
@@ -1314,7 +1450,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1381,7 +1517,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1457,7 +1593,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1533,7 +1669,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1609,7 +1745,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1674,7 +1810,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1818,6 +1954,73 @@
       ]
     },
     {
+      "id": "niluh-djelantik-vegas-pf-115mm-sh-burgundy-2026",
+      "brand_id": "niluh-djelantik",
+      "brand_name": "Niluh Djelantik",
+      "brand_rank": 30,
+      "brand_city": "Bali",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Niluh Djelantik Vegas PF 115MM SH - Burgundy",
+      "headline": "Niluh Djelantik Vegas PF 115MM SH",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 2.050.000 (was Rp 4.100.000, −50%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "Vegas PF 115mm Skinny Heels covered on leather. Sole & Upper sole : Leather sole, with Leather upper sole and color details (leather as well) Material Upper : Upper is made of 2 layers. Double stitched Leather and Woven Leather and Micro su",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.21.jpg?v=1797587591",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.21_1.jpg?v=1797587591",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.20.jpg?v=1797587591"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": "EU 38",
+      "price_idr": "Rp 2.050.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.niluhdjelantik.com/products/vegas-pf-115mm-sh-burgundy",
+      "sources": [
+        {
+          "title": "Vegas PF 115MM SH - Burgundy",
+          "publisher": "niluhdjelantik.com",
+          "url": "https://www.niluhdjelantik.com/products/vegas-pf-115mm-sh-burgundy",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T14:40:25Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          2050000
+        ]
+      ]
+    },
+    {
       "id": "pakalolo-aston01-leather-original-2026",
       "brand_id": "pakalolo-boots",
       "brand_name": "Pakalolo Boots",
@@ -1883,7 +2086,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2033,7 +2236,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2108,7 +2311,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2187,6 +2390,73 @@
       "photo_check": "shoe"
     },
     {
+      "id": "shop-at-blow-blow-vayra-heels-wanita-4cm-yxbl-0007-2026",
+      "brand_id": "shop-at-blow",
+      "brand_name": "Shop at Blow",
+      "brand_rank": 46,
+      "brand_city": "Multi-Kota",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "BLOW Vayra Heels Wanita 4cm YXBL 0007",
+      "headline": "BLOW Vayra Heels",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "YXBL 0007 VAYRA HEELS WANITA Details Color Family : Black, Coffee Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole : Rubber",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06969.jpg?v=1797583125",
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06978.jpg?v=1797583185",
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06976.jpg?v=1797583171"
+      ],
+      "materials": [
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 409.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shopatblow.com/products/blow-vayra-heels-wanita-4cm-yxbl-0007",
+      "sources": [
+        {
+          "title": "Blow Vayra Heels Wanita 4cm YXBL 0007",
+          "publisher": "shopatblow.com",
+          "url": "https://shopatblow.com/products/blow-vayra-heels-wanita-4cm-yxbl-0007",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T14:40:25Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          409000
+        ]
+      ]
+    },
+    {
       "id": "910-haze-aegis-prysm-pack-putih-prisma-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
@@ -2250,7 +2520,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2326,7 +2596,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2394,7 +2664,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2463,7 +2733,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2524,7 +2794,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2601,6 +2871,62 @@
       "photo_check": "shoe"
     },
     {
+      "id": "specs-cup-ix-2019",
+      "brand_id": "specs",
+      "brand_name": "Specs",
+      "brand_rank": 7,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Football & Futsal",
+      "model_name": "Specs Cup IX",
+      "headline": "Specs Cup IX",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2019-07-21",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2019-07-21",
+      "discovered_at": "2026-12-18",
+      "summary": "Kemenangan kembali diraih oleh Tim Futsal PON Papua dan berhak lolos ke babak delapan besar setelah berhasil mengalahkan Tim Futsal Gastro Medan dengan skor 4-2…",
+      "images": [
+        "https://www.papua.go.id/storage/files/news/1563971859.IMG-20190722-WA0065.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 15.0,
+        "searchability_score": 58.3,
+        "hot_score": 22.8,
+        "article_count_score": 4.4,
+        "recency_factor": 0.15,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.specs.id",
+      "sources": [
+        {
+          "title": "Tim Futsal PON Papua Lolos 8 Besar Turnamen Rafhely Specs Cup IX 2019",
+          "publisher": "Pemerintah Provinsi Papua",
+          "url": "https://www.papua.go.id/index.php/view-detail-berita-6711/tim-futsal-pon-papua-lolos-8-besar-turnamen-rafhely-specs-cup-ix-2019.html",
+          "published_at": "2019-07-21",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-18T14:40:25Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
       "id": "league-fothra-m-green-pale-aqua-running-shoe-men-2026",
       "brand_id": "league",
       "brand_name": "League",
@@ -2666,7 +2992,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2743,7 +3069,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2811,7 +3137,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -2872,7 +3198,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2949,7 +3275,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3017,7 +3343,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T07:49:54Z",
+      "last_updated": "2026-12-18T14:40:25Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }
