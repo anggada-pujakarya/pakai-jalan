@@ -1,77 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T05:52:28Z",
-  "count": 45,
+  "generated_at": "2026-12-18T07:50:39Z",
+  "count": 43,
   "items": [
-    {
-      "id": "mills-hypercharge-r26-2026",
-      "brand_id": "mills",
-      "brand_name": "MILLS",
-      "brand_rank": 13,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "MILLS Hypercharge R26",
-      "headline": "MILLS Hypercharge R26",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-24",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-10-27",
-      "discovered_at": "2026-12-18",
-      "summary": "Mengupasi kelebihan Mills Hypercharge R26 yang hits di kalangan pelari.",
-      "images": [
-        "https://media.suara.com/pictures/1200x675/2026/10/27/23651-mills-hypercharge-r26.webp",
-        "https://media.suara.com/pictures/653x366/2026/10/27/38232-mills-hypercharge-r26.jpg",
-        "https://media.suara.com/pictures/653x366/2026/09/09/73445-mills-hypercharge-26.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Carbon Plate"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 2,
-        "unique_publishers": 2,
-        "share_of_voice_score": 30.0,
-        "searchability_score": 73.3,
-        "hot_score": 38.4,
-        "article_count_score": 8.8,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://mills.co.id",
-      "sources": [
-        {
-          "title": "Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya",
-          "publisher": "Suara.com",
-          "url": "https://www.suara.com/lifestyle/2026/10/27/085741/sepatu-mills-hypercharge-r26-cocok-untuk-lari-apa-intip-teknologi-harga-dan-ulasannya",
-          "published_at": "2026-10-27",
-          "kind": "news",
-          "tier": "trusted"
-        },
-        {
-          "title": "MILLS Rilis Koleksi Musim Panas 2027 'Next Inheritance' dan Sepatu Lari Hypercharge R27",
-          "publisher": "MataMata.com",
-          "url": "https://www.matamata.com/news/2026/10/24/100000/mills-rilis-koleksi-musim-panas-2027-next-inheritance-dan-sepatu-lari-hypercharge-r27",
-          "published_at": "2026-10-24",
-          "kind": "news",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T05:51:29Z",
-      "confidence": "REPORTED",
-      "photo_check": "shoe"
-    },
     {
       "id": "jackson-aerion-2026",
       "brand_id": "jackson-shoes",
@@ -308,7 +239,7 @@
       "materials": [
         "Canvas"
       ],
-      "sizes_available": "EU 37 - 38",
+      "sizes_available": "EU 36 - 38",
       "price_idr": "Rp 99.000",
       "metrics": {
         "article_count": 0,
@@ -333,7 +264,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -409,7 +340,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -478,7 +409,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -613,7 +544,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -650,7 +581,7 @@
         "EVA / Phylon",
         "TPR / PVC"
       ],
-      "sizes_available": "EU 36 - 45",
+      "sizes_available": "EU 36",
       "price_idr": "Rp 329.400",
       "metrics": {
         "article_count": 0,
@@ -675,7 +606,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -742,7 +673,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -818,7 +749,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -891,7 +822,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -958,7 +889,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1025,7 +956,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1101,7 +1032,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -1173,7 +1104,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1240,7 +1171,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1450,7 +1381,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1526,7 +1457,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1602,7 +1533,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1678,7 +1609,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1743,7 +1674,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1875,7 +1806,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1952,7 +1883,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2102,7 +2033,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2177,7 +2108,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2319,7 +2250,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2395,7 +2326,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2463,7 +2394,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2532,7 +2463,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2593,7 +2524,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2670,62 +2601,6 @@
       "photo_check": "shoe"
     },
     {
-      "id": "specs-cup-ix-2019",
-      "brand_id": "specs",
-      "brand_name": "Specs",
-      "brand_rank": 7,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Football & Futsal",
-      "model_name": "Specs Cup IX",
-      "headline": "Specs Cup IX",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2019-07-21",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2019-07-21",
-      "discovered_at": "2026-12-18",
-      "summary": "Kemenangan kembali diraih oleh Tim Futsal PON Papua dan berhak lolos ke babak delapan besar setelah berhasil mengalahkan Tim Futsal Gastro Medan dengan skor 4-2…",
-      "images": [
-        "https://www.papua.go.id/storage/files/news/1563971859.IMG-20190722-WA0065.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 15.0,
-        "searchability_score": 58.3,
-        "hot_score": 22.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.15,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.specs.id",
-      "sources": [
-        {
-          "title": "Tim Futsal PON Papua Lolos 8 Besar Turnamen Rafhely Specs Cup IX 2019",
-          "publisher": "Pemerintah Provinsi Papua",
-          "url": "https://www.papua.go.id/index.php/view-detail-berita-6711/tim-futsal-pon-papua-lolos-8-besar-turnamen-rafhely-specs-cup-ix-2019.html",
-          "published_at": "2019-07-21",
-          "kind": "news",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T05:51:29Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
-    },
-    {
       "id": "league-fothra-m-green-pale-aqua-running-shoe-men-2026",
       "brand_id": "league",
       "brand_name": "League",
@@ -2791,7 +2666,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2868,7 +2743,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2936,7 +2811,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -2997,7 +2872,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3074,7 +2949,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3142,7 +3017,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T05:51:29Z",
+      "last_updated": "2026-12-18T07:49:54Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }
