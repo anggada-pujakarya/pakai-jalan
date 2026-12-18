@@ -10,16 +10,23 @@ jobs:
       - run: pip install -q -r crawler/requirements.txt || pip install -q requests beautifulsoup4 lxml
       - run: |
           cd crawler && python3 - <<'PY'
-          import json
-          from common import HttpClient, Health, Deadline
-          h = HttpClient(Health(), Deadline(600))
-          want = {"cordmaster-arborwax-burgundy", "sagara-x-nbdn-yardmaster"}
-          for page in (1, 2):
-              d = h.get_json(f"https://sagarabootmaker.com/products.json?limit=250&page={page}", "probe")
-              for p in (d or {}).get("products", []):
-                  if p["handle"] in want:
-                      print(page, p["handle"], [(v.get("title"), v.get("price"), v.get("compare_at_price")) for v in p["variants"]][:12])
-          print("cookies:", h.session.cookies.get_dict())
-          d = h.get_json("https://sagarabootmaker.com/products/cordmaster-arborwax-burgundy.js", "probe")
-          print("js:", sorted({v["price"] for v in d["variants"]}) if d else None)
+          import requests
+          from common import USER_AGENT
+          base = "https://sagarabootmaker.com"
+          def run(label, url, **kw):
+              s = requests.Session(); s.headers["User-Agent"] = USER_AGENT
+              s.get(base + "/robots.txt")  # like the crawler: session picks up localization=US first
+              d = s.get(url, timeout=30, **kw).json()
+              prods = d.get("products") or [d.get("product") or d]
+              for p in prods:
+                  if p.get("handle") == "cordmaster-arborwax-burgundy":
+                      print(label, sorted({v["price"] for v in p["variants"]}))
+          ck = {"localization": "ID", "cart_currency": "IDR"}
+          run("list plain        ", base + "/products.json?limit=250")
+          run("list param        ", base + "/products.json?limit=250&country=ID&currency=IDR")
+          run("list cookies      ", base + "/products.json?limit=250", cookies=ck)
+          run("list cookies+param", base + "/products.json?limit=250&country=ID&currency=IDR", cookies=ck)
+          run("list hdr cookie   ", base + "/products.json?limit=250", headers={"Cookie": "localization=ID; cart_currency=IDR"})
+          run("coll cookies+param", base + "/collections/all/products.json?limit=250&country=ID&currency=IDR", cookies=ck)
+          run("js cookies        ", base + "/products/cordmaster-arborwax-burgundy.js", cookies=ck)
           PY
