@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-19T07:26:44Z",
+  "generated_at": "2026-12-19T13:51:03Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 4,
+  "count": 3,
   "items": [
     {
       "name": "USS 2025",
@@ -32,16 +32,6 @@
       "publisher": "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia",
       "url": "https://ekraf.go.id/berita/uss-2026-hadirkan-350-brand-angkat-potensi-jenama-lokal-ke-pasar",
       "published_at": "2026-11-10",
-      "spotted_at": "2026-12-19"
-    },
-    {
-      "name": "Bagi",
-      "reason": "ownership not stated explicitly",
-      "evidence": "USS 2026, Surga bagi Pencinta Streetwear dan Brand Lokal Bagi pencinta fashion, sneakers, dan streetwear, USS 2026 bisa menjadi salah satu agenda yang menarik untuk dikunjungi.",
-      "title": "Weekend di Jakarta Makin Seru, Ada 5 Event Menarik yang Sayang Dilewatkan",
-      "publisher": "Medcom.id",
-      "url": "https://www.medcom.id/nasional/daerah/0kpq6V7K-weekend-di-jakarta-makin-seru-ada-5-event-menarik-yang-sayang-dilewatkan",
-      "published_at": "2026-11-07",
       "spotted_at": "2026-12-19"
     }
   ]
