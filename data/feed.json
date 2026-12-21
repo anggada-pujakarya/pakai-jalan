@@ -1,8 +1,66 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-21T11:36:19Z",
-  "count": 58,
+  "generated_at": "2026-12-21T20:47:50Z",
+  "count": 59,
   "items": [
+    {
+      "id": "league-chelsea-2026",
+      "brand_id": "league",
+      "brand_name": "League",
+      "brand_rank": 36,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "League Chelsea",
+      "headline": "League Chelsea",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-21",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-12-21",
+      "discovered_at": "2026-12-22",
+      "summary": "Chelsea vs Aston Villa live di TV mana? Berikut informasi link streaming dan cara nonton pertandingan kedua tim dalam laga Liga Inggris 2026/27.",
+      "images": [
+        "https://image.idn.media/post/20260830/ilustrasi-stadion-sepak-bola_bc6398a0-4bbe-4c0a-99f0-38748d7980d4.jpg",
+        "https://image.idntimes.com/post/20260830/ilustrasi-stadion-sepak-bola_bc6398a0-4bbe-4c0a-99f0-38748d7980d4.jpg",
+        "https://www.idntimes.com/q-75&width=1200&format=webp&quality=75"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 35.0,
+        "searchability_score": 73.3,
+        "hot_score": 44.5,
+        "article_count_score": 4.4,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": false,
+        "mentions_7d": 1,
+        "mentions_30d": 1
+      },
+      "official_url": "https://league-world.com",
+      "sources": [
+        {
+          "title": "Chelsea vs Aston Villa Live di TV Mana? Ini Link Streamingnya",
+          "publisher": "IDN Times",
+          "url": "https://www.idntimes.com/sport/soccer/chelsea-vs-aston-villa-live-di-tv-mana-ini-link-streamingnya-q9t01-00-g9v5v-gn8h1v",
+          "published_at": "2026-12-21",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2026-12-21T20:46:38Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
     {
       "id": "league-mu-natalan-2026",
       "brand_id": "league",
@@ -126,7 +184,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "REPORTED",
       "photo_check": "shoe"
     },
@@ -535,7 +593,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -600,7 +658,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -677,7 +735,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -719,7 +777,7 @@
       "materials": [
         "Canvas"
       ],
-      "sizes_available": "EU 36 - 37",
+      "sizes_available": "EU 36 - 38",
       "price_idr": "Rp 99.000",
       "metrics": {
         "article_count": 0,
@@ -744,7 +802,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -813,7 +871,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -948,9 +1006,73 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
+    },
+    {
+      "id": "lavio-axel-size-besar-2026",
+      "brand_id": "lavio-footwear",
+      "brand_name": "Lavio Footwear",
+      "brand_rank": 93,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Safety Shoes",
+      "model_name": "Lavio Axel Size Besar",
+      "headline": "Lavio Axel Besar",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-22",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
+      "summary": ". . . Sepatu Boots Safety yang terlihat trendy yang memberikan ciri khas nuansa stylish, santai dan sporty bagi yang memakainya. – Model Sesuai Gambar. – Brand : Lavio Original. – Ukuran tersedia : 39-43. – Material UP : Kulit Sintetis",
+      "images": [
+        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/fZMpbnhHKczlsEMfZMwo1SnNuCO628SRecJGEUAKckg.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 315.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.lavio.id/product/lavio-axel-sizebesar-79042",
+      "sources": [
+        {
+          "title": "Lavio Axel Size Besar",
+          "publisher": "lavio.id",
+          "url": "https://www.lavio.id/product/lavio-axel-sizebesar-79042",
+          "published_at": "2026-12-22",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-21T20:46:38Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-22",
+          315000
+        ]
+      ]
     },
     {
       "id": "league-tachi-sepatu-lari-wanita-2026",
@@ -1016,7 +1138,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1085,7 +1207,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1228,7 +1350,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1236,6 +1358,82 @@
         [
           "2026-12-18",
           699000
+        ]
+      ]
+    },
+    {
+      "id": "nappa-milano-gail-dainty-blue-2026",
+      "brand_id": "nappa-milano",
+      "brand_name": "Nappa Milano",
+      "brand_rank": 51,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Nappa Milano Gail Dainty Blue",
+      "headline": "Nappa Milano Gail Dainty",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 751.060 (was Rp 799.000, −6%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
+      "summary": "Gail Dainty introduces a softer side of Gail — combining feminine details with the comfort and ease of an everyday sneaker. Designed with a lightweight feel, soft elastic finishing, and delicate lace accents, the silhouette brings a playful",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20260604133918179_2325096050.jpg?v=1780552091",
+        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20260604133918394_8293568624.jpg?v=1780552094",
+        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20260604133918207_4388091824.jpg?v=1780552097"
+      ],
+      "materials": [
+        "Suede / Nubuck",
+        "Ripstop / Cordura / Nylon"
+      ],
+      "sizes_available": "EU 38 - 39",
+      "price_idr": "Rp 751.060",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nappamilano.id/products/gail-dainty-blue",
+      "sources": [
+        {
+          "title": "Gail Dainty Blue",
+          "publisher": "nappamilano.id",
+          "url": "https://nappamilano.id/products/gail-dainty-blue",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Gail Dainty Red",
+          "publisher": "nappamilano.id",
+          "url": "https://nappamilano.id/products/gail-dainty-red",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-21T20:46:38Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          751060
         ]
       ]
     },
@@ -1301,7 +1499,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1313,7 +1511,7 @@
       ]
     },
     {
-      "id": "nappa-milano-rove-arc-black-2026",
+      "id": "nappa-milano-piatta-linea-black-2026",
       "brand_id": "nappa-milano",
       "brand_name": "Nappa Milano",
       "brand_rank": 51,
@@ -1321,30 +1519,30 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "Nappa Milano Rove Arc Black",
-      "headline": "Nappa Milano Rove Arc",
-      "tag": "RELEASED",
+      "model_name": "Nappa Milano Piatta Linea Black",
+      "headline": "Nappa Milano Piatta Linea",
+      "tag": "PROMO",
       "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
+      "promo_note": "Sale: Rp 534.650 (was Rp 629.000, −15%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-17",
-      "release_source": "official_store",
+      "release_date": null,
+      "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "ROVE MULES BLACK ROVE Mules reimagine classic footwear through a lens of exploration and individuality. Defined by fluid lines, distinctive asymmetric paneling, and subtle metal accents, the design offers a fresh departure from the expected",
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
+      "summary": "PIATTA LINEA BLACK Piatta Linea reimagines our classic Piatta silhouette with a distinctive asymmetrical strap detail. Modern yet versatile, its clean and unexpected design adds subtle character to any outfit while remaining effortless to w",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/Rove_Arc_Slide_1-8.png?v=1797492390",
-        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/Rove_Arc_Slide_2-8.png?v=1797583235",
-        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/Rove_Arc_Slide_3-8_1.png?v=1797583235"
+        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20260717155648403_7574764150.jpg?v=1784277554",
+        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20260717155648410_3028600466.jpg?v=1784277557",
+        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20260717155648401_4610833420.jpg?v=1784277562"
       ],
       "materials": [
         "Full-Grain Leather"
       ],
-      "sizes_available": "EU 39 - 45",
-      "price_idr": "Rp 889.000",
+      "sizes_available": "EU 36",
+      "price_idr": "Rp 534.650",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -1357,92 +1555,25 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://nappamilano.id/products/rove-arc-black",
+      "official_url": "https://nappamilano.id/products/piatta-linea-black",
       "sources": [
         {
-          "title": "Rove Arc Black",
+          "title": "Piatta Linea Black",
           "publisher": "nappamilano.id",
-          "url": "https://nappamilano.id/products/rove-arc-black",
-          "published_at": "2026-12-17",
+          "url": "https://nappamilano.id/products/piatta-linea-black",
+          "published_at": null,
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
           "2026-12-18",
-          889000
-        ]
-      ]
-    },
-    {
-      "id": "nappa-milano-rove-folded-black-2026",
-      "brand_id": "nappa-milano",
-      "brand_name": "Nappa Milano",
-      "brand_rank": 51,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Nappa Milano Rove Folded Black",
-      "headline": "Nappa Milano Rove Folded",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-17",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "ROVE MULES BLACK ROVE Mules reimagine classic footwear through a lens of exploration and individuality. Defined by fluid lines, distinctive asymmetric paneling, and subtle metal accents, the design offers a fresh departure from the expected",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20261209154522603_3446526328.png?v=1797401348",
-        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20261209154522585_9670995829.png?v=1797401350",
-        "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20261209154522605_6412640043.png?v=1797401355"
-      ],
-      "materials": [
-        "Full-Grain Leather"
-      ],
-      "sizes_available": "EU 39 - 45",
-      "price_idr": "Rp 889.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nappamilano.id/products/rove-folded-black",
-      "sources": [
-        {
-          "title": "Rove Folded Black",
-          "publisher": "nappamilano.id",
-          "url": "https://nappamilano.id/products/rove-folded-black",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-21T11:34:49Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          889000
+          534650
         ]
       ]
     },
@@ -1511,7 +1642,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1579,7 +1710,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1652,7 +1783,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1719,7 +1850,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1786,7 +1917,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1853,7 +1984,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1863,62 +1994,6 @@
           369000
         ]
       ]
-    },
-    {
-      "id": "mills-spring-summer-2026",
-      "brand_id": "mills",
-      "brand_name": "MILLS",
-      "brand_rank": 13,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "MILLS Spring Summer",
-      "headline": "MILLS Spring Summer",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-22",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-10-22",
-      "discovered_at": "2026-12-21",
-      "summary": "Brand olahraga asli Indonesia, Mills, meluncurkan koleksi Spring Summer 2027 bertema NEXT INHERITANCE.",
-      "images": [
-        "https://cdn.skor.id/uploads/member/images/news/thumbnail400/260903000610-826.jpeg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 15.0,
-        "searchability_score": 73.3,
-        "hot_score": 29.5,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://mills.co.id",
-      "sources": [
-        {
-          "title": "Mills Spring Summer 2027 Hadirkan Teknologi Full Seamless hingga Sepatu Lari Generasi Baru",
-          "publisher": "skor.id",
-          "url": "https://skor.id/posts/789406/mills-spring-summer-2027-hadirkan-teknologi-full-seamless-hingga-sepatu-lari-generasi-baru",
-          "published_at": "2026-10-22",
-          "kind": "news",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-21T11:34:49Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
     },
     {
       "id": "adorable-projects-alvita-flat-shoes-black-2026",
@@ -2052,7 +2127,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2119,7 +2194,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2186,7 +2261,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2479,7 +2554,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2679,7 +2754,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2746,7 +2821,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2890,7 +2965,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3174,7 +3249,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3249,7 +3324,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3269,12 +3344,12 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "Briselblack THE KEEPER 'TYPE 3' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SIZE 4",
+      "model_name": "Briselblack THE KEEPER 'TYPE 3' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ]",
       "headline": "Briselblack The Keeper 'Type 3'",
-      "tag": "PROMO",
+      "tag": "RELEASED",
       "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
+      "promo_note": null,
+      "promo_kind": null,
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-11-19",
@@ -3282,7 +3357,7 @@
       "rumor_date": null,
       "sort_date": "2026-11-25",
       "discovered_at": "2026-12-05",
-      "summary": "ONLY SIZE 44 AVAILABLE EQUIVALENT UK 9.5 / US 10.5 THE KEEPER 'TYPE 3' - 10\" ENGINEER BOOTS Last : Kapak V.2 Upper : Natural Horsebutt overdyed Black - Maryam Tannery Lining : Half Lined Midsole : Single Midsole Outsole : Dr Sole Black Half",
+      "summary": "SOLD EQUIVALENT UK 9.5 / US 10.5 THE KEEPER 'TYPE 3' - 10\" ENGINEER BOOTS Last : Kapak V.2 Upper : Natural Horsebutt overdyed Black - Maryam Tannery Lining : Half Lined Midsole : Single Midsole Outsole : Dr Sole Black Half Sole Welt Color :",
       "images": [
         "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4679_JPG.jpg?v=1795601777",
         "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4674_JPG.jpg?v=1795601778",
@@ -3291,7 +3366,7 @@
       "materials": [
         "Horween / Shell Cordovan"
       ],
-      "sizes_available": "EU 44",
+      "sizes_available": null,
       "price_idr": null,
       "metrics": {
         "article_count": 0,
@@ -3308,7 +3383,7 @@
       "official_url": "https://www.briselblack.com/products/the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-tannery-size-45",
       "sources": [
         {
-          "title": "THE KEEPER 'TYPE 3' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SIZE 44 ]",
+          "title": "THE KEEPER 'TYPE 3' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ]",
           "publisher": "briselblack.com",
           "url": "https://www.briselblack.com/products/the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-tannery-size-45",
           "published_at": "2026-11-25",
@@ -3316,7 +3391,7 @@
           "tier": "normal"
         },
         {
-          "title": "THE STRIDE 'TYPE 1' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SIZE 41 ] S.L",
+          "title": "THE STRIDE 'TYPE 1' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ] S.L",
           "publisher": "briselblack.com",
           "url": "https://www.briselblack.com/products/the-stride-type-1-natural-horsebutt-overdyed-black-maryam-tannery-size-41-s-l",
           "published_at": "2026-11-19",
@@ -3324,9 +3399,8 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
-      "sizes_source": "official",
       "photo_check": "shoe"
     },
     {
@@ -3452,7 +3526,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -3522,7 +3596,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3599,7 +3673,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3667,7 +3741,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3728,7 +3802,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3790,7 +3864,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -3852,7 +3926,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3923,7 +3997,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3991,7 +4065,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-21T20:46:38Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }
