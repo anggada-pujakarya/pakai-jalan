@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-21T03:52:43Z",
-  "count": 57,
+  "generated_at": "2026-12-21T11:36:19Z",
+  "count": 58,
   "items": [
     {
       "id": "league-mu-natalan-2026",
@@ -126,7 +126,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "REPORTED",
       "photo_check": "shoe"
     },
@@ -191,6 +191,74 @@
         [
           "2026-12-18",
           259000
+        ],
+        [
+          "2026-12-20",
+          555000
+        ]
+      ]
+    },
+    {
+      "id": "ballerbro-bb5-2026",
+      "brand_id": "ballerbro",
+      "brand_name": "Ballerbro",
+      "brand_rank": 45,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "Ballerbro BB5",
+      "headline": "Ballerbro BB5",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 359.000 → Rp 555.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "summary": "Sepatu Basket BALLERBRO BB5 | READY STOCK! SEPATU BASKET TERBAIK DENGAN HARGA CUMA 415K!Perkenalkan, BALLERBRO BB5, setelah berhasil dengan 4 sepatu basket sebelumnya, BB5 kini hadir untuk melengkapi BALLERBRO BB SERIES dan menjadi SEPATU B",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/Misty_Grey_kotak_1_1781758296862.png",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/1_poster_elf_green_1781758296954.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/Dusty_blue_1_1_copy_1781758296989.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 555.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ballerbro.com/products/892525/sepatu-basket-ballerbro-bb5",
+      "sources": [
+        {
+          "title": "Sepatu Basket BALLERBRO BB5",
+          "publisher": "ballerbro.com",
+          "url": "https://www.ballerbro.com/products/892525/sepatu-basket-ballerbro-bb5",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-21T11:34:49Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          359000
         ],
         [
           "2026-12-20",
@@ -425,7 +493,7 @@
       "rumor_date": null,
       "sort_date": "2026-12-19",
       "discovered_at": "2026-12-19",
-      "summary": "Haze Metalmark Feme merupakan sepatu terbaru dari 910 nineten di katergori road running yang didesain khusus untuk pengguna wanita. Haze Metalmark Feme diciptakan untuk kebutuhan entry level speed session seperti interval dan tempo run jara",
+      "summary": "Haze Fluterra Feme merupakan sepatu terbaru dari 910 nineten di katergori road running yang didesain khusus untuk pengguna wanita. Haze Metalmark Feme diciptakan untuk kebutuhan entry level speed session seperti interval dan tempo run jarak",
       "images": [
         "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/01_13cf3913-9b1d-4e5a-913e-4de1a4d4eb87.png?v=1797653172",
         "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/02_78e88809-2bf8-43e1-b257-1e04637241c7.png?v=1797653172",
@@ -467,7 +535,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -475,6 +543,71 @@
         [
           "2026-12-19",
           579900
+        ]
+      ]
+    },
+    {
+      "id": "910-haze-meridian-biru-navy-emas-2026",
+      "brand_id": "910-nineten",
+      "brand_name": "910 Nineten",
+      "brand_rank": 10,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "910 HAZE MERIDIAN BIRU NAVY/EMAS",
+      "headline": "910 Haze Meridian",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-21",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "summary": "Haze Meridian merupakan sepatu terbaru dari 910 Nineten di kategori Road Running. Haze Meridian diciptakan untuk kebutuhan speed session seperti tempo run hingga running jarak panjang 21k-42k sehingga memiliki karakteristik power lightweigh",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/01_feb294d9-4808-4563-9b91-b39faeb0d6c3.jpg?v=1797828316",
+        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/03_446783b9-5545-421f-888a-1f153fd83423.jpg?v=1797828316",
+        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/06_762c7020-f974-480a-b219-2e4ce9d33106.jpg?v=1797828315"
+      ],
+      "materials": [],
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 799.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://910.id/products/haze-meridian-biru-navy-emas",
+      "sources": [
+        {
+          "title": "HAZE MERIDIAN BIRU NAVY/EMAS",
+          "publisher": "910.id",
+          "url": "https://910.id/products/haze-meridian-biru-navy-emas",
+          "published_at": "2026-12-21",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-21T11:34:49Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-21",
+          799900
         ]
       ]
     },
@@ -544,7 +677,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -611,7 +744,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -680,7 +813,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -815,7 +948,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -883,7 +1016,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -952,7 +1085,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1095,7 +1228,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1168,7 +1301,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1235,7 +1368,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1302,7 +1435,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1345,7 +1478,7 @@
         "Full-Grain Leather",
         "EVA / Phylon"
       ],
-      "sizes_available": null,
+      "sizes_available": "EU 36 - 42",
       "price_idr": "Rp 999.000",
       "metrics": {
         "article_count": 0,
@@ -1378,8 +1511,9 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
+      "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
@@ -1445,7 +1579,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1518,7 +1652,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1585,7 +1719,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1652,7 +1786,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1719,7 +1853,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1782,7 +1916,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -1918,7 +2052,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1985,7 +2119,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2052,7 +2186,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2345,7 +2479,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2545,7 +2679,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2612,7 +2746,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2756,7 +2890,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3040,7 +3174,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3115,7 +3249,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3123,74 +3257,6 @@
         [
           "2026-12-18",
           599900
-        ]
-      ]
-    },
-    {
-      "id": "910-yuza-hikehero-mid-abu-md-putih-gading-2026",
-      "brand_id": "910-nineten",
-      "brand_name": "910 Nineten",
-      "brand_rank": 10,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "910 YUZA HIKEHERO MID ABU MD/PUTIH GADING",
-      "headline": "910 Yuza Hikehero Mid",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-27",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-27",
-      "discovered_at": "2026-12-12",
-      "summary": "Yuza Hikehero merupakan sepatu hiking pertama dari 910 Nineten. Yuza Hikehero menghadirkan dua opsi sepatu dalam bentuk midcut yang memberi support tambahan pada bagian pergelangan kaki dan juga lowcut yang cenderung lebih fleksibel ketika ",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/01_86fa711b-8a2e-4a7f-b2be-3e13a7bfa752.png?v=1797238047",
-        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/02_5a8cee75-b591-4c8c-86ef-97b1edd1ab80.png?v=1797238047",
-        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/03_f12b7e06-8e4e-4fca-92e8-fd08e2c36861.png?v=1797238047"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Ripstop / Cordura / Nylon"
-      ],
-      "sizes_available": "EU 39 - 45",
-      "price_idr": "Rp 779.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 25.5,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://910.id/products/yuza-hikehero-mid-abu-md-putih-gading",
-      "sources": [
-        {
-          "title": "YUZA HIKEHERO MID ABU MD/PUTIH GADING",
-          "publisher": "910.id",
-          "url": "https://910.id/products/yuza-hikehero-mid-abu-md-putih-gading",
-          "published_at": "2026-11-27",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-21T03:50:58Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          779900
         ]
       ]
     },
@@ -3258,7 +3324,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3386,7 +3452,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -3456,7 +3522,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3533,7 +3599,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3601,7 +3667,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3662,7 +3728,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3724,7 +3790,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -3786,7 +3852,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3857,7 +3923,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3925,7 +3991,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-21T11:34:49Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     }
