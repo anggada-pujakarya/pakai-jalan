@@ -71,7 +71,7 @@ def test_rerank_needs_two_sources_for_newcomers():
 
 def test_price_history_points():
     from catalog import CatalogMemory
-    mem = CatalogMemory(os.path.join(tempfile.mkdtemp(), "c.json"))
+    mem = CatalogMemory(os.path.join(tempfile.mkdtemp(), "c.json"), today="2026-12-19")  # fixed date, not the clock
     url = "https://shop.id/products/runner-x"
     from catalog import product_key
     key = product_key(url, "")
