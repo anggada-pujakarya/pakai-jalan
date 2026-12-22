@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-22T11:02:22Z",
-  "count": 63,
+  "generated_at": "2026-12-22T18:44:40Z",
+  "count": 66,
   "items": [
     {
       "id": "league-chelsea-2026",
@@ -184,9 +184,81 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "REPORTED",
       "photo_check": "shoe"
+    },
+    {
+      "id": "aza-dbl-play-box-one-basketball-shoes-black-2026",
+      "brand_id": "aza-wear",
+      "brand_name": "AZA",
+      "brand_rank": 23,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "AZA DBL Play Box One Basketball Shoes - Black",
+      "headline": "AZA DBL Play Box One",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price dropped: Rp 698.000 → Rp 488.600 (−30%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-23",
+      "discovered_at": "2026-12-23",
+      "summary": "AZA DBL Play Box One Basketball Shoes Sepatu basket buatan Indonesia dengan material terbaik untuk menunjang performa bermain basket kamu! Sepatu Basket AZA DBL Play didesain dengan menggunakan material modern yang dapat mendukung para pema",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0294/9575/4796/files/BOXONE.jpg?v=1765353266",
+        "https://cdn.shopify.com/s/files/1/0294/9575/4796/files/BOXONE_1.jpg?v=1765353266",
+        "https://cdn.shopify.com/s/files/1/0294/9575/4796/files/BOXONE_2.jpg?v=1765353266"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 45",
+      "price_idr": "Rp 488.600",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://azawear.com/products/aza-dbl-play-box-one-basketball-shoes-black",
+      "sources": [
+        {
+          "title": "AZA DBL Play Box One Basketball Shoes - Black",
+          "publisher": "azawear.com",
+          "url": "https://azawear.com/products/aza-dbl-play-box-one-basketball-shoes-black",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T18:43:07Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          698000
+        ],
+        [
+          "2026-12-22",
+          488600
+        ]
+      ]
     },
     {
       "id": "ballerbro-bb2-2026",
@@ -530,6 +602,75 @@
       ]
     },
     {
+      "id": "prabu-rusdi-brown-2026",
+      "brand_id": "prabu-indonesia",
+      "brand_name": "Prabu Indonesia",
+      "brand_rank": 41,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Prabu Rusdi Brown",
+      "headline": "Prabu Rusdi",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 599.000 (was Rp 999.000, −40%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-23",
+      "discovered_at": "2026-12-23",
+      "summary": "Sepatu kulit ramah lingkungan yang menggabungkan desain sepatu derby klasik, kenyamanan, dan ramah lingkungan untuk bumi pertiwi. Koleksi sepatu terbaru Prabu yang menggunakan Ecofriendly Certified Recycled Leather, sebuah kulit yang dihasi",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square_1_3e85cdad-e8c7-4e1e-81fc-13cc7b0056f2.jpg?v=1755238423",
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square_2_71782f23-ef15-4104-83f6-df1a2e49af74.jpg?v=1755238423",
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square_3_312d5783-d874-4367-a62e-e7c04160fc4a.jpg?v=1755238423"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Carbon Plate",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 41",
+      "price_idr": "Rp 599.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.prabu.id/products/rusdi-black-copy",
+      "sources": [
+        {
+          "title": "Rusdi Brown",
+          "publisher": "prabu.id",
+          "url": "https://www.prabu.id/products/rusdi-black-copy",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T18:43:07Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          599000
+        ]
+      ]
+    },
+    {
       "id": "910-haze-fluterra-feme-putih-merah-muda-navy-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
@@ -593,7 +734,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -666,7 +807,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -743,7 +884,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -751,6 +892,79 @@
         [
           "2026-12-18",
           502200
+        ]
+      ]
+    },
+    {
+      "id": "ballerbro-bb-streetlockz-2026",
+      "brand_id": "ballerbro",
+      "brand_name": "Ballerbro",
+      "brand_rank": 45,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "Ballerbro BB STREETLOCKZ",
+      "headline": "Ballerbro BB Streetlockz",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 429.000 → Rp 532.800",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-23",
+      "discovered_at": "2026-12-23",
+      "summary": "Sepatu Basket BALLERBRO BB STREETLOCKZ | Sepatu Basket BB STREETLOCKZ Colorways: - Electric Blue - Dynasty Black Size: 36 - 44 Bahan Midsole : MD / EVA Foam Bahan Outsole: Rubber bahan Upper: Microfiber + Mesh dengan teknik offset + Strap S",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/623eb903b71e413688813b2a1c24d634_1781667655077_56805eec_1790920516454.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/af5ba35e5d4c482283b34c2e50a10714_1781667655033_dbf7020a_1790920516572.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/b55e84538c264285b3dbc95235745c80_1781667655036_0d527401_1790920516657.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 36 - 44",
+      "price_idr": "Rp 532.800",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ballerbro.com/products/891810/sepatu-basket-ballerbro-bb-streetlockz",
+      "sources": [
+        {
+          "title": "Sepatu Basket BALLERBRO BB STREETLOCKZ",
+          "publisher": "ballerbro.com",
+          "url": "https://www.ballerbro.com/products/891810/sepatu-basket-ballerbro-bb-streetlockz",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T18:43:07Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-19",
+          429000
+        ],
+        [
+          "2026-12-21",
+          532800
         ]
       ]
     },
@@ -763,7 +977,7 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "Briselblack THE STRIDE 'TYPE 2' - REVERSE WAXED VERDE HORSEBUTT MARYAM TANNERY [ 40 - 45 ]",
+      "model_name": "Briselblack THE STRIDE 'TYPE 2' - REVERSE WAXED VERDE HORSEBUTT MARYAM TANNERY [ 41 - 43 ]",
       "headline": "Briselblack The Stride 'Type 2'",
       "tag": "RELEASED",
       "rules": 2,
@@ -802,7 +1016,7 @@
       "official_url": "https://www.briselblack.com/products/the-stride-type-2-reverse-waxed-verde-horsebutt-maryam-tannery-40-45",
       "sources": [
         {
-          "title": "THE STRIDE 'TYPE 2' - REVERSE WAXED VERDE HORSEBUTT MARYAM TANNERY [ 40 - 45 ]",
+          "title": "THE STRIDE 'TYPE 2' - REVERSE WAXED VERDE HORSEBUTT MARYAM TANNERY [ 41 - 43 ]",
           "publisher": "briselblack.com",
           "url": "https://www.briselblack.com/products/the-stride-type-2-reverse-waxed-verde-horsebutt-maryam-tannery-40-45",
           "published_at": "2026-12-22",
@@ -810,7 +1024,7 @@
           "tier": "normal"
         },
         {
-          "title": "THE SAINT - BLACK VERDE HORSEBUTT MARYAM TANNERY [ 40 - 45 ]",
+          "title": "THE SAINT - BLACK VERDE HORSEBUTT MARYAM TANNERY [ 40 - 43 ]",
           "publisher": "briselblack.com",
           "url": "https://www.briselblack.com/products/the-saint-black-verde-horsebutt-maryam-tannery-40-45-l-e",
           "published_at": "2026-12-22",
@@ -818,7 +1032,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -854,7 +1068,7 @@
       "materials": [
         "Canvas"
       ],
-      "sizes_available": "EU 36 - 38",
+      "sizes_available": "EU 36",
       "price_idr": "Rp 99.000",
       "metrics": {
         "article_count": 0,
@@ -879,7 +1093,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -948,7 +1162,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1083,7 +1297,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1215,7 +1429,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1284,7 +1498,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1419,7 +1633,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1495,7 +1709,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1635,7 +1849,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1711,7 +1925,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1791,79 +2005,6 @@
       ]
     },
     {
-      "id": "prabu-cipta-mastrotto-olive-2026",
-      "brand_id": "prabu-indonesia",
-      "brand_name": "Prabu Indonesia",
-      "brand_rank": 41,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Prabu Cipta Mastrotto Olive",
-      "headline": "Prabu Cipta Mastrotto",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 799.000 (was Rp 1.499.000, −47%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-08",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-08",
-      "discovered_at": "2026-12-10",
-      "summary": "Sneakers minimalis Cipta adalah sepatu sneakers yang wajib hadir di setiap lemari sepatu anda. Designnya yang abadi dan konstruksinya yang kuat dengan jahitan side-wall-stitch construction akan selalu setia menemani hari-hari anda. Upper : ",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square1_89e4710d-f7d0-49a2-9b01-580a70cf3dc4.jpg?v=1796711121",
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square2_759986db-89f8-4e7e-a099-5a88766f1f69.jpg?v=1796711121",
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square3_7bb9e328-cc6b-4743-842a-008e672148a7.jpg?v=1796711121"
-      ],
-      "materials": [],
-      "sizes_available": "EU 41 - 42",
-      "price_idr": "Rp 799.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.prabu.id/products/cipta-mastrotto-olive",
-      "sources": [
-        {
-          "title": "Cipta Mastrotto Olive",
-          "publisher": "prabu.id",
-          "url": "https://www.prabu.id/products/cipta-mastrotto-olive",
-          "published_at": "2026-12-08",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Cipta Mastrotto Brown",
-          "publisher": "prabu.id",
-          "url": "https://www.prabu.id/products/cipta-mastrotto-brown",
-          "published_at": "2026-12-08",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-22T11:00:52Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          799000
-        ]
-      ]
-    },
-    {
       "id": "sagara-x-nbdn-yardmaster-2026",
       "brand_id": "sagara-bootmaker",
       "brand_name": "Sagara Bootmaker",
@@ -1919,7 +2060,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1986,7 +2127,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2053,7 +2194,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2196,7 +2337,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2273,7 +2414,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2340,7 +2481,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2407,7 +2548,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2700,7 +2841,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2900,7 +3041,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2967,7 +3108,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3111,7 +3252,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3395,7 +3536,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3405,6 +3546,74 @@
           409000
         ]
       ]
+    },
+    {
+      "id": "vivi-nici-ayu-women-s-heels-5cm-2026",
+      "brand_id": "vivi-nici",
+      "brand_name": "VIVI NICI",
+      "brand_rank": 78,
+      "brand_city": "Bogor",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "VIVI NICI Ayu Women's Heels 5CM",
+      "headline": "VIVI NICI Ayu Women's Heels 5CM",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-23",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-23",
+      "discovered_at": "2026-12-23",
+      "summary": "Ayu features a chic and effortless cross-strap mule silhouette. Crafted from a croco-textured material with a glossy finish and black piping along the straps, it delivers a bold yet elegant look. The gold VIVI NICI logo on the side of the s",
+      "images": [
+        "https://vivinici.com/cdn/shop/files/6.jpg?v=1797907912",
+        "https://vivinici.com/cdn/shop/files/3_904c6b60-027f-4fc3-b01c-642e04a367f0.jpg?v=1797907978",
+        "https://vivinici.com/cdn/shop/files/8.jpg?v=1797907942"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://vivinici.com/products/vivinici-ayu-womens-heels",
+      "sources": [
+        {
+          "title": "VIVI NICI - Ayu Women's Heels 5CM",
+          "publisher": "vivinici.com",
+          "url": "https://vivinici.com/products/vivinici-ayu-womens-heels",
+          "published_at": "2026-12-23",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "VIVI NICI - Marlene Women's Heels 7CM",
+          "publisher": "vivinici.com",
+          "url": "https://vivinici.com/products/vivi-nici-marlene-womens-heels-7cm",
+          "published_at": "2026-12-23",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T18:43:07Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe"
     },
     {
       "id": "910-haze-aegis-prysm-pack-putih-prisma-2026",
@@ -3462,7 +3671,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3537,7 +3746,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -3669,7 +3878,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3726,7 +3935,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -3796,7 +4005,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3873,7 +4082,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4003,7 +4212,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4065,7 +4274,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4136,7 +4345,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4211,7 +4420,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4273,7 +4482,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4335,7 +4544,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-22T18:43:07Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
