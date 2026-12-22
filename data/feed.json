@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-22T03:06:24Z",
-  "count": 59,
+  "generated_at": "2026-12-22T11:02:22Z",
+  "count": 63,
   "items": [
     {
       "id": "league-chelsea-2026",
@@ -57,7 +57,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -184,7 +184,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "REPORTED",
       "photo_check": "shoe"
     },
@@ -593,7 +593,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -605,7 +605,7 @@
       ]
     },
     {
-      "id": "910-haze-meridian-biru-navy-emas-2026",
+      "id": "910-haze-meridian-putih-gading-emas-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
       "brand_rank": 10,
@@ -613,7 +613,7 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "910 HAZE MERIDIAN BIRU NAVY/EMAS",
+      "model_name": "910 HAZE MERIDIAN PUTIH GADING/EMAS",
       "headline": "910 Haze Meridian",
       "tag": "RELEASED",
       "rules": 2,
@@ -624,16 +624,16 @@
       "release_date": "2026-12-21",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-21",
-      "discovered_at": "2026-12-21",
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
       "summary": "Haze Meridian merupakan sepatu terbaru dari 910 Nineten di kategori Road Running. Haze Meridian diciptakan untuk kebutuhan speed session seperti tempo run hingga running jarak panjang 21k-42k sehingga memiliki karakteristik power lightweigh",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/01_feb294d9-4808-4563-9b91-b39faeb0d6c3.jpg?v=1797828316",
-        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/03_446783b9-5545-421f-888a-1f153fd83423.jpg?v=1797828316",
-        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/06_762c7020-f974-480a-b219-2e4ce9d33106.jpg?v=1797828315"
+        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/01_73d8c55c-ddf1-4c2b-89c6-0ce0d512dbf8.jpg?v=1797920041",
+        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/02_618d7855-8f86-463f-9708-725bcd1af9bd.jpg?v=1797920041",
+        "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/03_3954d316-b4bf-445d-935c-84f7ccd8e4c5.jpg?v=1797920041"
       ],
       "materials": [],
-      "sizes_available": "EU 39 - 44",
+      "sizes_available": "EU 37 - 45",
       "price_idr": "Rp 799.900",
       "metrics": {
         "article_count": 0,
@@ -647,8 +647,16 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://910.id/products/haze-meridian-biru-navy-emas",
+      "official_url": "https://910.id/products/haze-meridian-putih-gading-emas",
       "sources": [
+        {
+          "title": "HAZE MERIDIAN PUTIH GADING/EMAS",
+          "publisher": "910.id",
+          "url": "https://910.id/products/haze-meridian-putih-gading-emas",
+          "published_at": "2026-12-22",
+          "kind": "official",
+          "tier": "normal"
+        },
         {
           "title": "HAZE MERIDIAN BIRU NAVY/EMAS",
           "publisher": "910.id",
@@ -658,13 +666,13 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-21",
+          "2026-12-22",
           799900
         ]
       ]
@@ -735,7 +743,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -745,6 +753,75 @@
           502200
         ]
       ]
+    },
+    {
+      "id": "briselblack-the-stride-type-2-reverse-waxed-verde-horsebutt-maryam-tan-2026",
+      "brand_id": "briselblack-bootmakers",
+      "brand_name": "Briselblack Bootmakers",
+      "brand_rank": 25,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Briselblack THE STRIDE 'TYPE 2' - REVERSE WAXED VERDE HORSEBUTT MARYAM TANNERY [ 40 - 45 ]",
+      "headline": "Briselblack The Stride 'Type 2'",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-22",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
+      "summary": "AVAILABLE SIZE 41 : Ready to Ship 42 : Ready to Ship 43 : Ready to Ship THE STRIDE 'TYPE 2' - WHOLECUT ZIP BOOTS Last : Batu Upper : Reverse Waxed Verde Horsebutt Maryam Tannery Lining : Tan Midsole : Single Midsole Outsole : Dr Sole Jade S",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4835_JPG.jpg?v=1797673985",
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4834_JPG.jpg?v=1797673985",
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4830_JPG.jpg?v=1797673985"
+      ],
+      "materials": [
+        "Horween / Shell Cordovan"
+      ],
+      "sizes_available": "EU 41 - 43",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.briselblack.com/products/the-stride-type-2-reverse-waxed-verde-horsebutt-maryam-tannery-40-45",
+      "sources": [
+        {
+          "title": "THE STRIDE 'TYPE 2' - REVERSE WAXED VERDE HORSEBUTT MARYAM TANNERY [ 40 - 45 ]",
+          "publisher": "briselblack.com",
+          "url": "https://www.briselblack.com/products/the-stride-type-2-reverse-waxed-verde-horsebutt-maryam-tannery-40-45",
+          "published_at": "2026-12-22",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "THE SAINT - BLACK VERDE HORSEBUTT MARYAM TANNERY [ 40 - 45 ]",
+          "publisher": "briselblack.com",
+          "url": "https://www.briselblack.com/products/the-saint-black-verde-horsebutt-maryam-tannery-40-45-l-e",
+          "published_at": "2026-12-22",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T11:00:52Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
     },
     {
       "id": "carvil-origin-low-ct-2026",
@@ -802,7 +879,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -871,7 +948,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1006,7 +1083,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1138,7 +1215,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1207,7 +1284,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1286,7 +1363,7 @@
       ]
     },
     {
-      "id": "mills-enerstrike-zenith-m2-fl-white-lavender-hot-pink-9107005-2026",
+      "id": "mills-enerstrike-zenith-m2-fl-cotton-pink-white-flare-peach-9107006-2026",
       "brand_id": "mills",
       "brand_name": "MILLS",
       "brand_rank": 13,
@@ -1294,7 +1371,7 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "MILLS ENERSTRIKE ZENITH M2 FL WHITE/LAVENDER/HOT PINK 9107005",
+      "model_name": "MILLS ENERSTRIKE ZENITH M2 FL COTTON PINK/WHITE/FLARE PEACH 9107006",
       "headline": "MILLS Enerstrike Zenith M2 FL",
       "tag": "RELEASED",
       "rules": 2,
@@ -1302,16 +1379,16 @@
       "promo_kind": null,
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-22",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-15",
-      "discovered_at": "2026-12-15",
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
       "summary": "ENERSTRIKE ZENITH M2 FL COMFORT IN EVERY STEP, RUN IN STYLE. Dibuat untuk pelari yang mengutamakan kenyamanan, Enerstrike Zenith M2 menghadirkan sensasi lari yang lembut dan stabil tanpa mengganggu gaya alami langkahmu. Dengan bantalan yang",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/enerstrike_zenith_m2_fl_-_white___lavender___hot_pink-6.png?v=1797330002",
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/enerstrike_zenith_m2_fl_-_white___lavender___hot_pink-5.png?v=1797330002",
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/enerstrike_zenith_m2_fl_-_white___lavender___hot_pink-2.png?v=1797330002"
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-cotton-pinkwhiteflare-peach-9107006-cotton_pink_white_flare_peach.png?v=1797933903",
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-cotton-pinkwhiteflare-peach-9107006-cotton_pink_white_flare_peach-1.png?v=1797933902",
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-cotton-pinkwhiteflare-peach-9107006-cotton_pink_white_flare_peach-4.png?v=1797933902"
       ],
       "materials": [
         "Engineered Mesh / Knit",
@@ -1331,32 +1408,24 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://mills.co.id/products/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-white-lavender-hot-pink-9107005",
+      "official_url": "https://mills.co.id/products/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-cotton-pink-white-flare-peach-9107006",
       "sources": [
         {
-          "title": "MILLS SEPATU LARI WANITA WOMEN RUNNING SHOES ENERSTRIKE ZENITH M2 FL WHITE/LAVENDER/HOT PINK 9107005",
+          "title": "MILLS SEPATU LARI WANITA WOMEN RUNNING SHOES ENERSTRIKE ZENITH M2 FL COTTON PINK/WHITE/FLARE PEACH 9107006",
           "publisher": "mills.co.id",
-          "url": "https://mills.co.id/products/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-white-lavender-hot-pink-9107005",
-          "published_at": "2026-12-15",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "MILLS SEPATU LARI WANITA WOMEN RUNNING SHOES ENERSTRIKE ZENITH M2 FL OFF WHITE/PAPER CREAM/ROSE PINK 9107007",
-          "publisher": "mills.co.id",
-          "url": "https://mills.co.id/products/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-off-white-paper-cream-rose-pink-9107007",
-          "published_at": "2026-12-15",
+          "url": "https://mills.co.id/products/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-cotton-pink-white-flare-peach-9107006",
+          "published_at": "2026-12-22",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-18",
+          "2026-12-22",
           699000
         ]
       ]
@@ -1426,7 +1495,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1566,7 +1635,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1642,7 +1711,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1710,7 +1779,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1783,7 +1852,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1850,7 +1919,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1917,7 +1986,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1984,7 +2053,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2063,16 +2132,16 @@
       ]
     },
     {
-      "id": "adorable-projects-inverty-sneakers-genuine-leather-maroon-2026",
+      "id": "adorable-projects-sheila-mules-genuine-leather-red-2026",
       "brand_id": "adorable-projects",
       "brand_name": "Adorable Projects",
       "brand_rank": 48,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Adorable Projects Inverty Sneakers Genuine Leather Maroon",
-      "headline": "Adorable Projects Inverty",
+      "category": "Formal/Dress",
+      "model_name": "Adorable Projects Sheila Mules Genuine Leather Red",
+      "headline": "Adorable Projects Sheila Mules",
       "tag": "RELEASED",
       "rules": 2,
       "promo_note": null,
@@ -2083,18 +2152,18 @@
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Sporty Structure, Feminine Attitude Designed for days that move between casual plans and city adventures, these shoes reinterpret the classic flat silhouette with a sport-inspired, contemporary edge . The chunky sole, layered construction, ",
+      "discovered_at": "2026-12-22",
+      "summary": "A bold expression of contemporary elegance with a touch of retro charm. These square-toe platform mules are crafted from genuine leather , featuring a Mary Jane-inspired adjustable strap and silver-tone buckle that beautifully complement th",
       "images": [
-        "https://adorableprojects.store/wp-content/uploads/2026/12/6257-invet.png",
-        "https://adorableprojects.store/wp-content/uploads/2026/12/maroon_leather_sneakers_on_model__1_.png"
+        "https://adorableprojects.store/wp-content/uploads/2026/12/5926-shei.png",
+        "https://adorableprojects.store/wp-content/uploads/2026/12/5926-sheila_mules.png",
+        "https://adorableprojects.store/wp-content/uploads/2026/12/red_genuine_leather_platform_mules__1_.png"
       ],
       "materials": [
         "Full-Grain Leather",
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit"
+        "Synthetic / Vegan Leather"
       ],
-      "sizes_available": "EU 35 - 43",
+      "sizes_available": "EU 37 - 42",
       "price_idr": "Rp 465.000",
       "metrics": {
         "article_count": 0,
@@ -2108,16 +2177,8 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://adorableprojects.store/product/inverty-sneakers-genuine-leather-maroon/",
+      "official_url": "https://adorableprojects.store/product/sheila-mules-genuine-leather-red/",
       "sources": [
-        {
-          "title": "Inverty Sneakers Genuine Leather Maroon",
-          "publisher": "adorableprojects.store",
-          "url": "https://adorableprojects.store/product/inverty-sneakers-genuine-leather-maroon/",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        },
         {
           "title": "Sheila Mules Genuine Leather Red",
           "publisher": "adorableprojects.store",
@@ -2125,9 +2186,17 @@
           "published_at": "2026-12-17",
           "kind": "official",
           "tier": "normal"
+        },
+        {
+          "title": "Sevill Flat Shoes Genuine Leather Dark Brown",
+          "publisher": "adorableprojects.store",
+          "url": "https://adorableprojects.store/product/sevill-flat-shoes-genuine-leather-dark-brown/",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T20:46:38Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2135,6 +2204,83 @@
         [
           "2026-12-18",
           465000
+        ]
+      ]
+    },
+    {
+      "id": "adorable-projects-vireta-heels-genuine-leather-red-2026",
+      "brand_id": "adorable-projects",
+      "brand_name": "Adorable Projects",
+      "brand_rank": 48,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Adorable Projects Vireta Heels Genuine Leather Red",
+      "headline": "Adorable Projects Vireta Heels",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
+      "summary": "A captivating blend of vintage romance and contemporary sophistication. These square-toe mini heels are crafted from a delicate combination of lace and genuine leather , featuring sheer polka-dot detailing, refined leather trims, and elegan",
+      "images": [
+        "https://adorableprojects.store/wp-content/uploads/2026/12/6389-qui.png",
+        "https://adorableprojects.store/wp-content/uploads/2026/12/6389-vireta_heels.png",
+        "https://adorableprojects.store/wp-content/uploads/2026/12/6389-produk_natal_2_0000_layer_15.jpeg"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit"
+      ],
+      "sizes_available": "EU 35 - 43",
+      "price_idr": "Rp 455.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://adorableprojects.store/product/vireta-heels-genuine-leather-red/",
+      "sources": [
+        {
+          "title": "Vireta Heels Genuine Leather Red",
+          "publisher": "adorableprojects.store",
+          "url": "https://adorableprojects.store/product/vireta-heels-genuine-leather-red/",
+          "published_at": "2026-12-22",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Zosa Heels Genuine Leather Red",
+          "publisher": "adorableprojects.store",
+          "url": "https://adorableprojects.store/product/zosa-heels-genuine-leather-red/",
+          "published_at": "2026-12-22",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T11:00:52Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-22",
+          455000
         ]
       ]
     },
@@ -2194,7 +2340,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2261,7 +2407,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2554,7 +2700,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2754,7 +2900,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2821,7 +2967,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2965,7 +3111,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3249,7 +3395,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3314,17 +3460,9 @@
           "published_at": "2026-12-03",
           "kind": "official",
           "tier": "normal"
-        },
-        {
-          "title": "HAZE AEGIS PRYSM PACK HITAM/PRISMA",
-          "publisher": "910.id",
-          "url": "https://910.id/products/haze-aegis-prysm-pack-hitam-prisma",
-          "published_at": "2026-12-03",
-          "kind": "official",
-          "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3399,7 +3537,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -3475,6 +3613,68 @@
       "photo_check": "shoe"
     },
     {
+      "id": "txture-warhorse-boots-2026",
+      "brand_id": "txture",
+      "brand_name": "TXTURE",
+      "brand_rank": 27,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "TXTURE Warhorse Boots",
+      "headline": "TXTURE Warhorse Boots",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-18",
+      "discovered_at": "2026-12-22",
+      "summary": "WARHORSE VERTICAL STRING LINE: BLACK Warhorse is a clean lace-up boot with a vertical string line stitched along the quarter, a quiet detail that gives the silhouette its character. The upper is aniline-dyed black pull up leather: the dye s",
+      "images": [
+        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-4.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-1.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-2.jpg"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": "EU 40 - 44",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 24.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://txtureboots.com/store/txture-warhorse-boots-vertical-string-line-black/",
+      "sources": [
+        {
+          "title": "Warhorse Boots – Black",
+          "publisher": "txtureboots.com",
+          "url": "https://txtureboots.com/store/txture-warhorse-boots-vertical-string-line-black/",
+          "published_at": "2026-11-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T11:00:52Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
+    },
+    {
       "id": "specs-cup-ix-2019",
       "brand_id": "specs",
       "brand_name": "Specs",
@@ -3526,7 +3726,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -3596,7 +3796,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3673,7 +3873,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3747,67 +3947,6 @@
       "photo_check": "shoe"
     },
     {
-      "id": "briselblack-the-stride-type-1-dark-indigo-dyed-functional-cowhide-seto-2026",
-      "brand_id": "briselblack-bootmakers",
-      "brand_name": "Briselblack Bootmakers",
-      "brand_rank": 25,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Briselblack THE STRIDE 'TYPE 1' - DARK INDIGO DYED FUNCTIONAL COWHIDE SETOUCHI [ SIZE 40 ]",
-      "headline": "Briselblack The Stride 'Type 1'",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-20",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-20",
-      "discovered_at": "2026-12-05",
-      "summary": "ONLY SIZE 40 AVAILABLE EQUIVALENT UK 6.5 / US 7.5 THE STRIDE 'TYPE 1' - ZIP BOOTS Last : Batu Upper : Dark Indigo Dyed Functional Cowhide Setouchi Lining : Black Midsole : Single Midsole Outsole : Vibram Carrarmato Half Sole Welt Color : Da",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4615_JPG.jpg?v=1795160039",
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4616_JPG.jpg?v=1795160039",
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4617_JPG.jpg?v=1795160039"
-      ],
-      "materials": [
-        "Vibram Outsole"
-      ],
-      "sizes_available": "EU 40",
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.briselblack.com/products/the-stride-type-1-dark-indigo-dyed-functional-cowhide-setouchi-size-40-l-e",
-      "sources": [
-        {
-          "title": "THE STRIDE 'TYPE 1' - DARK INDIGO DYED FUNCTIONAL COWHIDE SETOUCHI [ SIZE 40 ] L.E",
-          "publisher": "briselblack.com",
-          "url": "https://www.briselblack.com/products/the-stride-type-1-dark-indigo-dyed-functional-cowhide-setouchi-size-40-l-e",
-          "published_at": "2026-11-20",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-22T03:05:24Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe"
-    },
-    {
       "id": "junkard-chelsea-zipper-2026",
       "brand_id": "junkard-company",
       "brand_name": "Junkard Company",
@@ -3864,7 +4003,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -3926,7 +4065,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T20:46:38Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3997,7 +4136,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4007,6 +4146,75 @@
           379900
         ]
       ]
+    },
+    {
+      "id": "txture-chelsea-boots-structured-toe-2026",
+      "brand_id": "txture",
+      "brand_name": "TXTURE",
+      "brand_rank": 27,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "TXTURE Chelsea Boots Structured Toe",
+      "headline": "TXTURE Chelsea Boots Structured Toe",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-10",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-10",
+      "discovered_at": "2026-12-22",
+      "summary": "REDWINE STRUCTURED TOE: DEPTH THAT DRESSES UP _ A Chelsea boot with a structured toe: a firm toe stiffener keeps the front shapely and crisp, so the boot holds its clean line from the first wear to years of use. Full-grain cowhide, aniline-",
+      "images": [
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-1-scaled.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-front.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-3.jpg"
+      ],
+      "materials": [
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": "EU 40 - 44",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://txtureboots.com/store/txture-chelsea-boots-structured-toe-redwine/",
+      "sources": [
+        {
+          "title": "Chelsea Boots Structured Toe – Redwine",
+          "publisher": "txtureboots.com",
+          "url": "https://txtureboots.com/store/txture-chelsea-boots-structured-toe-redwine/",
+          "published_at": "2026-11-10",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Chelsea Boots Unstructured Toe – Black",
+          "publisher": "txtureboots.com",
+          "url": "https://txtureboots.com/store/txture-chelsea-boots-unstructured-toe-black/",
+          "published_at": "2026-11-10",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T11:00:52Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe"
     },
     {
       "id": "junkard-ltt1719-2026",
@@ -4065,8 +4273,71 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-22T11:00:52Z",
       "confidence": "CONFIRMED",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "txture-brodequin-1917-french-army-boots-2026",
+      "brand_id": "txture",
+      "brand_name": "TXTURE",
+      "brand_rank": 27,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "TXTURE Brodequin 1917 French Army Boots",
+      "headline": "TXTURE Brodequin 1917 French Army Boots",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-21",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-21",
+      "discovered_at": "2026-12-22",
+      "summary": "FRENCH BRODEQUIN MLE 1917 Inspired by the utilitarian character of the French Brodequin Mle 1917, this boot revisits its distinctive side reinforcement and riveted details through a TXTURE interpretation. For this article, we developed the ",
+      "images": [
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-8.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-4.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-1.jpg"
+      ],
+      "materials": [
+        "Horween / Shell Cordovan",
+        "Suede / Nubuck",
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": "EU 40 - 44",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://txtureboots.com/store/txture-french-brodequin-mle-1917/",
+      "sources": [
+        {
+          "title": "Brodequin 1917 French Army Boots",
+          "publisher": "txtureboots.com",
+          "url": "https://txtureboots.com/store/txture-french-brodequin-mle-1917/",
+          "published_at": "2026-11-21",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T11:00:52Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
       "photo_check": "shoe"
     }
   ]
