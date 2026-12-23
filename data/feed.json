@@ -1,8 +1,88 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-23T00:14:18Z",
-  "count": 66,
+  "generated_at": "2026-12-23T08:16:13Z",
+  "count": 67,
   "items": [
+    {
+      "id": "piero-gasperini-2026",
+      "brand_id": "piero",
+      "brand_name": "Piero",
+      "brand_rank": 39,
+      "brand_city": "Yogyakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Piero Gasperini",
+      "headline": "Piero Gasperini",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-02",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-12-16",
+      "discovered_at": "2026-12-23",
+      "summary": "Donyell Malen mengalami luka sayat saat membela AS Roma. Gian Piero Gasperini memastikan cederanya tidak serius dan optimistis segera pulih.",
+      "images": [
+        "https://cdn-jpr.jawapos.com/images/23/2026/11/28/misi-khusus-as-roma-berpeluang-melanjutkan-tren-kemenangan-di-serie-a-saat-menjamu-monza-pada-pekan-ini-as-roma-DzW0N.webp"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 4,
+        "unique_publishers": 3,
+        "share_of_voice_score": 42.5,
+        "searchability_score": 100.0,
+        "hot_score": 60.9,
+        "article_count_score": 13.1,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": false,
+        "mentions_7d": 1,
+        "mentions_30d": 4
+      },
+      "official_url": null,
+      "sources": [
+        {
+          "title": "Kartu Merah Berbuntut Panjang, Gian Piero Gasperini Absen Dampingi AS Roma Lawan Juventus dan Frosinone",
+          "publisher": "Jakarta Review",
+          "url": "https://jakrev.com/olahraga/kartu-merah-berbuntut-panjang-gian-piero-gasperini-absen-dampingi-as-roma-lawan-juventus-dan-frosinone/",
+          "published_at": "2026-12-16",
+          "kind": "news",
+          "tier": "normal"
+        },
+        {
+          "title": "Terancam Tersingkir, Gian Piero Gasperini Patok Enam Poin untuk Selamatkan Nasib AS Roma di Liga Champions",
+          "publisher": "Jakarta Review",
+          "url": "https://jakrev.com/olahraga/terancam-tersingkir-gian-piero-gasperini-patok-enam-poin-untuk-selamatkan-nasib-as-roma-di-liga-champions/",
+          "published_at": "2026-12-08",
+          "kind": "news",
+          "tier": "normal"
+        },
+        {
+          "title": "“Kami butuh setidaknya enam poin untuk lolos!” Gian Piero Gasperini tetapkan target tegas bagi Roma di Liga Champions jelang laga krusial kontra Sporting CP, tunda pembahasan derbi",
+          "publisher": "Goal.com",
+          "url": "https://www.goal.com/id/berita/kami-butuh-setidaknya-enam-poin-untuk-lolos-gian-piero-gasperini-tetapkan-target-tegas-bagi-roma-di-liga-champions-jelang-laga-krusial-kontra-sporting-cp-tunda-pembahasan-derbi-lazio/bltd87230395e1b1d66",
+          "published_at": "2026-12-08",
+          "kind": "news",
+          "tier": "normal"
+        },
+        {
+          "title": "Donyell Malen Alami Luka Sayat, Gian Piero Gasperini Ungkap Kondisi Terkini Penyerang AS Roma",
+          "publisher": "Radar Situbondo",
+          "url": "https://radarsitubondo.jawapos.com/sport/2612020022/donyell-malen-alami-luka-sayat-gian-piero-gasperini-ungkap-kondisi-terkini-penyerang-as-roma",
+          "published_at": "2026-12-02",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "REPORTED",
+      "photo_check": "shoe"
+    },
     {
       "id": "league-chelsea-2026",
       "brand_id": "league",
@@ -156,9 +236,9 @@
       "metrics": {
         "article_count": 2,
         "unique_publishers": 2,
-        "share_of_voice_score": 30.0,
+        "share_of_voice_score": 25.0,
         "searchability_score": 73.3,
-        "hot_score": 38.4,
+        "hot_score": 36.9,
         "article_count_score": 8.8,
         "recency_factor": 0.4,
         "brand_site_confirmed": false,
@@ -184,7 +264,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "REPORTED",
       "photo_check": "shoe"
     },
@@ -245,7 +325,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -734,7 +814,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -807,7 +887,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -884,7 +964,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -896,7 +976,7 @@
       ]
     },
     {
-      "id": "ballerbro-bb-streetlockz-2026",
+      "id": "ballerbro-bb-speed-up-2026",
       "brand_id": "ballerbro",
       "brand_name": "Ballerbro",
       "brand_rank": 45,
@@ -904,11 +984,11 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Basketball",
-      "model_name": "Ballerbro BB STREETLOCKZ",
-      "headline": "Ballerbro BB Streetlockz",
+      "model_name": "Ballerbro BB Speed Up",
+      "headline": "Ballerbro BB Speed Up",
       "tag": "PROMO",
       "rules": 2,
-      "promo_note": "Price changed: Rp 429.000 → Rp 532.800",
+      "promo_note": "Price changed: Rp 439.000 → Rp 555.000",
       "promo_kind": "PRICE_UP",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
@@ -917,19 +997,15 @@
       "rumor_date": null,
       "sort_date": "2026-12-23",
       "discovered_at": "2026-12-23",
-      "summary": "Sepatu Basket BALLERBRO BB STREETLOCKZ | Sepatu Basket BB STREETLOCKZ Colorways: - Electric Blue - Dynasty Black Size: 36 - 44 Bahan Midsole : MD / EVA Foam Bahan Outsole: Rubber bahan Upper: Microfiber + Mesh dengan teknik offset + Strap S",
+      "summary": "Sepatu Basket BALLERBRO BB Speed Up | READY STOCK! SEPATU BASKET TERKEREN BALLERBRO HARGA 510K-575K!Perkenalkan, Ballerbro BB SPEED UP! Seri terbaru dari Ballerbro yang memberikan DESAIN yang FRESH & COLORFUL sesuai request para supporter B",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/623eb903b71e413688813b2a1c24d634_1781667655077_56805eec_1790920516454.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/af5ba35e5d4c482283b34c2e50a10714_1781667655033_dbf7020a_1790920516572.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/b55e84538c264285b3dbc95235745c80_1781667655036_0d527401_1790920516657.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/purple_splash_1_1_1781839149286.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/pitch_black__1_1_1781839149320.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/yellow_burst_1_1_1781839149351.jpg"
       ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 36 - 44",
-      "price_idr": "Rp 532.800",
+      "materials": [],
+      "sizes_available": "EU 36 - 45",
+      "price_idr": "Rp 555.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -942,29 +1018,29 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.ballerbro.com/products/891810/sepatu-basket-ballerbro-bb-streetlockz",
+      "official_url": "https://www.ballerbro.com/products/892804/sepatu-basket-ballerbro-bb-speed-up",
       "sources": [
         {
-          "title": "Sepatu Basket BALLERBRO BB STREETLOCKZ",
+          "title": "Sepatu Basket BALLERBRO BB Speed Up",
           "publisher": "ballerbro.com",
-          "url": "https://www.ballerbro.com/products/891810/sepatu-basket-ballerbro-bb-streetlockz",
+          "url": "https://www.ballerbro.com/products/892804/sepatu-basket-ballerbro-bb-speed-up",
           "published_at": null,
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T18:43:07Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-19",
-          429000
+          "2026-12-18",
+          439000
         ],
         [
-          "2026-12-21",
-          532800
+          "2026-12-22",
+          555000
         ]
       ]
     },
@@ -1032,7 +1108,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1068,7 +1144,7 @@
       "materials": [
         "Canvas"
       ],
-      "sizes_available": "EU 36",
+      "sizes_available": "EU 36 - 38",
       "price_idr": "Rp 99.000",
       "metrics": {
         "article_count": 0,
@@ -1093,7 +1169,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1162,7 +1238,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1297,7 +1373,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1429,7 +1505,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1473,7 +1549,7 @@
         "EVA / Phylon",
         "TPR / PVC"
       ],
-      "sizes_available": "EU 36 - 45",
+      "sizes_available": "EU 36 - 38",
       "price_idr": "Rp 329.400",
       "metrics": {
         "article_count": 0,
@@ -1498,7 +1574,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1600,9 +1676,9 @@
       "discovered_at": "2026-12-22",
       "summary": "ENERSTRIKE ZENITH M2 FL COMFORT IN EVERY STEP, RUN IN STYLE. Dibuat untuk pelari yang mengutamakan kenyamanan, Enerstrike Zenith M2 menghadirkan sensasi lari yang lembut dan stabil tanpa mengganggu gaya alami langkahmu. Dengan bantalan yang",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-cotton-pinkwhiteflare-peach-9107006-cotton_pink_white_flare_peach.png?v=1797933903",
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-cotton-pinkwhiteflare-peach-9107006-cotton_pink_white_flare_peach-1.png?v=1797933902",
-        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/mills-sepatu-lari-wanita-women-running-shoes-enerstrike-zenith-m2-fl-cotton-pinkwhiteflare-peach-9107006-cotton_pink_white_flare_peach-4.png?v=1797933902"
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/6869-cotton_pink_white_flare_peach.png?v=1798007519",
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/6869-cotton_pink_white_flare_peach-1.png?v=1798007519",
+        "https://cdn.shopify.com/s/files/1/0852/5457/0263/files/6869-cotton_pink_white_flare_peach-4.png?v=1798007519"
       ],
       "materials": [
         "Engineered Mesh / Knit",
@@ -1633,7 +1709,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1709,7 +1785,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1849,7 +1925,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1925,7 +2001,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1993,7 +2069,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T11:00:52Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2060,7 +2136,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2194,7 +2270,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2337,7 +2413,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T18:43:07Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2414,7 +2490,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T18:43:07Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2481,7 +2557,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2548,7 +2624,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2841,7 +2917,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2988,6 +3064,74 @@
       ]
     },
     {
+      "id": "league-mavrick-sky-w-moonbeam-chateu-gray-trail-running-shoe-women-2026",
+      "brand_id": "league",
+      "brand_name": "League",
+      "brand_rank": 36,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Outdoor & Mountain",
+      "model_name": "League Mavrick Sky W Moonbeam/Chateu Gray Trail Running Shoe Women",
+      "headline": "League Mavrick Sky W",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-23",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-23",
+      "discovered_at": "2026-12-23",
+      "summary": "League Maverick Sky Shoes Explore every step with the League Maverick Sky Shoes . Designed with a breathable Jacquard Mesh upper and comfortable cushioning technologies, Maverick Sky combines lightweight comfort with dependable traction. Fe",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mavrick-sky-w-moonbeamchateu-gray-sepatu-trail-running-wanita-mavrick-sky---r2012126225-1.jpg?v=1795770079",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mavrick-sky-w-moonbeamchateu-gray-sepatu-trail-running-wanita-mavrick-sky---r2012126225-2.jpg?v=1795770079",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mavrick-sky-w-moonbeamchateu-gray-sepatu-trail-running-wanita-mavrick-sky---r2012126225-3.jpg?v=1795770079"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 37 - 41",
+      "price_idr": "Rp 849.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://league-world.com/products/league-mavrick-sky-w-moonbeam-chateu-gray-sepatu-trail-running-wanita",
+      "sources": [
+        {
+          "title": "Mavrick Sky W Moonbeam/Chateu Gray Trail Running Shoe Women",
+          "publisher": "league-world.com",
+          "url": "https://league-world.com/products/league-mavrick-sky-w-moonbeam-chateu-gray-sepatu-trail-running-wanita",
+          "published_at": "2026-12-23",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-23",
+          849000
+        ]
+      ]
+    },
+    {
       "id": "niluh-djelantik-ayu-50mm-wedges-grey-gold-2026",
       "brand_id": "niluh-djelantik",
       "brand_name": "Niluh Djelantik",
@@ -3041,7 +3185,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3108,7 +3252,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3252,7 +3396,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3536,7 +3680,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3671,7 +3815,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3746,7 +3890,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -3878,7 +4022,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T18:43:07Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3915,9 +4059,9 @@
       "metrics": {
         "article_count": 1,
         "unique_publishers": 1,
-        "share_of_voice_score": 15.0,
+        "share_of_voice_score": 12.5,
         "searchability_score": 58.3,
-        "hot_score": 22.8,
+        "hot_score": 22.0,
         "article_count_score": 4.4,
         "recency_factor": 0.15,
         "brand_site_confirmed": false,
@@ -3935,7 +4079,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -4005,84 +4149,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          699000
-        ]
-      ]
-    },
-    {
-      "id": "league-mothra-w-white-living-coral-running-shoes-women-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 36,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "League Mothra W White/Living Coral Running Shoes Women",
-      "headline": "League Mothra W",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-30",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-30",
-      "discovered_at": "2026-12-17",
-      "summary": "League Mothra W Women’s Running Shoes Move with comfort and confidence in the League Mothra W Women’s Running Shoes. Designed for running and everyday activities, Mothra W features a breathable mesh and synthetic leather upper with ExoSkin ",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mothra-w-whiteliving-coral-sepatu-running-wanita-mothra-w---r2021326184-1.jpg?v=1796019133",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mothra-w-whiteliving-coral-sepatu-running-wanita-mothra-w---r2021326184-2.jpg?v=1796019133",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mothra-w-whiteliving-coral-sepatu-running-wanita-mothra-w---r2021326184-3.jpg?v=1796019133"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 37 - 41",
-      "price_idr": "Rp 699.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 21.3,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://league-world.com/products/league-mothra-w-white-living-coral-sepatu-running-wanita",
-      "sources": [
-        {
-          "title": "Mothra W White/Living Coral Running Shoes Women",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-mothra-w-white-living-coral-sepatu-running-wanita",
-          "published_at": "2026-11-30",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Mothra W White/Rouge Red Running Shoes Women",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-mothra-w-white-rouge-red-sepatu-running-wanita",
-          "published_at": "2026-11-30",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4212,7 +4279,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4274,7 +4341,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T18:43:07Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4345,7 +4412,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4420,7 +4487,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T18:43:07Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4482,7 +4549,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4544,7 +4611,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T18:43:07Z",
+      "last_updated": "2026-12-23T08:15:09Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
