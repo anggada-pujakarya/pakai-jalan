@@ -1,8 +1,221 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "days": 90,
   "items": [
+    {
+      "id": "ballerbro-bb-strongz-2026",
+      "brand_id": "ballerbro",
+      "brand_name": "Ballerbro",
+      "brand_rank": 45,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "Ballerbro BB STRONGZ",
+      "headline": "Ballerbro BB Strongz",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 369.000 → Rp 555.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-24",
+      "discovered_at": "2026-12-24",
+      "summary": "Sepatu Basket BALLERBRO BB STRONGZ | READY STOK! SEPATU BASKET KUAT BALLERBRO CUMA 409KPerkenalkan, Ballerbro BB STRONGZ! Sepatu basket berkualitas dengan harga sesuai kantong pelajar 300 ribuan aja!. Sepatu basket ini terbuat dari material",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/GP_1781771377184.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/sentinel_green_1781771377319.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/purple_fury_1781771377354.jpg"
+      ],
+      "materials": [],
+      "sizes_available": "EU 36 - 45",
+      "price_idr": "Rp 555.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ballerbro.com/products/892616/sepatu-basket-ballerbro-bb-strongz",
+      "sources": [
+        {
+          "title": "Sepatu Basket BALLERBRO BB STRONGZ",
+          "publisher": "ballerbro.com",
+          "url": "https://www.ballerbro.com/products/892616/sepatu-basket-ballerbro-bb-strongz",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          369000
+        ],
+        [
+          "2026-12-22",
+          555000
+        ]
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "portee-goods-derby-boots-leather-2026",
+      "brand_id": "portee-goods",
+      "brand_name": "Portee Goods",
+      "brand_rank": 52,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Portee Goods Derby Boots Leather",
+      "headline": "Portee Goods Derby Boots",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price dropped: Rp 686.125 → Rp 651.569 (−5%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-24",
+      "discovered_at": "2026-12-24",
+      "summary": "Original Derby Boots Leather | Sepatu Boots Kulit Asli, Tampil Rapi & Gagah – Buat Kerja, Kuliah, Acara Resmi, atau Santai Kalau lo lagi cari sepatu formal yang tampilannya rapi tapi tetap nyaman, Portee Original Derby bisa jadi pilihan and",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/MP_ORIGINAL_DERBY_LEATHER_BOOTS_BLACK_1_1753342309273.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/Derby_Leather_Non_Tasseled_Black__1792395168842.webp",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/MP_ORIGINAL_DERBY_LEATHER_BOOTS_BLACK_2_1753342309413.jpg"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 651.569",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.porteegoods.com/products/734406/original-derby-boots-leather",
+      "sources": [
+        {
+          "title": "Original Derby Boots Leather",
+          "publisher": "porteegoods.com",
+          "url": "https://www.porteegoods.com/products/734406/original-derby-boots-leather",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          686125
+        ],
+        [
+          "2026-12-23",
+          651569
+        ]
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "niluh-djelantik-arrah-20mm-flat-multicolor-forest-2026",
+      "brand_id": "niluh-djelantik",
+      "brand_name": "Niluh Djelantik",
+      "brand_rank": 30,
+      "brand_city": "Bali",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Niluh Djelantik Arrah 20mm Flat - Multicolor Forest",
+      "headline": "Niluh Djelantik Arrah 20mm Flat",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 740.000 (was Rp 1.480.000, −50%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-24",
+      "discovered_at": "2026-12-24",
+      "summary": "Arrah Flat 20mm full leather heels. Sole & Upper sole : Leather sole, with Fabric upper sole Material Upper : Upper is made of 2 layers. And The micro suede fabric for the lining (super soft). What makes NILUH DJELANTIK shoes unique is that",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2891copy.jpg?v=1710402222",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2892copy.jpg?v=1710402222",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2893copy.jpg?v=1710402221"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": "EU 38 - 41",
+      "price_idr": "Rp 740.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.niluhdjelantik.com/products/arrah-20mm-flat-multicolor-forest",
+      "sources": [
+        {
+          "title": "Arrah 20mm Flat - Multicolor Forest",
+          "publisher": "niluhdjelantik.com",
+          "url": "https://www.niluhdjelantik.com/products/arrah-20mm-flat-multicolor-forest",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-23",
+          740000
+        ]
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
     {
       "id": "aza-dbl-play-box-one-basketball-shoes-black-2026",
       "brand_id": "aza-wear",
@@ -60,7 +273,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -75,7 +288,7 @@
         ]
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "prabu-rusdi-brown-2026",
@@ -146,82 +359,7 @@
         ]
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "ballerbro-bb-streetlockz-2026",
-      "brand_id": "ballerbro",
-      "brand_name": "Ballerbro",
-      "brand_rank": 45,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Basketball",
-      "model_name": "Ballerbro BB STREETLOCKZ",
-      "headline": "Ballerbro BB Streetlockz",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 429.000 → Rp 532.800",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-23",
-      "discovered_at": "2026-12-23",
-      "summary": "Sepatu Basket BALLERBRO BB STREETLOCKZ | Sepatu Basket BB STREETLOCKZ Colorways: - Electric Blue - Dynasty Black Size: 36 - 44 Bahan Midsole : MD / EVA Foam Bahan Outsole: Rubber bahan Upper: Microfiber + Mesh dengan teknik offset + Strap S",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/623eb903b71e413688813b2a1c24d634_1781667655077_56805eec_1790920516454.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/af5ba35e5d4c482283b34c2e50a10714_1781667655033_dbf7020a_1790920516572.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/b55e84538c264285b3dbc95235745c80_1781667655036_0d527401_1790920516657.jpg"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 36 - 44",
-      "price_idr": "Rp 532.800",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ballerbro.com/products/891810/sepatu-basket-ballerbro-bb-streetlockz",
-      "sources": [
-        {
-          "title": "Sepatu Basket BALLERBRO BB STREETLOCKZ",
-          "publisher": "ballerbro.com",
-          "url": "https://www.ballerbro.com/products/891810/sepatu-basket-ballerbro-bb-streetlockz",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-22T18:43:07Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-19",
-          429000
-        ],
-        [
-          "2026-12-21",
-          532800
-        ]
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "vivi-nici-ayu-women-s-heels-5cm-2026",
@@ -291,78 +429,7 @@
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "ballerbro-bb-speed-up-2026",
-      "brand_id": "ballerbro",
-      "brand_name": "Ballerbro",
-      "brand_rank": 45,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Basketball",
-      "model_name": "Ballerbro BB Speed Up",
-      "headline": "Ballerbro BB Speed Up",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 439.000 → Rp 555.000",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-23",
-      "discovered_at": "2026-12-23",
-      "summary": "Sepatu Basket BALLERBRO BB Speed Up | READY STOCK! SEPATU BASKET TERKEREN BALLERBRO HARGA 510K-575K!Perkenalkan, Ballerbro BB SPEED UP! Seri terbaru dari Ballerbro yang memberikan DESAIN yang FRESH & COLORFUL sesuai request para supporter B",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/purple_splash_1_1_1781839149286.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/pitch_black__1_1_1781839149320.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/yellow_burst_1_1_1781839149351.jpg"
-      ],
-      "materials": [],
-      "sizes_available": "EU 36 - 45",
-      "price_idr": "Rp 555.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ballerbro.com/products/892804/sepatu-basket-ballerbro-bb-speed-up",
-      "sources": [
-        {
-          "title": "Sepatu Basket BALLERBRO BB Speed Up",
-          "publisher": "ballerbro.com",
-          "url": "https://www.ballerbro.com/products/892804/sepatu-basket-ballerbro-bb-speed-up",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          439000
-        ],
-        [
-          "2026-12-22",
-          555000
-        ]
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "league-mavrick-sky-w-moonbeam-chateu-gray-trail-running-shoe-women-2026",
@@ -421,7 +488,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -432,7 +499,7 @@
         ]
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "lavio-axel-size-besar-2026",
@@ -456,13 +523,11 @@
       "rumor_date": null,
       "sort_date": "2026-12-22",
       "discovered_at": "2026-12-22",
-      "summary": ". . . Sepatu Boots Safety yang terlihat trendy yang memberikan ciri khas nuansa stylish, santai dan sporty bagi yang memakainya. – Model Sesuai Gambar. – Brand : Lavio Original. – Ukuran tersedia : 39-43. – Material UP : Kulit Sintetis",
+      "summary": ". . . . LAVIO AXEL SAFETY BOOTS. Sepatu boots safety dengan perpaduan desain stylish, sporty, dan modern. Dirancang untuk menunjang aktivitas kerja maupun penggunaan sehari-hari tanpa mengesampingkan penampilan dan kenyamanan.",
       "images": [
-        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/fZMpbnhHKczlsEMfZMwo1SnNuCO628SRecJGEUAKckg.jpg"
+        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/Lw4LB6wZUREt0LpLw4dEMWkWVNgOWPSNyhuAQo3eHw.jpg"
       ],
-      "materials": [
-        "Synthetic / Vegan Leather"
-      ],
+      "materials": [],
       "sizes_available": null,
       "price_idr": "Rp 315.000",
       "metrics": {
@@ -488,7 +553,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T20:46:38Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -498,7 +563,7 @@
         ]
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nappa-milano-gail-dainty-blue-2026",
@@ -565,7 +630,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -576,7 +641,7 @@
         ]
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nappa-milano-piatta-linea-black-2026",
@@ -634,7 +699,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -645,7 +710,7 @@
         ]
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "910-haze-meridian-putih-gading-emas-2026",
@@ -709,7 +774,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -720,7 +785,7 @@
         ]
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "briselblack-the-stride-type-2-reverse-waxed-verde-horsebutt-maryam-tan-2026",
@@ -786,12 +851,12 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "mills-enerstrike-zenith-m2-fl-cotton-pink-white-flare-peach-9107006-2026",
@@ -850,7 +915,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -861,7 +926,7 @@
         ]
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "adorable-projects-vireta-heels-genuine-leather-red-2026",
@@ -940,7 +1005,7 @@
         ]
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "wander-etc-the-wndwn-cornstalk-gum-2026",
@@ -1012,7 +1077,7 @@
       ],
       "other_score": 50.0,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "league-mu-natalan-2026",
@@ -1072,7 +1137,7 @@
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "ballerbro-bb2-2026",
@@ -1128,7 +1193,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -1142,7 +1207,7 @@
         ]
       ],
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "league-tachi-sepatu-lari-wanita-2026",
@@ -1208,7 +1273,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1219,7 +1284,7 @@
         ]
       ],
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "kanky-paira-2026",
@@ -1289,7 +1354,7 @@
         ]
       ],
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "ballerbro-bb5-2026",
@@ -1359,7 +1424,7 @@
         ]
       ],
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nokha-kody-full-black-2026",
@@ -1433,7 +1498,7 @@
       ],
       "other_score": 72.5,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "cekhas-baila-olive-denim-print-tabi-mary-jane-flatshoes-2026",
@@ -1499,7 +1564,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1511,7 +1576,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nokha-harlow-maroon-men-2026",
@@ -1579,7 +1644,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1591,7 +1656,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "league-chelsea-2026",
@@ -1651,7 +1716,7 @@
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "niluh-djelantik-brigitte-20mm-ballet-multicolor-forest-2026",
@@ -1709,7 +1774,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1720,7 +1785,7 @@
         ]
       ],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "aza-dash-running-shoes-super-critical-foam-pink-lime-2026",
@@ -1788,7 +1853,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1799,7 +1864,7 @@
         ]
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "prabu-andra-all-black-2026",
@@ -1869,7 +1934,7 @@
         ]
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shop-at-blow-blow-maven-ballet-flats-shoes-blwf-0025-2026",
@@ -1938,7 +2003,7 @@
         ]
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "carvil-gecko-low-ct-2026",
@@ -1996,7 +2061,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2007,7 +2072,7 @@
         ]
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "910-haze-fluterra-feme-putih-merah-muda-navy-2026",
@@ -2073,7 +2138,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2084,7 +2149,7 @@
         ]
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "carvil-origin-low-ct-2026",
@@ -2142,7 +2207,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2153,7 +2218,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "mills-enerstrike-blitz-black-grey-off-white-9104101-2026",
@@ -2222,7 +2287,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "carvil-callista-02-2026",
@@ -2280,7 +2345,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2291,7 +2356,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "sagara-x-nbdn-yardmaster-2026",
@@ -2349,7 +2414,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2360,7 +2425,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "jackson-ask-2cn-sandal-sanrio-edition-2026",
@@ -2420,7 +2485,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2431,7 +2496,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "kanky-flow-2026",
@@ -2500,7 +2565,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shop-at-blow-blow-nora-sandal-wanita-yxbl-0006-2026",
@@ -2558,7 +2623,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2569,76 +2634,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "niluh-djelantik-vegas-pf-115mm-sh-burgundy-2026",
-      "brand_id": "niluh-djelantik",
-      "brand_name": "Niluh Djelantik",
-      "brand_rank": 30,
-      "brand_city": "Bali",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Niluh Djelantik Vegas PF 115MM SH - Burgundy",
-      "headline": "Niluh Djelantik Vegas PF 115MM SH",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-18",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "Vegas PF 115mm Skinny Heels covered on leather. Sole & Upper sole : Leather sole, with Leather upper sole and color details (leather as well) Material Upper : Upper is made of 2 layers. Double stitched Leather and Woven Leather and Micro su",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.21.jpg?v=1797587591",
-        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.21_1.jpg?v=1797587591",
-        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.20.jpg?v=1797587591"
-      ],
-      "materials": [
-        "Suede / Nubuck"
-      ],
-      "sizes_available": "EU 35 - 43",
-      "price_idr": "Rp 2.050.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.niluhdjelantik.com/products/vegas-pf-115mm-sh-burgundy",
-      "sources": [
-        {
-          "title": "Vegas PF 115MM SH - Burgundy",
-          "publisher": "niluhdjelantik.com",
-          "url": "https://www.niluhdjelantik.com/products/vegas-pf-115mm-sh-burgundy",
-          "published_at": "2026-12-18",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-19T07:25:48Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "size_guide",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          2050000
-        ]
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shop-at-blow-blow-vayra-heels-wanita-4cm-yxbl-0007-2026",
@@ -2696,7 +2692,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2707,7 +2703,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nokha-sivas-smoke-2026",
@@ -2771,7 +2767,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2783,7 +2779,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "jackson-aerion-2026",
@@ -2853,7 +2849,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "jackson-forest-2026",
@@ -2924,7 +2920,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "jim-joker-otto-1cg-2026",
@@ -2994,7 +2990,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "jim-joker-jusa-1cg-2026",
@@ -3064,7 +3060,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "junkard-derby-navvy-plain-toe-2026",
@@ -3126,7 +3122,7 @@
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "mills-enermax-dynaplate-white-black-off-white-9100710-2026",
@@ -3161,7 +3157,7 @@
         "EVA / Phylon",
         "TPR / PVC"
       ],
-      "sizes_available": "EU 36 - 38",
+      "sizes_available": "EU 36",
       "price_idr": "Rp 329.400",
       "metrics": {
         "article_count": 0,
@@ -3186,7 +3182,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3197,7 +3193,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "prabu-alana-woven-brown-2026",
@@ -3264,7 +3260,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3275,7 +3271,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "niluh-djelantik-ayu-50mm-wedges-grey-gold-2026",
@@ -3331,7 +3327,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3342,7 +3338,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "pakalolo-aston01-leather-original-2026",
@@ -3410,7 +3406,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3421,7 +3417,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "rubtrack-mahera-wm-2026",
@@ -3490,7 +3486,7 @@
       "sizes_source": "size_guide",
       "photo_check": "shoe",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shaddy-cecil-tangelo-archive-2026",
@@ -3552,7 +3548,7 @@
       "photo_check": "shoe",
       "other_score": 72.5,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shaddy-clo-pickle-archive-2026",
@@ -3614,7 +3610,7 @@
       "photo_check": "shoe",
       "other_score": 72.5,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shaddy-carol-noce-archive-2026",
@@ -3674,7 +3670,7 @@
       "photo_check": "shoe",
       "other_score": 72.5,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shaddy-bea-smoke-archive-2026",
@@ -3745,7 +3741,7 @@
       "photo_check": "shoe",
       "other_score": 72.5,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nokha-meji-black-men-2026",
@@ -3813,7 +3809,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shaddy-ivana-emerald-archive-2026",
@@ -3884,7 +3880,7 @@
       "photo_check": "shoe",
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "wander-etc-wayfinder-black-gum-2026",
@@ -3961,7 +3957,7 @@
       ],
       "other_score": 50.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "wander-etc-wander-uptown-heritage-2026",
@@ -4028,7 +4024,7 @@
       ],
       "other_score": 50.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "wander-etc-wander-fd-08-edge-charcoal-2026",
@@ -4106,7 +4102,7 @@
       ],
       "other_score": 50.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "vaia-vera-70-mm-2026",
@@ -4165,7 +4161,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4177,7 +4173,7 @@
       ],
       "other_score": 72.5,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "vaia-navora-10-mm-2026",
@@ -4238,7 +4234,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4250,7 +4246,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "vaia-soreva-40-mm-2026",
@@ -4310,7 +4306,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4322,7 +4318,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "vaia-annoura-40-mm-2026",
@@ -4381,7 +4377,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4393,7 +4389,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "vaia-azeera-10-mm-2026",
@@ -4452,7 +4448,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4464,7 +4460,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "adorable-projects-sheila-mules-genuine-leather-red-2026",
@@ -4542,7 +4538,7 @@
         ]
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "shaddy-cecil-ink-archive-2026",
@@ -4604,7 +4600,7 @@
       "photo_check": "shoe",
       "other_score": 72.5,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nokha-yuki-ocean-2026",
@@ -4676,7 +4672,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nokha-yuki-sky-2026",
@@ -4748,7 +4744,7 @@
       ],
       "other_score": 62.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "piero-gasperini-2026",
@@ -4830,7 +4826,7 @@
       "confidence": "REPORTED",
       "photo_check": "shoe",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "jim-joker-beto-1fa-2026",
@@ -4886,7 +4882,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4897,7 +4893,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "nappa-milano-lacy-tabi-jane-black-2026",
@@ -4972,7 +4968,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "adorable-projects-alvita-flat-shoes-black-2026",
@@ -5041,7 +5037,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "pakalolo-fisherman-aru-leather-original-2026",
@@ -5120,7 +5116,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "patrobas-special-offer-12-12-2026",
@@ -5195,7 +5191,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "fyc-ep-01-009-cincinnati-all-black-2026",
@@ -5273,7 +5269,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "fyc-ep-02-011-seattle-all-black-2026",
@@ -5351,7 +5347,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "fyc-ep-02-012-boston-black-white-2026",
@@ -5429,7 +5425,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "910-haze-aegis-prysm-pack-putih-prisma-2026",
@@ -5487,7 +5483,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5498,7 +5494,7 @@
         ]
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "andre-anthony-dayton-burgundy-2026",
@@ -5554,7 +5550,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5566,7 +5562,7 @@
       ],
       "other_score": 65.0,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "andre-anthony-diane-burgundy-2026",
@@ -5622,7 +5618,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T08:15:09Z",
+      "last_updated": "2026-12-23T17:09:53Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5634,7 +5630,7 @@
       ],
       "other_score": 57.5,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "pakalolo-oxford-bandera-leather-original-2026",
@@ -5706,6 +5702,1119 @@
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "league-fothra-m-green-pale-aqua-running-shoe-men-2026",
+      "brand_id": "league",
+      "brand_name": "League",
+      "brand_rank": 36,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "League Fothra M Green/Pale Aqua Running Shoe Men",
+      "headline": "League Fothra M",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-25",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-27",
+      "discovered_at": "2026-12-10",
+      "summary": "League Fothra M Men’s Running Shoes Move with comfort and confidence in the League Fothra M Men’s Running Shoes. Designed for running and everyday activities, Fothra M features a breathable mesh and synthetic leather upper with ExoSkin rein",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-1.jpg?v=1795772373",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-2.jpg?v=1795772372",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-3.jpg?v=1795772373"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 39 - 46",
+      "price_idr": "Rp 699.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://league-world.com/products/league-fothra-m-green-pale-aqua-sepatu-running-pria",
+      "sources": [
+        {
+          "title": "Fothra M Green/Pale Aqua Running Shoe Men",
+          "publisher": "league-world.com",
+          "url": "https://league-world.com/products/league-fothra-m-green-pale-aqua-sepatu-running-pria",
+          "published_at": "2026-11-27",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Fothra M Snow White/Black Running Shoes Men",
+          "publisher": "league-world.com",
+          "url": "https://league-world.com/products/league-fonhtra-m-snow-white-black-sepatu-running-pria",
+          "published_at": "2026-11-25",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          699000
+        ]
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "briselblack-the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-2026",
+      "brand_id": "briselblack-bootmakers",
+      "brand_name": "Briselblack Bootmakers",
+      "brand_rank": 25,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Briselblack THE KEEPER 'TYPE 3' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ]",
+      "headline": "Briselblack The Keeper 'Type 3'",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-19",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-25",
+      "discovered_at": "2026-12-05",
+      "summary": "SOLD EQUIVALENT UK 9.5 / US 10.5 THE KEEPER 'TYPE 3' - 10\" ENGINEER BOOTS Last : Kapak V.2 Upper : Natural Horsebutt overdyed Black - Maryam Tannery Lining : Half Lined Midsole : Single Midsole Outsole : Dr Sole Black Half Sole Welt Color :",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4679_JPG.jpg?v=1795601777",
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4674_JPG.jpg?v=1795601778",
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4677_JPG.jpg?v=1795601777"
+      ],
+      "materials": [
+        "Horween / Shell Cordovan"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 25.5,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.briselblack.com/products/the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-tannery-size-45",
+      "sources": [
+        {
+          "title": "THE KEEPER 'TYPE 3' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ]",
+          "publisher": "briselblack.com",
+          "url": "https://www.briselblack.com/products/the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-tannery-size-45",
+          "published_at": "2026-11-25",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "THE STRIDE 'TYPE 1' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ] S.L",
+          "publisher": "briselblack.com",
+          "url": "https://www.briselblack.com/products/the-stride-type-1-natural-horsebutt-overdyed-black-maryam-tannery-size-41-s-l",
+          "published_at": "2026-11-19",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "txture-brodequin-1917-french-army-boots-2026",
+      "brand_id": "txture",
+      "brand_name": "TXTURE",
+      "brand_rank": 27,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "TXTURE Brodequin 1917 French Army Boots",
+      "headline": "TXTURE Brodequin 1917 French Army Boots",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-21",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-21",
+      "discovered_at": "2026-12-22",
+      "summary": "FRENCH BRODEQUIN MLE 1917 Inspired by the utilitarian character of the French Brodequin Mle 1917, this boot revisits its distinctive side reinforcement and riveted details through a TXTURE interpretation. For this article, we developed the ",
+      "images": [
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-8.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-4.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-1.jpg"
+      ],
+      "materials": [
+        "Horween / Shell Cordovan",
+        "Suede / Nubuck",
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": "EU 40 - 44",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://txtureboots.com/store/txture-french-brodequin-mle-1917/",
+      "sources": [
+        {
+          "title": "Brodequin 1917 French Army Boots",
+          "publisher": "txtureboots.com",
+          "url": "https://txtureboots.com/store/txture-french-brodequin-mle-1917/",
+          "published_at": "2026-11-21",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "briselblack-the-hawk-rough-out-natural-cxl-horween-size-41-5-2026",
+      "brand_id": "briselblack-bootmakers",
+      "brand_name": "Briselblack Bootmakers",
+      "brand_rank": 25,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Briselblack THE HAWK - ROUGH OUT NATURAL CXL HORWEEN [ SIZE 41.5 ]",
+      "headline": "Briselblack The Hawk",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-19",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-19",
+      "discovered_at": "2026-12-18",
+      "summary": "ONLY SIZE 41.5 AVAILABLE EQUIVALENT UK 7.5 / US 8.5 THE HAWK - BOONDOCKER BOOTS Last : Ben - 01 Upper : Rough Out Natural CXL Horween Lining : Half Lined Midsole : None Outsole : Dr Sole Black Supergrip Full Sole Welt Color : Natural Edge C",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/DSCF3994.jpg?v=1795062364",
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/DSCF3995.jpg?v=1795062364",
+        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/DSCF3996.jpg?v=1795062364"
+      ],
+      "materials": [
+        "Horween / Shell Cordovan",
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": "EU 41.5",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.briselblack.com/products/the-hawk-rough-out-natural-cxl-horween-size-41-5",
+      "sources": [
+        {
+          "title": "THE HAWK - ROUGH OUT NATURAL CXL HORWEEN [ SIZE 41.5 ]",
+          "publisher": "briselblack.com",
+          "url": "https://www.briselblack.com/products/the-hawk-rough-out-natural-cxl-horween-size-41-5",
+          "published_at": "2026-11-19",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T03:05:24Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "andre-anthony-como-pull-up-dark-brown-2026",
+      "brand_id": "andre-anthony",
+      "brand_name": "Andre Anthony",
+      "brand_rank": "Other Local",
+      "brand_city": "Multi-Kota",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Andre Anthony Como Pull-Up Dark Brown",
+      "headline": "Andre Anthony Como Pull-Up",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-19",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-19",
+      "discovered_at": "2026-12-15",
+      "summary": "A classic piece, but with a twist of elegance. Still embodying the handsewn spirit of Andre Anthony, Como is a leather clog designed for your daily wear. Whether if it's casual or even dressed up with linen pants and shirt, it's the most co",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01920.jpg?v=1796376744",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01935.jpg?v=1796376744",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01921.jpg?v=1796376744"
+      ],
+      "materials": [],
+      "sizes_available": "EU 39 - 46",
+      "price_idr": "Rp 1.349.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://andreanthony.co.id/products/como-pull-up-dark-brown",
+      "sources": [
+        {
+          "title": "Como Pull-Up Dark Brown",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/como-pull-up-dark-brown",
+          "published_at": "2026-11-19",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          1349900
+        ]
+      ],
+      "other_score": 42.5,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "andre-anthony-arlo-denim-2026",
+      "brand_id": "andre-anthony",
+      "brand_name": "Andre Anthony",
+      "brand_rank": "Other Local",
+      "brand_city": "Multi-Kota",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Andre Anthony Arlo Denim",
+      "headline": "Andre Anthony Arlo Denim",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-18",
+      "discovered_at": "2026-12-15",
+      "summary": "Our hiking-inspired derby is built from roughed-out leather (reversed cowhide leather), giving the shoe a rugged yet urban look. Crafted with a rubber toe cap, a reinforced heel, and gunmetal hardware, it features an outdoor-ready silhouett",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02254.jpg?v=1796811346",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/LXY02247.jpg?v=1796811429",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/LXY02148-2.jpg?v=1796811429"
+      ],
+      "materials": [
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": "EU 43 - 44",
+      "price_idr": "Rp 1.599.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://andreanthony.co.id/products/arlo-denim-hiking-derby-goriworks-andre-anthony",
+      "sources": [
+        {
+          "title": "Arlo Denim",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/arlo-denim-hiking-derby-goriworks-andre-anthony",
+          "published_at": "2026-11-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          1599900
+        ]
+      ],
+      "other_score": 42.5,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "andre-anthony-arlo-pull-up-dark-brown-2026",
+      "brand_id": "andre-anthony",
+      "brand_name": "Andre Anthony",
+      "brand_rank": "Other Local",
+      "brand_city": "Multi-Kota",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Andre Anthony Arlo Pull Up Dark Brown",
+      "headline": "Andre Anthony Arlo Pull Up",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-18",
+      "discovered_at": "2026-12-15",
+      "summary": "Our hiking-inspired derby is built from our signature Oiled Pull-Up Leather, giving the shoe a very clean yet rugged look. Crafted with a rubber toe cap, a reinforced heel, and gunmetal hardware, it features an outdoor-ready silhouette desi",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02189.jpg?v=1796714632",
+        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/4DEC-2.jpg?v=1796714655"
+      ],
+      "materials": [
+        "Full-Grain Leather"
+      ],
+      "sizes_available": "EU 42 - 45",
+      "price_idr": "Rp 1.799.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://andreanthony.co.id/products/arlo-pull-up-dark-brown-hiking-derby",
+      "sources": [
+        {
+          "title": "Arlo Pull Up Dark Brown",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/arlo-pull-up-dark-brown-hiking-derby",
+          "published_at": "2026-11-18",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Arlo Pull Up Black",
+          "publisher": "andreanthony.co.id",
+          "url": "https://andreanthony.co.id/products/arlo-pull-up-black-hiking-derbies",
+          "published_at": "2026-11-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          1799900
+        ]
+      ],
+      "other_score": 42.5,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "txture-warhorse-boots-2026",
+      "brand_id": "txture",
+      "brand_name": "TXTURE",
+      "brand_rank": 27,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "TXTURE Warhorse Boots",
+      "headline": "TXTURE Warhorse Boots",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-18",
+      "discovered_at": "2026-12-22",
+      "summary": "WARHORSE VERTICAL STRING LINE: BLACK Warhorse is a clean lace-up boot with a vertical string line stitched along the quarter, a quiet detail that gives the silhouette its character. The upper is aniline-dyed black pull up leather: the dye s",
+      "images": [
+        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-4.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-1.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-2.jpg"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": "EU 40 - 44",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 24.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://txtureboots.com/store/txture-warhorse-boots-vertical-string-line-black/",
+      "sources": [
+        {
+          "title": "Warhorse Boots – Black",
+          "publisher": "txtureboots.com",
+          "url": "https://txtureboots.com/store/txture-warhorse-boots-vertical-string-line-black/",
+          "published_at": "2026-11-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "patrobas-cloud-high-off-white-broken-size-sale-2026",
+      "brand_id": "patrobas",
+      "brand_name": "Patrobas",
+      "brand_rank": 33,
+      "brand_city": "Semarang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Patrobas Cloud High Off White (Broken Size SALE)",
+      "headline": "Patrobas Cloud High",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-10",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-10",
+      "discovered_at": "2026-12-20",
+      "summary": "Terinspirasi dari awan yang konon empuk dan lembut, Patrobas Cloud High dirancang dengan kenyamanan 3 in 1 : 1. Collar berbahan Mesh (anti-lecet) 2. Insole Patrofoam tech 3. Lining breathable mesh Didesain untuk #gengpatrobas yang memiliki ",
+      "images": [
+        "https://www.patrobas.id/wp-content/uploads/2022/01/off-white-high-02.jpg",
+        "https://www.patrobas.id/wp-content/uploads/2022/01/off-white-high-03.jpg",
+        "https://www.patrobas.id/wp-content/uploads/2022/01/off-white-high-04.jpg"
+      ],
+      "materials": [
+        "Suede / Nubuck",
+        "Canvas",
+        "Engineered Mesh / Knit"
+      ],
+      "sizes_available": "EU 35 - 45",
+      "price_idr": "Rp 0",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.patrobas.id/product/patrobas-cloud-high-off-white-broken-size-sale/",
+      "sources": [
+        {
+          "title": "Cloud High Off White (Broken Size SALE)",
+          "publisher": "patrobas.id",
+          "url": "https://www.patrobas.id/product/patrobas-cloud-high-off-white-broken-size-sale/",
+          "published_at": "2026-11-10",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "txture-chelsea-boots-structured-toe-2026",
+      "brand_id": "txture",
+      "brand_name": "TXTURE",
+      "brand_rank": 27,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "TXTURE Chelsea Boots Structured Toe",
+      "headline": "TXTURE Chelsea Boots Structured Toe",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-10",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-10",
+      "discovered_at": "2026-12-22",
+      "summary": "REDWINE STRUCTURED TOE: DEPTH THAT DRESSES UP _ A Chelsea boot with a structured toe: a firm toe stiffener keeps the front shapely and crisp, so the boot holds its clean line from the first wear to years of use. Full-grain cowhide, aniline-",
+      "images": [
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-1-scaled.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-front.jpg",
+        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-3.jpg"
+      ],
+      "materials": [
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": "EU 40 - 44",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://txtureboots.com/store/txture-chelsea-boots-structured-toe-redwine/",
+      "sources": [
+        {
+          "title": "Chelsea Boots Structured Toe – Redwine",
+          "publisher": "txtureboots.com",
+          "url": "https://txtureboots.com/store/txture-chelsea-boots-structured-toe-redwine/",
+          "published_at": "2026-11-10",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Chelsea Boots Unstructured Toe – Black",
+          "publisher": "txtureboots.com",
+          "url": "https://txtureboots.com/store/txture-chelsea-boots-unstructured-toe-black/",
+          "published_at": "2026-11-10",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "junkard-ltt1719-2026",
+      "brand_id": "junkard-company",
+      "brand_name": "Junkard Company",
+      "brand_rank": 74,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Junkard LTT1719",
+      "headline": "Junkard LTT1719",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-09",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-09",
+      "discovered_at": "2026-12-05",
+      "summary": "Leather (Local Leather) : Vegtanned Teacore – Black X RO (in the middle) Lining : Full Lining Toe Box Lining : Structured Toe Hardware/Eyelets Color : Gunmetal Shoelast : MJOLNIR Last Construction Method : Handwelted-Goodyear Welt Type : St",
+      "images": [
+        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03781.webp",
+        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03796.webp",
+        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03797.webp"
+      ],
+      "materials": [
+        "Horween / Shell Cordovan",
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 16.8,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://junkardcompany.com/product/ltt1719-black-teacore/",
+      "sources": [
+        {
+          "title": "LTT1719 – BLACK TEACORE",
+          "publisher": "junkardcompany.com",
+          "url": "https://junkardcompany.com/product/ltt1719-black-teacore/",
+          "published_at": "2026-11-09",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "junkard-chelsea-zipper-2026",
+      "brand_id": "junkard-company",
+      "brand_name": "Junkard Company",
+      "brand_rank": 74,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Junkard CHELSEA ZIPPER",
+      "headline": "Junkard Chelsea Zipper",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-05",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-05",
+      "discovered_at": "2026-12-05",
+      "summary": "Leather (Imported Leather) : Horween Waxed Flesh – Black Lining : Full Lining Toe Box Lining : Unstructured Toe Hardware/Eyelets Color : No Eyelet Extras : No Speedhook Shoelast : SC-X Last Construction Method : Goodyear-Handwelted Welt Typ",
+      "images": [
+        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03763.webp",
+        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03761.webp",
+        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03760.webp"
+      ],
+      "materials": [
+        "Horween / Shell Cordovan",
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://junkardcompany.com/product/chelsea-zipper-horween-waxed-flesh/",
+      "sources": [
+        {
+          "title": "CHELSEA ZIPPER – HORWEEN WAXED FLESH",
+          "publisher": "junkardcompany.com",
+          "url": "https://junkardcompany.com/product/chelsea-zipper-horween-waxed-flesh/",
+          "published_at": "2026-11-05",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "spotec-dominion-off-white-light-blue-2026",
+      "brand_id": "spotec",
+      "brand_name": "Spotec",
+      "brand_rank": 62,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Spotec DOMINION - OFF WHITE/LIGHT BLUE",
+      "headline": "Spotec Dominion",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-29",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-10-29",
+      "discovered_at": "2026-12-05",
+      "summary": "DOMINION is a lightweight casual running shoe designed for everyday activities. Its upper combines synthetic leather with breathable sandwich mesh, while a cushioned Rebounce EVA insole and a lightweight Phylon outsole provide comfort throu",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0736/4952/0749/files/DOMINION-PUTIHTULANG-BIRUMUDA-01_1.png?v=1794472369",
+        "https://cdn.shopify.com/s/files/1/0736/4952/0749/files/DOMINION-PUTIH_TULANG-BIRU_MUDA-02_1.png?v=1794472332",
+        "https://cdn.shopify.com/s/files/1/0736/4952/0749/files/DOMINION-PUTIH_TULANG-BIRU_MUDA-03_1.png?v=1794472332"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 37 - 45",
+      "price_idr": "Rp 379.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.spotec.co.id/products/spotec-running-dominion-putih-tulang-biru-muda",
+      "sources": [
+        {
+          "title": "SPOTEC RUNNING DOMINION - OFF WHITE/LIGHT BLUE",
+          "publisher": "spotec.co.id",
+          "url": "https://www.spotec.co.id/products/spotec-running-dominion-putih-tulang-biru-muda",
+          "published_at": "2026-10-29",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "SPOTEC RUNNING DOMINION - NAVY/NAVY",
+          "publisher": "spotec.co.id",
+          "url": "https://www.spotec.co.id/products/spotec-running-dominion-biru-tua-biru-tua",
+          "published_at": "2026-10-29",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T17:09:53Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          379900
+        ]
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "ballerbro-bb-streetlockz-2026",
+      "brand_id": "ballerbro",
+      "brand_name": "Ballerbro",
+      "brand_rank": 45,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "Ballerbro BB STREETLOCKZ",
+      "headline": "Ballerbro BB Streetlockz",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 429.000 → Rp 532.800",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-23",
+      "discovered_at": "2026-12-23",
+      "summary": "Sepatu Basket BALLERBRO BB STREETLOCKZ | Sepatu Basket BB STREETLOCKZ Colorways: - Electric Blue - Dynasty Black Size: 36 - 44 Bahan Midsole : MD / EVA Foam Bahan Outsole: Rubber bahan Upper: Microfiber + Mesh dengan teknik offset + Strap S",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/623eb903b71e413688813b2a1c24d634_1781667655077_56805eec_1790920516454.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/af5ba35e5d4c482283b34c2e50a10714_1781667655033_dbf7020a_1790920516572.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/b55e84538c264285b3dbc95235745c80_1781667655036_0d527401_1790920516657.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 36 - 44",
+      "price_idr": "Rp 532.800",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ballerbro.com/products/891810/sepatu-basket-ballerbro-bb-streetlockz",
+      "sources": [
+        {
+          "title": "Sepatu Basket BALLERBRO BB STREETLOCKZ",
+          "publisher": "ballerbro.com",
+          "url": "https://www.ballerbro.com/products/891810/sepatu-basket-ballerbro-bb-streetlockz",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-22T18:43:07Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-19",
+          429000
+        ],
+        [
+          "2026-12-21",
+          532800
+        ]
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "id": "ballerbro-bb-speed-up-2026",
+      "brand_id": "ballerbro",
+      "brand_name": "Ballerbro",
+      "brand_rank": 45,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "Ballerbro BB Speed Up",
+      "headline": "Ballerbro BB Speed Up",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 439.000 → Rp 555.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-23",
+      "discovered_at": "2026-12-23",
+      "summary": "Sepatu Basket BALLERBRO BB Speed Up | READY STOCK! SEPATU BASKET TERKEREN BALLERBRO HARGA 510K-575K!Perkenalkan, Ballerbro BB SPEED UP! Seri terbaru dari Ballerbro yang memberikan DESAIN yang FRESH & COLORFUL sesuai request para supporter B",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/purple_splash_1_1_1781839149286.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/pitch_black__1_1_1781839149320.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/yellow_burst_1_1_1781839149351.jpg"
+      ],
+      "materials": [],
+      "sizes_available": "EU 36 - 45",
+      "price_idr": "Rp 555.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ballerbro.com/products/892804/sepatu-basket-ballerbro-bb-speed-up",
+      "sources": [
+        {
+          "title": "Sepatu Basket BALLERBRO BB Speed Up",
+          "publisher": "ballerbro.com",
+          "url": "https://www.ballerbro.com/products/892804/sepatu-basket-ballerbro-bb-speed-up",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-23T08:15:09Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          439000
+        ],
+        [
+          "2026-12-22",
+          555000
+        ]
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "id": "niluh-djelantik-vegas-pf-115mm-sh-burgundy-2026",
+      "brand_id": "niluh-djelantik",
+      "brand_name": "Niluh Djelantik",
+      "brand_rank": 30,
+      "brand_city": "Bali",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Niluh Djelantik Vegas PF 115MM SH - Burgundy",
+      "headline": "Niluh Djelantik Vegas PF 115MM SH",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "Vegas PF 115mm Skinny Heels covered on leather. Sole & Upper sole : Leather sole, with Leather upper sole and color details (leather as well) Material Upper : Upper is made of 2 layers. Double stitched Leather and Woven Leather and Micro su",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.21.jpg?v=1797587591",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.21_1.jpg?v=1797587591",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/WhatsAppImage2026-12-18at17.48.20.jpg?v=1797587591"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": "EU 35 - 43",
+      "price_idr": "Rp 2.050.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.niluhdjelantik.com/products/vegas-pf-115mm-sh-burgundy",
+      "sources": [
+        {
+          "title": "Vegas PF 115MM SH - Burgundy",
+          "publisher": "niluhdjelantik.com",
+          "url": "https://www.niluhdjelantik.com/products/vegas-pf-115mm-sh-burgundy",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-19T07:25:48Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "size_guide",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          2050000
+        ]
+      ],
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-23"
     },
@@ -5783,904 +6892,6 @@
         [
           "2026-12-18",
           699000
-        ]
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "league-fothra-m-green-pale-aqua-running-shoe-men-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 36,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "League Fothra M Green/Pale Aqua Running Shoe Men",
-      "headline": "League Fothra M",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-25",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-27",
-      "discovered_at": "2026-12-10",
-      "summary": "League Fothra M Men’s Running Shoes Move with comfort and confidence in the League Fothra M Men’s Running Shoes. Designed for running and everyday activities, Fothra M features a breathable mesh and synthetic leather upper with ExoSkin rein",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-1.jpg?v=1795772373",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-2.jpg?v=1795772372",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-3.jpg?v=1795772373"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 39 - 46",
-      "price_idr": "Rp 699.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 21.3,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://league-world.com/products/league-fothra-m-green-pale-aqua-sepatu-running-pria",
-      "sources": [
-        {
-          "title": "Fothra M Green/Pale Aqua Running Shoe Men",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-fothra-m-green-pale-aqua-sepatu-running-pria",
-          "published_at": "2026-11-27",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Fothra M Snow White/Black Running Shoes Men",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-fonhtra-m-snow-white-black-sepatu-running-pria",
-          "published_at": "2026-11-25",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          699000
-        ]
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "briselblack-the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-2026",
-      "brand_id": "briselblack-bootmakers",
-      "brand_name": "Briselblack Bootmakers",
-      "brand_rank": 25,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Briselblack THE KEEPER 'TYPE 3' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ]",
-      "headline": "Briselblack The Keeper 'Type 3'",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-19",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-25",
-      "discovered_at": "2026-12-05",
-      "summary": "SOLD EQUIVALENT UK 9.5 / US 10.5 THE KEEPER 'TYPE 3' - 10\" ENGINEER BOOTS Last : Kapak V.2 Upper : Natural Horsebutt overdyed Black - Maryam Tannery Lining : Half Lined Midsole : Single Midsole Outsole : Dr Sole Black Half Sole Welt Color :",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4679_JPG.jpg?v=1795601777",
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4674_JPG.jpg?v=1795601778",
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4677_JPG.jpg?v=1795601777"
-      ],
-      "materials": [
-        "Horween / Shell Cordovan"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 25.5,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.briselblack.com/products/the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-tannery-size-45",
-      "sources": [
-        {
-          "title": "THE KEEPER 'TYPE 3' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ]",
-          "publisher": "briselblack.com",
-          "url": "https://www.briselblack.com/products/the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-tannery-size-45",
-          "published_at": "2026-11-25",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "THE STRIDE 'TYPE 1' - NATURAL HORSEBUTT OVERDYED BLACK MARYAM TANNERY [ SOLD ] S.L",
-          "publisher": "briselblack.com",
-          "url": "https://www.briselblack.com/products/the-stride-type-1-natural-horsebutt-overdyed-black-maryam-tannery-size-41-s-l",
-          "published_at": "2026-11-19",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "txture-brodequin-1917-french-army-boots-2026",
-      "brand_id": "txture",
-      "brand_name": "TXTURE",
-      "brand_rank": 27,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "TXTURE Brodequin 1917 French Army Boots",
-      "headline": "TXTURE Brodequin 1917 French Army Boots",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-21",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-21",
-      "discovered_at": "2026-12-22",
-      "summary": "FRENCH BRODEQUIN MLE 1917 Inspired by the utilitarian character of the French Brodequin Mle 1917, this boot revisits its distinctive side reinforcement and riveted details through a TXTURE interpretation. For this article, we developed the ",
-      "images": [
-        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-8.jpg",
-        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-4.jpg",
-        "https://txtureboots.com/wp-content/uploads/2026/11/txture-french-brodequin-mle-1917-v2-1.jpg"
-      ],
-      "materials": [
-        "Horween / Shell Cordovan",
-        "Suede / Nubuck",
-        "Handwelted / Goodyear Welt"
-      ],
-      "sizes_available": "EU 40 - 44",
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://txtureboots.com/store/txture-french-brodequin-mle-1917/",
-      "sources": [
-        {
-          "title": "Brodequin 1917 French Army Boots",
-          "publisher": "txtureboots.com",
-          "url": "https://txtureboots.com/store/txture-french-brodequin-mle-1917/",
-          "published_at": "2026-11-21",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "briselblack-the-hawk-rough-out-natural-cxl-horween-size-41-5-2026",
-      "brand_id": "briselblack-bootmakers",
-      "brand_name": "Briselblack Bootmakers",
-      "brand_rank": 25,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Briselblack THE HAWK - ROUGH OUT NATURAL CXL HORWEEN [ SIZE 41.5 ]",
-      "headline": "Briselblack The Hawk",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-19",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-19",
-      "discovered_at": "2026-12-18",
-      "summary": "ONLY SIZE 41.5 AVAILABLE EQUIVALENT UK 7.5 / US 8.5 THE HAWK - BOONDOCKER BOOTS Last : Ben - 01 Upper : Rough Out Natural CXL Horween Lining : Half Lined Midsole : None Outsole : Dr Sole Black Supergrip Full Sole Welt Color : Natural Edge C",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/DSCF3994.jpg?v=1795062364",
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/DSCF3995.jpg?v=1795062364",
-        "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/DSCF3996.jpg?v=1795062364"
-      ],
-      "materials": [
-        "Horween / Shell Cordovan",
-        "Handwelted / Goodyear Welt"
-      ],
-      "sizes_available": "EU 41.5",
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.briselblack.com/products/the-hawk-rough-out-natural-cxl-horween-size-41-5",
-      "sources": [
-        {
-          "title": "THE HAWK - ROUGH OUT NATURAL CXL HORWEEN [ SIZE 41.5 ]",
-          "publisher": "briselblack.com",
-          "url": "https://www.briselblack.com/products/the-hawk-rough-out-natural-cxl-horween-size-41-5",
-          "published_at": "2026-11-19",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-22T03:05:24Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "andre-anthony-como-pull-up-dark-brown-2026",
-      "brand_id": "andre-anthony",
-      "brand_name": "Andre Anthony",
-      "brand_rank": "Other Local",
-      "brand_city": "Multi-Kota",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Andre Anthony Como Pull-Up Dark Brown",
-      "headline": "Andre Anthony Como Pull-Up",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-19",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-19",
-      "discovered_at": "2026-12-15",
-      "summary": "A classic piece, but with a twist of elegance. Still embodying the handsewn spirit of Andre Anthony, Como is a leather clog designed for your daily wear. Whether if it's casual or even dressed up with linen pants and shirt, it's the most co",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01920.jpg?v=1796376744",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01935.jpg?v=1796376744",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01921.jpg?v=1796376744"
-      ],
-      "materials": [],
-      "sizes_available": "EU 39 - 46",
-      "price_idr": "Rp 1.349.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://andreanthony.co.id/products/como-pull-up-dark-brown",
-      "sources": [
-        {
-          "title": "Como Pull-Up Dark Brown",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/como-pull-up-dark-brown",
-          "published_at": "2026-11-19",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          1349900
-        ]
-      ],
-      "other_score": 42.5,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "andre-anthony-arlo-denim-2026",
-      "brand_id": "andre-anthony",
-      "brand_name": "Andre Anthony",
-      "brand_rank": "Other Local",
-      "brand_city": "Multi-Kota",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Andre Anthony Arlo Denim",
-      "headline": "Andre Anthony Arlo Denim",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-18",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-18",
-      "discovered_at": "2026-12-15",
-      "summary": "Our hiking-inspired derby is built from roughed-out leather (reversed cowhide leather), giving the shoe a rugged yet urban look. Crafted with a rubber toe cap, a reinforced heel, and gunmetal hardware, it features an outdoor-ready silhouett",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02254.jpg?v=1796811346",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/LXY02247.jpg?v=1796811429",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/LXY02148-2.jpg?v=1796811429"
-      ],
-      "materials": [
-        "Artisan Textiles / Beads"
-      ],
-      "sizes_available": "EU 43 - 44",
-      "price_idr": "Rp 1.599.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://andreanthony.co.id/products/arlo-denim-hiking-derby-goriworks-andre-anthony",
-      "sources": [
-        {
-          "title": "Arlo Denim",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/arlo-denim-hiking-derby-goriworks-andre-anthony",
-          "published_at": "2026-11-18",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          1599900
-        ]
-      ],
-      "other_score": 42.5,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "andre-anthony-arlo-pull-up-dark-brown-2026",
-      "brand_id": "andre-anthony",
-      "brand_name": "Andre Anthony",
-      "brand_rank": "Other Local",
-      "brand_city": "Multi-Kota",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Andre Anthony Arlo Pull Up Dark Brown",
-      "headline": "Andre Anthony Arlo Pull Up",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-18",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-18",
-      "discovered_at": "2026-12-15",
-      "summary": "Our hiking-inspired derby is built from our signature Oiled Pull-Up Leather, giving the shoe a very clean yet rugged look. Crafted with a rubber toe cap, a reinforced heel, and gunmetal hardware, it features an outdoor-ready silhouette desi",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE02189.jpg?v=1796714632",
-        "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/4DEC-2.jpg?v=1796714655"
-      ],
-      "materials": [
-        "Full-Grain Leather"
-      ],
-      "sizes_available": "EU 42 - 45",
-      "price_idr": "Rp 1.799.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://andreanthony.co.id/products/arlo-pull-up-dark-brown-hiking-derby",
-      "sources": [
-        {
-          "title": "Arlo Pull Up Dark Brown",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/arlo-pull-up-dark-brown-hiking-derby",
-          "published_at": "2026-11-18",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Arlo Pull Up Black",
-          "publisher": "andreanthony.co.id",
-          "url": "https://andreanthony.co.id/products/arlo-pull-up-black-hiking-derbies",
-          "published_at": "2026-11-18",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          1799900
-        ]
-      ],
-      "other_score": 42.5,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "txture-warhorse-boots-2026",
-      "brand_id": "txture",
-      "brand_name": "TXTURE",
-      "brand_rank": 27,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "TXTURE Warhorse Boots",
-      "headline": "TXTURE Warhorse Boots",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-18",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-18",
-      "discovered_at": "2026-12-22",
-      "summary": "WARHORSE VERTICAL STRING LINE: BLACK Warhorse is a clean lace-up boot with a vertical string line stitched along the quarter, a quiet detail that gives the silhouette its character. The upper is aniline-dyed black pull up leather: the dye s",
-      "images": [
-        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-4.jpg",
-        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-1.jpg",
-        "https://txtureboots.com/wp-content/uploads/2026/11/warhorse-black-vertical-string-line-2.jpg"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Handwelted / Goodyear Welt"
-      ],
-      "sizes_available": "EU 40 - 44",
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 24.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://txtureboots.com/store/txture-warhorse-boots-vertical-string-line-black/",
-      "sources": [
-        {
-          "title": "Warhorse Boots – Black",
-          "publisher": "txtureboots.com",
-          "url": "https://txtureboots.com/store/txture-warhorse-boots-vertical-string-line-black/",
-          "published_at": "2026-11-18",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "patrobas-cloud-high-off-white-broken-size-sale-2026",
-      "brand_id": "patrobas",
-      "brand_name": "Patrobas",
-      "brand_rank": 33,
-      "brand_city": "Semarang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Patrobas Cloud High Off White (Broken Size SALE)",
-      "headline": "Patrobas Cloud High",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-10",
-      "discovered_at": "2026-12-20",
-      "summary": "Terinspirasi dari awan yang konon empuk dan lembut, Patrobas Cloud High dirancang dengan kenyamanan 3 in 1 : 1. Collar berbahan Mesh (anti-lecet) 2. Insole Patrofoam tech 3. Lining breathable mesh Didesain untuk #gengpatrobas yang memiliki ",
-      "images": [
-        "https://www.patrobas.id/wp-content/uploads/2022/01/off-white-high-02.jpg",
-        "https://www.patrobas.id/wp-content/uploads/2022/01/off-white-high-03.jpg",
-        "https://www.patrobas.id/wp-content/uploads/2022/01/off-white-high-04.jpg"
-      ],
-      "materials": [
-        "Suede / Nubuck",
-        "Canvas",
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 35 - 45",
-      "price_idr": "Rp 0",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.patrobas.id/product/patrobas-cloud-high-off-white-broken-size-sale/",
-      "sources": [
-        {
-          "title": "Cloud High Off White (Broken Size SALE)",
-          "publisher": "patrobas.id",
-          "url": "https://www.patrobas.id/product/patrobas-cloud-high-off-white-broken-size-sale/",
-          "published_at": "2026-11-10",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "txture-chelsea-boots-structured-toe-2026",
-      "brand_id": "txture",
-      "brand_name": "TXTURE",
-      "brand_rank": 27,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "TXTURE Chelsea Boots Structured Toe",
-      "headline": "TXTURE Chelsea Boots Structured Toe",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-10",
-      "discovered_at": "2026-12-22",
-      "summary": "REDWINE STRUCTURED TOE: DEPTH THAT DRESSES UP _ A Chelsea boot with a structured toe: a firm toe stiffener keeps the front shapely and crisp, so the boot holds its clean line from the first wear to years of use. Full-grain cowhide, aniline-",
-      "images": [
-        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-1-scaled.jpg",
-        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-front.jpg",
-        "https://txtureboots.com/wp-content/uploads/2026/11/txture-chelsea-structured-toe-redwine-3.jpg"
-      ],
-      "materials": [
-        "Handwelted / Goodyear Welt"
-      ],
-      "sizes_available": "EU 40 - 44",
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://txtureboots.com/store/txture-chelsea-boots-structured-toe-redwine/",
-      "sources": [
-        {
-          "title": "Chelsea Boots Structured Toe – Redwine",
-          "publisher": "txtureboots.com",
-          "url": "https://txtureboots.com/store/txture-chelsea-boots-structured-toe-redwine/",
-          "published_at": "2026-11-10",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Chelsea Boots Unstructured Toe – Black",
-          "publisher": "txtureboots.com",
-          "url": "https://txtureboots.com/store/txture-chelsea-boots-unstructured-toe-black/",
-          "published_at": "2026-11-10",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "junkard-ltt1719-2026",
-      "brand_id": "junkard-company",
-      "brand_name": "Junkard Company",
-      "brand_rank": 74,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Junkard LTT1719",
-      "headline": "Junkard LTT1719",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-09",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-09",
-      "discovered_at": "2026-12-05",
-      "summary": "Leather (Local Leather) : Vegtanned Teacore – Black X RO (in the middle) Lining : Full Lining Toe Box Lining : Structured Toe Hardware/Eyelets Color : Gunmetal Shoelast : MJOLNIR Last Construction Method : Handwelted-Goodyear Welt Type : St",
-      "images": [
-        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03781.webp",
-        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03796.webp",
-        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03797.webp"
-      ],
-      "materials": [
-        "Horween / Shell Cordovan",
-        "Handwelted / Goodyear Welt"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 16.8,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://junkardcompany.com/product/ltt1719-black-teacore/",
-      "sources": [
-        {
-          "title": "LTT1719 – BLACK TEACORE",
-          "publisher": "junkardcompany.com",
-          "url": "https://junkardcompany.com/product/ltt1719-black-teacore/",
-          "published_at": "2026-11-09",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "junkard-chelsea-zipper-2026",
-      "brand_id": "junkard-company",
-      "brand_name": "Junkard Company",
-      "brand_rank": 74,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Junkard CHELSEA ZIPPER",
-      "headline": "Junkard Chelsea Zipper",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-05",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-11-05",
-      "discovered_at": "2026-12-05",
-      "summary": "Leather (Imported Leather) : Horween Waxed Flesh – Black Lining : Full Lining Toe Box Lining : Unstructured Toe Hardware/Eyelets Color : No Eyelet Extras : No Speedhook Shoelast : SC-X Last Construction Method : Goodyear-Handwelted Welt Typ",
-      "images": [
-        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03763.webp",
-        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03761.webp",
-        "https://junkardcompany.com/wp-content/uploads/2026/11/TAS03760.webp"
-      ],
-      "materials": [
-        "Horween / Shell Cordovan",
-        "Handwelted / Goodyear Welt"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://junkardcompany.com/product/chelsea-zipper-horween-waxed-flesh/",
-      "sources": [
-        {
-          "title": "CHELSEA ZIPPER – HORWEEN WAXED FLESH",
-          "publisher": "junkardcompany.com",
-          "url": "https://junkardcompany.com/product/chelsea-zipper-horween-waxed-flesh/",
-          "published_at": "2026-11-05",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "spotec-dominion-off-white-light-blue-2026",
-      "brand_id": "spotec",
-      "brand_name": "Spotec",
-      "brand_rank": 62,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Spotec DOMINION - OFF WHITE/LIGHT BLUE",
-      "headline": "Spotec Dominion",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-29",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-10-29",
-      "discovered_at": "2026-12-05",
-      "summary": "DOMINION is a lightweight casual running shoe designed for everyday activities. Its upper combines synthetic leather with breathable sandwich mesh, while a cushioned Rebounce EVA insole and a lightweight Phylon outsole provide comfort throu",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0736/4952/0749/files/DOMINION-PUTIHTULANG-BIRUMUDA-01_1.png?v=1794472369",
-        "https://cdn.shopify.com/s/files/1/0736/4952/0749/files/DOMINION-PUTIH_TULANG-BIRU_MUDA-02_1.png?v=1794472332",
-        "https://cdn.shopify.com/s/files/1/0736/4952/0749/files/DOMINION-PUTIH_TULANG-BIRU_MUDA-03_1.png?v=1794472332"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 37 - 45",
-      "price_idr": "Rp 379.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.spotec.co.id/products/spotec-running-dominion-putih-tulang-biru-muda",
-      "sources": [
-        {
-          "title": "SPOTEC RUNNING DOMINION - OFF WHITE/LIGHT BLUE",
-          "publisher": "spotec.co.id",
-          "url": "https://www.spotec.co.id/products/spotec-running-dominion-putih-tulang-biru-muda",
-          "published_at": "2026-10-29",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "SPOTEC RUNNING DOMINION - NAVY/NAVY",
-          "publisher": "spotec.co.id",
-          "url": "https://www.spotec.co.id/products/spotec-running-dominion-biru-tua-biru-tua",
-          "published_at": "2026-10-29",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T08:15:09Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          379900
         ]
       ],
       "first_seen": "2026-12-18",

@@ -1,38 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-23T08:16:13Z",
+  "generated_at": "2026-12-23T17:11:08Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 3,
-  "items": [
-    {
-      "name": "USS 2025",
-      "reason": "ownership not stated explicitly",
-      "evidence": "Daftar Brand USS 2025 yang Akan Hadir di Event Streetwear Terbesar Indonesia - kumparan.com.",
-      "title": "Daftar Brand USS 2025 yang Akan Hadir di Event Streetwear Terbesar Indonesia - kumparan.com",
-      "publisher": "Kumparan.com",
-      "url": "https://kumparan.com/jendela-dunia/daftar-brand-uss-2025-yang-akan-hadir-di-event-streetwear-terbesar-indonesia-268ABHXuaQl",
-      "published_at": "2026-12-17",
-      "spotted_at": "2026-12-23"
-    },
-    {
-      "name": "Asia Tenggara",
-      "reason": "ownership not stated explicitly",
-      "evidence": "USS 2026 Hadirkan 300 Lebih Brand, Streetwear Lokal Berkolaborasi dengan Merek Asia Tenggara.",
-      "title": "USS 2026 Hadirkan 300 Lebih Brand, Streetwear Lokal Berkolaborasi dengan Merek Asia Tenggara",
-      "publisher": "Radar Malang",
-      "url": "https://radarmalang.jawapos.com/lifestyle/2611110024/uss-2026-hadirkan-300-lebih-brand-streetwear-lokal-berkolaborasi-dengan-merek-asia-tenggara",
-      "published_at": "2026-11-11",
-      "spotted_at": "2026-12-23"
-    },
-    {
-      "name": "Angkat Potensi",
-      "reason": "ownership not stated explicitly",
-      "evidence": "USS 2026 Hadirkan 350 Brand, Angkat Potensi Jenama Lokal ke Pasar Regional.",
-      "title": "USS 2026 Hadirkan 350 Brand, Angkat Potensi Jenama Lokal ke Pasar Regional",
-      "publisher": "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia",
-      "url": "https://ekraf.go.id/berita/uss-2026-hadirkan-350-brand-angkat-potensi-jenama-lokal-ke-pasar",
-      "published_at": "2026-11-10",
-      "spotted_at": "2026-12-23"
-    }
-  ]
+  "count": 0,
+  "items": []
 }
