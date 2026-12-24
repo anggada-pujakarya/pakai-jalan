@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-24T04:35:56Z",
-  "count": 64,
+  "generated_at": "2026-12-24T12:20:05Z",
+  "count": 67,
   "items": [
     {
       "id": "aza-dbl-play-box-one-basketball-shoes-black-2026",
       "brand_id": "aza-wear",
       "brand_name": "AZA",
-      "brand_rank": 23,
+      "brand_rank": 25,
       "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -60,7 +60,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -567,6 +567,76 @@
       ]
     },
     {
+      "id": "portee-goods-loom-sandal-2026",
+      "brand_id": "portee-goods",
+      "brand_name": "Portee Goods",
+      "brand_rank": 53,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sandal",
+      "model_name": "Portee Goods Loom Sandal",
+      "headline": "Portee Goods Loom",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price dropped: Rp 279.050 → Rp 264.283 (−5%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-24",
+      "discovered_at": "2026-12-24",
+      "summary": "Loom Sandal | Sandal Stylish & Fleksibel – Nyaman Dipakai Seharian, Anti Licin di Segala Medan Capek cari sandal yang enak dipakai tapi tetap kelihatan keren? Loom Sandal dirancang untuk kamu yang aktif dan butuh alas kaki yang nyaman, kuat",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/loom_sandal_black_1_1753682670730.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/loom_sandal_black_2_1753682670995.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/loom_sandal_black_4_1753682671093.jpg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 264.283",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.porteegoods.com/products/734347/loom-sandal",
+      "sources": [
+        {
+          "title": "Loom Sandal",
+          "publisher": "porteegoods.com",
+          "url": "https://www.porteegoods.com/products/734347/loom-sandal",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-24T12:18:52Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          279050
+        ],
+        [
+          "2026-12-23",
+          264283
+        ]
+      ]
+    },
+    {
       "id": "prabu-rusdi-brown-2026",
       "brand_id": "prabu-indonesia",
       "brand_name": "Prabu Indonesia",
@@ -636,71 +706,10 @@
       ]
     },
     {
-      "id": "mills-hypercharge-r26-2026",
-      "brand_id": "mills",
-      "brand_name": "MILLS",
-      "brand_rank": 13,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "MILLS Hypercharge R26",
-      "headline": "MILLS Hypercharge R26",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-27",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-10-27",
-      "discovered_at": "2026-12-24",
-      "summary": "Mengupasi kelebihan Mills Hypercharge R26 yang hits di kalangan pelari.",
-      "images": [
-        "https://media.suara.com/pictures/1200x675/2026/10/27/23651-mills-hypercharge-r26.webp",
-        "https://media.suara.com/pictures/653x366/2026/10/27/38232-mills-hypercharge-r26.jpg",
-        "https://media.suara.com/pictures/653x366/2026/09/09/73445-mills-hypercharge-26.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Carbon Plate"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 22.5,
-        "searchability_score": 73.3,
-        "hot_score": 31.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://mills.co.id",
-      "sources": [
-        {
-          "title": "Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya",
-          "publisher": "Suara.com",
-          "url": "https://www.suara.com/lifestyle/2026/10/27/085741/sepatu-mills-hypercharge-r26-cocok-untuk-lari-apa-intip-teknologi-harga-dan-ulasannya",
-          "published_at": "2026-10-27",
-          "kind": "news",
-          "tier": "trusted"
-        }
-      ],
-      "last_updated": "2026-12-24T04:34:55Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
-    },
-    {
       "id": "910-haze-fluterra-feme-putih-merah-muda-navy-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
-      "brand_rank": 10,
+      "brand_rank": 3,
       "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -760,7 +769,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -775,7 +784,7 @@
       "id": "910-haze-meridian-putih-gading-emas-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
-      "brand_rank": 10,
+      "brand_rank": 3,
       "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -833,7 +842,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -848,7 +857,7 @@
       "id": "aza-dash-running-shoes-super-critical-foam-pink-lime-2026",
       "brand_id": "aza-wear",
       "brand_name": "AZA",
-      "brand_rank": 23,
+      "brand_rank": 25,
       "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -910,7 +919,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -925,7 +934,7 @@
       "id": "briselblack-the-stride-type-2-reverse-waxed-verde-horsebutt-maryam-tan-2026",
       "brand_id": "briselblack-bootmakers",
       "brand_name": "Briselblack Bootmakers",
-      "brand_rank": 25,
+      "brand_rank": 12,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -985,7 +994,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -994,7 +1003,7 @@
       "id": "carvil-origin-low-ct-2026",
       "brand_id": "carvil",
       "brand_name": "Carvil",
-      "brand_rank": 4,
+      "brand_rank": 1,
       "brand_city": "Jakarta",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1021,7 +1030,7 @@
       "materials": [
         "Canvas"
       ],
-      "sizes_available": "EU 36 - 38",
+      "sizes_available": "EU 36",
       "price_idr": "Rp 99.000",
       "metrics": {
         "article_count": 0,
@@ -1046,7 +1055,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1061,7 +1070,7 @@
       "id": "jackson-ask-2cn-sandal-sanrio-edition-2026",
       "brand_id": "jackson-shoes",
       "brand_name": "Jackson Shoes",
-      "brand_rank": 59,
+      "brand_rank": 42,
       "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1115,7 +1124,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1198,7 +1207,7 @@
       "id": "junkard-derby-navvy-plain-toe-2026",
       "brand_id": "junkard-company",
       "brand_name": "Junkard Company",
-      "brand_rank": 74,
+      "brand_rank": 68,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1250,7 +1259,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1320,7 +1329,7 @@
       "id": "league-tachi-sepatu-lari-wanita-2026",
       "brand_id": "league",
       "brand_name": "League",
-      "brand_rank": 36,
+      "brand_rank": 18,
       "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1380,7 +1389,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1395,7 +1404,7 @@
       "id": "mills-enermax-dynaplate-white-black-off-white-9100710-2026",
       "brand_id": "mills",
       "brand_name": "MILLS",
-      "brand_rank": 13,
+      "brand_rank": 2,
       "brand_city": "Jakarta",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1449,7 +1458,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1531,7 +1540,7 @@
       "id": "mills-enerstrike-zenith-m2-fl-cotton-pink-white-flare-peach-9107006-2026",
       "brand_id": "mills",
       "brand_name": "MILLS",
-      "brand_rank": 13,
+      "brand_rank": 2,
       "brand_city": "Jakarta",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1584,7 +1593,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1599,7 +1608,7 @@
       "id": "nappa-milano-gail-dainty-blue-2026",
       "brand_id": "nappa-milano",
       "brand_name": "Nappa Milano",
-      "brand_rank": 51,
+      "brand_rank": 39,
       "brand_city": "Jakarta",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1660,7 +1669,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1748,7 +1757,7 @@
       "id": "nappa-milano-piatta-linea-black-2026",
       "brand_id": "nappa-milano",
       "brand_name": "Nappa Milano",
-      "brand_rank": 51,
+      "brand_rank": 39,
       "brand_city": "Jakarta",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1800,7 +1809,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1815,7 +1824,7 @@
       "id": "prabu-alana-woven-brown-2026",
       "brand_id": "prabu-indonesia",
       "brand_name": "Prabu Indonesia",
-      "brand_rank": 41,
+      "brand_rank": 21,
       "brand_city": "Jakarta",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -1876,7 +1885,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1959,7 +1968,7 @@
       "id": "sagara-x-nbdn-yardmaster-2026",
       "brand_id": "sagara-bootmaker",
       "brand_name": "Sagara Bootmaker",
-      "brand_rank": 16,
+      "brand_rank": 11,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -2011,7 +2020,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2019,6 +2028,72 @@
         [
           "2026-12-18",
           6875000
+        ]
+      ]
+    },
+    {
+      "id": "sepatu-johnson-johnson-storm-lowcut-lc-2026",
+      "brand_id": "sepatu-johnson",
+      "brand_name": "Johnson",
+      "brand_rank": 61,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Johnson STORM LOWCUT (LC)",
+      "headline": "Johnson Storm Lowcut",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-24",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-24",
+      "discovered_at": "2026-12-24",
+      "summary": "SEPATU SNEAKERS JOHNSON - STORM LOWCUT (LC) | Sepatu Storm ini didesain untuk menunjang berbagai aktifitas Anda sehari-hari. Bagian atas menggunakan bahan tekstil dan kulit sintetis yang berkualitas dan tahan lama. Sepatu ini menggunakan so",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r991-lt6eb4xauaxl70_1758767413997.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98w-lt6eb4xax42h2a_1758767414089.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98s-lt6eb4xavpi14e_1758767414171.jpeg"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 50.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.johnson.id/products/774075/sepatu-sneakers-johnson-__-storm-lowcut-(lc)",
+      "sources": [
+        {
+          "title": "SEPATU SNEAKERS JOHNSON - STORM LOWCUT (LC)",
+          "publisher": "johnson.id",
+          "url": "https://www.johnson.id/products/774075/sepatu-sneakers-johnson-__-storm-lowcut-(lc)",
+          "published_at": "2026-12-24",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-24T12:18:52Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-24",
+          50000
         ]
       ]
     },
@@ -2145,7 +2220,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2155,6 +2230,128 @@
           369000
         ]
       ]
+    },
+    {
+      "id": "ortuseight-hyperblast-2026",
+      "brand_id": "ortuseight",
+      "brand_name": "Ortuseight",
+      "brand_rank": 7,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Ortuseight Hyperblast",
+      "headline": "Ortuseight Hyperblast",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-02",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-11-02",
+      "discovered_at": "2026-12-24",
+      "summary": "Pilih sepatu lari lokal Ortuseight Hyperblast 3.0 (Rp749rb) yang responsif dan berteknologi lengkap, atau Specs Airglide (Rp359rb) yang lebih ekonomis sesuai kebutuhan.",
+      "images": [
+        "https://media.suara.com/pictures/1200x675/2026/11/02/17589-sepatu-lari-ortuseight-vs-specs.webp",
+        "https://media.suara.com/pictures/653x366/2026/09/30/48241-ortuseight-hyperblast-30.jpg",
+        "https://media.suara.com/pictures/653x366/2026/06/30/22908-specs-airglide.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 749.000",
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 15.0,
+        "searchability_score": 73.3,
+        "hot_score": 29.5,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ortuseight.com",
+      "sources": [
+        {
+          "title": "Perbandingan Sepatu Lari Ortuseight Hyperblast vs Specs Airglide, Mana Lebih Nyaman untuk Jogging?",
+          "publisher": "Suara.com",
+          "url": "https://www.suara.com/lifestyle/2026/11/02/141319/perbandingan-sepatu-lari-ortuseight-hyperblast-vs-specs-airglide-mana-lebih-nyaman-untuk-jogging",
+          "published_at": "2026-11-02",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2026-12-24T12:18:52Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "ortuseight-hypersonic-2-1-pikachu-2026",
+      "brand_id": "ortuseight",
+      "brand_name": "Ortuseight",
+      "brand_rank": 7,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Ortuseight Hypersonic 2.1 Pikachu",
+      "headline": "Ortuseight Hypersonic 2.1 Pikachu",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-03",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-11-03",
+      "discovered_at": "2026-12-24",
+      "summary": "Ortuseight Hypersonic 2.1 Pikachu hadir dengan carbon plate dan desain khas Pokémon. Simak spesifikasi dan harganya.",
+      "images": [
+        "https://ceritapelari.com/wp-content/uploads/2026/11/Untitled-design-26.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Carbon Plate",
+        "Super Critical Foam / PEBA"
+      ],
+      "sizes_available": "EU 37 - 46",
+      "price_idr": "Rp 1.699.000",
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 15.0,
+        "searchability_score": 73.3,
+        "hot_score": 29.5,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ortuseight.com",
+      "sources": [
+        {
+          "title": "Ortuseight Hypersonic 2.1 Pikachu Hadir dengan Carbon Plate",
+          "publisher": "Cerita Pelari",
+          "url": "https://ceritapelari.com/ortuseight-hypersonic-2-1-pikachu-hadir-dengan-carbon-plate/",
+          "published_at": "2026-11-03",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-24T12:18:52Z",
+      "confidence": "SINGLE_SOURCE",
+      "sizes_source": "official",
+      "photo_check": "shoe"
     },
     {
       "id": "adorable-projects-alvita-flat-shoes-black-2026",
@@ -2227,7 +2424,7 @@
       "id": "adorable-projects-sheila-mules-genuine-leather-red-2026",
       "brand_id": "adorable-projects",
       "brand_name": "Adorable Projects",
-      "brand_rank": 48,
+      "brand_rank": 43,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -2288,7 +2485,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2303,7 +2500,7 @@
       "id": "adorable-projects-vireta-heels-genuine-leather-red-2026",
       "brand_id": "adorable-projects",
       "brand_name": "Adorable Projects",
-      "brand_rank": 48,
+      "brand_rank": 43,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -2365,7 +2562,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2380,7 +2577,7 @@
       "id": "carvil-callista-02-2026",
       "brand_id": "carvil",
       "brand_name": "Carvil",
-      "brand_rank": 4,
+      "brand_rank": 1,
       "brand_city": "Jakarta",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -2432,7 +2629,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2447,7 +2644,7 @@
       "id": "carvil-gecko-low-ct-2026",
       "brand_id": "carvil",
       "brand_name": "Carvil",
-      "brand_rank": 4,
+      "brand_rank": 1,
       "brand_city": "Jakarta",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -2499,7 +2696,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2742,7 +2939,7 @@
       "id": "jim-joker-beto-1fa-2026",
       "brand_id": "jim-joker",
       "brand_name": "Jim Joker",
-      "brand_rank": 40,
+      "brand_rank": 28,
       "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -2792,7 +2989,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2942,7 +3139,7 @@
       "id": "league-mavrick-sky-w-moonbeam-chateu-gray-trail-running-shoe-women-2026",
       "brand_id": "league",
       "brand_name": "League",
-      "brand_rank": 36,
+      "brand_rank": 18,
       "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -2995,7 +3192,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3010,7 +3207,7 @@
       "id": "niluh-djelantik-arrah-20mm-flat-multicolor-forest-2026",
       "brand_id": "niluh-djelantik",
       "brand_name": "Niluh Djelantik",
-      "brand_rank": 30,
+      "brand_rank": 20,
       "brand_city": "Bali",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3062,7 +3259,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3077,7 +3274,7 @@
       "id": "niluh-djelantik-ayu-50mm-wedges-grey-gold-2026",
       "brand_id": "niluh-djelantik",
       "brand_name": "Niluh Djelantik",
-      "brand_rank": 30,
+      "brand_rank": 20,
       "brand_city": "Bali",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3127,7 +3324,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3142,7 +3339,7 @@
       "id": "niluh-djelantik-brigitte-20mm-ballet-multicolor-forest-2026",
       "brand_id": "niluh-djelantik",
       "brand_name": "Niluh Djelantik",
-      "brand_rank": 30,
+      "brand_rank": 20,
       "brand_city": "Bali",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3194,7 +3391,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3209,7 +3406,7 @@
       "id": "pakalolo-aston01-leather-original-2026",
       "brand_id": "pakalolo-boots",
       "brand_name": "Pakalolo Boots",
-      "brand_rank": 82,
+      "brand_rank": 73,
       "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3271,7 +3468,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3286,7 +3483,7 @@
       "id": "pakalolo-eiyad-pbs006-originial-2026",
       "brand_id": "pakalolo-boots",
       "brand_name": "Pakalolo Boots",
-      "brand_rank": 82,
+      "brand_rank": 73,
       "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3340,7 +3537,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3624,7 +3821,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3707,7 +3904,7 @@
       "id": "910-haze-aegis-prysm-pack-putih-prisma-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
-      "brand_rank": 10,
+      "brand_rank": 3,
       "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3759,7 +3956,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3774,7 +3971,7 @@
       "id": "briselblack-the-keeper-type-3-natural-horsebutt-overdyed-black-maryam-2026",
       "brand_id": "briselblack-bootmakers",
       "brand_name": "Briselblack Bootmakers",
-      "brand_rank": 25,
+      "brand_rank": 12,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3834,7 +4031,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -3842,7 +4039,7 @@
       "id": "txture-warhorse-boots-2026",
       "brand_id": "txture",
       "brand_name": "TXTURE",
-      "brand_rank": 27,
+      "brand_rank": 24,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3895,7 +4092,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -3904,7 +4101,7 @@
       "id": "league-fothra-m-green-pale-aqua-running-shoe-men-2026",
       "brand_id": "league",
       "brand_name": "League",
-      "brand_rank": 36,
+      "brand_rank": 18,
       "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3966,7 +4163,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4043,7 +4240,7 @@
       "id": "junkard-chelsea-zipper-2026",
       "brand_id": "junkard-company",
       "brand_name": "Junkard Company",
-      "brand_rank": 74,
+      "brand_rank": 68,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -4096,7 +4293,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4104,7 +4301,7 @@
       "id": "patrobas-cloud-high-off-white-broken-size-sale-2026",
       "brand_id": "patrobas",
       "brand_name": "Patrobas",
-      "brand_rank": 33,
+      "brand_rank": 36,
       "brand_city": "Semarang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -4158,7 +4355,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4229,7 +4426,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4244,7 +4441,7 @@
       "id": "txture-chelsea-boots-structured-toe-2026",
       "brand_id": "txture",
       "brand_name": "TXTURE",
-      "brand_rank": 27,
+      "brand_rank": 24,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -4304,7 +4501,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4313,7 +4510,7 @@
       "id": "junkard-ltt1719-2026",
       "brand_id": "junkard-company",
       "brand_name": "Junkard Company",
-      "brand_rank": 74,
+      "brand_rank": 68,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -4366,7 +4563,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4374,7 +4571,7 @@
       "id": "txture-brodequin-1917-french-army-boots-2026",
       "brand_id": "txture",
       "brand_name": "TXTURE",
-      "brand_rank": 27,
+      "brand_rank": 24,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -4428,7 +4625,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T04:34:55Z",
+      "last_updated": "2026-12-24T12:18:52Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
