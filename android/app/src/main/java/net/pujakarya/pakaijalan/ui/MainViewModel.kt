@@ -228,6 +228,9 @@ class MainViewModel(
     // ------------------------------------------------------------------ suggestions outbox
     fun suggest(s: Suggestion) = suggestionStore.add(s)
 
+    /** Brand suggestions already sent from this phone (shown as "Sent" until the crawler reports them). */
+    val sentBrands: StateFlow<List<Pair<String, String>>> get() = suggestionStore.sentBrands
+
     fun removeSuggestion(s: Suggestion) = suggestionStore.removeSent(listOf(s))
 
     fun markSent(sent: List<Suggestion>) = suggestionStore.removeSent(sent)

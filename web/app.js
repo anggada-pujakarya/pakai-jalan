@@ -728,7 +728,7 @@ function brandHtml(id) {
     <div class="inner">
       <div class="row" style="gap:14px;margin-bottom:8px">${logoHtml(id, b.short_name || b.name, true)}
         <div><h1 style="margin:0">${esc(b.short_name || b.name)}</h1>
-        <div class="meta">${b.rank ? `<span class="tag acid">#${b.rank} TOP 100</span>` : '<span class="tag dark">VERIFIED LOCAL</span>'}${b.tier ? `<span>Tier ${b.tier}</span>` : ''}${b.city ? `<span>${esc(b.city)}</span>` : ''}${b.category ? `<span>${esc(b.category)}</span>` : ''}</div></div></div>
+        <div class="meta">${b.rank ? `<span class="tag acid">#${b.rank} TOP 100</span>` : '<span class="tag dark">VERIFIED LOCAL</span>'}${b.owner_added ? '<span class="tag PROMO">OWNER-ADDED</span>' : b.suggested ? '<span class="tag EVENT">NEWLY ADDED</span>' : ''}${b.tier ? `<span>Tier ${b.tier}</span>` : ''}${b.city ? `<span>${esc(b.city)}</span>` : ''}${b.category ? `<span>${esc(b.category)}</span>` : ''}</div></div></div>
       <div class="row" style="margin:12px 0">
         ${b.official_url ? `<a class="btn small" href="${esc(b.official_url)}" target="_blank" rel="noopener">${icon.ext} Website</a>` : ''}
         ${ig ? `<a class="btn small ghost" href="${esc(ig)}" target="_blank" rel="noopener">Instagram</a>` : ''}

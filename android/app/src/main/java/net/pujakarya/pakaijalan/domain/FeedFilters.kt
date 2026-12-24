@@ -203,6 +203,7 @@ object Badges {
         "top_100_verified" -> "Top 100 verified"
         "verified_watchlist" -> "Verified Indonesian brand"
         "article_verified_local" -> "Verified local (press)"
+        "owner_suggested" -> "Suggested by you"
         else -> "Verified"
     }
 }

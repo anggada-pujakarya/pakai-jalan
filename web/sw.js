@@ -1,6 +1,6 @@
 /* Offline shell for the Pakai Jalan web app. Feed data is not cached here: the page keeps its own copy. */
-const CACHE = 'pj-shell-v1';
-const SHELL = ['./', 'index.html', 'app.css?v=1', 'app.js?v=1', 'manifest.webmanifest',
+const CACHE = 'pj-shell-v2';
+const SHELL = ['./', 'index.html', 'app.css?v=2', 'app.js?v=2', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-64.png'];
 
 self.addEventListener('install', (e) => {

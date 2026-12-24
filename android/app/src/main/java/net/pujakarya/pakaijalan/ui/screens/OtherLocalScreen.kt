@@ -1,5 +1,6 @@
 package net.pujakarya.pakaijalan.ui.screens
 
+import net.pujakarya.pakaijalan.ui.components.BrandSuggestChips
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -97,6 +98,7 @@ fun OtherLocalScreen(
                         header = {
                             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                                 TrustBadgeCard()
+                                BrandSuggestChips(state, vm)
                                 Row(verticalAlignment = Alignment.CenterVertically) {
                                     SectionHeader(
                                         title = if (sort == SortOrder.HOT) "Most searched + newest" else "Newest releases",

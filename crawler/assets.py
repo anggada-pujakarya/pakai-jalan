@@ -325,6 +325,23 @@ def parse_suggestion_lines(body: str) -> list[dict]:
     out = []
     for raw in (body or "").splitlines():
         line = raw.strip().lstrip("-* ").strip()
+        nb = re.match(r"^newbrand\s*:\s*([^|]{2,40}?)\s*(?:\|(.*))?$", line, re.I)
+        if nb:
+            val = {"name": nb.group(1).strip(), "links": [], "city": None, "category": None, "note": None,
+                   "trust": False}
+            for part in (nb.group(2) or "").split("|"):
+                kv = re.match(r"^\s*([a-z ]+?)\s*:\s*(.+?)\s*$", part, re.I)
+                if not kv:
+                    continue
+                k, v = kv.group(1).lower(), kv.group(2)
+                if k in ("link", "links", "website", "instagram", "shop"):
+                    val["links"] += [x for x in re.split(r"[\s,]+", v) if x]
+                elif k in ("city", "category", "note"):
+                    val[k] = v
+                elif k == "trust":
+                    val["trust"] = v.lower() in ("yes", "true", "1", "y")
+            out.append({"kind": "newbrand", "id": slugify_name(val["name"]), "field": "newbrand", "value": val})
+            continue
         sp = re.match(r"^spot\s*:\s*([a-z0-9][a-z0-9\-]*)\s*\|\s*(release|rumor|promo|event)\s*\|\s*([^|]+?)\s*\|\s*(https?://\S+)"
                       r"(?:\s*\|\s*photo:\s*(\S+))?(?:\s*\|\s*note:\s*(.+))?$", line, re.I)
         if sp:
@@ -356,6 +373,11 @@ def parse_suggestion_lines(body: str) -> list[dict]:
     return out
 
 
+def slugify_name(name: str) -> str:
+    from common import slugify
+    return slugify(name)
+
+
 def _photo_ref(s: str) -> str | None:
     s = s.strip().strip("<>")
     d = re.search(r"drive\.google\.com/(?:file/d/|open\?id=|uc\?(?:.*&)?id=|thumbnail\?id=)([\w-]{20,})", s)
@@ -366,6 +388,27 @@ def _photo_ref(s: str) -> str | None:
     return s if re.match(r"^https://\S+$", s) else None
 
 
+def apply_brand_requests(suggestions: list[dict], issue: int | None = None) -> list[str]:
+    """'newbrand:' lines → data/state/brand_requests.json (researched by the next crawls)."""
+    reqs = [s for s in suggestions if s["kind"] == "newbrand"]
+    if not reqs:
+        return []
+    from brand_requests import BrandRequests
+    from common import now_utc_iso
+
+    store = BrandRequests()
+    notes = []
+    for s in reqs:
+        v = s["value"]
+        r = store.submit(v["name"], v["links"], city=v.get("city"), category=v.get("category"), note=v.get("note"),
+                         trust=v.get("trust", False), issue=issue)
+        if r:
+            notes.append(f"brand suggestion {r['name']}: {r.get('status')}")
+    ranks = (load_json(os.path.join(DATA_DIR, "state", "top100_ranking.json"), {}) or {}).get("ranks") or {}
+    store.save(ranks=ranks, generated_at=now_utc_iso())
+    return notes
+
+
 def apply_suggestions(overrides: dict, suggestions: list[dict]) -> list[str]:
     """Merge app suggestions into manual_overrides; returns short change notes."""
     items = overrides.setdefault("items", {})
@@ -373,6 +416,8 @@ def apply_suggestions(overrides: dict, suggestions: list[dict]) -> list[str]:
     notes = []
     for s in suggestions:
         target, field, value = s["id"], s["field"], s["value"]
+        if s["kind"] == "newbrand":  # handled by apply_brand_requests()
+            continue
         if s["kind"] == "spot":
             spotted = overrides.setdefault("spotted", [])
             if any(x.get("url") == value["url"] for x in spotted):

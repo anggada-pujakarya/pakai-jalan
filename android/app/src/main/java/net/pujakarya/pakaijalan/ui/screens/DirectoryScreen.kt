@@ -1,5 +1,6 @@
 package net.pujakarya.pakaijalan.ui.screens
 
+import net.pujakarya.pakaijalan.ui.components.BrandSuggestChips
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -149,6 +150,7 @@ fun DirectoryScreen(state: UiState, vm: MainViewModel, bottomPadding: Dp) {
                     )
                 }
             }
+            item(key = "dir-suggest", span = { GridItemSpan(maxLineSpan) }) { BrandSuggestChips(state, vm) }
             item(key = "dir-filters", span = { GridItemSpan(maxLineSpan) }) {
                 DirectoryFilters(state, vm, brands.size)
             }

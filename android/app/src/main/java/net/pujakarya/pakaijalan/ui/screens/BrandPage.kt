@@ -67,6 +67,7 @@ fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
     val name = entry?.name ?: snap.brandName(brandId) ?: cards.firstOrNull()?.brandName ?: brandId
     val city = entry?.city ?: cards.firstOrNull()?.brandCity
     val big = snap.bigGuide.brand(brandId)
+    val suggested = snap.brandRequests.firstOrNull { it.brandId == brandId && it.status == "added" }
     val links = buildList {
         entry?.officialUrl?.let { add("Website" to it) }
         entry?.instagramUrl?.let { add("Instagram" to it) }
@@ -124,6 +125,10 @@ fun BrandPage(brandId: String, state: UiState, vm: MainViewModel) {
                             if (entry.newInTop100) Pill("NEW IN TOP 100", accents.hotContainer, accents.hot)
                         } else {
                             Pill("VERIFIED LOCAL", accents.confirmedContainer, accents.confirmed)
+                        }
+                        suggested?.let {
+                            Pill(if (it.reason.startsWith("Added on your word")) "OWNER-ADDED" else "SUGGESTED BY YOU",
+                                accents.hotContainer, accents.hot)
                         }
                         Pill("${cards.size} CARDS", scheme.surfaceVariant, scheme.onSurfaceVariant)
                         if (news.isNotEmpty()) Pill("${news.size} EVENTS & DEALS", scheme.surfaceVariant, scheme.onSurfaceVariant)

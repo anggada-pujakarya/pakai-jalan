@@ -360,7 +360,8 @@ def build_brands_index(registry, items: list[dict], generated_at: str, logos: di
         })
     # verified brands outside the Top 100 (Other Local): for the app's brand picker (Spotted, suggestions)
     extra = [{"id": b.id, "name": b.short_name, "city": b.city, "category": b.category, "official_url": b.official_url,
-              "discovered": b.origin == "article_verified_local",
+              "discovered": b.origin in ("article_verified_local", "owner_suggested"),
+              "suggested": b.origin == "owner_suggested", "owner_added": b.owner_added,
               "logo_url": logo_url_for(b.id, manifest) or logos.get(b.id) or prev_logos.get(b.id)}
              for b in sorted(registry.extra, key=lambda b: b.short_name.lower())]
     out = {"schema_version": SCHEMA_VERSION, "generated_at": generated_at, "count": len(brands), "brands": brands,
@@ -480,7 +481,7 @@ def validate_outputs(feed: dict, other: dict, registry=None, verifier=None) -> l
         if it.get("is_top_100"):
             errs.append(f"other_local.json: {it.get('id')} is a Top 100 item")
         origin = it.get("verified_origin")
-        if origin not in ("verified_watchlist", "article_verified_local"):
+        if origin not in ("verified_watchlist", "article_verified_local", "owner_suggested"):
             errs.append(f"other_local.json: {it.get('id')} bad verified_origin {origin}")
         if origin == "verified_watchlist" and extra_ids is not None and it.get("brand_id") not in extra_ids:
             errs.append(f"other_local.json: {it.get('id')} not on the verified watchlist")

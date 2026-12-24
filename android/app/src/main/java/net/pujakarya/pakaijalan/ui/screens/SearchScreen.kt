@@ -1,5 +1,6 @@
 package net.pujakarya.pakaijalan.ui.screens
 
+import net.pujakarya.pakaijalan.ui.components.BrandSuggestChips
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -80,17 +81,21 @@ fun SearchScreen(
                     onBookmark = vm::toggleBookmark,
                     keyPrefix = if (searching) "result" else "watch",
                     header = {
-                        SearchHeader(
-                            query = query,
-                            onQuery = vm::setSearchQuery,
-                            tag = tag,
-                            onTag = vm::setSearchTag,
-                            searching = searching,
-                            resultCount = results.size,
-                            watchCount = watchItems.size,
-                            brandHits = brandHits.map { it.id to it.shortName },
-                            onBrand = vm::showBrand,
-                        )
+                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            SearchHeader(
+                                query = query,
+                                onQuery = vm::setSearchQuery,
+                                tag = tag,
+                                onTag = vm::setSearchTag,
+                                searching = searching,
+                                resultCount = results.size,
+                                watchCount = watchItems.size,
+                                brandHits = brandHits.map { it.id to it.shortName },
+                                onBrand = vm::showBrand,
+                            )
+                            // a brand nobody tracks yet → suggest it right from here
+                            if (query.trim().length >= 2 && brandHits.isEmpty()) BrandSuggestChips(state, vm, prefill = query)
+                        }
                     },
                     empty = {
                         if (searching) {

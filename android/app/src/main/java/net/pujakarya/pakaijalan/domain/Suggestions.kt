@@ -23,6 +23,8 @@ enum class SuggestField(val label: String, val line: String, val forBrand: Boole
     SOURCE_SITE("Source site", "source", global = true),
     /** target = brand id, value = "TYPE|model|url|photo|note" */
     SPOTTED("Spotted post", "spot", global = true),
+    /** target = brand slug, value = BrandSuggest.encode(draft) */
+    NEW_BRAND("New brand", "newbrand", global = true),
 }
 
 /** Source-site choices: watch = search this site every crawl. */
@@ -52,6 +54,7 @@ data class Suggestion(
         return when (this.field) {
             SuggestField.HIDE_PHOTOS -> "card: $targetId | hide photos"
             SuggestField.SOURCE_SITE -> if (v == "watch") "site: $targetId | watch" else "source: $targetId | $v"
+            SuggestField.NEW_BRAND -> BrandSuggest.line(value)
             SuggestField.SPOTTED -> {
                 val p = v.split('|')
                 buildString {
@@ -86,6 +89,7 @@ object Suggestions {
             SuggestField.SOURCE_SITE ->
                 if (SiteRule.entries.any { it.value == s }) s to null else null to "Pick what to do with this site"
             SuggestField.SPOTTED -> s to null
+            SuggestField.NEW_BRAND -> BrandSuggest.check(BrandSuggest.decode(s)).let { e -> if (e == null) s to null else null to e }
             SuggestField.SIZES, SuggestField.BRAND_SIZES -> {
                 val m = Regex("""^(?:EU\s*)?(\d{2}(?:[.,]5)?)\s*(?:-|–|s/?d|sampai|to)\s*(\d{2}(?:[.,]5)?)$""", RegexOption.IGNORE_CASE).find(s)
                 when {

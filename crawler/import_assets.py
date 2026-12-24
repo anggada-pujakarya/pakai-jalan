@@ -215,12 +215,16 @@ def apply_suggestion_issue(title: str, body: str) -> str:
     """'suggest: …' issue opened from the app's Suggestions outbox (many fixes in one batch)."""
     from assets import OVERRIDES_FILE
 
+    from assets import apply_brand_requests
+
     suggestions = parse_suggestion_lines(body)
     if not suggestions:
         return "No suggestions found."
     ov = load_json(OVERRIDES_FILE, {}) or {}
     notes = apply_suggestions(ov, suggestions)
     save_json(OVERRIDES_FILE, ov)
+    issue = int(os.environ.get("ISSUE_NUMBER") or 0) or None
+    notes += apply_brand_requests(suggestions, issue=issue)
     return f"Applied {len(notes)} of {len(suggestions)} suggestion(s)."
 
 

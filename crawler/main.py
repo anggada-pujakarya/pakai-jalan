@@ -39,6 +39,7 @@ from sources.google_news_rss import (  # noqa: E402
 from textmine import GENERIC_DESCRIPTORS, ID_STOPWORDS  # noqa: E402
 import assets  # noqa: E402
 from catalog import CatalogMemory, rp  # noqa: E402
+from brand_requests import BrandRequests  # noqa: E402
 from discovered import DiscoveredBrands  # noqa: E402
 from ranking import BrandActivity, load_ranking  # noqa: E402
 from newsintel import (  # noqa: E402
@@ -363,6 +364,26 @@ class Crawler:
 
     LETTER_SIZES_RX = re.compile(r"^\s*((xx?s|s|m|l|xx?l|\d?xl|all ?size|one ?size|free ?size)\s*[,/-]?\s*)+$", re.I)
 
+    def strict_headline(self, verdict, title: str, body: str) -> bool:
+        """New brands (found by the crawler or suggested in the app) need the headline itself to name them,
+        with shoe words around the name (in the headline or the article's first lines), no person or
+        sports story. Established brands keep the normal checks."""
+        b = verdict.brand
+        if b is not None and not b.strict:
+            return True
+        names = [a for a, _ in b.patterns] if b is not None else [verdict.unknown_name or ""]
+        lead = f"{title}. {(body or '')[:600]}"
+        for name in filter(None, names):
+            m = re.search(r"(?<![\w&])" + re.escape(name) + r"(?![\w&])", title, re.I)
+            if not m:
+                continue
+            if self.matcher.strict_ok(title, m.start(), m.end()):
+                return True
+            bm = re.search(r"(?<![\w&])" + re.escape(name) + r"(?![\w&])", lead[len(title) + 2:], re.I)
+            if bm and self.matcher.strict_ok(lead, bm.start() + len(title) + 2, bm.end() + len(title) + 2):
+                return True
+        return False
+
     def bad_source(self, s: dict) -> bool:
         title = s.get("title") or ""
         if s.get("kind") == "news" and sports_news(title) and not sports_event(title, ""):
@@ -387,8 +408,14 @@ class Crawler:
                 continue
             if news_only:
                 bid = it.get("brand_id")
-                named = any(m.brand_id == bid for s in news
-                            for m in self.matcher.mentions(s.get("title") or "", context_text=f"{s.get('title')} sepatu"))
+                b = self.registry.get(bid)
+                if b is not None and b.strict:  # new brands: the headline itself names them (checked at intake)
+                    names = [a for a, _ in b.patterns]
+                    named = any(re.search(r"(?<![\w&])" + re.escape(n) + r"(?![\w&])", s.get("title") or "", re.I)
+                                for s in news for n in names)
+                else:
+                    named = any(m.brand_id == bid for s in news
+                                for m in self.matcher.mentions(s.get("title") or "", context_text=f"{s.get('title')} sepatu"))
                 if not named:
                     self._reject("brand not named in source")
                     continue
@@ -515,6 +542,9 @@ class Crawler:
                 "published_at": published,
                 "spotted_at": today_jakarta().isoformat(),
             })
+            return None
+        if not self.strict_headline(verdict, title, body):
+            self._reject("new brand not named next to shoes in the headline")
             return None
         if verdict.brand is not None:
             b = verdict.brand
@@ -838,7 +868,27 @@ class Crawler:
             clean.append(it)
         return clean
 
+    def research_brand_requests(self) -> None:
+        """Brands suggested in the app: research a few per crawl; confirmed ones join next crawl."""
+        reqs = BrandRequests()
+        today = today_jakarta().isoformat()
+        todo = reqs.pending(today)
+        news = None if self.args.skip_news else GoogleNewsClient(self.http, self.health)
+        for r in todo:
+            if self.deadline.remaining() < 300:
+                break
+            raw = reqs.research(r, http=self.http, news=news, registry=self.registry, today=today)
+            if raw:
+                self.discovered.add_suggested(raw, today)
+            log.info("brand suggestion %s: %s (%s)", r["name"], r.get("status"), r.get("reason"))
+        reqs.save(ranks=self.ranking.get("ranks") or {}, generated_at=now_utc_iso())
+
     def run(self) -> int:
+        if not self.args.brands:
+            try:
+                self.research_brand_requests()
+            except Exception as e:  # noqa: BLE001 - never block the crawl
+                log.warning("brand suggestions skipped: %s", e)
         brands = self.selected_brands()
         prev_items, prev_other = builder.load_previous()
         with ThreadPoolExecutor(max_workers=1) as bg:

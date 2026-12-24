@@ -55,6 +55,9 @@ class DiscoveredBrands:
         for b in self.brands.values():
             if b.get("removed"):
                 continue
+            if b.get("raw"):  # suggested in the app and confirmed by brand_requests.py (full registry entry)
+                out.append(dict(b["raw"]))
+                continue
             out.append({
                 "id": b["id"], "name": b["name"], "category": b.get("category") or "Sneakers & Running",
                 "city": b.get("city") or "Indonesia", "status": "active", "platform_hint": "news_only",
@@ -85,10 +88,19 @@ class DiscoveredBrands:
             b["last_published"] = published[:10]
         return bid
 
+    def add_suggested(self, raw: dict, today: str) -> str:
+        """A brand suggested in the app that passed research (or the owner vouched for)."""
+        bid = raw["id"]
+        self.brands[bid] = {"id": bid, "name": raw["name"], "city": raw.get("city"), "category": raw.get("category"),
+                            "first_seen": today, "last_seen": today, "sightings": 0, "origin": "owner_suggested",
+                            "raw": raw}
+        self.added.append(bid)
+        return bid
+
     def save(self) -> None:
         os.makedirs(os.path.dirname(self.path), exist_ok=True)
         with open(self.path, "w", encoding="utf-8") as fh:
-            json.dump({"note": "Brands that joined automatically: an article named them and stated Indonesian origin. "
-                               "Set \"removed\": true on an entry to drop it.",
+            json.dump({"note": "Brands that joined automatically (an article named them and stated Indonesian origin) "
+                               "or were suggested in the app and confirmed. Set \"removed\": true on an entry to drop it.",
                        "brands": dict(sorted(self.brands.items()))}, fh, ensure_ascii=False, indent=1)
             fh.write("\n")

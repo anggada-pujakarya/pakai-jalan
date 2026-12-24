@@ -210,6 +210,8 @@ data class FeedSnapshot(
     /** Last 90 days of cards / events (archive.json), including ones no longer on Radar. */
     val archiveItems: List<FeedItem> = emptyList(),
     val archiveNews: List<BrandNews> = emptyList(),
+    /** Brands suggested in the app and what the crawler found (data/brand_requests.json). */
+    val brandRequests: List<BrandRequest> = emptyList(),
 ) {
     /** Search & brand pages: today's cards first, then older ones from the 90-day archive. */
     val searchItems: List<FeedItem> by lazy {

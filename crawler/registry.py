@@ -6,6 +6,7 @@ import re
 from dataclasses import dataclass, field
 
 from common import CONFIG_DIR, contains_term, load_json, norm
+from newsintel import sports_news
 
 # Model-name prefixes that can't be derived mechanically (brief example: "910 Trancetopia FW26")
 PREFIX_OVERRIDES = {"910-nineten": "910", "shop-at-blow": "BLOW"}
@@ -37,6 +38,10 @@ class Brand:
     patterns: list[tuple[str, bool]] = field(default_factory=list)  # (alias, strong)
     origin: str | None = None  # "article_verified_local" for brands the crawler discovered itself
     exclude_phrases: list[str] = field(default_factory=list)  # e.g. "del piero" for Piero
+    # new brands (found by the crawler or suggested in the app): only footwear stories about the brand itself —
+    # its name must sit next to shoe words, never as part of a person, club or event story
+    strict: bool = False
+    owner_added: bool = False  # suggested in the app and added on the owner's word ("Trust my pick")
 
     @property
     def tier(self) -> int | None:
@@ -74,6 +79,18 @@ def derive_prefix(short_name: str) -> str:
                 changed = True
                 break
     return words or short_name
+
+
+STRICT_ORIGINS = ("article_verified_local", "owner_suggested")
+SHOE_QUALIFIER_RX = re.compile(r"\b(sepatu|shoes?|footwear|sneakers?|sandal|sendal|boots?|kicks)\b", re.I)
+# shoe words that are also football/fashion words: not enough on their own next to a new brand's name
+STRICT_SKIP_TERMS = {"futsal", "boot", "slides", "heels", "mules", "mary jane", "kets", "wedges"}
+# a person or public-figure story around the name ("kata Rafi", "pemain …", "artis …")
+PERSON_CUE_RX = re.compile(
+    r"\b(kata|ujar|ucap|tutur|mengatakan|menurut|pemain|artis|aktor|aktris|penyanyi|musisi|rapper|selebgram|selebriti|"
+    r"influencer|youtuber|presenter|komedian|pelatih|politisi|anggota\s+dprd?|bupati|wali\s*kota|gubernur|menteri|"
+    r"istri|suami|anak|ayah|ibunda|pacar|kekasih|menikah|cerai|meninggal|wafat|ditangkap|tersangka|terdakwa|polisi|"
+    r"pak|bu|mas|mbak|bapak|sosok|said|says|told)\b", re.I)
 
 
 def _is_strong_alias(alias: str, short: str) -> bool:
@@ -118,6 +135,8 @@ class Registry:
             is_top_100=is_top,
             origin=raw.get("origin"),
             exclude_phrases=[p.lower() for p in raw.get("exclude_phrases") or []],
+            strict=bool(raw.get("strict")) or raw.get("origin") in STRICT_ORIGINS,
+            owner_added=bool(raw.get("owner_added")),
         )
         b.short_name = raw.get("short_name") or derive_short_name(b.name)
         b.display_prefix = raw.get("display_prefix") or PREFIX_OVERRIDES.get(b.id) or derive_prefix(b.short_name)
@@ -128,7 +147,9 @@ class Registry:
             if not alias or norm(alias) in seen or "(" in alias:
                 continue
             seen.add(norm(alias))
-            pats.append((alias, _is_strong_alias(alias, b.short_name)))
+            # a new brand's alias is strong only when it carries a shoe word itself ("Sepatu X", "X Footwear")
+            strong = bool(SHOE_QUALIFIER_RX.search(alias)) if b.strict else _is_strong_alias(alias, b.short_name)
+            pats.append((alias, strong))
         b.patterns = pats
         return b
 
@@ -180,6 +201,8 @@ class BrandMatcher:
         self.registry = registry
         kw = registry.keywords
         self.footwear_terms: list[str] = kw.get("footwear_context_terms", [])
+        self.strict_terms: list[str] = [t for t in self.footwear_terms if t not in STRICT_SKIP_TERMS]
+        self._strict_ids = {b.id for b in registry.all_brands() if b.strict}
         entries: list[tuple[str, str, str, bool]] = []  # alias, kind, id, strong
         for b in registry.all_brands():
             kind = "top100" if b.is_top_100 else "extra"
@@ -197,6 +220,23 @@ class BrandMatcher:
 
     def has_footwear_context(self, text: str) -> bool:
         return any(contains_term(text, t) for t in self.footwear_terms)
+
+    def strict_ok(self, text: str, s: int, e: int) -> bool:
+        """New brands: shoe words right around the name (not just somewhere in the article), no person cue
+        close by unless a shoe word is right next to the name ("sepatu X"), and not a sports story."""
+        window = text[max(0, s - 80): e + 80]
+        # shoe words outside the name itself ("Kalcer Footwear" alone says nothing about the story),
+        # unless the text literally says "sepatu <brand>"
+        around = f"{text[max(0, s - 80): s]} … {text[e: e + 80]}"
+        said_shoe = re.match(r"(sepatu|sandal|sendal)\s", text[s:e], re.I)
+        if not said_shoe and not any(contains_term(around, t) for t in self.strict_terms):
+            return False
+        near = text[max(0, s - 40): e + 40]
+        if PERSON_CUE_RX.search(near):
+            tight = f"{text[max(0, s - 14): s]} … {text[e: e + 14]}"
+            if not said_shoe and not SHOE_QUALIFIER_RX.search(tight):
+                return False
+        return not sports_news(window)
 
     # surname particles only (not Indonesian "di"/"de"/"la", which are everyday words)
     NAME_PARTICLE = re.compile(r"(?:\b(?:del|della|delle|dos|das|van|von|der|den|bin|binti|mac|mc)\s+)$", re.I)
@@ -226,6 +266,8 @@ class BrandMatcher:
                 if any(not (e <= ts or s >= te) for ts, te in taken):
                     continue
                 if self._person_name(text, s, e, bid):
+                    continue
+                if bid in self._strict_ids and not self.strict_ok(text, s, e):
                     continue
                 if not strong:
                     window = text[max(0, s - 80): e + 80]

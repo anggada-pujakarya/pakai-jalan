@@ -28,4 +28,8 @@ interface FeedApi {
     /** Cards and events seen in the last 90 days (for search and brand pages). */
     @GET("archive.json")
     suspend fun archive(): ResponseBody
+
+    /** Brands suggested in the app and their status. */
+    @GET("brand_requests.json")
+    suspend fun brandRequests(): ResponseBody
 }
