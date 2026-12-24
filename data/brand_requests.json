@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T12:36:40Z",
+ "generated_at": "2026-12-24T13:04:22Z",
  "requests": [
   {
    "id": "walkvibes",
    "name": "walkvibes",
    "status": "checking",
    "label": "Checking",
-   "reason": "Waiting for the next crawl",
+   "reason": "Still looking for proof of Indonesian origin and footwear",
    "brand_id": null,
    "submitted": "2026-12-24",
-   "checked": null,
+   "checked": "2026-12-24",
    "trust": false,
    "rank": null,
    "news": 0,
