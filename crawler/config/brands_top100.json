@@ -160,7 +160,11 @@
         "Ardiles Thunderspeed",
         "Ardiles Running"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "exclude_phrases": [
+        "ossie ardiles",
+        "osvaldo ardiles"
+      ]
     },
     {
       "rank": 7,
@@ -868,7 +872,16 @@
         "Porto Kyro"
       ],
       "rss_locale": "id",
-      "short_name": "Porto"
+      "short_name": "Porto",
+      "exclude_phrases": [
+        "fc porto",
+        "kota porto",
+        "porto alegre",
+        "porto fc",
+        "porto vs",
+        "puerto",
+        "vs porto"
+      ]
     },
     {
       "rank": 36,
@@ -893,7 +906,22 @@
         "League Kumo",
         "League Volans"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "exclude_phrases": [
+        "champions league",
+        "conference league",
+        "europa league",
+        "league cup",
+        "league of legends",
+        "league one",
+        "league two",
+        "liga champions",
+        "major league",
+        "nations league",
+        "premier league",
+        "super league",
+        "the league"
+      ]
     },
     {
       "rank": 37,
@@ -960,10 +988,13 @@
       ],
       "rss_locale": "id",
       "exclude_phrases": [
-        "del piero",
         "alessandro piero",
+        "del piero",
+        "gian piero",
+        "gianpiero",
         "piero della",
         "piero ferrari",
+        "piero gasperini",
         "piero hincapie"
       ]
     },
@@ -1469,7 +1500,17 @@
         "Johnson Sneakers",
         "Johnson Galaxy Pro"
       ],
-      "rss_locale": "id"
+      "rss_locale": "id",
+      "exclude_phrases": [
+        "ben johnson",
+        "boris johnson",
+        "dakota johnson",
+        "dwayne johnson",
+        "glen johnson",
+        "johnson & johnson",
+        "johnson and johnson",
+        "magic johnson"
+      ]
     },
     {
       "rank": 62,
@@ -2299,7 +2340,10 @@
         "Chevalier Bandung",
         "Chevalier Shoes Indonesia"
       ],
-      "rss_locale": "id+en"
+      "rss_locale": "id+en",
+      "exclude_phrases": [
+        "lucas chevalier"
+      ]
     },
     {
       "rank": 100,

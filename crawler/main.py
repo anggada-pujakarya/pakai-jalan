@@ -43,7 +43,7 @@ from discovered import DiscoveredBrands  # noqa: E402
 from ranking import BrandActivity, load_ranking  # noqa: E402
 from newsintel import (  # noqa: E402
     EventSighting, SourceTiers, brand_news_type, classify_article, domain, event_dates, event_type, featured_products,
-    festival_of, is_bundle_title, is_junk_model, locations, partners, promo_details, sports_event,
+    festival_of, is_bundle_title, is_junk_model, locations, partners, promo_details, sports_event, sports_news,
 )
 from pipeline import events as event_builder  # noqa: E402
 from vision import ShoeVision  # noqa: E402
@@ -79,6 +79,14 @@ def relevant_text(body: str, keys: list[str]) -> str:
         take.update({i - 1, i, i + 1, i + 2})
     picked = " ".join(sents[i] for i in sorted(take) if 0 <= i < len(sents))
     return picked or body[:1500]
+
+
+def is_product_page(url: str | None) -> bool:
+    """An official product URL (not just the brand's homepage, which news cards also carry)."""
+    if not url:
+        return False
+    path = urlparse(url).path.strip("/")
+    return bool(path) and path.lower() not in ("id", "en", "shop", "store", "collections/all", "products")
 
 
 # CJK, Hangul, Thai, Arabic, Cyrillic, Hebrew, Devanagari letters
@@ -346,7 +354,8 @@ class Crawler:
         # the footwear gate applies to old entries too
         old_items = self.sane_sources(
             [e for e in prev.get("items", [])
-             if not self.miner.is_non_footwear_product(e.get("headline") or "", e.get("model_name") or "")])
+             if not self.miner.is_non_footwear_product(e.get("headline") or "", e.get("model_name") or "")],
+            max_age=self.ARCHIVE_DAYS)
         doc = {"schema_version": "1.0.0", "updated": today, "days": self.ARCHIVE_DAYS,
                "items": merge(old_items, items), "events": merge(prev.get("events", []), events),
                "deals": merge(prev.get("deals", []), deals)}
@@ -355,10 +364,13 @@ class Crawler:
     LETTER_SIZES_RX = re.compile(r"^\s*((xx?s|s|m|l|xx?l|\d?xl|all ?size|one ?size|free ?size)\s*[,/-]?\s*)+$", re.I)
 
     def bad_source(self, s: dict) -> bool:
-        return bool(FOREIGN_SCRIPT_RX.search(f"{s.get('publisher') or ''} {s.get('title') or ''}")) or \
+        title = s.get("title") or ""
+        if s.get("kind") == "news" and sports_news(title) and not sports_event(title, ""):
+            return True
+        return bool(FOREIGN_SCRIPT_RX.search(f"{s.get('publisher') or ''} {title}")) or \
             self.tiers.tier(s.get("url") or s.get("publisher") or "") == "blocked"
 
-    def sane_sources(self, items: list[dict]) -> list[dict]:
+    def sane_sources(self, items: list[dict], max_age: int = MAX_ARTICLE_AGE_DAYS) -> list[dict]:
         """Drops foreign/blocked sources, and news cards whose articles never actually name the brand
         (e.g. 'Del Piero' read as the brand Piero). Applies to carried-over and archived cards too."""
         kept = []
@@ -369,7 +381,11 @@ class Crawler:
                 self._reject("foreign/blocked source")
                 continue
             news = [s for s in good if s.get("kind") == "news"]
-            if news and len(news) == len(good) and not it.get("official_url"):
+            news_only = bool(news) and len(news) == len(good) and not is_product_page(it.get("official_url"))
+            if news_only and min(days_ago(s.get("published_at")) or 0 for s in news) > max_age:
+                self._reject("old article")
+                continue
+            if news_only:
                 bid = it.get("brand_id")
                 named = any(m.brand_id == bid for s in news
                             for m in self.matcher.mentions(s.get("title") or "", context_text=f"{s.get('title')} sepatu"))
@@ -471,6 +487,14 @@ class Crawler:
             return None
         if self.tiers.tier(url or it.publisher_url or it.publisher) == "blocked":
             self._reject("blocked source")
+            return None
+        # football/sports stories: only kept when a local brand organizes or sponsors the event (Events)
+        if sports_news(title) and not sports_event(title, body):
+            self._reject("sports news")
+            return None
+        # the article's own date beats the feed date (old stories get re-surfaced by search)
+        if (days_ago(published) or 0) > MAX_ARTICLE_AGE_DAYS:
+            self._reject("old article")
             return None
         fest = festival_of(title)
         if fest:

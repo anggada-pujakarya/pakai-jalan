@@ -311,3 +311,39 @@ def test_shopify_asks_for_indonesia_market(tmp_path):
     shop = [s for s in seen if "products.json" in s[0]]
     assert shop and all("country=ID" in u and "currency=IDR" in u and c == {"localization": "ID", "cart_currency": "IDR"}
                         for u, c in shop)
+
+
+def test_sports_news_is_not_a_release():
+    from newsintel import sports_news
+    from registry import BrandMatcher, Registry
+    assert sports_news("Klasemen Premier League: MU Natalan di Dasar Klasemen")
+    assert sports_news("Chelsea vs Aston Villa Live di TV Mana? Ini Link Streamingnya")
+    assert sports_news("Donyell Malen Alami Luka Sayat, Gian Piero Gasperini Ungkap Kondisi Terkini Penyerang AS Roma")
+    assert not sports_news("Timnas Indonesia pakai sepatu Ortuseight di Piala AFF")
+    assert not sports_news("Ortuseight resmi jadi apparel Persib musim 2026/27")
+    assert not sports_news("Chelsea Boots lokal dari Brodo")
+    m = BrandMatcher(Registry())
+    for t, bid in [("Gian Piero Gasperini puji Roma, sepatu", "piero"), ("Premier League sepatu terbaik", "league"),
+                   ("FC Porto menang, sepatu baru", "porto-x")]:
+        assert not [x for x in m.mentions(t, context_text=t) if x.brand_id == bid], t
+    assert [x for x in m.mentions("League rilis sepatu Axis W", context_text="sepatu") if x.brand_id == "league"]
+
+
+def test_sports_and_old_cards_are_dropped():
+    import main
+    from registry import Registry, BrandMatcher
+    from textmine import TextMiner
+    c = main.Crawler.__new__(main.Crawler)
+    c.registry = Registry(); c.matcher = BrandMatcher(c.registry); c.miner = TextMiner(c.registry.keywords)
+    c.tiers = main.SourceTiers(overrides={})
+    c._reject = lambda r: None
+    news = lambda t, d="2026-12-20": {"kind": "news", "title": t, "publisher": "IDN Times", "url": "https://idntimes.com/x", "published_at": d}
+    items = [
+        {"id": "a", "brand_id": "league", "official_url": "https://league-world.com",
+         "sources": [news("Klasemen Premier League: MU Natalan di Dasar Klasemen")]},
+        {"id": "b", "brand_id": "specs", "official_url": "https://www.specs.id",
+         "sources": [news("Tim Futsal PON Papua Lolos 8 Besar Turnamen Rafhely Specs Cup IX 2019", "2019-07-21")]},
+        {"id": "c", "brand_id": "league", "official_url": "https://league-world.com/products/axis-w",
+         "sources": [{"kind": "official", "title": "Axis W", "url": "https://league-world.com/products/axis-w"}]},
+    ]
+    assert [i["id"] for i in c.sane_sources(items)] == ["c"]

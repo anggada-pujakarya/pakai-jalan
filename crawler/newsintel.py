@@ -155,6 +155,43 @@ NEGATIVE_NEWS_RX = re.compile(
     r"\b(gugat\w*|sengketa|kasus|pailit|pkpu|polisi|tersangka|penipuan|palsu|kw|tiruan|bangkrut|phk|tutup\s+permanen)\b", re.I)
 
 
+# ---- sports news (match reports, coaches, transfers, standings): never a shoe card.
+# Brand names that are also sports words ("League" in Premier League, "Piero" in Gian Piero Gasperini,
+# "Porto", "Ardiles") made football stories look like releases.
+SPORT_NEWS_STRONG_RX = re.compile(
+    r"\b(klasemen|pelatih|cetak\s+gol|kartu\s+(?:merah|kuning)|bursa\s+transfer|link\s+streaming|live\s+streaming|"
+    r"siaran\s+langsung|di\s+tv\s+mana|nonton\s+bola|jadwal\s+(?:siaran|pertandingan|liga|bola|lengkap)|"
+    r"hasil\s+(?:pertandingan|laga|liga|akhir)|prediksi\s+skor|susunan\s+pemain|line-?up|"
+    r"premier\s+league|champions\s+league|europa\s+league|conference\s+league|nations\s+league|super\s+league|"
+    r"liga\s+(?:champions|inggris|italia|spanyol|jerman|prancis|belanda|europa|1|2|3|indonesia)|serie\s+a|la\s*liga|"
+    r"bundesliga|ligue\s+1|eredivisie|piala\s+(?:dunia|asia|aff|fa|eropa|presiden|liga|super)|world\s+cup|"
+    r"euro\s+20\d\d|timnas|penyerang|gelandang|striker|kiper|winger|full-?back|bek\s+(?:kanan|kiri|tengah)|"
+    r"motogp|formula\s*1|grand\s+prix|"
+    r"as\s+roma|juventus|real\s+madrid|atletico|barcelona|barca|chelsea|arsenal|liverpool|manchester\s+(?:united|city)|"
+    r"man\s+(?:united|utd|city)|tottenham|newcastle|aston\s+villa|inter\s+milan|ac\s+milan|napoli|lazio|atalanta|"
+    r"fiorentina|bayern|dortmund|leverkusen|psg|ajax|benfica|sporting\s+cp|fc\s+porto|al\s+nassr|al\s+hilal|"
+    r"persib|persija|arema|persebaya|bali\s+united|psm\s+makassar|borneo\s+fc|dewa\s+united|psis|persik|persis|"
+    r"madura\s+united|psbs|malut\s+united)\b", re.I)
+SPORT_NEWS_WEAK_RX = re.compile(
+    r"\b(laga|pertandingan|gol|menang|kalah|imbang|skor|pemain|skuad|cedera|derbi|derby|lawan|kontra|vs\.?|"
+    r"juara|lolos|tersingkir|poin|babak|transfer|rekrut|kontrak|klub|suporter|tandang|kandang|wasit|penalti|mu)\b", re.I)
+# a headline about the shoe itself ("Timnas pakai sepatu Ortuseight", "Chelsea boots") or a brand's
+# sponsorship ("Ortuseight resmi jadi apparel Persib") stays
+SHOE_TITLE_RX = re.compile(
+    r"\b(sepatu|sneakers?|shoes?|footwear|sandal|boots?|cleats?|alas\s+kaki|insole|outsole|colorway|rilis|"
+    r"luncurkan|meluncurkan|launch\w*|koleksi|collection|kolaborasi|collab\w*|apparel|jersey|kit|seragam|"
+    r"outfitter|sponsor\w*|partner|mitra|gandeng|menggandeng)\b", re.I)
+
+
+def sports_news(title: str) -> bool:
+    """A sports story (match, club, coach, player, standings) with nothing about shoes in the headline."""
+    t = title or ""
+    if SHOE_TITLE_RX.search(t):
+        return False
+    weak = {m.group(0).lower() for m in SPORT_NEWS_WEAK_RX.finditer(t)}
+    return bool(SPORT_NEWS_STRONG_RX.search(t)) or len(weak) >= 2
+
+
 def sports_event(title: str, body: str) -> bool:
     lead = f"{title}. {(body or '')[:1500]}"
     return bool(SPORT_EVENT_RX.search(title) and SPORT_ROLE_RX.search(lead)) or bool(
