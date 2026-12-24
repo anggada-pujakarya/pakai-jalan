@@ -1,5 +1,20 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T12:15:10Z",
- "requests": []
+ "generated_at": "2026-12-24T12:36:40Z",
+ "requests": [
+  {
+   "id": "walkvibes",
+   "name": "walkvibes",
+   "status": "checking",
+   "label": "Checking",
+   "reason": "Waiting for the next crawl",
+   "brand_id": null,
+   "submitted": "2026-12-24",
+   "checked": null,
+   "trust": false,
+   "rank": null,
+   "news": 0,
+   "shop": null
+  }
+ ]
 }

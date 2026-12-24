@@ -1,4 +1,19 @@
 {
  "note": "Brands suggested in the app. status: checking | added | tracked | needs_info | not_added",
- "requests": {}
+ "requests": {
+  "walkvibes": {
+   "id": "walkvibes",
+   "name": "walkvibes",
+   "links": [
+    "https://www.instagram.com/walkvibes"
+   ],
+   "submitted": "2026-12-24",
+   "attempts": 0,
+   "trust": false,
+   "issue": 9,
+   "status": "checking",
+   "reason": "Waiting for the next crawl",
+   "resubmitted": "2026-12-24"
+  }
+ }
 }
