@@ -1,9 +1,19 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-23T22:34:54Z",
+  "generated_at": "2026-12-24T02:52:23Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 3,
+  "count": 4,
   "items": [
+    {
+      "name": "Gucci",
+      "reason": "foreign origin signal",
+      "evidence": "7 Inspirasi Outfit Natal Pria Tema Gucci Gift 2027, Stylish!.",
+      "title": "7 Inspirasi Outfit Natal Pria Tema Gucci Gift 2027, Stylish!",
+      "publisher": "IDN Times",
+      "url": "https://www.idntimes.com/men/style/inspirasi-outfit-natal-pria-tema-gucci-gift-2027-stylish-c1c2-01-2hwrs-5km9ds",
+      "published_at": "2026-12-24",
+      "spotted_at": "2026-12-24"
+    },
     {
       "name": "USS 2025",
       "reason": "ownership not stated explicitly",

@@ -1,39 +1,41 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2026-12-24",
-  "crawl_count_today": 2,
+  "crawl_count_today": 3,
   "crawl_daily_limit": 12,
   "crawler_version": "1.1.0",
-  "last_crawl_at": "2026-12-23T22:34:54Z",
+  "last_crawl_at": "2026-12-24T02:52:23Z",
   "last_crawl_date_local": "2026-12-24",
-  "duration_seconds": 303.7,
+  "duration_seconds": 223.3,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 59,
-    "rss_items": 520,
-    "brand_site_candidates": 143,
-    "news_candidates": 11,
-    "feed_items": 68,
+    "rss_items": 515,
+    "brand_site_candidates": 146,
+    "news_candidates": 6,
+    "feed_items": 64,
     "other_local_items": 27,
     "events": 0,
     "deals": 0,
     "confidence": {
-      "REPORTED": 1,
-      "SINGLE_SOURCE": 4,
-      "CONFIRMED": 121
+      "CONFIRMED": 121,
+      "SINGLE_SOURCE": 1
     },
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 42,
-    "pending_review": 3,
+    "carried_over": 40,
+    "pending_review": 4,
     "rejections": {
-      "no footwear context": 149,
+      "no footwear context": 134,
       "festival without local footwear brands": 42,
-      "blocklisted primary brand": 17,
-      "no identifiable brand": 15,
-      "no shoe model named": 12,
-      "listicle / roundup": 8,
+      "sports news": 23,
+      "blocklisted primary brand": 16,
+      "no shoe model named": 11,
+      "no identifiable brand": 10,
+      "listicle / roundup": 5,
+      "foreign/blocked source": 5,
+      "old article": 3,
       "foreign-language source": 3,
       "duplicate colourway / no model name": 3,
       "store item is not footwear": 3,
@@ -49,19 +51,20 @@
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 123,
-      "article_extractor.errors": 32,
-      "article_extractor.ok": 48,
-      "article_extractor.requests": 80,
+      "article_extractor.cache_hit": 155,
+      "article_extractor.errors": 29,
+      "article_extractor.ok": 5,
+      "article_extractor.requests": 45,
       "article_extractor.title_mismatch": 3,
-      "article_extractor_retry.errors": 31,
-      "article_extractor_retry.requests": 31,
-      "brand_crawler.candidates": 144,
-      "brand_crawler.non_footwear": 980,
+      "article_extractor_retry.errors": 28,
+      "article_extractor_retry.requests": 39,
+      "brand_crawler.candidates": 147,
+      "brand_crawler.non_footwear": 979,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 113,
-      "brand_page.requests": 80,
+      "brand_page.errors": 1,
+      "brand_page.requests": 79,
       "brand_shopify.errors": 27,
       "brand_shopify.not_json": 7,
       "brand_shopify.probe_miss": 29,
@@ -69,36 +72,30 @@
       "brand_shopify.requests": 62,
       "brand_shopify_new.requests": 16,
       "brand_sitemap.errors": 27,
-      "brand_sitemap.new_urls": 35,
-      "brand_sitemap.rechecked": 69,
+      "brand_sitemap.new_urls": 33,
+      "brand_sitemap.rechecked": 68,
       "brand_sitemap.requests": 85,
       "brand_woo.products": 127,
       "brand_woo.requests": 18,
       "brand_wp.errors": 4,
       "brand_wp.posts": 0,
       "brand_wp.requests": 11,
-      "enrich.articles": 2,
-      "enrich.queries": 5,
+      "enrich.queries": 3,
       "enrich.store_photos": 1,
-      "gnews_decoder.cache_hit": 416,
-      "gnews_decoder.errors": 1,
-      "gnews_decoder.fallback_ok": 3,
-      "gnews_decoder.library_miss": 3,
-      "gnews_decoder.library_ok": 87,
-      "gnews_decoder.requests": 6,
-      "google_news_rss.dropped_duplicate": 35,
-      "google_news_rss.dropped_old": 1091,
-      "google_news_rss.items": 1764,
+      "gnews_decoder.cache_hit": 471,
+      "gnews_decoder.library_ok": 28,
+      "google_news_rss.dropped_duplicate": 38,
+      "google_news_rss.dropped_old": 1094,
+      "google_news_rss.items": 1669,
       "google_news_rss.queries": 79,
-      "google_news_rss.requests": 84,
-      "google_news_rss.undated": 3,
-      "news.events": 1,
+      "google_news_rss.requests": 82,
+      "google_news_rss.undated": 2,
       "news.festivals": 2,
       "pipeline.clusters": 98,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 1,
-      "suggest.requests": 120,
+      "suggest.requests": 121,
       "vision.checked_new": 3,
       "vision_fetch.requests": 3
     },
@@ -106,15 +103,15 @@
       "article_extractor": [
         {
           "message": "HTTP 403 okinews.disway.id",
-          "count": 8
-        },
-        {
-          "message": "HTTP 403 www.suaralandak.co.id",
-          "count": 4
+          "count": 6
         },
         {
           "message": "HTTP 403 www.inilahkoran.id",
           "count": 4
+        },
+        {
+          "message": "HTTP 403 www.suaralandak.co.id",
+          "count": 3
         },
         {
           "message": "HTTP 403 www.genpi.co",
@@ -132,15 +129,15 @@
       "article_extractor_retry": [
         {
           "message": "HTTP 403 okinews.disway.id",
-          "count": 8
-        },
-        {
-          "message": "HTTP 403 www.suaralandak.co.id",
-          "count": 4
+          "count": 6
         },
         {
           "message": "HTTP 403 www.inilahkoran.id",
           "count": 4
+        },
+        {
+          "message": "HTTP 403 www.suaralandak.co.id",
+          "count": 3
         },
         {
           "message": "HTTP 403 www.genpi.co",
@@ -152,6 +149,12 @@
         },
         {
           "message": "HTTP 403 www.unpad.ac.id",
+          "count": 1
+        }
+      ],
+      "brand_page": [
+        {
+          "message": "HTTP 404 hijacksandals.com",
           "count": 1
         }
       ],
@@ -195,11 +198,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 aerostreet.co.id",
+          "message": "HTTP 400 sagarabootmaker.com",
           "count": 1
         },
         {
-          "message": "HTTP 400 sagarabootmaker.com",
+          "message": "HTTP 404 www.apboots.id",
           "count": 1
         },
         {
@@ -222,12 +225,6 @@
         },
         {
           "message": "ConnectionError yumeida.co.id",
-          "count": 1
-        }
-      ],
-      "gnews_decoder": [
-        {
-          "message": "unrecognised library result shape: ['message', 'success']",
           "count": 1
         }
       ]

@@ -1,204 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-23T22:34:54Z",
-  "count": 68,
+  "generated_at": "2026-12-24T02:52:23Z",
+  "count": 64,
   "items": [
-    {
-      "id": "piero-gasperini-2026",
-      "brand_id": "piero",
-      "brand_name": "Piero",
-      "brand_rank": 39,
-      "brand_city": "Yogyakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Piero Gasperini",
-      "headline": "Piero Gasperini",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-02",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-12-16",
-      "discovered_at": "2026-12-23",
-      "summary": "Donyell Malen mengalami luka sayat saat membela AS Roma. Gian Piero Gasperini memastikan cederanya tidak serius dan optimistis segera pulih.",
-      "images": [
-        "https://cdn-jpr.jawapos.com/images/23/2026/11/28/misi-khusus-as-roma-berpeluang-melanjutkan-tren-kemenangan-di-serie-a-saat-menjamu-monza-pada-pekan-ini-as-roma-DzW0N.webp"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 4,
-        "unique_publishers": 3,
-        "share_of_voice_score": 37.5,
-        "searchability_score": 100.0,
-        "hot_score": 59.4,
-        "article_count_score": 13.1,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 4
-      },
-      "official_url": null,
-      "sources": [
-        {
-          "title": "Kartu Merah Berbuntut Panjang, Gian Piero Gasperini Absen Dampingi AS Roma Lawan Juventus dan Frosinone",
-          "publisher": "Jakarta Review",
-          "url": "https://jakrev.com/olahraga/kartu-merah-berbuntut-panjang-gian-piero-gasperini-absen-dampingi-as-roma-lawan-juventus-dan-frosinone/",
-          "published_at": "2026-12-16",
-          "kind": "news",
-          "tier": "normal"
-        },
-        {
-          "title": "Terancam Tersingkir, Gian Piero Gasperini Patok Enam Poin untuk Selamatkan Nasib AS Roma di Liga Champions",
-          "publisher": "Jakarta Review",
-          "url": "https://jakrev.com/olahraga/terancam-tersingkir-gian-piero-gasperini-patok-enam-poin-untuk-selamatkan-nasib-as-roma-di-liga-champions/",
-          "published_at": "2026-12-08",
-          "kind": "news",
-          "tier": "normal"
-        },
-        {
-          "title": "“Kami butuh setidaknya enam poin untuk lolos!” Gian Piero Gasperini tetapkan target tegas bagi Roma di Liga Champions jelang laga krusial kontra Sporting CP, tunda pembahasan derbi",
-          "publisher": "Goal.com",
-          "url": "https://www.goal.com/id/berita/kami-butuh-setidaknya-enam-poin-untuk-lolos-gian-piero-gasperini-tetapkan-target-tegas-bagi-roma-di-liga-champions-jelang-laga-krusial-kontra-sporting-cp-tunda-pembahasan-derbi-lazio/bltd87230395e1b1d66",
-          "published_at": "2026-12-08",
-          "kind": "news",
-          "tier": "normal"
-        },
-        {
-          "title": "Donyell Malen Alami Luka Sayat, Gian Piero Gasperini Ungkap Kondisi Terkini Penyerang AS Roma",
-          "publisher": "Radar Situbondo",
-          "url": "https://radarsitubondo.jawapos.com/sport/2612020022/donyell-malen-alami-luka-sayat-gian-piero-gasperini-ungkap-kondisi-terkini-penyerang-as-roma",
-          "published_at": "2026-12-02",
-          "kind": "news",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T22:33:54Z",
-      "confidence": "REPORTED",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "league-chelsea-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 36,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "League Chelsea",
-      "headline": "League Chelsea",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-21",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-12-21",
-      "discovered_at": "2026-12-22",
-      "summary": "Chelsea vs Aston Villa live di TV mana? Berikut informasi link streaming dan cara nonton pertandingan kedua tim dalam laga Liga Inggris 2026/27.",
-      "images": [
-        "https://image.idn.media/post/20260830/ilustrasi-stadion-sepak-bola_bc6398a0-4bbe-4c0a-99f0-38748d7980d4.jpg",
-        "https://image.idntimes.com/post/20260830/ilustrasi-stadion-sepak-bola_bc6398a0-4bbe-4c0a-99f0-38748d7980d4.jpg",
-        "https://www.idntimes.com/q-75&width=1200&format=webp&quality=75"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 35.0,
-        "searchability_score": 73.3,
-        "hot_score": 44.5,
-        "article_count_score": 4.4,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": false,
-        "mentions_7d": 1,
-        "mentions_30d": 1
-      },
-      "official_url": "https://league-world.com",
-      "sources": [
-        {
-          "title": "Chelsea vs Aston Villa Live di TV Mana? Ini Link Streamingnya",
-          "publisher": "IDN Times",
-          "url": "https://www.idntimes.com/sport/soccer/chelsea-vs-aston-villa-live-di-tv-mana-ini-link-streamingnya-q9t01-00-g9v5v-gn8h1v",
-          "published_at": "2026-12-21",
-          "kind": "news",
-          "tier": "trusted"
-        }
-      ],
-      "last_updated": "2026-12-22T11:00:52Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "league-mu-natalan-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 36,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "League MU Natalan",
-      "headline": "League MU Natalan",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-21",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-12-21",
-      "discovered_at": "2026-12-21",
-      "summary": "Klasemen Premier League hingga matchday ke-16 menempatkan MU di posisi ke-20 setelah kalah dari Arsenal; Arsenal memimpin dengan 37 poin. Simak posisi lengkap tim.",
-      "images": [
-        "https://image.idn.media/post/20261214/afp__20261213__e2ee3ex__v1__highres__fblengprcrystalpalacemanutd_c62e17a4-eb56-439e-abb1-f30f083da808.jpg",
-        "https://image.idntimes.com/post/20261214/afp__20261213__e2ee3ex__v1__highres__fblengprcrystalpalacemanutd_c62e17a4-eb56-439e-abb1-f30f083da808.jpg",
-        "https://www.idntimes.com/q-75&width=1200&format=webp&quality=75"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 35.0,
-        "searchability_score": 58.3,
-        "hot_score": 41.5,
-        "article_count_score": 4.4,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": false,
-        "mentions_7d": 1,
-        "mentions_30d": 1
-      },
-      "official_url": "https://league-world.com",
-      "sources": [
-        {
-          "title": "Klasemen Premier League: MU Natalan di Dasar Klasemen",
-          "publisher": "IDN Times",
-          "url": "https://www.idntimes.com/sport/soccer/klasemen-premier-league-mu-natalan-di-dasar-klasemen-00-nwm7r-wdhmrl",
-          "published_at": "2026-12-21",
-          "kind": "news",
-          "tier": "trusted"
-        }
-      ],
-      "last_updated": "2026-12-21T03:50:58Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
-    },
     {
       "id": "aza-dbl-play-box-one-basketball-shoes-black-2026",
       "brand_id": "aza-wear",
@@ -256,7 +60,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -712,7 +516,8 @@
       ],
       "materials": [
         "Full-Grain Leather",
-        "TPR / PVC"
+        "TPR / PVC",
+        "Synthetic / Vegan Leather"
       ],
       "sizes_available": null,
       "price_idr": "Rp 651.569",
@@ -737,9 +542,17 @@
           "published_at": null,
           "kind": "official",
           "tier": "normal"
+        },
+        {
+          "title": "Original Derby Boots",
+          "publisher": "porteegoods.com",
+          "url": "https://www.porteegoods.com/products/734404/original-derby-boots",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T17:09:53Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -823,6 +636,67 @@
       ]
     },
     {
+      "id": "mills-hypercharge-r26-2026",
+      "brand_id": "mills",
+      "brand_name": "MILLS",
+      "brand_rank": 13,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "MILLS Hypercharge R26",
+      "headline": "MILLS Hypercharge R26",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-10-27",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-10-27",
+      "discovered_at": "2026-12-24",
+      "summary": "Mengupasi kelebihan Mills Hypercharge R26 yang hits di kalangan pelari.",
+      "images": [
+        "https://media.suara.com/pictures/1200x675/2026/10/27/23651-mills-hypercharge-r26.webp",
+        "https://media.suara.com/pictures/653x366/2026/10/27/38232-mills-hypercharge-r26.jpg",
+        "https://media.suara.com/pictures/653x366/2026/09/09/73445-mills-hypercharge-26.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Carbon Plate"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 22.5,
+        "searchability_score": 73.3,
+        "hot_score": 31.8,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://mills.co.id",
+      "sources": [
+        {
+          "title": "Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya",
+          "publisher": "Suara.com",
+          "url": "https://www.suara.com/lifestyle/2026/10/27/085741/sepatu-mills-hypercharge-r26-cocok-untuk-lari-apa-intip-teknologi-harga-dan-ulasannya",
+          "published_at": "2026-10-27",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2026-12-24T02:51:19Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
       "id": "910-haze-fluterra-feme-putih-merah-muda-navy-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
@@ -886,7 +760,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -959,7 +833,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1036,7 +910,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1111,7 +985,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1172,7 +1046,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1241,7 +1115,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1376,7 +1250,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1506,7 +1380,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1575,7 +1449,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1710,7 +1584,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1786,7 +1660,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1926,7 +1800,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2002,7 +1876,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2137,7 +2011,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2271,7 +2145,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2281,67 +2155,6 @@
           369000
         ]
       ]
-    },
-    {
-      "id": "mills-hypercharge-r26-2026",
-      "brand_id": "mills",
-      "brand_name": "MILLS",
-      "brand_rank": 13,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "MILLS Hypercharge R26",
-      "headline": "MILLS Hypercharge R26",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-10-27",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-10-27",
-      "discovered_at": "2026-12-24",
-      "summary": "Mengupasi kelebihan Mills Hypercharge R26 yang hits di kalangan pelari.",
-      "images": [
-        "https://media.suara.com/pictures/1200x675/2026/10/27/23651-mills-hypercharge-r26.webp",
-        "https://media.suara.com/pictures/653x366/2026/10/27/38232-mills-hypercharge-r26.jpg",
-        "https://media.suara.com/pictures/653x366/2026/09/09/73445-mills-hypercharge-26.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Carbon Plate"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 12.5,
-        "searchability_score": 73.3,
-        "hot_score": 28.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://mills.co.id",
-      "sources": [
-        {
-          "title": "Sepatu Mills Hypercharge R26 Cocok untuk Lari Apa? Intip Teknologi, Harga, dan Ulasannya",
-          "publisher": "Suara.com",
-          "url": "https://www.suara.com/lifestyle/2026/10/27/085741/sepatu-mills-hypercharge-r26-cocok-untuk-lari-apa-intip-teknologi-harga-dan-ulasannya",
-          "published_at": "2026-10-27",
-          "kind": "news",
-          "tier": "trusted"
-        }
-      ],
-      "last_updated": "2026-12-23T22:33:54Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
     },
     {
       "id": "adorable-projects-alvita-flat-shoes-black-2026",
@@ -2475,7 +2288,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2552,7 +2365,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2619,7 +2432,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2686,7 +2499,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2979,7 +2792,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3182,7 +2995,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3249,7 +3062,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3314,7 +3127,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3381,7 +3194,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3458,7 +3271,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3742,7 +3555,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3877,7 +3690,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3952,7 +3765,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4084,65 +3897,9 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "specs-cup-ix-2019",
-      "brand_id": "specs",
-      "brand_name": "Specs",
-      "brand_rank": 7,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Football & Futsal",
-      "model_name": "Specs Cup IX",
-      "headline": "Specs Cup IX",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2019-07-21",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2019-07-21",
-      "discovered_at": "2026-12-24",
-      "summary": "Kemenangan kembali diraih oleh Tim Futsal PON Papua dan berhak lolos ke babak delapan besar setelah berhasil mengalahkan Tim Futsal Gastro Medan dengan skor 4-2…",
-      "images": [
-        "https://www.papua.go.id/storage/files/news/1563971859.IMG-20190722-WA0065.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 12.5,
-        "searchability_score": 58.3,
-        "hot_score": 22.0,
-        "article_count_score": 4.4,
-        "recency_factor": 0.15,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.specs.id",
-      "sources": [
-        {
-          "title": "Tim Futsal PON Papua Lolos 8 Besar Turnamen Rafhely Specs Cup IX 2019",
-          "publisher": "Pemerintah Provinsi Papua",
-          "url": "https://www.papua.go.id/index.php/view-detail-berita-6711/tim-futsal-pon-papua-lolos-8-besar-turnamen-rafhely-specs-cup-ix-2019.html",
-          "published_at": "2019-07-21",
-          "kind": "news",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T22:33:54Z",
-      "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
     {
@@ -4211,7 +3968,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4341,7 +4098,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4403,7 +4160,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4474,7 +4231,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4549,7 +4306,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4611,7 +4368,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4673,7 +4430,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T22:33:54Z",
+      "last_updated": "2026-12-24T02:51:19Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
