@@ -1,0 +1,1020 @@
+{
+ "month": "2026-12",
+ "generated_at": "2026-12-24",
+ "method": "previous rank (1.00 for #1 ... 0.01 for #100) + 0.25 x 90-day activity percentile; newcomers need >= 4 points from >= 2 sources; max 10 new brands per month",
+ "ranks": {
+  "carvil": 1,
+  "mills": 2,
+  "910-nineten": 3,
+  "buccheri": 4,
+  "eiger-adventure": 5,
+  "sepatu-compass": 6,
+  "ortuseight": 7,
+  "ardiles": 8,
+  "specs": 9,
+  "ventela": 10,
+  "sagara-bootmaker": 11,
+  "briselblack-bootmakers": 12,
+  "aerostreet": 13,
+  "brodo": 14,
+  "swallow": 15,
+  "kanky": 16,
+  "ap-boots": 17,
+  "league": 18,
+  "jalan-sriwijaya": 19,
+  "niluh-djelantik": 20,
+  "prabu-indonesia": 21,
+  "mario-minardi": 22,
+  "fladeo": 23,
+  "txture": 24,
+  "aza-wear": 25,
+  "cheetah-safety": 26,
+  "consina": 27,
+  "jim-joker": 28,
+  "arei-outdoor-gear": 29,
+  "onderhoud-handmade": 30,
+  "piero": 31,
+  "winson-shoemaker": 32,
+  "ballerbro": 33,
+  "hijack-sandals": 34,
+  "pijakbumi": 35,
+  "patrobas": 36,
+  "pvra": 37,
+  "unerd-footwear": 38,
+  "nappa-milano": 39,
+  "homyped": 40,
+  "porto-x": 41,
+  "jackson-shoes": 42,
+  "adorable-projects": 43,
+  "wakai": 44,
+  "geoff-max": 45,
+  "shop-at-blow": 46,
+  "krisbow": 47,
+  "dr-osha": 48,
+  "astec": 49,
+  "elizabeth": 50,
+  "mks-shoes": 51,
+  "mader": 52,
+  "portee-goods": 53,
+  "donatello": 54,
+  "ando": 55,
+  "tomkins": 56,
+  "yongki-komaladi": 57,
+  "gino-mariani": 58,
+  "heiden-heritage": 59,
+  "kodachi": 60,
+  "sepatu-johnson": 61,
+  "spotec": 62,
+  "calci": 63,
+  "fyc-footwear": 64,
+  "enkai": 65,
+  "safety-ranger": 66,
+  "kent-safety-shoes": 67,
+  "junkard-company": 68,
+  "petrova": 69,
+  "zandilac": 70,
+  "yumeida": 71,
+  "neckermann": 72,
+  "pakalolo-boots": 73,
+  "weidenmann": 74,
+  "outdoor-pro": 75,
+  "rubtrack": 76,
+  "renav-goods-co": 77,
+  "fayt-official": 78,
+  "sovella": 79,
+  "vivi-nici": 80,
+  "exodos57": 81,
+  "urban-and-co": 82,
+  "the-little-things-she-needs": 83,
+  "gats": 84,
+  "saint-barkley": 85,
+  "fine-counsel": 86,
+  "loggo": 87,
+  "kasogi": 88,
+  "larocking": 89,
+  "declan-studios": 90,
+  "elfs-active": 91,
+  "hipzo": 92,
+  "lavio-footwear": 93,
+  "zethro-sports": 94,
+  "apha": 95,
+  "camou": 96,
+  "nah-project": 97,
+  "edward-forrer": 98,
+  "chevalier": 99,
+  "dragonfly": 100
+ },
+ "previous_ranks": {
+  "eiger-adventure": 1,
+  "sepatu-compass": 2,
+  "ortuseight": 3,
+  "carvil": 4,
+  "buccheri": 5,
+  "ardiles": 6,
+  "specs": 7,
+  "ventela": 8,
+  "aerostreet": 9,
+  "910-nineten": 10,
+  "brodo": 11,
+  "swallow": 12,
+  "mills": 13,
+  "ap-boots": 14,
+  "jalan-sriwijaya": 15,
+  "sagara-bootmaker": 16,
+  "kanky": 17,
+  "mario-minardi": 18,
+  "fladeo": 19,
+  "cheetah-safety": 20,
+  "consina": 21,
+  "arei-outdoor-gear": 22,
+  "aza-wear": 23,
+  "onderhoud-handmade": 24,
+  "briselblack-bootmakers": 25,
+  "winson-shoemaker": 26,
+  "txture": 27,
+  "hijack-sandals": 28,
+  "pijakbumi": 29,
+  "niluh-djelantik": 30,
+  "pvra": 31,
+  "unerd-footwear": 32,
+  "patrobas": 33,
+  "homyped": 34,
+  "porto-x": 35,
+  "league": 36,
+  "wakai": 37,
+  "geoff-max": 38,
+  "piero": 39,
+  "jim-joker": 40,
+  "prabu-indonesia": 41,
+  "krisbow": 42,
+  "dr-osha": 43,
+  "astec": 44,
+  "ballerbro": 45,
+  "shop-at-blow": 46,
+  "elizabeth": 47,
+  "adorable-projects": 48,
+  "mks-shoes": 49,
+  "mader": 50,
+  "nappa-milano": 51,
+  "portee-goods": 52,
+  "donatello": 53,
+  "ando": 54,
+  "tomkins": 55,
+  "yongki-komaladi": 56,
+  "gino-mariani": 57,
+  "heiden-heritage": 58,
+  "jackson-shoes": 59,
+  "kodachi": 60,
+  "sepatu-johnson": 61,
+  "spotec": 62,
+  "calci": 63,
+  "enkai": 64,
+  "safety-ranger": 65,
+  "kent-safety-shoes": 66,
+  "petrova": 67,
+  "zandilac": 68,
+  "yumeida": 69,
+  "neckermann": 70,
+  "weidenmann": 71,
+  "outdoor-pro": 72,
+  "rubtrack": 73,
+  "junkard-company": 74,
+  "renav-goods-co": 75,
+  "fayt-official": 76,
+  "sovella": 77,
+  "vivi-nici": 78,
+  "urban-and-co": 79,
+  "the-little-things-she-needs": 80,
+  "gats": 81,
+  "pakalolo-boots": 82,
+  "fyc-footwear": 83,
+  "saint-barkley": 84,
+  "exodos57": 85,
+  "fine-counsel": 86,
+  "loggo": 87,
+  "kasogi": 88,
+  "larocking": 89,
+  "declan-studios": 90,
+  "elfs-active": 91,
+  "hipzo": 92,
+  "lavio-footwear": 93,
+  "zethro-sports": 94,
+  "apha": 95,
+  "camou": 96,
+  "nah-project": 97,
+  "edward-forrer": 98,
+  "chevalier": 99,
+  "dragonfly": 100
+ },
+ "promoted": [],
+ "demoted": [],
+ "scores": {
+  "carvil": {
+   "score": 1.1679,
+   "articles": 0,
+   "sources": 1,
+   "cards": 9,
+   "events": 0,
+   "points": 13.5
+  },
+  "mills": {
+   "score": 1.1265,
+   "articles": 3,
+   "sources": 4,
+   "cards": 12,
+   "events": 0,
+   "points": 20.4
+  },
+  "910-nineten": {
+   "score": 1.0524,
+   "articles": 0,
+   "sources": 1,
+   "cards": 5,
+   "events": 0,
+   "points": 7.5
+  },
+  "buccheri": {
+   "score": 1.0329,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 2,
+   "points": 4.0
+  },
+  "eiger-adventure": {
+   "score": 1.0,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "sepatu-compass": {
+   "score": 0.99,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "ortuseight": {
+   "score": 0.98,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "ardiles": {
+   "score": 0.95,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "specs": {
+   "score": 0.94,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "ventela": {
+   "score": 0.93,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "sagara-bootmaker": {
+   "score": 0.9299,
+   "articles": 0,
+   "sources": 1,
+   "cards": 3,
+   "events": 0,
+   "points": 4.5
+  },
+  "briselblack-bootmakers": {
+   "score": 0.9232,
+   "articles": 0,
+   "sources": 1,
+   "cards": 6,
+   "events": 0,
+   "points": 9.0
+  },
+  "aerostreet": {
+   "score": 0.92,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "brodo": {
+   "score": 0.9,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "swallow": {
+   "score": 0.89,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "kanky": {
+   "score": 0.8782,
+   "articles": 0,
+   "sources": 1,
+   "cards": 2,
+   "events": 0,
+   "points": 3.0
+  },
+  "ap-boots": {
+   "score": 0.87,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "league": {
+   "score": 0.8618,
+   "articles": 2,
+   "sources": 2,
+   "cards": 8,
+   "events": 0,
+   "points": 14.0
+  },
+  "jalan-sriwijaya": {
+   "score": 0.86,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "niluh-djelantik": {
+   "score": 0.8524,
+   "articles": 0,
+   "sources": 1,
+   "cards": 5,
+   "events": 0,
+   "points": 7.5
+  },
+  "prabu-indonesia": {
+   "score": 0.8326,
+   "articles": 0,
+   "sources": 1,
+   "cards": 11,
+   "events": 0,
+   "points": 16.5
+  },
+  "mario-minardi": {
+   "score": 0.83,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "fladeo": {
+   "score": 0.82,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "txture": {
+   "score": 0.8199,
+   "articles": 0,
+   "sources": 1,
+   "cards": 3,
+   "events": 0,
+   "points": 4.5
+  },
+  "aza-wear": {
+   "score": 0.8182,
+   "articles": 0,
+   "sources": 1,
+   "cards": 2,
+   "events": 0,
+   "points": 3.0
+  },
+  "cheetah-safety": {
+   "score": 0.81,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "consina": {
+   "score": 0.8,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "jim-joker": {
+   "score": 0.794,
+   "articles": 0,
+   "sources": 1,
+   "cards": 8,
+   "events": 0,
+   "points": 12.0
+  },
+  "arei-outdoor-gear": {
+   "score": 0.79,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "onderhoud-handmade": {
+   "score": 0.77,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "piero": {
+   "score": 0.7554,
+   "articles": 5,
+   "sources": 5,
+   "cards": 2,
+   "events": 0,
+   "points": 6.5
+  },
+  "winson-shoemaker": {
+   "score": 0.75,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "ballerbro": {
+   "score": 0.7371,
+   "articles": 0,
+   "sources": 1,
+   "cards": 7,
+   "events": 0,
+   "points": 10.5
+  },
+  "hijack-sandals": {
+   "score": 0.73,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "pijakbumi": {
+   "score": 0.72,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "patrobas": {
+   "score": 0.7182,
+   "articles": 0,
+   "sources": 1,
+   "cards": 2,
+   "events": 0,
+   "points": 3.0
+  },
+  "pvra": {
+   "score": 0.7,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "unerd-footwear": {
+   "score": 0.69,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "nappa-milano": {
+   "score": 0.684,
+   "articles": 0,
+   "sources": 1,
+   "cards": 8,
+   "events": 0,
+   "points": 12.0
+  },
+  "homyped": {
+   "score": 0.67,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "porto-x": {
+   "score": 0.66,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "jackson-shoes": {
+   "score": 0.6596,
+   "articles": 0,
+   "sources": 1,
+   "cards": 13,
+   "events": 0,
+   "points": 19.5
+  },
+  "adorable-projects": {
+   "score": 0.6446,
+   "articles": 0,
+   "sources": 1,
+   "cards": 4,
+   "events": 0,
+   "points": 6.0
+  },
+  "wakai": {
+   "score": 0.64,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "geoff-max": {
+   "score": 0.63,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "shop-at-blow": {
+   "score": 0.6299,
+   "articles": 0,
+   "sources": 1,
+   "cards": 3,
+   "events": 0,
+   "points": 4.5
+  },
+  "krisbow": {
+   "score": 0.59,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "dr-osha": {
+   "score": 0.58,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "astec": {
+   "score": 0.57,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "elizabeth": {
+   "score": 0.54,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "mks-shoes": {
+   "score": 0.52,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "mader": {
+   "score": 0.51,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "portee-goods": {
+   "score": 0.4935,
+   "articles": 0,
+   "sources": 1,
+   "cards": 1,
+   "events": 0,
+   "points": 1.5
+  },
+  "donatello": {
+   "score": 0.48,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "ando": {
+   "score": 0.47,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "tomkins": {
+   "score": 0.46,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "yongki-komaladi": {
+   "score": 0.45,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "gino-mariani": {
+   "score": 0.44,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "heiden-heritage": {
+   "score": 0.43,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "kodachi": {
+   "score": 0.41,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "sepatu-johnson": {
+   "score": 0.4,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "spotec": {
+   "score": 0.3935,
+   "articles": 0,
+   "sources": 1,
+   "cards": 1,
+   "events": 0,
+   "points": 1.5
+  },
+  "calci": {
+   "score": 0.38,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "fyc-footwear": {
+   "score": 0.3779,
+   "articles": 0,
+   "sources": 1,
+   "cards": 9,
+   "events": 0,
+   "points": 13.5
+  },
+  "enkai": {
+   "score": 0.37,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "safety-ranger": {
+   "score": 0.36,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "kent-safety-shoes": {
+   "score": 0.35,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "junkard-company": {
+   "score": 0.3499,
+   "articles": 0,
+   "sources": 1,
+   "cards": 3,
+   "events": 0,
+   "points": 4.5
+  },
+  "petrova": {
+   "score": 0.34,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "zandilac": {
+   "score": 0.33,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "yumeida": {
+   "score": 0.32,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "neckermann": {
+   "score": 0.31,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "pakalolo-boots": {
+   "score": 0.3046,
+   "articles": 0,
+   "sources": 1,
+   "cards": 4,
+   "events": 0,
+   "points": 6.0
+  },
+  "weidenmann": {
+   "score": 0.3,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "outdoor-pro": {
+   "score": 0.29,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "rubtrack": {
+   "score": 0.2835,
+   "articles": 0,
+   "sources": 1,
+   "cards": 1,
+   "events": 0,
+   "points": 1.5
+  },
+  "renav-goods-co": {
+   "score": 0.26,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "fayt-official": {
+   "score": 0.25,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "sovella": {
+   "score": 0.24,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "vivi-nici": {
+   "score": 0.2335,
+   "articles": 0,
+   "sources": 1,
+   "cards": 1,
+   "events": 0,
+   "points": 1.5
+  },
+  "exodos57": {
+   "score": 0.226,
+   "articles": 1,
+   "sources": 2,
+   "cards": 2,
+   "events": 0,
+   "points": 3.7
+  },
+  "urban-and-co": {
+   "score": 0.22,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "the-little-things-she-needs": {
+   "score": 0.21,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "gats": {
+   "score": 0.2,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "saint-barkley": {
+   "score": 0.17,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "fine-counsel": {
+   "score": 0.15,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "loggo": {
+   "score": 0.14,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "kasogi": {
+   "score": 0.13,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "larocking": {
+   "score": 0.12,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "declan-studios": {
+   "score": 0.11,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "elfs-active": {
+   "score": 0.1,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "hipzo": {
+   "score": 0.09,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "lavio-footwear": {
+   "score": 0.0835,
+   "articles": 0,
+   "sources": 1,
+   "cards": 1,
+   "events": 0,
+   "points": 1.5
+  },
+  "zethro-sports": {
+   "score": 0.07,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "apha": {
+   "score": 0.06,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "camou": {
+   "score": 0.05,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "nah-project": {
+   "score": 0.04,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "edward-forrer": {
+   "score": 0.03,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "chevalier": {
+   "score": 0.02,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  },
+  "dragonfly": {
+   "score": 0.01,
+   "articles": 0,
+   "sources": 0,
+   "cards": 0,
+   "events": 0,
+   "points": 0.0
+  }
+ },
+ "history": [
+  {
+   "month": "2026-12",
+   "promoted": [],
+   "demoted": []
+  }
+ ]
+}
