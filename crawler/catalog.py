@@ -14,6 +14,8 @@ import re
 import threading
 from dataclasses import dataclass
 
+from datetime import date
+
 from common import DATA_DIR, days_ago, load_json, today_jakarta
 
 STATE_DIR = os.path.join(DATA_DIR, "state")
@@ -60,10 +62,11 @@ class Observation:
     price_kind: str | None      # PRICE_DROP / PRICE_UP
     sale_started: str | None    # date a store sale (compare-at price) started, if within the promo window
     lastmod_changed: bool       # sitemap lastmod moved since last time (worth re-checking the page)
+    ref: date | None = None     # the crawl's "today" (tests pass a fixed date; None = the real clock)
 
     @property
     def is_release(self) -> bool:
-        d = days_ago(self.first_seen)
+        d = days_ago(self.first_seen, self.ref)
         return d is not None and -7 <= d <= RELEASE_WINDOW_DAYS
 
     @property
@@ -72,9 +75,15 @@ class Observation:
 
 
 class CatalogMemory:
+    def _age(self, iso: str | None) -> int:
+        """Days since `iso` (0 = today); 99 when unknown. (`days_ago(...) or 99` turned "today" into 99.)"""
+        d = days_ago(iso, self._ref)
+        return 99 if d is None else d
+
     def __init__(self, path: str = CATALOG_FILE, today: str | None = None):
         self.path = path
         self.today = today or today_jakarta().isoformat()
+        self._ref = date.fromisoformat(self.today)  # every "how many days ago" counts from the crawl's today
         data = load_json(path, {}) or {}
         self.brands: dict[str, dict] = data.get("brands") or {}
         self._lock = threading.Lock()
@@ -100,7 +109,7 @@ class CatalogMemory:
 
     def new_arrivals_handle(self, brand_id: str) -> tuple[str | None, int | None]:
         na = (self.brands.get(brand_id) or {}).get("na") or {}
-        return na.get("h"), days_ago(na.get("c"))
+        return na.get("h"), days_ago(na.get("c"), self._ref)
 
     def set_new_arrivals_handle(self, brand_id: str, handle: str | None) -> None:
         with self._lock:
@@ -123,7 +132,7 @@ class CatalogMemory:
             appeared_now = False
             if it is None:
                 if baselined:
-                    old = days_ago(store_date)
+                    old = days_ago(store_date, self._ref)
                     first = store_date if (old is not None and old > OLD_INDEX_DAYS) else self.today
                     appeared_now = first == self.today
                 else:
@@ -135,7 +144,7 @@ class CatalogMemory:
             if name:
                 it["n"] = name[:90]
             # last seen, refreshed weekly
-            if (days_ago(it.get("s")) or 99) >= 7:
+            if self._age(it.get("s")) >= 7:
                 it["s"] = self.today
             lastmod_changed = False
             if lastmod:
@@ -167,7 +176,7 @@ class CatalogMemory:
                     del ph[:-PRICE_HISTORY_POINTS]
                 it["p"] = price
             price_note = price_kind = None
-            if it.get("pc") and (days_ago(it["pc"]) or 99) <= PROMO_WINDOW_DAYS and it.get("pp") and it.get("p"):
+            if it.get("pc") and self._age(it["pc"]) <= PROMO_WINDOW_DAYS and it.get("pp") and it.get("p"):
                 if it["p"] < it["pp"]:
                     pct = round(100 * (it["pp"] - it["p"]) / it["pp"])
                     price_note, price_kind = f"Price dropped: {rp(it['pp'])} → {rp(it['p'])} (−{pct}%)", "PRICE_DROP"
@@ -179,11 +188,11 @@ class CatalogMemory:
                 if on_sale:
                     if not it.get("o"):
                         it["o"] = self.today if baselined else "old"
-                    if it["o"] != "old" and (days_ago(it["o"]) or 99) <= PROMO_WINDOW_DAYS:
+                    if it["o"] != "old" and self._age(it["o"]) <= PROMO_WINDOW_DAYS:
                         sale_started = it["o"]
                 else:
                     it.pop("o", None)
-            return Observation(it.get("f"), appeared_now, price_note, price_kind, sale_started, lastmod_changed)
+            return Observation(it.get("f"), appeared_now, price_note, price_kind, sale_started, lastmod_changed, self._ref)
 
     def current_price(self, brand_id: str, url: str | None) -> int | None:
         """Latest price the store showed for this product (Indonesia market), if known."""
@@ -204,7 +213,7 @@ class CatalogMemory:
         """Seen again (without reading the page): keep it from being forgotten."""
         with self._lock:
             it = ((self.brands.get(brand_id) or {}).get("items") or {}).get(key)
-            if it is not None and (days_ago(it.get("s")) or 99) >= 7:
+            if it is not None and self._age(it.get("s")) >= 7:
                 it["s"] = self.today
 
     def finish_brand(self, brand_id: str) -> None:
@@ -218,7 +227,7 @@ class CatalogMemory:
     def prune(self) -> None:
         for b in self.brands.values():
             items = b.get("items") or {}
-            for k in [k for k, v in items.items() if (days_ago(v.get("s")) or 0) > FORGET_AFTER_DAYS]:
+            for k in [k for k, v in items.items() if (days_ago(v.get("s"), self._ref) or 0) > FORGET_AFTER_DAYS]:
                 del items[k]
             if len(items) > MAX_ITEMS_PER_BRAND:
                 keep = sorted(items.items(), key=lambda kv: kv[1].get("s") or "", reverse=True)[:MAX_ITEMS_PER_BRAND]
