@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-24T13:08:04Z",
+  "generated_at": "2026-12-25T13:14:20Z",
   "count": 67,
   "items": [
     {
@@ -60,7 +60,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -637,6 +637,76 @@
       ]
     },
     {
+      "id": "portee-goods-pebble-suede-2026",
+      "brand_id": "portee-goods",
+      "brand_name": "Portee Goods",
+      "brand_rank": 53,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Portee Goods Pebble Suede",
+      "headline": "Portee Goods Pebble Suede",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price dropped: Rp 456.344 → Rp 437.890 (−4%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "Pebble Suede | Gaya santai yang tetap rapi, nyaman dipakai seharian Portee Pebble adalah sepatu casual berbahan suede premium dengan desain clean dan timeless. Cocok untuk kamu yang aktif, bergaya, dan butuh sepatu yang enak dipakai dari pa",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/Thumbnail_Pebble_all_black_1_1753690674210.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/Thumbnail_Pebble_all_black_2_1753690674338.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/Thumbnail_Pebble_all_black_3_1753690674432.jpg"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 437.890",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.porteegoods.com/products/734432/pebble-suede",
+      "sources": [
+        {
+          "title": "Pebble Suede",
+          "publisher": "porteegoods.com",
+          "url": "https://www.porteegoods.com/products/734432/pebble-suede",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-19",
+          456344
+        ],
+        [
+          "2026-12-23",
+          437890
+        ]
+      ]
+    },
+    {
       "id": "prabu-rusdi-brown-2026",
       "brand_id": "prabu-indonesia",
       "brand_name": "Prabu Indonesia",
@@ -706,6 +776,67 @@
       ]
     },
     {
+      "id": "ortuseight-hyperblast-2026",
+      "brand_id": "ortuseight",
+      "brand_name": "Ortuseight",
+      "brand_rank": 7,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Ortuseight Hyperblast",
+      "headline": "Ortuseight Hyperblast",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-02",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-11-02",
+      "discovered_at": "2026-12-24",
+      "summary": "Pilih sepatu lari lokal Ortuseight Hyperblast 3.0 (Rp749rb) yang responsif dan berteknologi lengkap, atau Specs Airglide (Rp359rb) yang lebih ekonomis sesuai kebutuhan.",
+      "images": [
+        "https://media.suara.com/pictures/1200x675/2026/11/02/17589-sepatu-lari-ortuseight-vs-specs.webp",
+        "https://media.suara.com/pictures/653x366/2026/09/30/48241-ortuseight-hyperblast-30.jpg",
+        "https://media.suara.com/pictures/653x366/2026/06/30/22908-specs-airglide.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 749.000",
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 22.5,
+        "searchability_score": 73.3,
+        "hot_score": 31.8,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ortuseight.com",
+      "sources": [
+        {
+          "title": "Perbandingan Sepatu Lari Ortuseight Hyperblast vs Specs Airglide, Mana Lebih Nyaman untuk Jogging?",
+          "publisher": "Suara.com",
+          "url": "https://www.suara.com/lifestyle/2026/11/02/141319/perbandingan-sepatu-lari-ortuseight-hyperblast-vs-specs-airglide-mana-lebih-nyaman-untuk-jogging",
+          "published_at": "2026-11-02",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
       "id": "910-haze-fluterra-feme-putih-merah-muda-navy-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
@@ -769,7 +900,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -842,7 +973,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -919,7 +1050,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -952,7 +1083,7 @@
       "rumor_date": null,
       "sort_date": "2026-12-22",
       "discovered_at": "2026-12-22",
-      "summary": "AVAILABLE SIZE 41 : Ready to Ship 42 : Ready to Ship 43 : Ready to Ship THE STRIDE 'TYPE 2' - WHOLECUT ZIP BOOTS Last : Batu Upper : Reverse Waxed Verde Horsebutt Maryam Tannery Lining : Tan Midsole : Single Midsole Outsole : Dr Sole Jade S",
+      "summary": "AVAILABLE SIZE 41 : Ready to Ship 42 : Ready to Ship 43 : SOLD THE STRIDE 'TYPE 2' - WHOLECUT ZIP BOOTS Last : Batu Upper : Reverse Waxed Verde Horsebutt Maryam Tannery Lining : Tan Midsole : Single Midsole Outsole : Dr Sole Jade Supergrip ",
       "images": [
         "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4835_JPG.jpg?v=1797673985",
         "https://cdn.shopify.com/s/files/1/0586/1310/4798/files/IMG_4834_JPG.jpg?v=1797673985",
@@ -961,7 +1092,7 @@
       "materials": [
         "Horween / Shell Cordovan"
       ],
-      "sizes_available": "EU 41 - 43",
+      "sizes_available": "EU 41 - 42",
       "price_idr": null,
       "metrics": {
         "article_count": 0,
@@ -994,7 +1125,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1055,7 +1186,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1124,7 +1255,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1259,7 +1390,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1322,6 +1453,141 @@
         [
           "2026-12-22",
           315000
+        ]
+      ]
+    },
+    {
+      "id": "league-austin-suede-sepatu-lifestyle-unisex-2026",
+      "brand_id": "league",
+      "brand_name": "League",
+      "brand_rank": 18,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "League Austin Suede Sepatu Lifestyle Unisex",
+      "headline": "League Austin Suede",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 274.500 (was Rp 549.000, −50%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "Austin Suede dirancang untuk sepatu khusus lifestyle berbahan suede premium dengan cupsole heritage. Dibangun dengan teknologi performa League yang teruji dan konstruksi yang detail, memberikan kenyamanan dan daya tahan nyata untuk kategori",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/id-11134201-7r992-lx0vgoyeql6413.jpg?v=1782539002",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/id-11134201-7r98r-lx0vgp3yigto29.jpg?v=1782539002",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/id-11134201-7r98u-lx0vgplzs21n44.jpg?v=1782539002"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": "EU 36 - 38",
+      "price_idr": "Rp 274.500",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://league-world.com/products/league-shoes-lifestyle-unisex-austin-suede-1010724210n",
+      "sources": [
+        {
+          "title": "Austin Suede Sepatu Lifestyle Unisex",
+          "publisher": "league-world.com",
+          "url": "https://league-world.com/products/league-shoes-lifestyle-unisex-austin-suede-1010724210n",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-25",
+          274500
+        ]
+      ]
+    },
+    {
+      "id": "league-strv-2-grey-white-loafers-pria-2026",
+      "brand_id": "league",
+      "brand_name": "League",
+      "brand_rank": 18,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "League STRV 2 Grey/White Loafers Pria",
+      "headline": "League STRV 2",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 274.500 (was Rp 549.000, −50%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "STRV 2 in Grey/White dirancang untuk sneaker lifestyle retro dengan kenyamanan harian. Dibangun dengan teknologi performa League yang teruji dan konstruksi yang detail, memberikan kenyamanan dan daya tahan nyata untuk kategorinya. KEUNGGULA",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/strv-2-1010624221-0.jpg?v=1784282552",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/STRV-2-1010624221-1.jpg?v=1787974624",
+        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/STRV-2-1010624221-5.jpg?v=1787974623"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 44 - 46",
+      "price_idr": "Rp 274.500",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://league-world.com/products/league-strv-2-grey-white-loafers-pria",
+      "sources": [
+        {
+          "title": "STRV 2 Grey/White Loafers Pria",
+          "publisher": "league-world.com",
+          "url": "https://league-world.com/products/league-strv-2-grey-white-loafers-pria",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-25",
+          274500
         ]
       ]
     },
@@ -1593,7 +1859,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1669,7 +1935,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1809,7 +2075,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1885,7 +2151,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2020,7 +2286,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2087,7 +2353,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T12:18:52Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -2098,7 +2364,7 @@
       ]
     },
     {
-      "id": "shop-at-blow-blow-maven-ballet-flats-shoes-blwf-0025-2026",
+      "id": "shop-at-blow-blow-maven-ballet-flats-blwf-0025-2026",
       "brand_id": "shop-at-blow",
       "brand_name": "Shop at Blow",
       "brand_rank": 46,
@@ -2106,8 +2372,8 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "BLOW Maven Ballet Flats Shoes BLWF 0025",
-      "headline": "BLOW Maven Ballet",
+      "model_name": "BLOW Maven Ballet Flats BLWF 0025",
+      "headline": "BLOW Maven Ballet Flats",
       "tag": "PROMO",
       "rules": 2,
       "promo_note": "Sale: Rp 179.900 (was Rp 199.000, −10%)",
@@ -2117,8 +2383,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-19",
-      "discovered_at": "2026-12-19",
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
       "summary": "BLWF 0025 MAVEN BALLET FLATS Details Product type: Ballet Flats Material: Natural PU Composition: Insole: PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole",
       "images": [
         "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/036596c5-5ca4-11f0-adc6-5ea86d750972.jpg?v=1752052006",
@@ -2128,7 +2394,7 @@
       "materials": [
         "TPR / PVC"
       ],
-      "sizes_available": "EU 37",
+      "sizes_available": "EU 38",
       "price_idr": "Rp 179.900",
       "metrics": {
         "article_count": 0,
@@ -2145,7 +2411,7 @@
       "official_url": "https://shopatblow.com/products/blow-maven-crossover-ballerinas-flats-shoes-blwf-0025",
       "sources": [
         {
-          "title": "Blow Maven Ballet Flats Shoes BLWF 0025",
+          "title": "Blow Maven Ballet Flats BLWF 0025",
           "publisher": "shopatblow.com",
           "url": "https://shopatblow.com/products/blow-maven-crossover-ballerinas-flats-shoes-blwf-0025",
           "published_at": null,
@@ -2153,7 +2419,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-23T00:13:26Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2165,7 +2431,7 @@
       ]
     },
     {
-      "id": "shop-at-blow-blow-nora-sandal-wanita-yxbl-0006-2026",
+      "id": "shop-at-blow-blow-nora-sandals-yxbl-0006-2026",
       "brand_id": "shop-at-blow",
       "brand_name": "Shop at Blow",
       "brand_rank": 46,
@@ -2173,7 +2439,7 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sandal",
-      "model_name": "BLOW Nora Sandal Wanita YXBL 0006",
+      "model_name": "BLOW Nora Sandals YXBL 0006",
       "headline": "BLOW Nora",
       "tag": "RELEASED",
       "rules": 2,
@@ -2185,8 +2451,8 @@
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "YXBL 0006 NORA SANDAL WANITA Details Color Family : Black, White Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole : Rubber ",
+      "discovered_at": "2026-12-25",
+      "summary": "YXBL 0006 NORA SANDALS Details Color Family : Black, White Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole : Rubber Size &",
       "images": [
         "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06982.jpg?v=1797583976",
         "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06995.jpg?v=1797584097",
@@ -2212,7 +2478,7 @@
       "official_url": "https://shopatblow.com/products/blow-nora-sandal-wanita-yxbl-0006",
       "sources": [
         {
-          "title": "Blow Nora Sandal Wanita YXBL 0006",
+          "title": "Blow Nora Sandals YXBL 0006",
           "publisher": "shopatblow.com",
           "url": "https://shopatblow.com/products/blow-nora-sandal-wanita-yxbl-0006",
           "published_at": "2026-12-18",
@@ -2220,7 +2486,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2230,127 +2496,6 @@
           369000
         ]
       ]
-    },
-    {
-      "id": "ortuseight-hyperblast-2026",
-      "brand_id": "ortuseight",
-      "brand_name": "Ortuseight",
-      "brand_rank": 7,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Ortuseight Hyperblast",
-      "headline": "Ortuseight Hyperblast",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-02",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-11-02",
-      "discovered_at": "2026-12-24",
-      "summary": "Pilih sepatu lari lokal Ortuseight Hyperblast 3.0 (Rp749rb) yang responsif dan berteknologi lengkap, atau Specs Airglide (Rp359rb) yang lebih ekonomis sesuai kebutuhan.",
-      "images": [
-        "https://media.suara.com/pictures/1200x675/2026/11/02/17589-sepatu-lari-ortuseight-vs-specs.webp",
-        "https://media.suara.com/pictures/653x366/2026/09/30/48241-ortuseight-hyperblast-30.jpg",
-        "https://media.suara.com/pictures/653x366/2026/06/30/22908-specs-airglide.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 749.000",
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 12.5,
-        "searchability_score": 73.3,
-        "hot_score": 28.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ortuseight.com",
-      "sources": [
-        {
-          "title": "Perbandingan Sepatu Lari Ortuseight Hyperblast vs Specs Airglide, Mana Lebih Nyaman untuk Jogging?",
-          "publisher": "Suara.com",
-          "url": "https://www.suara.com/lifestyle/2026/11/02/141319/perbandingan-sepatu-lari-ortuseight-hyperblast-vs-specs-airglide-mana-lebih-nyaman-untuk-jogging",
-          "published_at": "2026-11-02",
-          "kind": "news",
-          "tier": "trusted"
-        }
-      ],
-      "last_updated": "2026-12-24T13:07:07Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "ortuseight-hypersonic-2-1-pikachu-2026",
-      "brand_id": "ortuseight",
-      "brand_name": "Ortuseight",
-      "brand_rank": 7,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Ortuseight Hypersonic 2.1 Pikachu",
-      "headline": "Ortuseight Hypersonic 2.1 Pikachu",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-03",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-11-03",
-      "discovered_at": "2026-12-24",
-      "summary": "Ortuseight Hypersonic 2.1 Pikachu hadir dengan carbon plate dan desain khas Pokémon. Simak spesifikasi dan harganya.",
-      "images": [
-        "https://ceritapelari.com/wp-content/uploads/2026/11/Untitled-design-26.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Carbon Plate",
-        "Super Critical Foam / PEBA"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 12.5,
-        "searchability_score": 73.3,
-        "hot_score": 28.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ortuseight.com",
-      "sources": [
-        {
-          "title": "Ortuseight Hypersonic 2.1 Pikachu Hadir dengan Carbon Plate",
-          "publisher": "Cerita Pelari",
-          "url": "https://ceritapelari.com/ortuseight-hypersonic-2-1-pikachu-hadir-dengan-carbon-plate/",
-          "published_at": "2026-11-03",
-          "kind": "news",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-24T13:07:07Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
     },
     {
       "id": "adorable-projects-alvita-flat-shoes-black-2026",
@@ -2628,7 +2773,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2695,7 +2840,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2707,32 +2852,32 @@
       ]
     },
     {
-      "id": "fyc-ep-01-009-cincinnati-all-black-2026",
+      "id": "fyc-ep-06-001-berkeley-black-2026",
       "brand_id": "fyc-footwear",
       "brand_name": "FYC Footwear",
-      "brand_rank": 83,
+      "brand_rank": 64,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "FYC EP 01.009 Cincinnati All Black",
-      "headline": "FYC EP 01.009 Cincinnati",
+      "model_name": "FYC EP 06.001 Berkeley Black",
+      "headline": "FYC EP 06.001 Berkeley",
       "tag": "PROMO",
       "rules": 2,
       "promo_note": "Sale: Rp 255.000 (was Rp 575.000, −56%)",
       "promo_kind": "DISCOUNT",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
+      "release_date": "2026-12-22",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-10",
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-25",
       "summary": "Siap menjelajahi berbagai medan dengan kenyamanan dan perlindungan yang lebih optimal. Dirancang untuk menunjang aktivitas outdoor, hiking, trekking, hingga penggunaan sehari-hari, EquipPro memadukan desain fungsional, material berkualitas,",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/EP.01-009-allblack-cover.png?v=1797222170",
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/equipro-01-009-all-black-ep01-009-allblack-01.png?v=1796869179",
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/equipro-01-009-all-black-ep01-009-allblack-02.png?v=1796869179"
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/fyc-ep-06001-berkeley-black-ep06-001-black-03.jpg?v=1797906756",
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/fyc-ep-06001-berkeley-black-ep06-001-black-01.jpg?v=1797906755",
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/fyc-ep-06001-berkeley-black-ep06-001-black-02.jpg?v=1797906755"
       ],
       "materials": [
         "Engineered Mesh / Knit",
@@ -2752,63 +2897,63 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://fycfootwear.com/products/fyc-ep-01-009-cincinnati-all-black",
+      "official_url": "https://fycfootwear.com/products/fyc-ep-06-001-berkeley-black",
       "sources": [
         {
-          "title": "FYC - EP 01.009 Cincinnati All Black",
+          "title": "FYC - EP 06.001 Berkeley Black",
           "publisher": "fycfootwear.com",
-          "url": "https://fycfootwear.com/products/fyc-ep-01-009-cincinnati-all-black",
-          "published_at": "2026-12-10",
+          "url": "https://fycfootwear.com/products/fyc-ep-06-001-berkeley-black",
+          "published_at": "2026-12-22",
           "kind": "official",
           "tier": "normal"
         },
         {
-          "title": "FYC - EP 01.009 Cincinnati Black White",
+          "title": "FYC - EP 06.001 Berkeley Dark Blue",
           "publisher": "fycfootwear.com",
-          "url": "https://fycfootwear.com/products/fyc-ep-01-009-cincinnati-black-white",
-          "published_at": "2026-12-10",
+          "url": "https://fycfootwear.com/products/fyc-ep-06-001-berkeley-dark-blue",
+          "published_at": "2026-12-22",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-20T14:06:02Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-18",
+          "2026-12-22",
           255000
         ]
       ]
     },
     {
-      "id": "fyc-ep-02-011-seattle-all-black-2026",
+      "id": "fyc-ep-06-002-davis-black-2026",
       "brand_id": "fyc-footwear",
       "brand_name": "FYC Footwear",
-      "brand_rank": 83,
+      "brand_rank": 64,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "FYC EP 02.011 Seattle All Black",
-      "headline": "FYC EP 02.011 Seattle",
+      "model_name": "FYC EP 06.002 Davis Black",
+      "headline": "FYC EP 06.002 Davis",
       "tag": "PROMO",
       "rules": 2,
       "promo_note": "Sale: Rp 255.000 (was Rp 575.000, −56%)",
       "promo_kind": "DISCOUNT",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
+      "release_date": "2026-12-22",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-10",
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-25",
       "summary": "Siap menjelajahi berbagai medan dengan kenyamanan dan perlindungan yang lebih optimal. Dirancang untuk menunjang aktivitas outdoor, hiking, trekking, hingga penggunaan sehari-hari, EquipPro memadukan desain fungsional, material berkualitas,",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/EP.01-011-allblack-cover.png?v=1797222989",
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/equipro-02-011-all-black-ep02-011-allblack-01.png?v=1796869135",
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/equipro-02-011-all-black-ep02-011-allblack-02.png?v=1796869135"
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/fyc-ep-06001-davis-black-ep06-002-black-03.jpg?v=1797912662",
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/fyc-ep-06001-davis-black-ep06-002-black-01.jpg?v=1797912662",
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/fyc-ep-06001-davis-black-ep06-002-black-02.jpg?v=1797912662"
       ],
       "materials": [
         "Engineered Mesh / Knit",
@@ -2828,108 +2973,32 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://fycfootwear.com/products/fyc-ep-02-011-seattle-all-black",
+      "official_url": "https://fycfootwear.com/products/fyc-ep-06-002-davis-black",
       "sources": [
         {
-          "title": "FYC - EP 02.011 Seattle All Black",
+          "title": "FYC - EP 06.002 Davis Black",
           "publisher": "fycfootwear.com",
-          "url": "https://fycfootwear.com/products/fyc-ep-02-011-seattle-all-black",
-          "published_at": "2026-12-10",
+          "url": "https://fycfootwear.com/products/fyc-ep-06-002-davis-black",
+          "published_at": "2026-12-22",
           "kind": "official",
           "tier": "normal"
         },
         {
-          "title": "FYC - EP 02.011 Seattle Black White",
+          "title": "FYC - EP 06.002 Davis Dark Blue",
           "publisher": "fycfootwear.com",
-          "url": "https://fycfootwear.com/products/fyc-ep-02-011-seattle-black-white",
-          "published_at": "2026-12-10",
+          "url": "https://fycfootwear.com/products/fyc-ep-06-002-davis-dark-blue",
+          "published_at": "2026-12-22",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T03:50:58Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-18",
-          255000
-        ]
-      ]
-    },
-    {
-      "id": "fyc-ep-02-012-boston-black-white-2026",
-      "brand_id": "fyc-footwear",
-      "brand_name": "FYC Footwear",
-      "brand_rank": 83,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "FYC EP 02.012 Boston Black White",
-      "headline": "FYC EP 02.012 Boston",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 255.000 (was Rp 575.000, −56%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-10",
-      "discovered_at": "2026-12-10",
-      "summary": "Siap menjelajahi berbagai medan dengan kenyamanan dan perlindungan yang lebih optimal. Dirancang untuk menunjang aktivitas outdoor, hiking, trekking, hingga penggunaan sehari-hari, EquipPro memadukan desain fungsional, material berkualitas,",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/EP.01-012-blackwhite-cover.png?v=1797223341",
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/equipro-02-012-summit-ep02-012-blackwhite-01.png?v=1796869113",
-        "https://cdn.shopify.com/s/files/1/2790/7852/files/equipro-02-012-summit-ep02-012-blackwhite-02.png?v=1796869112"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 39 - 44",
-      "price_idr": "Rp 255.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://fycfootwear.com/products/fyc-ep-02-012-boston-black-white",
-      "sources": [
-        {
-          "title": "FYC - EP 02.012 Boston Black White",
-          "publisher": "fycfootwear.com",
-          "url": "https://fycfootwear.com/products/fyc-ep-02-012-boston-black-white",
-          "published_at": "2026-12-10",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "FYC - EP 02.012 Boston All Black",
-          "publisher": "fycfootwear.com",
-          "url": "https://fycfootwear.com/products/fyc-ep-02-012-boston-all-black",
-          "published_at": "2026-12-10",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-20T14:06:02Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
+          "2026-12-22",
           255000
         ]
       ]
@@ -2988,7 +3057,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3135,74 +3204,6 @@
       ]
     },
     {
-      "id": "league-mavrick-sky-w-moonbeam-chateu-gray-trail-running-shoe-women-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 18,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Outdoor & Mountain",
-      "model_name": "League Mavrick Sky W Moonbeam/Chateu Gray Trail Running Shoe Women",
-      "headline": "League Mavrick Sky W",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-23",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-23",
-      "discovered_at": "2026-12-23",
-      "summary": "League Maverick Sky Shoes Explore every step with the League Maverick Sky Shoes . Designed with a breathable Jacquard Mesh upper and comfortable cushioning technologies, Maverick Sky combines lightweight comfort with dependable traction. Fe",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mavrick-sky-w-moonbeamchateu-gray-sepatu-trail-running-wanita-mavrick-sky---r2012126225-1.jpg?v=1795770079",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mavrick-sky-w-moonbeamchateu-gray-sepatu-trail-running-wanita-mavrick-sky---r2012126225-2.jpg?v=1795770079",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-mavrick-sky-w-moonbeamchateu-gray-sepatu-trail-running-wanita-mavrick-sky---r2012126225-3.jpg?v=1795770079"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 37 - 41",
-      "price_idr": "Rp 849.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://league-world.com/products/league-mavrick-sky-w-moonbeam-chateu-gray-sepatu-trail-running-wanita",
-      "sources": [
-        {
-          "title": "Mavrick Sky W Moonbeam/Chateu Gray Trail Running Shoe Women",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-mavrick-sky-w-moonbeam-chateu-gray-sepatu-trail-running-wanita",
-          "published_at": "2026-12-23",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-24T13:07:07Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-23",
-          849000
-        ]
-      ]
-    },
-    {
       "id": "niluh-djelantik-arrah-20mm-flat-multicolor-forest-2026",
       "brand_id": "niluh-djelantik",
       "brand_name": "Niluh Djelantik",
@@ -3258,7 +3259,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3323,7 +3324,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3390,7 +3391,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3467,7 +3468,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3536,7 +3537,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3765,7 +3766,7 @@
       "photo_check": "shoe"
     },
     {
-      "id": "shop-at-blow-blow-vayra-heels-wanita-4cm-yxbl-0007-2026",
+      "id": "shop-at-blow-blow-vayra-heels-4-cm-yxbl-0007-2026",
       "brand_id": "shop-at-blow",
       "brand_name": "Shop at Blow",
       "brand_rank": 46,
@@ -3773,8 +3774,8 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "BLOW Vayra Heels Wanita 4cm YXBL 0007",
-      "headline": "BLOW Vayra Heels",
+      "model_name": "BLOW Vayra Heels 4 cm YXBL 0007",
+      "headline": "BLOW Vayra Heels 4 cm",
       "tag": "RELEASED",
       "rules": 2,
       "promo_note": null,
@@ -3785,8 +3786,8 @@
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "YXBL 0007 VAYRA HEELS WANITA Details Color Family : Black, Coffee Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole : Rubber",
+      "discovered_at": "2026-12-25",
+      "summary": "YXBL 0007 VAYRA HEELS Details Color Family : Black, Coffee Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole : Rubber Size &",
       "images": [
         "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06969.jpg?v=1797583125",
         "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06978.jpg?v=1797583185",
@@ -3812,7 +3813,7 @@
       "official_url": "https://shopatblow.com/products/blow-vayra-heels-wanita-4cm-yxbl-0007",
       "sources": [
         {
-          "title": "Blow Vayra Heels Wanita 4cm YXBL 0007",
+          "title": "Blow Vayra Heels 4 cm YXBL 0007",
           "publisher": "shopatblow.com",
           "url": "https://shopatblow.com/products/blow-vayra-heels-wanita-4cm-yxbl-0007",
           "published_at": "2026-12-18",
@@ -3820,7 +3821,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3955,7 +3956,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4030,7 +4031,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4097,40 +4098,39 @@
       "photo_check": "shoe"
     },
     {
-      "id": "league-fothra-m-green-pale-aqua-running-shoe-men-2026",
-      "brand_id": "league",
-      "brand_name": "League",
-      "brand_rank": 18,
-      "brand_city": "Tangerang",
+      "id": "fyc-ep-01-009-cincinnati-all-black-2026",
+      "brand_id": "fyc-footwear",
+      "brand_name": "FYC Footwear",
+      "brand_rank": 83,
+      "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "League Fothra M Green/Pale Aqua Running Shoe Men",
-      "headline": "League Fothra M",
-      "tag": "RELEASED",
+      "model_name": "FYC EP 01.009 Cincinnati All Black",
+      "headline": "FYC EP 01.009 Cincinnati",
+      "tag": "PROMO",
       "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": true,
+      "promo_note": "Sale: Rp 255.000 (was Rp 575.000, −56%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-25",
+      "release_date": "2026-12-10",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-11-27",
+      "sort_date": "2026-12-10",
       "discovered_at": "2026-12-10",
-      "summary": "League Fothra M Men’s Running Shoes Move with comfort and confidence in the League Fothra M Men’s Running Shoes. Designed for running and everyday activities, Fothra M features a breathable mesh and synthetic leather upper with ExoSkin rein",
+      "summary": "Siap menjelajahi berbagai medan dengan kenyamanan dan perlindungan yang lebih optimal. Dirancang untuk menunjang aktivitas outdoor, hiking, trekking, hingga penggunaan sehari-hari, EquipPro memadukan desain fungsional, material berkualitas,",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-1.jpg?v=1795772373",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-2.jpg?v=1795772372",
-        "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/league-fothra-m-greenpale-aqua-sepatu-running-pria-fothra-m---r1022526214-3.jpg?v=1795772373"
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/EP.01-009-allblack-cover.png?v=1797222170",
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/equipro-01-009-all-black-ep01-009-allblack-01.png?v=1796869179",
+        "https://cdn.shopify.com/s/files/1/2790/7852/files/equipro-01-009-all-black-ep01-009-allblack-02.png?v=1796869179"
       ],
       "materials": [
-        "Synthetic / Vegan Leather",
         "Engineered Mesh / Knit",
         "EVA / Phylon"
       ],
-      "sizes_available": "EU 39 - 46",
-      "price_idr": "Rp 699.000",
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 255.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -4143,33 +4143,33 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://league-world.com/products/league-fothra-m-green-pale-aqua-sepatu-running-pria",
+      "official_url": "https://fycfootwear.com/products/fyc-ep-01-009-cincinnati-all-black",
       "sources": [
         {
-          "title": "Fothra M Green/Pale Aqua Running Shoe Men",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-fothra-m-green-pale-aqua-sepatu-running-pria",
-          "published_at": "2026-11-27",
+          "title": "FYC - EP 01.009 Cincinnati All Black",
+          "publisher": "fycfootwear.com",
+          "url": "https://fycfootwear.com/products/fyc-ep-01-009-cincinnati-all-black",
+          "published_at": "2026-12-10",
           "kind": "official",
           "tier": "normal"
         },
         {
-          "title": "Fothra M Snow White/Black Running Shoes Men",
-          "publisher": "league-world.com",
-          "url": "https://league-world.com/products/league-fonhtra-m-snow-white-black-sepatu-running-pria",
-          "published_at": "2026-11-25",
+          "title": "FYC - EP 01.009 Cincinnati Black White",
+          "publisher": "fycfootwear.com",
+          "url": "https://fycfootwear.com/products/fyc-ep-01-009-cincinnati-black-white",
+          "published_at": "2026-12-10",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-20T14:06:02Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
           "2026-12-18",
-          699000
+          255000
         ]
       ]
     },
@@ -4292,7 +4292,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4425,7 +4425,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4562,7 +4562,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },

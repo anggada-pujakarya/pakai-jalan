@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-24T13:08:04Z",
+  "generated_at": "2026-12-25T13:14:20Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
@@ -64,7 +64,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -509,7 +509,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -585,7 +585,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -655,7 +655,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -724,7 +724,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -793,7 +793,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -864,7 +864,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -872,6 +872,224 @@
         [
           "2026-12-18",
           1155000
+        ]
+      ],
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-hagia-creamy-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Nokha Hagia Creamy",
+      "headline": "Nokha Hagia Creamy",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-25",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "Hagia Boots adalah boots yang didesain dengan performa yang ringan dan empuk dalam pilihan warna multitone. Hagia cocok untuk light hiking, urban travelling, rural travelling, dan beragam aktivitas outdoor lainnya Hagia Boots Materials Uppe",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/hagia-creamy/",
+      "sources": [
+        {
+          "title": "Hagia Creamy",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/hagia-creamy/",
+          "published_at": "2026-12-25",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Hagia Forest",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/hagia-forest/",
+          "published_at": "2026-12-25",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-25",
+          419000
+        ]
+      ],
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-hagia-sky-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Nokha Hagia Sky",
+      "headline": "Nokha Hagia Sky",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-25",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "Hagia Boots adalah boots yang didesain dengan performa yang ringan dan empuk dalam pilihan warna multitone. Hagia cocok untuk light hiking, urban travelling, rural travelling, dan beragam aktivitas outdoor lainnya Hagia Boots Materials Uppe",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-SKY-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-SKY-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-SKY-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/hagia-sky/",
+      "sources": [
+        {
+          "title": "Hagia Sky",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/hagia-sky/",
+          "published_at": "2026-12-25",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-25",
+          419000
+        ]
+      ],
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-hagi-smoke-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Nokha Hagi Smoke",
+      "headline": "Nokha Hagi",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-25",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "Hagia Boots adalah boots yang didesain dengan performa yang ringan dan empuk dalam pilihan warna multitone. Hagia cocok untuk light hiking, urban travelling, rural travelling, dan beragam aktivitas outdoor lainnya Hagia Boots Materials Uppe",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-SMOKE-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-SMOKE-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-SMOKE-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 419.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/hagi-smoke/",
+      "sources": [
+        {
+          "title": "Hagi Smoke",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/hagi-smoke/",
+          "published_at": "2026-12-25",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-25",
+          419000
         ]
       ],
       "other_score": 62.0
@@ -932,17 +1150,9 @@
           "published_at": "2026-12-21",
           "kind": "official",
           "tier": "normal"
-        },
-        {
-          "title": "Harlow Navy Men",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/harlow-navy-men/",
-          "published_at": "2026-12-21",
-          "kind": "official",
-          "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1017,212 +1227,6 @@
         }
       ],
       "last_updated": "2026-12-24T13:07:07Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          399000
-        ]
-      ],
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-meji-black-men-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Meji Black Men",
-      "headline": "Nokha Meji",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-17",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Kadang yang kita cari itu simpel: sepatu yang enteng, enak dipakai, tapi tetap punya gaya. NOKHA Meji tuh jawabannya. Masuk ke seri sepatu ringan NOKHA, Meji hadir dengan desain transparan yang beda dari yang lain—unik, tapi tetap clean dan",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/02/Meji_Black1-scaled.webp",
-        "https://nokha.co/wp-content/uploads/2026/02/Meji_Black2-scaled.webp",
-        "https://nokha.co/wp-content/uploads/2026/02/Meji_Black3-scaled.webp"
-      ],
-      "materials": [],
-      "sizes_available": "EU 39 - 45",
-      "price_idr": "Rp 419.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/meji-black-men/",
-      "sources": [
-        {
-          "title": "Meji Black Men",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/meji-black-men/",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T07:49:54Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          419000
-        ]
-      ],
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-yuki-ocean-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Yuki Ocean",
-      "headline": "Nokha Yuki Ocean",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-16",
-      "discovered_at": "2026-12-16",
-      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-OCEAN-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/yuki-ocean/",
-      "sources": [
-        {
-          "title": "Yuki Ocean",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/yuki-ocean/",
-          "published_at": "2026-12-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T05:51:29Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          399000
-        ]
-      ],
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-yuki-sky-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Yuki Sky",
-      "headline": "Nokha Yuki Sky",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-16",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-16",
-      "discovered_at": "2026-12-16",
-      "summary": "Yuki adalah sneakers bertali dengan medium heels. Bagian dalam sneakers ini empuk dan nyaman. Hadir dalam berbagai pilihan warna multitone, sneakers ini cocok untuk urban travelling, jalan-jalan, dan aktivitas santai lainnya. Material Yuki ",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/YUKI-SKY-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/yuki-sky/",
-      "sources": [
-        {
-          "title": "Yuki Sky",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/yuki-sky/",
-          "published_at": "2026-12-16",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T05:51:29Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1357,7 +1361,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1368,6 +1372,66 @@
         ]
       ],
       "other_score": 57.5
+    },
+    {
+      "id": "wander-etc-hiker-2026",
+      "brand_id": "wander-etc",
+      "brand_name": "WANDER .etc",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Outdoor & Mountain",
+      "model_name": "WANDER .etc Hiker",
+      "headline": "WANDER .etc Hiker",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-25",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "Sepatu berwarna cokelat ini akan rilis eksklusif di dua gerai di Tokyo pada 25 Desember.",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fid.hypebeast.com%2Ffiles%2F2026%2F12%2Fmountain-research-wander-etc-wannabe-hiker-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fmountain-research-wander-etc-wannabe-hiker-01.jpg?q=90&w=800&cbr=1&fit=max",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fmountain-research-wander-etc-wannabe-hiker-02.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "materials": [],
+      "sizes_available": "EU 40 - 45",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 42.5,
+        "searchability_score": 13.3,
+        "hot_score": 34.8,
+        "article_count_score": 4.4,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": false,
+        "mentions_7d": 1,
+        "mentions_30d": 1
+      },
+      "official_url": "https://www.wander-etc.com",
+      "sources": [
+        {
+          "title": "Mountain Research dan wander .etc Luncurkan Sepatu “Wannabe Hiker”",
+          "publisher": "Hypebeast",
+          "url": "https://hypebeast.com/id/2026/12/mountain-research-wander-etc-wannabe-hiker-shoes-brown-mtr4536-release",
+          "published_at": "2026-12-25",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "SINGLE_SOURCE",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "other_score": 56.65
     },
     {
       "id": "wander-etc-the-wndwn-cornstalk-gum-2026",
@@ -1709,7 +1773,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1752,7 +1816,7 @@
       "materials": [
         "Artisan Textiles / Beads"
       ],
-      "sizes_available": "EU 43 - 44",
+      "sizes_available": "EU 44",
       "price_idr": "Rp 1.599.900",
       "metrics": {
         "article_count": 0,
@@ -1777,7 +1841,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1852,7 +1916,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1867,146 +1931,140 @@
   ],
   "most_recent": [
     {
-      "id": "wander-etc-the-wndwn-cornstalk-gum-2026",
+      "id": "wander-etc-hiker-2026",
       "brand_id": "wander-etc",
       "brand_name": "WANDER .etc",
       "brand_rank": "Other Local",
       "brand_city": "Jakarta",
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "WANDER .etc The WNDWN - Cornstalk / Gum",
-      "headline": "WANDER .etc The WNDWN",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 2.392.290 → Rp 2.658.100",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-22",
-      "discovered_at": "2026-12-22",
-      "summary": "• Easy Mules • Genuine calf suede leather • Phylon and Gum Outsole • Nylex Insole • Sole thickness : 4cm• Gender : Unisex Sizing Notes : We recommend choosing your shoe size based on the centimeter measurement. If you have wider feet, you m",
-      "images": [
-        "https://wander-etc.com/cdn/shop/files/1_ecb3be30-fa18-4482-9ca1-7801a97700cd.jpg?v=1768019175"
-      ],
-      "materials": [
-        "Suede / Nubuck",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 2.658.100",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 0.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
-      "sources": [
-        {
-          "title": "The WNDWN - Cornstalk / Gum",
-          "publisher": "wander-etc.com",
-          "url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-24T02:51:19Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-19",
-          2392290
-        ],
-        [
-          "2026-12-20",
-          2658100
-        ]
-      ],
-      "other_score": 50.0
-    },
-    {
-      "id": "nokha-kody-full-black-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Sneakers & Running",
-      "model_name": "Nokha Kody Full Black",
-      "headline": "Nokha Kody",
+      "category": "Outdoor & Mountain",
+      "model_name": "WANDER .etc Hiker",
+      "headline": "WANDER .etc Hiker",
       "tag": "RELEASED",
       "rules": 2,
       "promo_note": null,
       "promo_kind": null,
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-21",
-      "release_source": "official_store",
+      "release_date": "2026-12-25",
+      "release_source": "first_coverage",
       "rumor_date": null,
-      "sort_date": "2026-12-21",
-      "discovered_at": "2026-12-21",
-      "summary": "Boots yang ribet? Nggak di NOKHA Kody. Ini bukan sekadar sepatu biasa—ini boots yang siap buat semua petualanganmu. Mau jalan santai, eksplorasi kota, atau sekadar nongkrong, Kody bikin kamu tampil effortless tapi tetap standout. ✔ Gaya Mak",
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "Sepatu berwarna cokelat ini akan rilis eksklusif di dua gerai di Tokyo pada 25 Desember.",
       "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/KODY-FULL-BLACK-W-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/KODY-L-BLUE-1.webp"
+        "https://image-cdn.hypb.st/https%3A%2F%2Fid.hypebeast.com%2Ffiles%2F2026%2F12%2Fmountain-research-wander-etc-wannabe-hiker-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fmountain-research-wander-etc-wannabe-hiker-01.jpg?q=90&w=800&cbr=1&fit=max",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fmountain-research-wander-etc-wannabe-hiker-02.jpg?q=90&w=800&cbr=1&fit=max"
       ],
       "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 377.100",
+      "sizes_available": "EU 40 - 45",
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 42.5,
+        "searchability_score": 13.3,
+        "hot_score": 34.8,
+        "article_count_score": 4.4,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": false,
+        "mentions_7d": 1,
+        "mentions_30d": 1
+      },
+      "official_url": "https://www.wander-etc.com",
+      "sources": [
+        {
+          "title": "Mountain Research dan wander .etc Luncurkan Sepatu “Wannabe Hiker”",
+          "publisher": "Hypebeast",
+          "url": "https://hypebeast.com/id/2026/12/mountain-research-wander-etc-wannabe-hiker-shoes-brown-mtr4536-release",
+          "published_at": "2026-12-25",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2026-12-25T13:08:46Z",
+      "confidence": "SINGLE_SOURCE",
+      "sizes_source": "official",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "nokha-hagia-creamy-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Nokha Hagia Creamy",
+      "headline": "Nokha Hagia Creamy",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-25",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-25",
+      "discovered_at": "2026-12-25",
+      "summary": "Hagia Boots adalah boots yang didesain dengan performa yang ringan dan empuk dalam pilihan warna multitone. Hagia cocok untuk light hiking, urban travelling, rural travelling, dan beragam aktivitas outdoor lainnya Hagia Boots Materials Uppe",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 419.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
         "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
         "article_count_score": 0.0,
         "recency_factor": 1.0,
         "brand_site_confirmed": true,
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://nokha.co/product/kody-full-black/",
+      "official_url": "https://nokha.co/product/hagia-creamy/",
       "sources": [
         {
-          "title": "Kody Full Black",
+          "title": "Hagia Creamy",
           "publisher": "nokha.co",
-          "url": "https://nokha.co/product/kody-full-black/",
-          "published_at": "2026-12-21",
+          "url": "https://nokha.co/product/hagia-creamy/",
+          "published_at": "2026-12-25",
           "kind": "official",
           "tier": "normal"
         },
         {
-          "title": "Kody L Blue",
+          "title": "Hagia Forest",
           "publisher": "nokha.co",
-          "url": "https://nokha.co/product/kody-l-blue/",
-          "published_at": "2026-12-21",
+          "url": "https://nokha.co/product/hagia-forest/",
+          "published_at": "2026-12-25",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-21T11:34:49Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
+      "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-21",
-          377100
+          "2026-12-25",
+          419000
         ]
-      ],
-      "other_score": 72.5
+      ]
     },
     {
       "id": "cekhas-baila-olive-denim-print-tabi-mary-jane-flatshoes-2026",
@@ -2072,7 +2130,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2142,7 +2200,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2212,7 +2270,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2281,7 +2339,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2350,7 +2408,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2421,7 +2479,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T13:07:07Z",
+      "last_updated": "2026-12-25T13:08:46Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
