@@ -1,81 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-26T04:14:31Z",
-  "count": 72,
+  "generated_at": "2026-12-26T12:22:21Z",
+  "count": 71,
   "items": [
-    {
-      "id": "swallow-haraku-ramen-2026",
-      "brand_id": "swallow",
-      "brand_name": "Swallow",
-      "brand_rank": 15,
-      "brand_city": "Medan",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "Swallow Haraku Ramen",
-      "headline": "Swallow Haraku Ramen",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-26",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-26",
-      "summary": "Haraku Ramen dan Swallow merilis dua desain sandal kolaborasi mulai November 2026 di gerai dan e-commerce. Cek ukuran, sayembara Threads, serta promo tebus murah menu RAH",
-      "images": [
-        "https://thumb.viva.id/vivabandung/665x374/2026/12/12/6b1caaffe2e48-sandal-kolaborasi-haraku-ramen-x-swallow_bandung.jpg",
-        "https://thumb.viva.id/vivabandung/375x211/2026/12/12/6b1caaffe2e48-sandal-kolaborasi-haraku-ramen-x-swallow_bandung.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 49.000",
-      "metrics": {
-        "article_count": 3,
-        "unique_publishers": 3,
-        "share_of_voice_score": 37.5,
-        "searchability_score": 64.0,
-        "hot_score": 52.2,
-        "article_count_score": 13.1,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 3
-      },
-      "official_url": "https://www.swallowfootwear.com",
-      "sources": [
-        {
-          "title": "Dipilih dari 50 Ilustrator di Threads, Ini Sandal Haraku Ramen x Swallow",
-          "publisher": "VIVA Bandung",
-          "url": "https://bandung.viva.co.id/lifestyle/60193-dipilih-dari-50-ilustrator-di-threads-ini-sandal-haraku-ramen-x-swallow",
-          "published_at": "2026-12-12",
-          "kind": "news",
-          "tier": "normal"
-        },
-        {
-          "title": "Haraku Ramen x Swallow Kolaborasi, Luncurkan Sandal Jepit dengan Desain Karakter Lucu",
-          "publisher": "Radar Bandung",
-          "url": "https://www.radarbandung.id/2026/12/12/haraku-ramen-x-swallow-kolaborasi-luncurkan-sandal-jepit-dengan-desain-karakter-lucu/",
-          "published_at": "2026-12-12",
-          "kind": "news",
-          "tier": "normal"
-        },
-        {
-          "title": "Haraku Ramen & Swallow Kolaborasi Rilis Sandal Gemas, Cuma Rp49 Ribu!",
-          "publisher": "Popbela.com",
-          "url": "https://www.popbela.com/lifestyle/news/haraku-ramen-x-swallow-rilis-sandal-gemas-cuma-rp49-ribu-00-z7cqb-7txw80",
-          "published_at": "2026-11-26",
-          "kind": "news",
-          "tier": "trusted"
-        }
-      ],
-      "last_updated": "2026-12-26T04:13:24Z",
-      "confidence": "REPORTED",
-      "photo_check": "shoe"
-    },
     {
       "id": "aza-dbl-play-box-one-basketball-shoes-black-2026",
       "brand_id": "aza-wear",
@@ -133,7 +60,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -563,7 +490,7 @@
       "id": "portee-goods-derby-boots-leather-2026",
       "brand_id": "portee-goods",
       "brand_name": "Portee Goods",
-      "brand_rank": 52,
+      "brand_rank": 53,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -589,8 +516,7 @@
       ],
       "materials": [
         "Full-Grain Leather",
-        "TPR / PVC",
-        "Synthetic / Vegan Leather"
+        "TPR / PVC"
       ],
       "sizes_available": null,
       "price_idr": "Rp 651.569",
@@ -615,17 +541,9 @@
           "published_at": null,
           "kind": "official",
           "tier": "normal"
-        },
-        {
-          "title": "Original Derby Boots",
-          "publisher": "porteegoods.com",
-          "url": "https://www.porteegoods.com/products/734404/original-derby-boots",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-24T02:51:19Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -849,6 +767,127 @@
       ]
     },
     {
+      "id": "ortuseight-hyperblast-2026",
+      "brand_id": "ortuseight",
+      "brand_name": "Ortuseight",
+      "brand_rank": 7,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Ortuseight Hyperblast",
+      "headline": "Ortuseight Hyperblast",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-02",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-11-02",
+      "discovered_at": "2026-12-24",
+      "summary": "Pilih sepatu lari lokal Ortuseight Hyperblast 3.0 (Rp749rb) yang responsif dan berteknologi lengkap, atau Specs Airglide (Rp359rb) yang lebih ekonomis sesuai kebutuhan.",
+      "images": [
+        "https://media.suara.com/pictures/1200x675/2026/11/02/17589-sepatu-lari-ortuseight-vs-specs.webp",
+        "https://media.suara.com/pictures/653x366/2026/09/30/48241-ortuseight-hyperblast-30.jpg",
+        "https://media.suara.com/pictures/653x366/2026/06/30/22908-specs-airglide.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 749.000",
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 22.5,
+        "searchability_score": 73.3,
+        "hot_score": 31.8,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ortuseight.com",
+      "sources": [
+        {
+          "title": "Perbandingan Sepatu Lari Ortuseight Hyperblast vs Specs Airglide, Mana Lebih Nyaman untuk Jogging?",
+          "publisher": "Suara.com",
+          "url": "https://www.suara.com/lifestyle/2026/11/02/141319/perbandingan-sepatu-lari-ortuseight-hyperblast-vs-specs-airglide-mana-lebih-nyaman-untuk-jogging",
+          "published_at": "2026-11-02",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2026-12-26T12:21:08Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "ortuseight-hypersonic-2-1-pikachu-2026",
+      "brand_id": "ortuseight",
+      "brand_name": "Ortuseight",
+      "brand_rank": 7,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Ortuseight Hypersonic 2.1 Pikachu",
+      "headline": "Ortuseight Hypersonic 2.1 Pikachu",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-03",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-11-03",
+      "discovered_at": "2026-12-26",
+      "summary": "Ortuseight Hypersonic 2.1 Pikachu hadir dengan carbon plate dan desain khas Pokémon. Simak spesifikasi dan harganya.",
+      "images": [
+        "https://ceritapelari.com/wp-content/uploads/2026/11/Untitled-design-26.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Carbon Plate",
+        "Super Critical Foam / PEBA"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 22.5,
+        "searchability_score": 73.3,
+        "hot_score": 31.8,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ortuseight.com",
+      "sources": [
+        {
+          "title": "Ortuseight Hypersonic 2.1 Pikachu Hadir dengan Carbon Plate",
+          "publisher": "Cerita Pelari",
+          "url": "https://ceritapelari.com/ortuseight-hypersonic-2-1-pikachu-hadir-dengan-carbon-plate/",
+          "published_at": "2026-11-03",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-26T12:21:08Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
       "id": "910-haze-fluterra-feme-putih-merah-muda-navy-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
@@ -912,7 +951,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -985,7 +1024,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1062,7 +1101,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1137,7 +1176,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1198,7 +1237,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1267,7 +1306,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1402,7 +1441,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1524,7 +1563,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1592,7 +1631,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1871,7 +1910,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1947,7 +1986,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2087,7 +2126,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2165,7 +2204,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2241,7 +2280,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2376,7 +2415,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2459,6 +2498,78 @@
       ]
     },
     {
+      "id": "sepatu-johnson-johnson-diva-denim-blue-2026",
+      "brand_id": "sepatu-johnson",
+      "brand_name": "Johnson",
+      "brand_rank": 61,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Johnson - DIVA DENIM BLUE",
+      "headline": "Johnson Diva Denim",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price dropped: Rp 299.000 → Rp 150.000 (−50%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-26",
+      "discovered_at": "2026-12-26",
+      "summary": "SEPATU SNEAKERS WANITA - DIVA DENIM BLUE | Brand : Johnson Artikel : Diva Color : Denim Blue Size : 36 - 41 Material Upper : Washed Denim Lining : busa lapis jersey Outsole : TPR Insole : Johnson Comfort Foam SIZE CHART (UKURAN INSOLE) 36 :",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98u-lymh7q3j6ori68_1758767417842.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r990-lymh7q3j6orfc8_1758767418028.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98z-lymh7q3t6ab140_1758767418192.jpeg"
+      ],
+      "materials": [
+        "TPR / PVC",
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 150.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.johnson.id/products/774091/sepatu-sneakers-wanita-__-diva-denim-blue",
+      "sources": [
+        {
+          "title": "SEPATU SNEAKERS WANITA - DIVA DENIM BLUE",
+          "publisher": "johnson.id",
+          "url": "https://www.johnson.id/products/774091/sepatu-sneakers-wanita-__-diva-denim-blue",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-26T12:21:08Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-21",
+          299000
+        ],
+        [
+          "2026-12-26",
+          150000
+        ]
+      ]
+    },
+    {
       "id": "sepatu-johnson-johnson-gamma-lowcut-lc-2026",
       "brand_id": "sepatu-johnson",
       "brand_name": "Johnson",
@@ -2530,77 +2641,6 @@
       ]
     },
     {
-      "id": "sepatu-johnson-johnson-kulit-pria-johnson-solitaire-f02-black-2026",
-      "brand_id": "sepatu-johnson",
-      "brand_name": "Johnson",
-      "brand_rank": 61,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Johnson Kulit Pria Johnson SOLITAIRE - F02 BLACK",
-      "headline": "Johnson Kulit",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price dropped: Rp 399.000 → Rp 299.000 (−25%)",
-      "promo_kind": "PRICE_DROP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-26",
-      "discovered_at": "2026-12-26",
-      "summary": "Sepatu Kulit Pria Johnson SOLITAIRE - F02 BLACK | Brand : Johnson Artikel : Solitaire F01 Warna : Black Size : 39 - 44 Harga : 749.000 Material Upper : Genuine Leather Sole : Johnson SIgnature Sole Size Chart 39 : 27 cm 40 : 28 cm 41 : 28,5",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7ras9-m322im2d0zv527_1758767426685.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7rasb-m322im2cy6q978_1758767426864.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7rasf-m322im2czlape2_1758767427026.jpeg"
-      ],
-      "materials": [
-        "Full-Grain Leather"
-      ],
-      "sizes_available": "EU 39 - 44",
-      "price_idr": "Rp 299.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.johnson.id/products/774126/sepatu-kulit-pria-johnson-solitaire-__-f02-black",
-      "sources": [
-        {
-          "title": "Sepatu Kulit Pria Johnson SOLITAIRE - F02 BLACK",
-          "publisher": "johnson.id",
-          "url": "https://www.johnson.id/products/774126/sepatu-kulit-pria-johnson-solitaire-__-f02-black",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-25T23:44:04Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-24",
-          399000
-        ],
-        [
-          "2026-12-26",
-          299000
-        ]
-      ]
-    },
-    {
       "id": "shop-at-blow-blow-maven-ballet-flats-blwf-0025-2026",
       "brand_id": "shop-at-blow",
       "brand_name": "Shop at Blow",
@@ -2656,7 +2696,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2723,7 +2763,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2733,127 +2773,6 @@
           369000
         ]
       ]
-    },
-    {
-      "id": "ortuseight-hyperblast-2026",
-      "brand_id": "ortuseight",
-      "brand_name": "Ortuseight",
-      "brand_rank": 7,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Ortuseight Hyperblast",
-      "headline": "Ortuseight Hyperblast",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-02",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-11-02",
-      "discovered_at": "2026-12-24",
-      "summary": "Pilih sepatu lari lokal Ortuseight Hyperblast 3.0 (Rp749rb) yang responsif dan berteknologi lengkap, atau Specs Airglide (Rp359rb) yang lebih ekonomis sesuai kebutuhan.",
-      "images": [
-        "https://media.suara.com/pictures/1200x675/2026/11/02/17589-sepatu-lari-ortuseight-vs-specs.webp",
-        "https://media.suara.com/pictures/653x366/2026/09/30/48241-ortuseight-hyperblast-30.jpg",
-        "https://media.suara.com/pictures/653x366/2026/06/30/22908-specs-airglide.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 749.000",
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 12.5,
-        "searchability_score": 73.3,
-        "hot_score": 28.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ortuseight.com",
-      "sources": [
-        {
-          "title": "Perbandingan Sepatu Lari Ortuseight Hyperblast vs Specs Airglide, Mana Lebih Nyaman untuk Jogging?",
-          "publisher": "Suara.com",
-          "url": "https://www.suara.com/lifestyle/2026/11/02/141319/perbandingan-sepatu-lari-ortuseight-hyperblast-vs-specs-airglide-mana-lebih-nyaman-untuk-jogging",
-          "published_at": "2026-11-02",
-          "kind": "news",
-          "tier": "trusted"
-        }
-      ],
-      "last_updated": "2026-12-26T04:13:24Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "ortuseight-hypersonic-2-1-pikachu-2026",
-      "brand_id": "ortuseight",
-      "brand_name": "Ortuseight",
-      "brand_rank": 7,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Ortuseight Hypersonic 2.1 Pikachu",
-      "headline": "Ortuseight Hypersonic 2.1 Pikachu",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-03",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-11-03",
-      "discovered_at": "2026-12-26",
-      "summary": "Ortuseight Hypersonic 2.1 Pikachu hadir dengan carbon plate dan desain khas Pokémon. Simak spesifikasi dan harganya.",
-      "images": [
-        "https://ceritapelari.com/wp-content/uploads/2026/11/Untitled-design-26.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Carbon Plate",
-        "Super Critical Foam / PEBA"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 12.5,
-        "searchability_score": 73.3,
-        "hot_score": 28.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ortuseight.com",
-      "sources": [
-        {
-          "title": "Ortuseight Hypersonic 2.1 Pikachu Hadir dengan Carbon Plate",
-          "publisher": "Cerita Pelari",
-          "url": "https://ceritapelari.com/ortuseight-hypersonic-2-1-pikachu-hadir-dengan-carbon-plate/",
-          "published_at": "2026-11-03",
-          "kind": "news",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-26T04:13:24Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
     },
     {
       "id": "adorable-projects-alvita-flat-shoes-black-2026",
@@ -2987,7 +2906,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3064,7 +2983,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3131,7 +3050,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3198,7 +3117,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3274,7 +3193,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3350,7 +3269,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3415,7 +3334,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3497,7 +3416,7 @@
       "id": "kanky-paira-2026",
       "brand_id": "kanky",
       "brand_name": "Kanky",
-      "brand_rank": 17,
+      "brand_rank": 16,
       "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
@@ -3551,7 +3470,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-22T03:05:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -3617,7 +3536,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3682,7 +3601,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3749,7 +3668,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3826,7 +3745,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3895,7 +3814,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4029,7 +3948,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4164,7 +4083,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4229,7 +4148,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4291,7 +4210,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4641,7 +4560,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4703,7 +4622,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4774,7 +4693,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4849,7 +4768,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4911,7 +4830,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4973,7 +4892,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T04:13:24Z",
+      "last_updated": "2026-12-26T12:21:08Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
