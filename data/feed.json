@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-26T12:22:21Z",
+  "generated_at": "2026-12-26T18:40:47Z",
   "count": 71,
   "items": [
     {
@@ -60,7 +60,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -145,6 +145,75 @@
       ]
     },
     {
+      "id": "ballerbro-bb-speed-up-2026",
+      "brand_id": "ballerbro",
+      "brand_name": "Ballerbro",
+      "brand_rank": 33,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Basketball",
+      "model_name": "Ballerbro BB Speed Up",
+      "headline": "Ballerbro BB Speed Up",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 439.000 → Rp 555.000",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-27",
+      "discovered_at": "2026-12-27",
+      "summary": "Sepatu Basket BALLERBRO BB Speed Up | READY STOCK! SEPATU BASKET TERKEREN BALLERBRO HARGA 510K-575K!Perkenalkan, Ballerbro BB SPEED UP! Seri terbaru dari Ballerbro yang memberikan DESAIN yang FRESH & COLORFUL sesuai request para supporter B",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/purple_splash_1_1_1781839149286.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/pitch_black__1_1_1781839149320.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/yellow_burst_1_1_1781839149351.jpg"
+      ],
+      "materials": [],
+      "sizes_available": "EU 36 - 45",
+      "price_idr": "Rp 555.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ballerbro.com/products/892804/sepatu-basket-ballerbro-bb-speed-up",
+      "sources": [
+        {
+          "title": "Sepatu Basket BALLERBRO BB Speed Up",
+          "publisher": "ballerbro.com",
+          "url": "https://www.ballerbro.com/products/892804/sepatu-basket-ballerbro-bb-speed-up",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-26T18:39:51Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          439000
+        ],
+        [
+          "2026-12-22",
+          555000
+        ]
+      ]
+    },
+    {
       "id": "ballerbro-bb-strongz-2026",
       "brand_id": "ballerbro",
       "brand_name": "Ballerbro",
@@ -209,74 +278,6 @@
         ],
         [
           "2026-12-22",
-          555000
-        ]
-      ]
-    },
-    {
-      "id": "ballerbro-bb2-2026",
-      "brand_id": "ballerbro",
-      "brand_name": "Ballerbro",
-      "brand_rank": 45,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Basketball",
-      "model_name": "Ballerbro BB2",
-      "headline": "Ballerbro BB2",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 259.000 → Rp 555.000",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-21",
-      "discovered_at": "2026-12-21",
-      "summary": "Sepatu Basket BALLERBRO BB2 | READY STOCK!SEPATU BASKET BALLERBRO BB2!ORIGINAL TERMURAH SE INDONESIAWarna : Hitam, Putih, Merah, Ungu, Biru, Pink, HijauSize : 37 - 48Keunggulan :- Bahan Ringan dan outsole durable cocok untuk indoor maupun o",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/POSTER_BB2_PINK_1781774903044.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/BB2_UNGU_2_1781674558737.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/BB2_HITAM_2_1781674558798.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 555.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ballerbro.com/products/892001/sepatu-basket-ballerbro-bb2",
-      "sources": [
-        {
-          "title": "Sepatu Basket BALLERBRO BB2",
-          "publisher": "ballerbro.com",
-          "url": "https://www.ballerbro.com/products/892001/sepatu-basket-ballerbro-bb2",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-23T17:09:53Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          259000
-        ],
-        [
-          "2026-12-20",
           555000
         ]
       ]
@@ -823,7 +824,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -883,7 +884,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -951,7 +952,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1024,7 +1025,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1101,7 +1102,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1176,7 +1177,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1237,7 +1238,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1306,7 +1307,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1441,7 +1442,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -1563,7 +1564,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1631,7 +1632,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1910,7 +1911,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1986,7 +1987,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2126,7 +2127,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2204,7 +2205,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2280,7 +2281,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2415,7 +2416,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2696,7 +2697,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2763,7 +2764,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2771,73 +2772,6 @@
         [
           "2026-12-18",
           369000
-        ]
-      ]
-    },
-    {
-      "id": "adorable-projects-alvita-flat-shoes-black-2026",
-      "brand_id": "adorable-projects",
-      "brand_name": "Adorable Projects",
-      "brand_rank": 48,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Adorable Projects Alvita Flat Shoes Black",
-      "headline": "Adorable Projects Alvita",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-12",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-12",
-      "discovered_at": "2026-12-15",
-      "summary": "A refined fusion of modern minimalism and distinctive Japanese-inspired design. These split-toe flat shoes feature a breathable mesh upper , creating an airy, semi-sheer silhouette with a sophisticated contemporary touch. The signature tabi",
-      "images": [
-        "https://adorableprojects.store/wp-content/uploads/2026/12/alvita_flat_shoes_black_0006_layer_9-2.jpeg",
-        "https://adorableprojects.store/wp-content/uploads/2026/12/sg-11134201-8258j-mwmhaq0zdus02e-1.jpeg",
-        "https://adorableprojects.store/wp-content/uploads/2026/12/alvita_flat_shoes_black_0000_layer_15-1.jpeg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit"
-      ],
-      "sizes_available": "EU 35 - 45",
-      "price_idr": "Rp 359.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://adorableprojects.store/product/alvita-flat-shoes-black/",
-      "sources": [
-        {
-          "title": "Alvita Flat Shoes Black",
-          "publisher": "adorableprojects.store",
-          "url": "https://adorableprojects.store/product/alvita-flat-shoes-black/",
-          "published_at": "2026-12-12",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-17T02:39:08Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          359000
         ]
       ]
     },
@@ -2906,7 +2840,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2983,7 +2917,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3050,7 +2984,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3117,7 +3051,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3193,7 +3127,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3269,7 +3203,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3334,7 +3268,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3536,7 +3470,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3601,7 +3535,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3668,7 +3602,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3745,7 +3679,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3814,7 +3748,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3948,7 +3882,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4083,7 +4017,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4148,7 +4082,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4210,10 +4144,77 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
+    },
+    {
+      "id": "adorable-projects-alvita-flat-shoes-black-2026",
+      "brand_id": "adorable-projects",
+      "brand_name": "Adorable Projects",
+      "brand_rank": 48,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Adorable Projects Alvita Flat Shoes Black",
+      "headline": "Adorable Projects Alvita",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2026-12-15",
+      "summary": "A refined fusion of modern minimalism and distinctive Japanese-inspired design. These split-toe flat shoes feature a breathable mesh upper , creating an airy, semi-sheer silhouette with a sophisticated contemporary touch. The signature tabi",
+      "images": [
+        "https://adorableprojects.store/wp-content/uploads/2026/12/alvita_flat_shoes_black_0006_layer_9-2.jpeg",
+        "https://adorableprojects.store/wp-content/uploads/2026/12/sg-11134201-8258j-mwmhaq0zdus02e-1.jpeg",
+        "https://adorableprojects.store/wp-content/uploads/2026/12/alvita_flat_shoes_black_0000_layer_15-1.jpeg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit"
+      ],
+      "sizes_available": "EU 35 - 45",
+      "price_idr": "Rp 359.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://adorableprojects.store/product/alvita-flat-shoes-black/",
+      "sources": [
+        {
+          "title": "Alvita Flat Shoes Black",
+          "publisher": "adorableprojects.store",
+          "url": "https://adorableprojects.store/product/alvita-flat-shoes-black/",
+          "published_at": "2026-12-12",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-17T02:39:08Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          359000
+        ]
+      ]
     },
     {
       "id": "fyc-ep-01-009-cincinnati-all-black-2026",
@@ -4560,7 +4561,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4622,7 +4623,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4693,7 +4694,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4768,7 +4769,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4830,7 +4831,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4892,7 +4893,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-26T12:21:08Z",
+      "last_updated": "2026-12-26T18:39:51Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"

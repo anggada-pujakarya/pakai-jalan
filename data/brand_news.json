@@ -1,6 +1,48 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-26T12:22:21Z",
-  "events": [],
+  "generated_at": "2026-12-26T18:40:47Z",
+  "events": [
+    {
+      "id": "3924e0126199",
+      "kind": "event",
+      "brand_id": "league",
+      "brand_name": "League",
+      "is_top_100": true,
+      "type_code": "AMBASSADOR",
+      "type_label": "Brand ambassador",
+      "date_label": null,
+      "start": null,
+      "end": null,
+      "places": [],
+      "featured": [],
+      "partners": [],
+      "brands": [],
+      "deal": null,
+      "prices": [],
+      "images": [],
+      "sources": [
+        {
+          "title": "Ahok Jadi Brand Ambassador League, Akui Dulu Suka Beli Sepatu Merek Luar Negeri",
+          "publisher": "Wartakotalive.com",
+          "url": "https://wartakota.tribunnews.com/lifestyle/910004/ahok-jadi-brand-ambassador-league-akui-dulu-suka-beli-sepatu-merek-luar-negeri",
+          "published_at": "2026-12-12",
+          "tier": "normal",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "spotted": false,
+      "title": "League brand ambassador",
+      "bullets": [
+        "What: Brand ambassador",
+        "Coverage: 1 article (Wartakotalive.com)"
+      ],
+      "status": "REPORTED",
+      "sort_date": "2026-12-12",
+      "rules": 4,
+      "featured_links": []
+    }
+  ],
   "deals": []
 }
