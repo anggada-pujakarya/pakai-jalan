@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-26T18:40:47Z",
+  "generated_at": "2026-12-26T23:23:12Z",
   "events": [
     {
       "id": "3924e0126199",
@@ -13,13 +13,27 @@
       "date_label": null,
       "start": null,
       "end": null,
-      "places": [],
-      "featured": [],
+      "places": [
+        "Jakarta",
+        "Depok"
+      ],
+      "featured": [
+        "League Cikini Megastore",
+        "League Prajna Murdaya"
+      ],
       "partners": [],
       "brands": [],
       "deal": null,
-      "prices": [],
-      "images": [],
+      "prices": [
+        "Rp 649.000",
+        "Rp 949.000",
+        "Rp 800.000"
+      ],
+      "images": [
+        "https://images.genpi.co/resize/442x268-100/uploads/arsip/normal/2026/09/14/hasil-liga-inggris-malam-ini-antara-man-utd-vs-man-spgu.jpg",
+        "https://asset.tribunnews.com/jNrjkSMSHWuyfXvhI7yBSAPYgQI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/depok/foto/bank/originals/Ahok-jadi-brand-ambassador-League.jpg",
+        "https://asset-2.tribunnews.com/tribunnewswiki/foto/bank/images/Berihaticom-via-Tribun-Jatim.jpg"
+      ],
       "sources": [
         {
           "title": "Ahok Jadi Brand Ambassador League, Akui Dulu Suka Beli Sepatu Merek Luar Negeri",
@@ -28,20 +42,48 @@
           "published_at": "2026-12-12",
           "tier": "normal",
           "kind": "news"
+        },
+        {
+          "title": "Jadi Brand Ambassador League, Ahok Ajak Masyarakat Dukung Sepatu Lokal",
+          "publisher": "Tribunnewsdepok.com",
+          "url": "https://depok.tribunnews.com/news/54024/jadi-brand-ambassador-league-ahok-ajak-masyarakat-dukung-sepatu-lokal",
+          "published_at": "2026-12-12",
+          "tier": "normal",
+          "kind": "news"
+        },
+        {
+          "title": "League Perkenalkan Ahok Sebagai Brand Ambassador dan Luncurkan 3 Koleksi Baru",
+          "publisher": "JPNN.com",
+          "url": "https://www.jpnn.com/news/league-perkenalkan-ahok-sebagai-brand-ambassador-dan-luncurkan-3-koleksi-baru",
+          "published_at": "2026-12-13",
+          "tier": "trusted",
+          "kind": "news"
         }
       ],
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "spotted": false,
-      "title": "League brand ambassador",
+      "title": "League brand ambassador · Cikini Megastore",
       "bullets": [
         "What: Brand ambassador",
-        "Coverage: 1 article (Wartakotalive.com)"
+        "Where: Jakarta, Depok",
+        "Featured: League Cikini Megastore, League Prajna Murdaya",
+        "Price: Rp 649.000, Rp 949.000, Rp 800.000",
+        "Coverage: 3 articles (JPNN.com, Tribunnewsdepok.com, Wartakotalive.com)"
       ],
       "status": "REPORTED",
-      "sort_date": "2026-12-12",
+      "sort_date": "2026-12-13",
       "rules": 4,
-      "featured_links": []
+      "featured_links": [
+        {
+          "name": "League Cikini Megastore",
+          "item_id": null
+        },
+        {
+          "name": "League Prajna Murdaya",
+          "item_id": null
+        }
+      ]
     }
   ],
   "deals": []
