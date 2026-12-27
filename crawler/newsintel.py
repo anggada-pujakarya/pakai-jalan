@@ -150,7 +150,8 @@ BRAND_NEWS_RX = re.compile(
     r"\b(kolaborasi|berkolaborasi|collab\w*|ulang\s+tahun|anniversary|hut\s+ke|\d{1,3}\s+tahun\s+berkarya|"
     r"penghargaan|award|raih|ekspor|export|go\s+international|pasar\s+(?:global|internasional)|ekspansi|"
     r"buka\s+cabang|cabang\s+baru|gerai\s+baru|toko\s+baru|store\s+baru|flagship|grand\s+opening|"
-    r"brand\s+ambassador|duta\s+merek|rebranding|logo\s+baru|investasi|pendanaan|funding)\b", re.I)
+    r"brand\s+ambassador|ambassador|duta(?:\s+merek)?|ba|endorser|wajah\s+baru|bintang\s+iklan|didapuk|ditunjuk|"
+    r"digandeng|gandeng|rebranding|logo\s+baru|investasi|pendanaan|funding)\b", re.I)
 NEGATIVE_NEWS_RX = re.compile(
     r"\b(gugat\w*|sengketa|kasus|pailit|pkpu|polisi|tersangka|penipuan|palsu|kw|tiruan|bangkrut|phk|tutup\s+permanen)\b", re.I)
 
@@ -196,6 +197,53 @@ def sports_event(title: str, body: str) -> bool:
     lead = f"{title}. {(body or '')[:1500]}"
     return bool(SPORT_EVENT_RX.search(title) and SPORT_ROLE_RX.search(lead)) or bool(
         SPORT_EVENT_RX.search(lead) and SPORT_ROLE_RX.search(title))
+
+
+# ---- people news: a public figure becomes the face of a brand, wears it, praises it. Brand news, never a shoe.
+PEOPLE_NEWS_RX = re.compile(
+    r"\b(brand\s+ambassador|ambassador|duta(?:\s+merek)?|ba|endorser|endorse\w*|wajah\s+baru|bintang\s+iklan|"
+    r"representatif|perwakilan|didapuk|ditunjuk|digandeng|resmi\s+gandeng|jadi\s+(?:model|bintang|ikon|wajah))\b", re.I)
+# ...unless the headline is also about a shoe coming out ("Ahok rilis sepatu signature bersama League")
+RELEASE_VERB_RX = re.compile(
+    r"\b(rilis|merilis|luncurkan|meluncurkan|launch\w*|kolaborasi|berkolaborasi|collab\w*|signature|edisi\s+khusus|"
+    r"special\s+edition|colorway|model\s+baru|seri\s+baru|varian\s+baru|pre-?order)\b", re.I)
+PERSON_TITLE_RX = re.compile(
+    r"\b(mantan|gubernur|wakil|menteri|bupati|wali\s*kota|presiden|anggota|politisi|pejabat|tokoh|artis|aktor|aktris|"
+    r"penyanyi|musisi|rapper|komika|komedian|presenter|selebgram|selebriti|influencer|youtuber|atlet|pemain|pelari|"
+    r"pebasket|pesepak\s*bola|pebulutangkis|petinju|juara\s+dunia|ambassador|duta|sapaan\s+akrab|akrab\s+disapa|"
+    r"yang\s+akrab|sosok|beliau|istri|suami|mengaku|mengatakan|kata|ujar|ungkap|menurut)\b", re.I)
+PERSON_VERB_AFTER_RX = r"\s*,?\s+(?:jadi|resmi|didapuk|ditunjuk|mengaku|akui|bilang|kata|ungkap|dorong|ajak|pakai|kenakan|hadir|datang|bicara|beri|puji)\b"
+PRODUCT_BEFORE_RX = re.compile(r"\b(sepatu|sneakers?|seri|series|model|tipe|varian|edisi|koleksi|line|x)\s*$", re.I)
+
+
+def people_news(title: str) -> bool:
+    """A headline about a person and the brand (ambassador, endorser, face of…) — not a shoe coming out."""
+    return bool(PEOPLE_NEWS_RX.search(title or "")) and not RELEASE_VERB_RX.search(title or "")
+
+
+def model_is_person(model: str, brand_prefix: str, brand_names: tuple[str, ...], title: str, body: str) -> bool:
+    """'League Ahok' from 'Ahok Jadi Brand Ambassador League': the 'model' is a person in the story.
+    Person context (role words, quotes, 'X jadi …') around the name and never written as a product."""
+    core = (model or "").strip()
+    for n in sorted({brand_prefix, *brand_names}, key=len, reverse=True):
+        if n and core.lower().startswith(n.lower()):
+            core = core[len(n):].strip(" :-–")
+            break
+    if len(core) < 3:
+        return False
+    rx = re.compile(r"(?<![\w&])" + re.escape(core) + r"(?![\w&])", re.I)
+    text = f"{title}. {(body or '')[:2500]}"
+    brands = [b.lower() for b in (brand_prefix, *brand_names) if b]
+    person = product = 0
+    for m in rx.finditer(text):
+        before = text[max(0, m.start() - 24): m.start()]
+        if PRODUCT_BEFORE_RX.search(before) or any(before.lower().rstrip().endswith(b) for b in brands):
+            product += 1
+            continue
+        near = text[max(0, m.start() - 60): m.end() + 60]
+        if re.match(PERSON_VERB_AFTER_RX, text[m.end(): m.end() + 30], re.I) or PERSON_TITLE_RX.search(near):
+            person += 1
+    return person > 0 and product == 0
 
 
 def brand_news_type(title: str, body: str) -> tuple[str, str] | None:

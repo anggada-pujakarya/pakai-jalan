@@ -44,7 +44,8 @@ from discovered import DiscoveredBrands  # noqa: E402
 from ranking import BrandActivity, load_ranking  # noqa: E402
 from newsintel import (  # noqa: E402
     EventSighting, SourceTiers, brand_news_type, classify_article, domain, event_dates, event_type, featured_products,
-    festival_of, is_bundle_title, is_junk_model, locations, partners, promo_details, sports_event, sports_news,
+    festival_of, is_bundle_title, is_junk_model, locations, model_is_person, partners, people_news, promo_details,
+    sports_event, sports_news,
 )
 from pipeline import events as event_builder  # noqa: E402
 from vision import ShoeVision  # noqa: E402
@@ -388,6 +389,8 @@ class Crawler:
         title = s.get("title") or ""
         if s.get("kind") == "news" and sports_news(title) and not sports_event(title, ""):
             return True
+        if s.get("kind") == "news" and people_news(title):  # ambassador / public-figure story: Events, not a card
+            return True
         return bool(FOREIGN_SCRIPT_RX.search(f"{s.get('publisher') or ''} {title}")) or \
             self.tiers.tier(s.get("url") or s.get("publisher") or "") == "blocked"
 
@@ -584,6 +587,11 @@ class Crawler:
                                               known_models=list(aliases) + catalog_names[:200])
         if model and is_junk_model(model, prefix, tuple(names)):
             self.health.inc("news.junk_model")
+            model = None
+        # people, not shoes: "Ahok Jadi Brand Ambassador League" made a "League Ahok" release card.
+        # Ambassador / endorser / public-figure stories go to Events (Brand news) instead.
+        if model and (people_news(title) or model_is_person(model, prefix, tuple(names), title, body)):
+            self.health.inc("news.person_model")
             model = None
         images = list(getattr(art, "images", []) or []) if art is not None else []
         kind = classify_article(title, body, has_model=bool(model))

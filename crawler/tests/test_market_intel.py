@@ -347,3 +347,32 @@ def test_sports_and_old_cards_are_dropped():
          "sources": [{"kind": "official", "title": "Axis W", "url": "https://league-world.com/products/axis-w"}]},
     ]
     assert [i["id"] for i in c.sane_sources(items)] == ["c"]
+
+
+def test_people_news_is_not_a_release():
+    from newsintel import model_is_person, people_news
+    assert people_news("Ahok Jadi Brand Ambassador League, Akui Dulu Suka Beli Sepatu Merek Luar Negeri")
+    assert people_news("Jadi BA League, Ahok Dorong Penggunaan Sepatu Lokal")
+    assert not people_news("League x Ahok rilis sepatu signature edisi terbatas")
+    assert not people_news("League Legion 2 resmi rilis, sepatu lari harian")
+    body = "Basuki Tjahaja Purnama atau Ahok jadi brand ambassador League. Mantan Gubernur DKI Jakarta itu mengaku ..."
+    assert model_is_person("League Ahok", "League", ("League",), "Ahok Jadi Brand Ambassador League", body)
+    body2 = "League Legion hadir dengan midsole baru. Sepatu Legion dijual Rp 899.000, kata manajer League."
+    assert not model_is_person("League Legion", "League", ("League",), "League Legion resmi meluncur", body2)
+
+
+def test_ambassador_cards_are_dropped():
+    import main
+    from registry import Registry, BrandMatcher
+    from textmine import TextMiner
+    c = main.Crawler.__new__(main.Crawler)
+    c.registry = Registry(); c.matcher = BrandMatcher(c.registry); c.miner = TextMiner(c.registry.keywords)
+    c.tiers = main.SourceTiers(overrides={})
+    c._reject = lambda r: None
+    import datetime as dt
+    today = dt.date.today().isoformat()
+    news = lambda t: {"kind": "news", "title": t, "publisher": "Sonora.co.id", "url": "https://sonora.co.id/x", "published_at": today}
+    items = [{"id": "league-ahok-2026", "brand_id": "league", "official_url": "https://league-world.com",
+              "sources": [news("Ahok Jadi Brand Ambassador League, Akui Dulu Suka Beli Sepatu Merek Luar Negeri"),
+                          news("Jadi BA League, Ahok Dorong Penggunaan Sepatu Lokal")]}]
+    assert c.sane_sources(items) == []
