@@ -4,6 +4,80 @@
   "days": 90,
   "items": [
     {
+      "id": "kanky-plus-oswald-2026",
+      "brand_id": "kanky",
+      "brand_name": "Kanky",
+      "brand_rank": 16,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Kanky Plus - Oswald",
+      "headline": "Kanky Plus Oswald",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 418.800 → Rp 468.800",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-28",
+      "discovered_at": "2026-12-28",
+      "summary": "Kanky Plus - Oswald | Sepatu sneaker kasual ini dibuat dari 100% genuine leather (kulit asli) berkualitas tinggi yang menghadirkan kombinasi sempurna antara gaya, kenyamanan, dan daya tahan. Menggunakan teknik celup oil vegetable, kulit dip",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/OSWALD_WEB___All_Black_a_1788168606428.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/OSWALD_WEB___All_Black_b_1788168606514.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/OSWALD_WEB___All_Black_c_1788168606562.jpg"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "EVA / Phylon",
+        "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 468.800",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.kanky.com/products/860714/kanky-plus-__-oswald",
+      "sources": [
+        {
+          "title": "Kanky Plus - Oswald",
+          "publisher": "kanky.com",
+          "url": "https://www.kanky.com/products/860714/kanky-plus-__-oswald",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-28T01:56:31Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          418800
+        ],
+        [
+          "2026-12-23",
+          468800
+        ]
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    {
       "id": "ballerbro-bb-speed-up-2026",
       "brand_id": "ballerbro",
       "brand_name": "Ballerbro",
@@ -284,7 +358,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -581,7 +655,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -723,7 +797,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -793,7 +867,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -862,7 +936,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -941,7 +1015,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1013,7 +1087,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1085,7 +1159,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1153,7 +1227,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1288,7 +1362,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1430,7 +1504,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1937,7 +2011,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2006,7 +2080,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2048,7 +2122,7 @@
         "https://cdn.shopify.com/s/files/1/0670/0371/1670/files/03_3954d316-b4bf-445d-935c-84f7ccd8e4c5.jpg?v=1797920041"
       ],
       "materials": [],
-      "sizes_available": "EU 37 - 46",
+      "sizes_available": "EU 44 - 45",
       "price_idr": "Rp 799.900",
       "metrics": {
         "article_count": 0,
@@ -2081,7 +2155,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2158,7 +2232,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2222,7 +2296,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2301,7 +2375,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2369,7 +2443,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T03:54:58Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -2451,7 +2525,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2529,7 +2603,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2827,7 +2901,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2969,7 +3043,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3048,7 +3122,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3187,7 +3261,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3231,7 +3305,7 @@
       "materials": [
         "Super Critical Foam / PEBA"
       ],
-      "sizes_available": "EU 36 - 41",
+      "sizes_available": "EU 36",
       "price_idr": "Rp 579.900",
       "metrics": {
         "article_count": 0,
@@ -3264,7 +3338,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3308,7 +3382,7 @@
       "materials": [
         "Canvas"
       ],
-      "sizes_available": "EU 36",
+      "sizes_available": "EU 36 - 38",
       "price_idr": "Rp 99.000",
       "metrics": {
         "article_count": 0,
@@ -3333,7 +3407,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3471,7 +3545,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3540,7 +3614,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3611,7 +3685,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3749,7 +3823,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3818,7 +3892,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4168,7 +4242,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "first_seen": "2026-12-18",
@@ -4310,7 +4384,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4377,7 +4451,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4456,7 +4530,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5065,7 +5139,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5138,7 +5212,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5210,7 +5284,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5281,7 +5355,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5352,7 +5426,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5431,7 +5505,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5560,7 +5634,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5980,7 +6054,7 @@
       "materials": [
         "Super Critical Foam / PEBA"
       ],
-      "sizes_available": "EU 37 - 45",
+      "sizes_available": "EU 41 - 45",
       "price_idr": "Rp 599.900",
       "metrics": {
         "article_count": 0,
@@ -6005,7 +6079,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -6072,7 +6146,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -6140,7 +6214,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -6273,7 +6347,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -6398,7 +6472,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -6468,7 +6542,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -6545,7 +6619,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -6816,7 +6890,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "first_seen": "2026-12-18",
@@ -6879,7 +6953,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "first_seen": "2026-12-18",
@@ -6941,7 +7015,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe",
       "first_seen": "2026-12-24",
@@ -7004,7 +7078,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe",
       "first_seen": "2026-12-24",
@@ -7076,7 +7150,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-27T21:51:03Z",
+      "last_updated": "2026-12-28T01:56:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
