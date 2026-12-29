@@ -1,9 +1,19 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-28T20:36:49Z",
+  "generated_at": "2026-12-29T04:10:31Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "name": "Sejauh Mata Memandang",
+      "reason": "foreign origin signal",
+      "evidence": "Jakarta (ANTARA) - Aktris Yunita Siregar mengenakan koleksi dari dua jenama fesyen lokal bercorak Nusantara, yakni Sejauh Mata Memandang dan Pithecanthropus Bali, untuk menyaksikan dua hari konser grup asal Korea Selatan BTS bertajuk \"BTS World Tour 'ARIRANG'\" di Stadion Utama Ge",
+      "title": "Yunita Siregar kenakan jenama lokal untuk dua hari konser BTS Jakarta",
+      "publisher": "ANTARA News",
+      "url": "https://www.antaranews.com/berita/5940626/yunita-siregar-kenakan-jenama-lokal-untuk-dua-hari-konser-bts-jakarta",
+      "published_at": "2026-12-29",
+      "spotted_at": "2026-12-29"
+    },
     {
       "name": "Cerita Bersama",
       "reason": "ownership not stated explicitly",
