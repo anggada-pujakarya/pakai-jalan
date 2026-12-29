@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-29T04:10:31Z",
+  "generated_at": "2026-12-29T14:29:38Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
@@ -64,7 +64,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -509,7 +509,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -585,7 +585,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -655,7 +655,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -724,7 +724,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -793,7 +793,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -864,7 +864,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -872,6 +872,154 @@
         [
           "2026-12-18",
           1155000
+        ]
+      ],
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-esqui-black-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Nokha Esqui Black",
+      "headline": "Nokha Esqui",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-29",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "summary": "Esqui Boots adalah boots yang didesain dengan performa yang ringan dan empuk dalam pilihan warna netral. Esqui cocok untuk light hiking, travelling, city walks, dan beragam aktivitas outdoor lainnya Esqui Boots Materials Upper: Vegan Leathe",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/ESQUI-BLACK-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/ESQUI-BLACK-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/ESQUI-BLACK-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/esqui-black/",
+      "sources": [
+        {
+          "title": "Esqui Black",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/esqui-black/",
+          "published_at": "2026-12-29",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-29T14:28:00Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-29",
+          399000
+        ]
+      ],
+      "other_score": 62.0
+    },
+    {
+      "id": "nokha-lille-peach-2026",
+      "brand_id": "nokha",
+      "brand_name": "Nokha",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Sneakers & Running",
+      "model_name": "Nokha Lille Peach",
+      "headline": "Nokha Lille",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "On sale on the official store",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-29",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "summary": "Lille adalah slip ons dengan strap velcro yang mudah diatur dan sol bergrip yang anti slip. Didesain dengan bagian depan yang tertutup (closed toed shoes) dan bagian dalam yang empuk, Lille nyaman untuk daily wear dan urban travelling. Slip",
+      "images": [
+        "https://nokha.co/wp-content/uploads/2026/12/LILLE-PEACH-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/LILLE-PEACH-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/LILLE-PEACH-3.webp"
+      ],
+      "materials": [
+        "Synthetic / Vegan Leather",
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 36 - 41",
+      "price_idr": "Rp 399.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://nokha.co/product/lille-peach/",
+      "sources": [
+        {
+          "title": "Lille Peach",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/lille-peach/",
+          "published_at": "2026-12-29",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Lille Cool Grey",
+          "publisher": "nokha.co",
+          "url": "https://nokha.co/product/lille-cool-grey/",
+          "published_at": "2026-12-29",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-29T14:28:00Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-29",
+          399000
         ]
       ],
       "other_score": 62.0
@@ -1095,162 +1243,6 @@
       "other_score": 62.0
     },
     {
-      "id": "nokha-harper-cream-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Nokha Harper Cream",
-      "headline": "Nokha Harper",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-28",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-28",
-      "discovered_at": "2026-12-28",
-      "summary": "Harper adalah boots yang didesain dengan material canvas dan sol bergrip. Performanya ringan dan bagian dalamnya empuk. harper cocok untuk light hiking dan travelling ke negara dengan empat musim. Keterangan Material Harper Upper: Canvas Li",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/HARPER-CREAM-W-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/HARPER-CREAM-W-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/HARPER-CREAM-W-3.webp"
-      ],
-      "materials": [
-        "Canvas",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 399.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/harper-cream/",
-      "sources": [
-        {
-          "title": "Harper Cream",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/harper-cream/",
-          "published_at": "2026-12-28",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Harper Dark Green",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/harper-dark-green/",
-          "published_at": "2026-12-28",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-28T09:15:27Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-28",
-          399000
-        ]
-      ],
-      "other_score": 62.0
-    },
-    {
-      "id": "nokha-hagia-creamy-2026",
-      "brand_id": "nokha",
-      "brand_name": "Nokha",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Nokha Hagia Creamy",
-      "headline": "Nokha Hagia Creamy",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "On sale on the official store",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-25",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-25",
-      "discovered_at": "2026-12-25",
-      "summary": "Hagia Boots adalah boots yang didesain dengan performa yang ringan dan empuk dalam pilihan warna multitone. Hagia cocok untuk light hiking, urban travelling, rural travelling, dan beragam aktivitas outdoor lainnya Hagia Boots Materials Uppe",
-      "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/HAGIA-CREAMY-3.webp"
-      ],
-      "materials": [
-        "Synthetic / Vegan Leather",
-        "Engineered Mesh / Knit",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 419.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://nokha.co/product/hagia-creamy/",
-      "sources": [
-        {
-          "title": "Hagia Creamy",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/hagia-creamy/",
-          "published_at": "2026-12-25",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Hagia Forest",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/hagia-forest/",
-          "published_at": "2026-12-25",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-28T01:56:31Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-25",
-          419000
-        ]
-      ],
-      "other_score": 62.0
-    },
-    {
       "id": "shaddy-ivana-emerald-archive-2026",
       "brand_id": "shaddy",
       "brand_name": "Shaddy",
@@ -1373,7 +1365,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1439,11 +1431,81 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 56.65
+    },
+    {
+      "id": "wander-etc-the-wndwn-cornstalk-gum-2026",
+      "brand_id": "wander-etc",
+      "brand_name": "WANDER .etc",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "WANDER .etc The WNDWN - Cornstalk / Gum",
+      "headline": "WANDER .etc The WNDWN",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 2.392.290 → Rp 2.658.100",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
+      "summary": "• Easy Mules • Genuine calf suede leather • Phylon and Gum Outsole • Nylex Insole • Sole thickness : 4cm• Gender : Unisex Sizing Notes : We recommend choosing your shoe size based on the centimeter measurement. If you have wider feet, you m",
+      "images": [
+        "https://wander-etc.com/cdn/shop/files/1_ecb3be30-fa18-4482-9ca1-7801a97700cd.jpg?v=1768019175"
+      ],
+      "materials": [
+        "Suede / Nubuck",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 2.658.100",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 0.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
+      "sources": [
+        {
+          "title": "The WNDWN - Cornstalk / Gum",
+          "publisher": "wander-etc.com",
+          "url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-29T14:28:00Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-19",
+          2392290
+        ],
+        [
+          "2026-12-20",
+          2658100
+        ]
+      ],
+      "other_score": 50.0
     },
     {
       "id": "wander-etc-wander-fd-08-navy-2026",
@@ -1507,76 +1569,6 @@
         [
           "2026-12-27",
           1424050
-        ]
-      ],
-      "other_score": 50.0
-    },
-    {
-      "id": "wander-etc-the-wndwn-cornstalk-gum-2026",
-      "brand_id": "wander-etc",
-      "brand_name": "WANDER .etc",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "WANDER .etc The WNDWN - Cornstalk / Gum",
-      "headline": "WANDER .etc The WNDWN",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 2.392.290 → Rp 2.658.100",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-22",
-      "discovered_at": "2026-12-22",
-      "summary": "• Easy Mules • Genuine calf suede leather • Phylon and Gum Outsole • Nylex Insole • Sole thickness : 4cm• Gender : Unisex Sizing Notes : We recommend choosing your shoe size based on the centimeter measurement. If you have wider feet, you m",
-      "images": [
-        "https://wander-etc.com/cdn/shop/files/1_ecb3be30-fa18-4482-9ca1-7801a97700cd.jpg?v=1768019175"
-      ],
-      "materials": [
-        "Suede / Nubuck",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 2.658.100",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 0.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
-      "sources": [
-        {
-          "title": "The WNDWN - Cornstalk / Gum",
-          "publisher": "wander-etc.com",
-          "url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-28T01:56:31Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-19",
-          2392290
-        ],
-        [
-          "2026-12-20",
-          2658100
         ]
       ],
       "other_score": 50.0
@@ -1775,7 +1767,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1843,7 +1835,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1918,7 +1910,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1933,7 +1925,7 @@
   ],
   "most_recent": [
     {
-      "id": "nokha-vanern-black-men-2026",
+      "id": "nokha-esqui-black-2026",
       "brand_id": "nokha",
       "brand_name": "Nokha",
       "brand_rank": "Other Local",
@@ -1941,31 +1933,31 @@
       "is_top_100": false,
       "verified_origin": "verified_watchlist",
       "category": "Formal/Dress",
-      "model_name": "Nokha Vanern Black Men",
-      "headline": "Nokha Vanern",
+      "model_name": "Nokha Esqui Black",
+      "headline": "Nokha Esqui",
       "tag": "PROMO",
       "rules": 2,
       "promo_note": "On sale on the official store",
       "promo_kind": "DISCOUNT",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-28",
+      "release_date": "2026-12-29",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-29",
       "discovered_at": "2026-12-29",
-      "summary": "Vanern adalah boots yang didesain simple dengan upper berbahan canvas dan sol yang bergrip. Bagian dalam boots dilengkapi dengan soft inner sehingga nyaman digunakan untuk jalan kaki jauh. Vanern cocok untuk urban travelling, rural travelli",
+      "summary": "Esqui Boots adalah boots yang didesain dengan performa yang ringan dan empuk dalam pilihan warna netral. Esqui cocok untuk light hiking, travelling, city walks, dan beragam aktivitas outdoor lainnya Esqui Boots Materials Upper: Vegan Leathe",
       "images": [
-        "https://nokha.co/wp-content/uploads/2026/12/VANERN-BLACK-1.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/VANERN-BLACK-2.webp",
-        "https://nokha.co/wp-content/uploads/2026/12/VANERN-BLACK-3.webp"
+        "https://nokha.co/wp-content/uploads/2026/12/ESQUI-BLACK-1.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/ESQUI-BLACK-2.webp",
+        "https://nokha.co/wp-content/uploads/2026/12/ESQUI-BLACK-3.webp"
       ],
       "materials": [
-        "Canvas",
+        "Synthetic / Vegan Leather",
         "Engineered Mesh / Knit",
         "TPR / PVC"
       ],
-      "sizes_available": "EU 39 - 43",
+      "sizes_available": "EU 36 - 41",
       "price_idr": "Rp 399.000",
       "metrics": {
         "article_count": 0,
@@ -1979,26 +1971,18 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://nokha.co/product/vanern-black-men/",
+      "official_url": "https://nokha.co/product/esqui-black/",
       "sources": [
         {
-          "title": "Vanern Black Men",
+          "title": "Esqui Black",
           "publisher": "nokha.co",
-          "url": "https://nokha.co/product/vanern-black-men/",
-          "published_at": "2026-12-29",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Vanern Navy",
-          "publisher": "nokha.co",
-          "url": "https://nokha.co/product/vanern-navy/",
+          "url": "https://nokha.co/product/esqui-black/",
           "published_at": "2026-12-29",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2139,7 +2123,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2210,7 +2194,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2281,7 +2265,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2347,7 +2331,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-29T04:09:07Z",
+      "last_updated": "2026-12-29T14:28:00Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "official",
       "photo_check": "shoe",
