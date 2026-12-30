@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-30T02:37:53Z",
+  "generated_at": "2026-12-30T11:35:38Z",
   "caps": {
     "most_recent": 3,
     "most_anticipated": 5,
@@ -64,7 +64,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -509,7 +509,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -520,6 +520,82 @@
         ]
       ],
       "other_score": 65.0
+    },
+    {
+      "id": "cekhas-baila-olive-denim-print-tabi-mary-jane-flatshoes-2026",
+      "brand_id": "cekhas",
+      "brand_name": "Cekhas",
+      "brand_rank": "Other Local",
+      "brand_city": "Bandung",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "Cekhas Baila Olive Denim Print Tabi Mary Jane Flatshoes",
+      "headline": "Cekhas Baila Olive Denim Print Tabi Mary Jane",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-21",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "summary": "DENIM SERIES New Baila Flat Shoes Material : Denim with Premium Syntethic Leather Available on Olive Denim option Fitur : Non Slip outsole, Inner soft pad, Split-toe design Heigh : 1cm Perawatan : simpan di suhu normal ruangan, pencucian bi",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/id-11134207-81ztc-mw9h79bm9loicc.jpg?v=1797838041",
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/id-11134207-81ztf-mvobkuzbru2s35.jpg?v=1797838041",
+        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/id-11134207-81zte-mvobkuzbt8n8db.jpg?v=1797838042"
+      ],
+      "materials": [
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": "EU 36 - 39",
+      "price_idr": "Rp 436.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://cekhasofficial.com/products/cekhas-baila-olive-denim-print-tabi-mary-jane-flatshoes",
+      "sources": [
+        {
+          "title": "CEKHAS - Baila Olive Denim Print Tabi Mary Jane Flatshoes",
+          "publisher": "cekhasofficial.com",
+          "url": "https://cekhasofficial.com/products/cekhas-baila-olive-denim-print-tabi-mary-jane-flatshoes",
+          "published_at": "2026-12-21",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "CEKHAS - Kaley Blue Denim Print Mary Jane Flatshoes",
+          "publisher": "cekhasofficial.com",
+          "url": "https://cekhasofficial.com/products/cekhas-kaley-blue-denim-print-mary-jane-flatshoes",
+          "published_at": "2026-12-21",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-30T11:34:03Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-21",
+          436000
+        ]
+      ],
+      "other_score": 62.0
     },
     {
       "id": "vaia-soreva-40-mm-2026",
@@ -554,7 +630,7 @@
         "Suede / Nubuck",
         "Engineered Mesh / Knit"
       ],
-      "sizes_available": "EU 36 - 42",
+      "sizes_available": "EU 36 - 41",
       "price_idr": "Rp 1.025.000",
       "metrics": {
         "article_count": 0,
@@ -579,7 +655,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -648,7 +724,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -717,7 +793,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -788,7 +864,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -796,82 +872,6 @@
         [
           "2026-12-18",
           1155000
-        ]
-      ],
-      "other_score": 62.0
-    },
-    {
-      "id": "cekhas-baila-olive-denim-print-tabi-mary-jane-flatshoes-2026",
-      "brand_id": "cekhas",
-      "brand_name": "Cekhas",
-      "brand_rank": "Other Local",
-      "brand_city": "Bandung",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "Cekhas Baila Olive Denim Print Tabi Mary Jane Flatshoes",
-      "headline": "Cekhas Baila Olive Denim Print Tabi Mary Jane",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-21",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-21",
-      "discovered_at": "2026-12-21",
-      "summary": "DENIM SERIES New Baila Flat Shoes Material : Denim with Premium Syntethic Leather Available on Olive Denim option Fitur : Non Slip outsole, Inner soft pad, Split-toe design Heigh : 1cm Perawatan : simpan di suhu normal ruangan, pencucian bi",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/id-11134207-81ztc-mw9h79bm9loicc.jpg?v=1797838041",
-        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/id-11134207-81ztf-mvobkuzbru2s35.jpg?v=1797838041",
-        "https://cdn.shopify.com/s/files/1/0810/6852/3839/files/id-11134207-81zte-mvobkuzbt8n8db.jpg?v=1797838042"
-      ],
-      "materials": [
-        "Artisan Textiles / Beads"
-      ],
-      "sizes_available": "EU 36 - 39",
-      "price_idr": "Rp 436.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://cekhasofficial.com/products/cekhas-baila-olive-denim-print-tabi-mary-jane-flatshoes",
-      "sources": [
-        {
-          "title": "CEKHAS - Baila Olive Denim Print Tabi Mary Jane Flatshoes",
-          "publisher": "cekhasofficial.com",
-          "url": "https://cekhasofficial.com/products/cekhas-baila-olive-denim-print-tabi-mary-jane-flatshoes",
-          "published_at": "2026-12-21",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "CEKHAS - Kaley Blue Denim Print Mary Jane Flatshoes",
-          "publisher": "cekhasofficial.com",
-          "url": "https://cekhasofficial.com/products/cekhas-kaley-blue-denim-print-mary-jane-flatshoes",
-          "published_at": "2026-12-21",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-30T02:36:34Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-21",
-          436000
         ]
       ],
       "other_score": 62.0
@@ -934,7 +934,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1012,7 +1012,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1340,7 +1340,7 @@
         "https://cdn.shopify.com/s/files/1/0597/0893/2192/files/DRE01991_b71c0af5-fc8f-46cb-a424-ac30d06cd99b.jpg?v=1796380105"
       ],
       "materials": [],
-      "sizes_available": "EU 38 - 39",
+      "sizes_available": "EU 35 - 39",
       "price_idr": "Rp 1.599.900",
       "metrics": {
         "article_count": 0,
@@ -1365,7 +1365,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1431,11 +1431,81 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "official",
       "photo_check": "shoe",
       "other_score": 56.65
+    },
+    {
+      "id": "wander-etc-the-wndwn-cornstalk-gum-2026",
+      "brand_id": "wander-etc",
+      "brand_name": "WANDER .etc",
+      "brand_rank": "Other Local",
+      "brand_city": "Jakarta",
+      "is_top_100": false,
+      "verified_origin": "verified_watchlist",
+      "category": "Formal/Dress",
+      "model_name": "WANDER .etc The WNDWN - Cornstalk / Gum",
+      "headline": "WANDER .etc The WNDWN",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 2.392.290 → Rp 2.658.100",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2026-12-22",
+      "discovered_at": "2026-12-22",
+      "summary": "• Easy Mules • Genuine calf suede leather • Phylon and Gum Outsole • Nylex Insole • Sole thickness : 4cm• Gender : Unisex Sizing Notes : We recommend choosing your shoe size based on the centimeter measurement. If you have wider feet, you m",
+      "images": [
+        "https://wander-etc.com/cdn/shop/files/1_ecb3be30-fa18-4482-9ca1-7801a97700cd.jpg?v=1768019175"
+      ],
+      "materials": [
+        "Suede / Nubuck",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 2.658.100",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 0.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
+      "sources": [
+        {
+          "title": "The WNDWN - Cornstalk / Gum",
+          "publisher": "wander-etc.com",
+          "url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-30T11:34:03Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-19",
+          2392290
+        ],
+        [
+          "2026-12-20",
+          2658100
+        ]
+      ],
+      "other_score": 50.0
     },
     {
       "id": "wander-etc-wander-fd-08-navy-2026",
@@ -1499,76 +1569,6 @@
         [
           "2026-12-27",
           1424050
-        ]
-      ],
-      "other_score": 50.0
-    },
-    {
-      "id": "wander-etc-the-wndwn-cornstalk-gum-2026",
-      "brand_id": "wander-etc",
-      "brand_name": "WANDER .etc",
-      "brand_rank": "Other Local",
-      "brand_city": "Jakarta",
-      "is_top_100": false,
-      "verified_origin": "verified_watchlist",
-      "category": "Formal/Dress",
-      "model_name": "WANDER .etc The WNDWN - Cornstalk / Gum",
-      "headline": "WANDER .etc The WNDWN",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 2.392.290 → Rp 2.658.100",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-22",
-      "discovered_at": "2026-12-22",
-      "summary": "• Easy Mules • Genuine calf suede leather • Phylon and Gum Outsole • Nylex Insole • Sole thickness : 4cm• Gender : Unisex Sizing Notes : We recommend choosing your shoe size based on the centimeter measurement. If you have wider feet, you m",
-      "images": [
-        "https://wander-etc.com/cdn/shop/files/1_ecb3be30-fa18-4482-9ca1-7801a97700cd.jpg?v=1768019175"
-      ],
-      "materials": [
-        "Suede / Nubuck",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 2.658.100",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 0.0,
-        "hot_score": 21.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
-      "sources": [
-        {
-          "title": "The WNDWN - Cornstalk / Gum",
-          "publisher": "wander-etc.com",
-          "url": "https://wander-etc.com/products/the-wndwn-cornstalk-gum-copy",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-29T14:28:00Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-19",
-          2392290
-        ],
-        [
-          "2026-12-20",
-          2658100
         ]
       ],
       "other_score": 50.0
@@ -1767,7 +1767,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1810,7 +1810,7 @@
       "materials": [
         "Artisan Textiles / Beads"
       ],
-      "sizes_available": "EU 44",
+      "sizes_available": "EU 43 - 45",
       "price_idr": "Rp 1.599.900",
       "metrics": {
         "article_count": 0,
@@ -1835,7 +1835,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1910,7 +1910,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1982,7 +1982,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2123,7 +2123,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2169,7 +2169,7 @@
         "Suede / Nubuck",
         "Engineered Mesh / Knit"
       ],
-      "sizes_available": "EU 36 - 42",
+      "sizes_available": "EU 36 - 41",
       "price_idr": "Rp 1.025.000",
       "metrics": {
         "article_count": 0,
@@ -2194,7 +2194,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2265,7 +2265,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2331,7 +2331,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2026-12-30T11:34:03Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "official",
       "photo_check": "shoe",
