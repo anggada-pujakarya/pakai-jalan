@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-31T08:58:32Z",
+  "generated_at": "2026-12-31T17:45:21Z",
   "count": 81,
   "items": [
     {
@@ -57,7 +57,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-29T22:03:46Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "size_guide",
       "photo_check": "shoe"
@@ -116,7 +116,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -396,211 +396,6 @@
         [
           "2026-12-22",
           555000
-        ]
-      ]
-    },
-    {
-      "id": "jackson-aerion-2026",
-      "brand_id": "jackson-shoes",
-      "brand_name": "Jackson Shoes",
-      "brand_rank": 59,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Jackson Aerion",
-      "headline": "Jackson Aerion",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 799.000 → Rp 1.269.000",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Hybrid Performance for Running & Training. Aerion adalah sepatu hybrid yang dirancang untuk mendukung kebutuhan running sekaligus training session berintensitas tinggi seperti HYROX, gym training, hingga daily performance workout. Menggabun",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/AERIONBLACK_5.jpg?v=1780046499",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/AERIONBLUEORANGE_5.jpg?v=1780046498",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/AERIONGREEN_5.jpg?v=1780046499"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Super Critical Foam / PEBA"
-      ],
-      "sizes_available": "EU 37 - 45",
-      "price_idr": "Rp 1.269.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jacksonshoes.id/products/jackson-active-aerion-sepatu-sporty-1",
-      "sources": [
-        {
-          "title": "Aerion",
-          "publisher": "jacksonshoes.id",
-          "url": "https://jacksonshoes.id/products/jackson-active-aerion-sepatu-sporty-1",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T01:12:50Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          1269000
-        ]
-      ]
-    },
-    {
-      "id": "jackson-forest-2026",
-      "brand_id": "jackson-shoes",
-      "brand_name": "Jackson Shoes",
-      "brand_rank": 59,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Jackson Forest",
-      "headline": "Jackson Forest",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 749.000 → Rp 1.169.000",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Built to Conquer Every Trail FOREST adalah sepatu trail gunung yang dirancang untuk menghadapi medan ekstrim dengan stabilitas, daya tahan, dan kenyamanan maksimal. Upper berbahan high-strength braided rope memberikan struktur yang kuat sek",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FORESTARMYGREEN-5.jpg?v=1772605437",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FORESTBEIGE-5.jpg?v=1772605437",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FORESTBROWN-5.jpg?v=1772605437"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Waterproof Membrane",
-        "Super Critical Foam / PEBA"
-      ],
-      "sizes_available": "EU 39 - 45",
-      "price_idr": "Rp 1.169.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jacksonshoes.id/products/jackson-active-forest-sepatu-trail-gunung-1",
-      "sources": [
-        {
-          "title": "Forest",
-          "publisher": "jacksonshoes.id",
-          "url": "https://jacksonshoes.id/products/jackson-active-forest-sepatu-trail-gunung-1",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T01:12:50Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          1169000
-        ]
-      ]
-    },
-    {
-      "id": "jim-joker-otto-1cg-2026",
-      "brand_id": "jim-joker",
-      "brand_name": "Jim Joker",
-      "brand_rank": 40,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Jim Joker Otto 1CG",
-      "headline": "Jim Joker Otto 1CG",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 399.000 → Rp 489.000",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Embrace the urban, sporty vibe. Leather sneaker OTTO 1CG dirancang Jim Joker untuk Anda yang sporty dan stylish. Look yang versatile membuat sepatu ini bisa diandalkan di berbagai kesempatan untuk dresscode santai hingga smart casual. Varia",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/OTTO1CGTANE-5.jpg?v=1707377740",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/OTTO1CGTANE-1.jpg?v=1707377740",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/OTTO1CGTANE-2.jpg?v=1707377740"
-      ],
-      "materials": [
-        "Suede / Nubuck",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 40 - 42",
-      "price_idr": "Rp 489.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jimjoker.co.id/products/otto-1cg",
-      "sources": [
-        {
-          "title": "Otto 1CG",
-          "publisher": "jimjoker.co.id",
-          "url": "https://jimjoker.co.id/products/otto-1cg",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-18T01:12:50Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          489000
         ]
       ]
     },
@@ -942,7 +737,7 @@
       ]
     },
     {
-      "id": "portee-goods-loom-sandal-2026",
+      "id": "portee-goods-loom-sandal-2027",
       "brand_id": "portee-goods",
       "brand_name": "Portee Goods",
       "brand_rank": 53,
@@ -954,15 +749,15 @@
       "headline": "Portee Goods Loom",
       "tag": "PROMO",
       "rules": 2,
-      "promo_note": "Price dropped: Rp 279.050 → Rp 264.283 (−5%)",
+      "promo_note": "Price dropped: Rp 279.050 → Rp 269.283 (−4%)",
       "promo_kind": "PRICE_DROP",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-24",
-      "discovered_at": "2026-12-24",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "Loom Sandal | Sandal Stylish & Fleksibel – Nyaman Dipakai Seharian, Anti Licin di Segala Medan Capek cari sandal yang enak dipakai tapi tetap kelihatan keren? Loom Sandal dirancang untuk kamu yang aktif dan butuh alas kaki yang nyaman, kuat",
       "images": [
         "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/loom_sandal_black_1_1753682670730.jpg",
@@ -973,7 +768,7 @@
         "Synthetic / Vegan Leather"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 264.283",
+      "price_idr": "Rp 269.283",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -997,7 +792,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T19:00:58Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -1387,7 +1182,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -1447,7 +1242,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -1515,7 +1310,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1588,7 +1383,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1735,7 +1530,7 @@
       ]
     },
     {
-      "id": "aza-dash-running-shoes-super-critical-foam-pink-lime-2026",
+      "id": "aza-dash-running-shoes-super-critical-foam-pink-lime-2027",
       "brand_id": "aza-wear",
       "brand_name": "AZA",
       "brand_rank": 25,
@@ -1754,8 +1549,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-19",
-      "discovered_at": "2026-12-19",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "AZA DASH hadir dengan konsep comfy daily running. Tampilan style sporty casual dipadu dengan clean dan modern look, didesain untuk mendukung aktivitas lari rutin harianmu. Bagian upper AZA DASH menggunakan material flying triangle nylon mes",
       "images": [
         "https://cdn.shopify.com/s/files/1/0294/9575/4796/files/sizechart_1__jpg.jpg?v=1782290831",
@@ -1800,7 +1595,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1812,7 +1607,7 @@
       ]
     },
     {
-      "id": "aza-dbl-play-2-0-true-blue-basketball-shoes-2026",
+      "id": "aza-dbl-play-2-0-true-blue-basketball-shoes-2027",
       "brand_id": "aza-wear",
       "brand_name": "AZA",
       "brand_rank": 25,
@@ -1831,8 +1626,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-27",
-      "discovered_at": "2026-12-27",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "Sepatu Basket yang Dirancang untuk Permainan Serius AZA DBL Play 2.0 lahir dari analisa mendalam terhadap gaya bermain dan kebutuhan latihan nyata di lapangan basket. Setiap detail dirancang untuk mendukung performa maksimal, responsif, nya",
       "images": [
         "https://cdn.shopify.com/s/files/1/0294/9575/4796/files/NewProject-2026-04-27T102627.037.jpg?v=1777264004",
@@ -1876,7 +1671,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1955,7 +1750,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -2090,7 +1885,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -2170,39 +1965,36 @@
       ]
     },
     {
-      "id": "jim-joker-jusa-1cg-2026",
-      "brand_id": "jim-joker",
-      "brand_name": "Jim Joker",
-      "brand_rank": 40,
+      "id": "jackson-camo-1ja-2026",
+      "brand_id": "jackson-shoes",
+      "brand_name": "Jackson Shoes",
+      "brand_rank": 42,
       "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "Jim Joker Jusa 1CG",
-      "headline": "Jim Joker Jusa 1CG",
+      "model_name": "Jackson Camo 1JA",
+      "headline": "Jackson Camo 1JA",
       "tag": "PROMO",
       "rules": 2,
-      "promo_note": "Price changed: Rp 699.000 → Rp 869.000",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
+      "promo_note": "Price dropped: Rp 599.000 → Rp 469.000 (−22%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": true,
       "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
+      "release_date": "2026-12-21",
+      "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Comfort you can feel, style you can trust. JUSA 1CG adalah sneakers kasual dengan desain clean dan modern, dirancang untuk pemakaian daily yang nyaman. Upper nubuck leather tampil matte dengan detail perforated pattern di bagian toe box dan",
+      "sort_date": "2026-12-21",
+      "discovered_at": "2027-01-01",
+      "summary": "CAMO 1JA – Timeless Elegance, Refined Details CAMO 1JA hadir dengan desain classic loafer berwarna full black yang memberikan kesan clean, elegan, dan timeless. Menggunakan material PU pada bagian upper, sepatu ini menampilkan detail woven ",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/JUSA1CGBLACK_5.jpg?v=1771900295",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/JUSA1CGCOFFEE_5.jpg?v=1771900294",
-        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/JUSA1CGTANE_5.jpg?v=1771900295"
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/CAMO_1JA_FULL_BLACK_-_5.jpg?v=1797825585",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/CAMO_1JA_FULL_BLACK_-_1.jpg?v=1797825585",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/CAMO_1JA_FULL_BLACK_-_2.jpg?v=1797825585"
       ],
-      "materials": [
-        "Suede / Nubuck",
-        "EVA / Phylon"
-      ],
+      "materials": [],
       "sizes_available": "EU 39 - 44",
-      "price_idr": "Rp 869.000",
+      "price_idr": "Rp 469.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -2215,61 +2007,61 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://jimjoker.co.id/products/jim-joker-jusa-1cg-sepatu-kasual",
+      "official_url": "https://jacksonshoes.id/products/jackson-camo-1ja-slip-on",
       "sources": [
         {
-          "title": "Jusa 1CG",
-          "publisher": "jimjoker.co.id",
-          "url": "https://jimjoker.co.id/products/jim-joker-jusa-1cg-sepatu-kasual",
-          "published_at": null,
+          "title": "Camo 1JA",
+          "publisher": "jacksonshoes.id",
+          "url": "https://jacksonshoes.id/products/jackson-camo-1ja-slip-on",
+          "published_at": "2026-12-21",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-18T01:12:50Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-18",
-          869000
+          "2026-12-21",
+          469000
         ]
       ]
     },
     {
-      "id": "junkard-derby-navvy-plain-toe-2026",
-      "brand_id": "junkard-company",
-      "brand_name": "Junkard Company",
-      "brand_rank": 68,
-      "brand_city": "Bandung",
+      "id": "jackson-fero-1ja-2026",
+      "brand_id": "jackson-shoes",
+      "brand_name": "Jackson Shoes",
+      "brand_rank": 42,
+      "brand_city": "Surabaya",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "Junkard DERBY NAVVY PLAIN TOE",
-      "headline": "Junkard Derby Navvy Plain Toe",
-      "tag": "RELEASED",
+      "model_name": "Jackson Fero 1JA",
+      "headline": "Jackson Fero 1JA",
+      "tag": "PROMO",
       "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
+      "promo_note": "Sale: Rp 469.000 (was Rp 599.000, −22%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": true,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-21",
       "release_source": "official_store",
       "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Leather Choose : Pull Up – Black Lining : Full Lining Toe Box Lining : Structured Toe Hardware / Eyelets Color : Gun Metal Extras / Speedhook : No Hook Shoelast : SC Last Construction Method : Handwelted-Goodyear Welt Type : Flatwelt 270 De",
+      "sort_date": "2026-12-21",
+      "discovered_at": "2027-01-01",
+      "summary": "FERO 1JA – Refined Classic, Distinctive Detail FERO 1JA hadir dengan desain classic loafer berwarna full black yang memberikan kesan elegan dan sophisticated. Menggunakan material PU pada bagian upper dengan tekstur garis horizontal yang me",
       "images": [
-        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03939.webp",
-        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03938.webp",
-        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03937.webp"
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FERO_1JA_FULL_BLACK_-_5.jpg?v=1797836132",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FERO_1JA_FULL_BLACK_-_1.jpg?v=1797836132",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/FERO_1JA_FULL_BLACK_-_2.jpg?v=1797836132"
       ],
       "materials": [
-        "Handwelted / Goodyear Welt"
+        "TPR / PVC"
       ],
-      "sizes_available": null,
-      "price_idr": null,
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 469.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -2282,23 +2074,30 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://junkardcompany.com/product/derby-navvy-plain-toe/",
+      "official_url": "https://jacksonshoes.id/products/jackson-fero-1ja-slip-on",
       "sources": [
         {
-          "title": "DERBY NAVVY PLAIN TOE",
-          "publisher": "junkardcompany.com",
-          "url": "https://junkardcompany.com/product/derby-navvy-plain-toe/",
-          "published_at": "2026-12-17",
+          "title": "Fero 1JA",
+          "publisher": "jacksonshoes.id",
+          "url": "https://jacksonshoes.id/products/jackson-fero-1ja-slip-on",
+          "published_at": "2026-12-21",
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
-      "photo_check": "shoe"
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-21",
+          469000
+        ]
+      ]
     },
     {
-      "id": "league-austin-suede-sepatu-lifestyle-unisex-2026",
+      "id": "league-austin-suede-sepatu-lifestyle-unisex-2027",
       "brand_id": "league",
       "brand_name": "League",
       "brand_rank": 18,
@@ -2317,8 +2116,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-25",
-      "discovered_at": "2026-12-25",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "Austin Suede dirancang untuk sepatu khusus lifestyle berbahan suede premium dengan cupsole heritage. Dibangun dengan teknologi performa League yang teruji dan konstruksi yang detail, memberikan kenyamanan dan daya tahan nyata untuk kategori",
       "images": [
         "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/id-11134201-7r992-lx0vgoyeql6413.jpg?v=1782539002",
@@ -2353,7 +2152,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2365,7 +2164,7 @@
       ]
     },
     {
-      "id": "league-strv-2-grey-white-loafers-pria-2026",
+      "id": "league-strv-2-grey-white-loafers-pria-2027",
       "brand_id": "league",
       "brand_name": "League",
       "brand_rank": 18,
@@ -2384,8 +2183,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-25",
-      "discovered_at": "2026-12-25",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "STRV 2 in Grey/White dirancang untuk sneaker lifestyle retro dengan kenyamanan harian. Dibangun dengan teknologi performa League yang teruji dan konstruksi yang detail, memberikan kenyamanan dan daya tahan nyata untuk kategorinya. KEUNGGULA",
       "images": [
         "https://cdn.shopify.com/s/files/1/0805/2362/4662/files/strv-2-1010624221-0.jpg?v=1784282552",
@@ -2421,7 +2220,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2636,7 +2435,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2712,7 +2511,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2724,7 +2523,7 @@
       ]
     },
     {
-      "id": "nappa-milano-gail-dainty-blue-2026",
+      "id": "nappa-milano-gail-dainty-blue-2027",
       "brand_id": "nappa-milano",
       "brand_name": "Nappa Milano",
       "brand_rank": 39,
@@ -2743,8 +2542,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-22",
-      "discovered_at": "2026-12-22",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "Gail Dainty introduces a softer side of Gail — combining feminine details with the comfort and ease of an everyday sneaker. Designed with a lightweight feel, soft elastic finishing, and delicate lace accents, the silhouette brings a playful",
       "images": [
         "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20260604133918179_2325096050.jpg?v=1780552091",
@@ -2788,7 +2587,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2800,7 +2599,7 @@
       ]
     },
     {
-      "id": "nappa-milano-piatta-linea-black-2026",
+      "id": "nappa-milano-piatta-linea-black-2027",
       "brand_id": "nappa-milano",
       "brand_name": "Nappa Milano",
       "brand_rank": 39,
@@ -2819,8 +2618,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-22",
-      "discovered_at": "2026-12-22",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "PIATTA LINEA BLACK Piatta Linea reimagines our classic Piatta silhouette with a distinctive asymmetrical strap detail. Modern yet versatile, its clean and unexpected design adds subtle character to any outfit while remaining effortless to w",
       "images": [
         "https://cdn.shopify.com/s/files/1/0100/6066/0832/files/ginee_20260717155648403_7574764150.jpg?v=1784277554",
@@ -2855,7 +2654,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2928,7 +2727,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3010,7 +2809,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3018,82 +2817,6 @@
         [
           "2026-12-29",
           399900
-        ]
-      ]
-    },
-    {
-      "id": "prabu-alana-woven-brown-2026",
-      "brand_id": "prabu-indonesia",
-      "brand_name": "Prabu Indonesia",
-      "brand_rank": 21,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Prabu Alana Woven Brown",
-      "headline": "Prabu Alana Woven",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-17",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Siluet sederhana dengan detail strap buckle membuat ALANA menjadi sepatu yang effortlessly chic. Dibuat dari kulit asli yang lembut, sepatu ini memadukan estetika vintage dan kenyamanan modern. Fungsional untuk keseharian—ringan, fleksibel,",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square_1_b009d9c8-1f40-4ff9-a611-4f0a6eac2d17.jpg?v=1797495127",
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square_2_a64e3f46-bbc1-4c72-9574-a8e37dbf0528.jpg?v=1797495127",
-        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/Square_3_c3e619ea-4c24-4088-89b2-b780eefd5906.jpg?v=1797495126"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 36 - 42",
-      "price_idr": "Rp 999.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.prabu.id/products/alana-woven-brown",
-      "sources": [
-        {
-          "title": "Alana Woven Brown",
-          "publisher": "prabu.id",
-          "url": "https://www.prabu.id/products/alana-woven-brown",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Alana Woven Black",
-          "publisher": "prabu.id",
-          "url": "https://www.prabu.id/products/alana-woven-black",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-31T08:56:40Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          999000
         ]
       ]
     },
@@ -3166,6 +2889,71 @@
       ]
     },
     {
+      "id": "prabu-cira-brushed-off-burgundy-2027",
+      "brand_id": "prabu-indonesia",
+      "brand_name": "Prabu Indonesia",
+      "brand_rank": 21,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Prabu Cira Brushed Off Burgundy",
+      "headline": "Prabu Cira Brushed",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 749.000 (was Rp 799.000, −6%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
+      "summary": "CIRA Loafers dengan detail tassel yang memberi kesan refined di setiap langkah. Pas dipadukan office attire hingga smart formal look untuk berbagai kesempatan. Upper : Brushed off real cowhide leather Lining : Lycra Insole : Latex Foam Outs",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/DSC05279.jpg?v=1796887103",
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/DSC05292.jpg?v=1796887103",
+        "https://cdn.shopify.com/s/files/1/0259/1637/5149/files/DSC05299.jpg?v=1796887103"
+      ],
+      "materials": [],
+      "sizes_available": "EU 38",
+      "price_idr": "Rp 749.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.prabu.id/products/cira-brushed-off-burgundy",
+      "sources": [
+        {
+          "title": "Cira Brushed Off Burgundy",
+          "publisher": "prabu.id",
+          "url": "https://www.prabu.id/products/cira-brushed-off-burgundy",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T17:43:23Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          749000
+        ]
+      ]
+    },
+    {
       "id": "sagara-x-nbdn-yardmaster-2026",
       "brand_id": "sagara-bootmaker",
       "brand_name": "Sagara Bootmaker",
@@ -3221,7 +3009,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3303,6 +3091,77 @@
       ]
     },
     {
+      "id": "sepatu-johnson-johnson-basic-highcut-hc-london-2027",
+      "brand_id": "sepatu-johnson",
+      "brand_name": "Johnson",
+      "brand_rank": 61,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Johnson Basic Highcut (HC) London",
+      "headline": "Johnson Basic Highcut London",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price dropped: Rp 99.000 → Rp 75.000 (−24%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
+      "summary": "Johnson Basic Highcut (HC) London | Brand: Johnson Art: Basic High Cut Col : London Size : 37-43 Material : Kanvas Print insole : Johnson Comfort Foam Sole: Premium Rubber Midsole : Premium Rubber Kondisi: 100% BARU & ORI Packing dus+ kerta",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98t-lnsjhepmjpejff_1758767454246.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98y-lnsjhepml3yz33_1758767454327.jpeg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98u-lnsjhepmmijfa2_1758767454500.jpeg"
+      ],
+      "materials": [
+        "Canvas"
+      ],
+      "sizes_available": "EU 37 - 43",
+      "price_idr": "Rp 75.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.johnson.id/products/774246/johnson-basic-highcut-(hc)-london",
+      "sources": [
+        {
+          "title": "Johnson Basic Highcut (HC) London",
+          "publisher": "johnson.id",
+          "url": "https://www.johnson.id/products/774246/johnson-basic-highcut-(hc)-london",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T17:43:23Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-21",
+          99000
+        ],
+        [
+          "2027-01-01",
+          75000
+        ]
+      ]
+    },
+    {
       "id": "sepatu-johnson-johnson-cosmic-denim-2026",
       "brand_id": "sepatu-johnson",
       "brand_name": "Johnson",
@@ -3374,79 +3233,7 @@
       ]
     },
     {
-      "id": "sepatu-johnson-johnson-diva-denim-blue-2026",
-      "brand_id": "sepatu-johnson",
-      "brand_name": "Johnson",
-      "brand_rank": 61,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Johnson - DIVA DENIM BLUE",
-      "headline": "Johnson Diva Denim",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price dropped: Rp 299.000 → Rp 150.000 (−50%)",
-      "promo_kind": "PRICE_DROP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-26",
-      "discovered_at": "2026-12-26",
-      "summary": "SEPATU SNEAKERS WANITA - DIVA DENIM BLUE | Brand : Johnson Artikel : Diva Color : Denim Blue Size : 36 - 41 Material Upper : Washed Denim Lining : busa lapis jersey Outsole : TPR Insole : Johnson Comfort Foam SIZE CHART (UKURAN INSOLE) 36 :",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98u-lymh7q3j6ori68_1758767417842.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r990-lymh7q3j6orfc8_1758767418028.jpeg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/12808/product/id-11134207-7r98z-lymh7q3t6ab140_1758767418192.jpeg"
-      ],
-      "materials": [
-        "TPR / PVC",
-        "Artisan Textiles / Beads"
-      ],
-      "sizes_available": "EU 36 - 41",
-      "price_idr": "Rp 150.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.johnson.id/products/774091/sepatu-sneakers-wanita-__-diva-denim-blue",
-      "sources": [
-        {
-          "title": "SEPATU SNEAKERS WANITA - DIVA DENIM BLUE",
-          "publisher": "johnson.id",
-          "url": "https://www.johnson.id/products/774091/sepatu-sneakers-wanita-__-diva-denim-blue",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-26T12:21:08Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-21",
-          299000
-        ],
-        [
-          "2026-12-26",
-          150000
-        ]
-      ]
-    },
-    {
-      "id": "shop-at-blow-blow-maven-ballet-flats-blwf-0025-2026",
+      "id": "shop-at-blow-blow-maven-ballet-flats-blwf-0025-2027",
       "brand_id": "shop-at-blow",
       "brand_name": "Shop at Blow",
       "brand_rank": 46,
@@ -3465,8 +3252,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-25",
-      "discovered_at": "2026-12-25",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "BLWF 0025 MAVEN BALLET FLATS Details Product type: Ballet Flats Material: Natural PU Composition: Insole: PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole",
       "images": [
         "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/036596c5-5ca4-11f0-adc6-5ea86d750972.jpg?v=1752052006",
@@ -3501,7 +3288,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3568,7 +3355,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3576,82 +3363,6 @@
         [
           "2026-12-18",
           369000
-        ]
-      ]
-    },
-    {
-      "id": "adorable-projects-sheila-mules-genuine-leather-red-2026",
-      "brand_id": "adorable-projects",
-      "brand_name": "Adorable Projects",
-      "brand_rank": 43,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Adorable Projects Sheila Mules Genuine Leather Red",
-      "headline": "Adorable Projects Sheila Mules",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-17",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-22",
-      "summary": "A bold expression of contemporary elegance with a touch of retro charm. These square-toe platform mules are crafted from genuine leather , featuring a Mary Jane-inspired adjustable strap and silver-tone buckle that beautifully complement th",
-      "images": [
-        "https://adorableprojects.store/wp-content/uploads/2026/12/5926-shei.png",
-        "https://adorableprojects.store/wp-content/uploads/2026/12/5926-sheila_mules.png",
-        "https://adorableprojects.store/wp-content/uploads/2026/12/red_genuine_leather_platform_mules__1_.png"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "Synthetic / Vegan Leather"
-      ],
-      "sizes_available": "EU 37 - 42",
-      "price_idr": "Rp 465.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://adorableprojects.store/product/sheila-mules-genuine-leather-red/",
-      "sources": [
-        {
-          "title": "Sheila Mules Genuine Leather Red",
-          "publisher": "adorableprojects.store",
-          "url": "https://adorableprojects.store/product/sheila-mules-genuine-leather-red/",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Sevill Flat Shoes Genuine Leather Dark Brown",
-          "publisher": "adorableprojects.store",
-          "url": "https://adorableprojects.store/product/sevill-flat-shoes-genuine-leather-dark-brown/",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-31T08:56:40Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          465000
         ]
       ]
     },
@@ -3721,7 +3432,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3931,7 +3642,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4007,7 +3718,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4154,7 +3865,7 @@
       ]
     },
     {
-      "id": "niluh-djelantik-arrah-20mm-flat-multicolor-forest-2026",
+      "id": "niluh-djelantik-arrah-20mm-flat-multicolor-forest-2027",
       "brand_id": "niluh-djelantik",
       "brand_name": "Niluh Djelantik",
       "brand_rank": 20,
@@ -4173,8 +3884,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-24",
-      "discovered_at": "2026-12-24",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "Arrah Flat 20mm full leather heels. Sole & Upper sole : Leather sole, with Fabric upper sole Material Upper : Upper is made of 2 layers. And The micro suede fabric for the lining (super soft). What makes NILUH DJELANTIK shoes unique is that",
       "images": [
         "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2891copy.jpg?v=1710402222",
@@ -4209,7 +3920,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4221,72 +3932,7 @@
       ]
     },
     {
-      "id": "niluh-djelantik-ayu-50mm-wedges-grey-gold-2026",
-      "brand_id": "niluh-djelantik",
-      "brand_name": "Niluh Djelantik",
-      "brand_rank": 20,
-      "brand_city": "Bali",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Niluh Djelantik Ayu 50mm Wedges - Grey & Gold",
-      "headline": "Niluh Djelantik Ayu 50mm Wedges",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 750.000 (was Rp 1.500.000, −50%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Slip-on sandals that are comfortable, Ayu's basic yet classic design goes with just about anything. Once they are yours, the sole made entirely of leather and the leather stitching accents will both develop a lovely patina over the years. A",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2907copy.jpg?v=1710925995",
-        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2908copy.jpg?v=1710925995",
-        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2910copy.jpg?v=1710925995"
-      ],
-      "materials": [],
-      "sizes_available": "EU 36 - 38",
-      "price_idr": "Rp 750.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.niluhdjelantik.com/products/ayu-50mm-wedges-grey-gold",
-      "sources": [
-        {
-          "title": "Ayu 50mm Wedges - Grey & Gold",
-          "publisher": "niluhdjelantik.com",
-          "url": "https://www.niluhdjelantik.com/products/ayu-50mm-wedges-grey-gold",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-30T11:34:03Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          750000
-        ]
-      ]
-    },
-    {
-      "id": "niluh-djelantik-brigitte-20mm-ballet-multicolor-forest-2026",
+      "id": "niluh-djelantik-brigitte-20mm-ballet-multicolor-forest-2027",
       "brand_id": "niluh-djelantik",
       "brand_name": "Niluh Djelantik",
       "brand_rank": 20,
@@ -4305,8 +3951,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-20",
-      "discovered_at": "2026-12-20",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "Brigitte is flat shoes with a rounded front. Super comfy and light on your feet. It has 20mm leather heels with rubberized sole on the heel. The main sole is 100% leather. Upper is made of 2 layers. One from micro suede fabric for the linin",
       "images": [
         "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2899copy.jpg?v=1710407466",
@@ -4341,7 +3987,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4353,40 +3999,38 @@
       ]
     },
     {
-      "id": "pakalolo-aston01-leather-original-2026",
-      "brand_id": "pakalolo-boots",
-      "brand_name": "Pakalolo Boots",
-      "brand_rank": 73,
-      "brand_city": "Tangerang",
+      "id": "niluh-djelantik-kartini-80mm-wedges-taupe-bkk-2027",
+      "brand_id": "niluh-djelantik",
+      "brand_name": "Niluh Djelantik",
+      "brand_rank": 20,
+      "brand_city": "Bali",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "Pakalolo ASTON01 Leather Original",
-      "headline": "Pakalolo ASTON01",
+      "category": "Formal/Dress",
+      "model_name": "Niluh Djelantik Kartini 80mm Wedges - Taupe Bkk",
+      "headline": "Niluh Djelantik Kartini 80mm Wedges",
       "tag": "PROMO",
       "rules": 2,
-      "promo_note": "Sale: Rp 199.900 (was Rp 329.900, −39%)",
+      "promo_note": "Sale: Rp 1.450.000 (was Rp 2.900.000, −50%)",
       "promo_kind": "DISCOUNT",
-      "new_arrival": true,
+      "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-10",
-      "release_source": "official_store",
+      "release_date": null,
+      "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "PAKALOLO Sandal ASTON PIN356 Leather Original merupakan sandal pria dengan desain model jepit yang menggabungkan kesan klasik dan praktis untuk penggunaan sehari-hari. Memiliki tampilan simpel dengan detail strap berbahan kulit yang memberi",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
+      "summary": "Kartini 115mm Skinny heels covered in leather. Sole & Upper sole : Leather sole, with Leather upper sole covered in suede. Material Upper : Upper is made of 2 layers. Double stitched Breaded Leather and Micro suede lining The micro suede fa",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/PIN_356_ASTON_BLCK_OUT.jpg?v=1797473399",
-        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/PIN_356_ASTON_DETAIL_BLCK.jpg?v=1797473399",
-        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/PIN_356_ASTON_BLCK_OUT2.jpg?v=1797473399"
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2887copy.jpg?v=1710400814",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2888copy.jpg?v=1710400814",
+        "https://cdn.shopify.com/s/files/1/0391/2733/files/IMG_2889copy.jpg?v=1710400813"
       ],
       "materials": [
-        "Full-Grain Leather",
-        "EVA / Phylon",
-        "TPR / PVC"
+        "Suede / Nubuck"
       ],
-      "sizes_available": "EU 39 - 44",
-      "price_idr": "Rp 599.900",
+      "sizes_available": "EU 36",
+      "price_idr": "Rp 1.450.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -4399,33 +4043,25 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://pakalolo.id/products/pakalolo-sandal-aston01-leather-original",
+      "official_url": "https://www.niluhdjelantik.com/products/kartini-80mm-wedges-taupe-bkk",
       "sources": [
         {
-          "title": "PAKALOLO Sandal ASTON01 Leather Original",
-          "publisher": "pakalolo.id",
-          "url": "https://pakalolo.id/products/pakalolo-sandal-aston01-leather-original",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "PAKALOLO Sandal ASTON03 Leather Original",
-          "publisher": "pakalolo.id",
-          "url": "https://pakalolo.id/products/pakalolo-sandal-aston03-leather-original",
-          "published_at": "2026-12-17",
+          "title": "Kartini 80mm Wedges - Taupe Bkk",
+          "publisher": "niluhdjelantik.com",
+          "url": "https://www.niluhdjelantik.com/products/kartini-80mm-wedges-taupe-bkk",
+          "published_at": null,
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-18",
-          599900
+          "2026-12-23",
+          1450000
         ]
       ]
     },
@@ -4487,7 +4123,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4564,7 +4200,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4576,74 +4212,7 @@
       ]
     },
     {
-      "id": "rubtrack-mahera-wm-2026",
-      "brand_id": "rubtrack",
-      "brand_name": "Rubtrack",
-      "brand_rank": 73,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Outdoor & Mountain",
-      "model_name": "Rubtrack MAHERA WM",
-      "headline": "Rubtrack Mahera WM",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-17",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-17",
-      "discovered_at": "2026-12-17",
-      "summary": "Melangkah lebih mantap di berbagai medan bersama sepatu outdoor andalan dari Rubtrack. Dirancang khusus untuk kamu yang punya mobilitas tinggi dan jiwa petualang, sepatu ini memadukan ketangguhan performa luar ruang dengan kenyamanan maksim",
-      "images": [
-        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-2.jpg",
-        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-3.jpg",
-        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-6.jpg"
-      ],
-      "materials": [],
-      "sizes_available": "EU 38 - 46",
-      "price_idr": "Rp 249.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://rubtrack.co.id/product/mahera-wm",
-      "sources": [
-        {
-          "title": "MAHERA WM",
-          "publisher": "rubtrack.co.id",
-          "url": "https://rubtrack.co.id/product/mahera-wm",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "MAHERA",
-          "publisher": "rubtrack.co.id",
-          "url": "https://rubtrack.co.id/product/mahera",
-          "published_at": "2026-12-17",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-16T18:32:56Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "size_guide",
-      "photo_check": "shoe"
-    },
-    {
-      "id": "shop-at-blow-blow-orve-croco-flats-minnik-0032-2026",
+      "id": "shop-at-blow-blow-orve-croco-flats-minnik-0032-2027",
       "brand_id": "shop-at-blow",
       "brand_name": "Shop at Blow",
       "brand_rank": 46,
@@ -4662,8 +4231,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-29",
-      "discovered_at": "2026-12-29",
+      "sort_date": "2027-01-01",
+      "discovered_at": "2027-01-01",
       "summary": "MINNIK 0032 ORVE CROCO BALLET FLATS Details Color Family : Black, Ivory, Burgundy Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. ",
       "images": [
         "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD09452_3443acd6-2719-4dcf-bde8-d5f1342bd7c6.jpg?v=1789434142",
@@ -4698,7 +4267,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4782,6 +4351,66 @@
       "photo_check": "shoe"
     },
     {
+      "id": "junkard-derby-navvy-plain-toe-2026",
+      "brand_id": "junkard-company",
+      "brand_name": "Junkard Company",
+      "brand_rank": 68,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Junkard DERBY NAVVY PLAIN TOE",
+      "headline": "Junkard Derby Navvy Plain Toe",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Leather Choose : Pull Up – Black Lining : Full Lining Toe Box Lining : Structured Toe Hardware / Eyelets Color : Gun Metal Extras / Speedhook : No Hook Shoelast : SC Last Construction Method : Handwelted-Goodyear Welt Type : Flatwelt 270 De",
+      "images": [
+        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03939.webp",
+        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03938.webp",
+        "https://junkardcompany.com/wp-content/uploads/2026/12/TAS03937.webp"
+      ],
+      "materials": [
+        "Handwelted / Goodyear Welt"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 25.5,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://junkardcompany.com/product/derby-navvy-plain-toe/",
+      "sources": [
+        {
+          "title": "DERBY NAVVY PLAIN TOE",
+          "publisher": "junkardcompany.com",
+          "url": "https://junkardcompany.com/product/derby-navvy-plain-toe/",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T17:43:23Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe"
+    },
+    {
       "id": "briselblack-the-keeper-type-3-black-pull-up-cowhide-size-42-s-s-2026",
       "brand_id": "briselblack-bootmakers",
       "brand_name": "Briselblack Bootmakers",
@@ -4835,7 +4464,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4897,7 +4526,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4966,6 +4595,82 @@
         [
           "2026-12-18",
           359000
+        ]
+      ]
+    },
+    {
+      "id": "adorable-projects-sheila-mules-genuine-leather-red-2026",
+      "brand_id": "adorable-projects",
+      "brand_name": "Adorable Projects",
+      "brand_rank": 43,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Adorable Projects Sheila Mules Genuine Leather Red",
+      "headline": "Adorable Projects Sheila Mules",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-22",
+      "summary": "A bold expression of contemporary elegance with a touch of retro charm. These square-toe platform mules are crafted from genuine leather , featuring a Mary Jane-inspired adjustable strap and silver-tone buckle that beautifully complement th",
+      "images": [
+        "https://adorableprojects.store/wp-content/uploads/2026/12/5926-shei.png",
+        "https://adorableprojects.store/wp-content/uploads/2026/12/5926-sheila_mules.png",
+        "https://adorableprojects.store/wp-content/uploads/2026/12/red_genuine_leather_platform_mules__1_.png"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "Synthetic / Vegan Leather"
+      ],
+      "sizes_available": "EU 37 - 42",
+      "price_idr": "Rp 465.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://adorableprojects.store/product/sheila-mules-genuine-leather-red/",
+      "sources": [
+        {
+          "title": "Sheila Mules Genuine Leather Red",
+          "publisher": "adorableprojects.store",
+          "url": "https://adorableprojects.store/product/sheila-mules-genuine-leather-red/",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Sevill Flat Shoes Genuine Leather Dark Brown",
+          "publisher": "adorableprojects.store",
+          "url": "https://adorableprojects.store/product/sevill-flat-shoes-genuine-leather-dark-brown/",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T17:43:23Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          465000
         ]
       ]
     },
@@ -5099,7 +4804,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5107,6 +4812,83 @@
         [
           "2026-12-18",
           789000
+        ]
+      ]
+    },
+    {
+      "id": "pakalolo-aston01-leather-original-2026",
+      "brand_id": "pakalolo-boots",
+      "brand_name": "Pakalolo Boots",
+      "brand_rank": 73,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sandal",
+      "model_name": "Pakalolo ASTON01 Leather Original",
+      "headline": "Pakalolo ASTON01",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 199.900 (was Rp 329.900, −39%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-10",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "PAKALOLO Sandal ASTON PIN356 Leather Original merupakan sandal pria dengan desain model jepit yang menggabungkan kesan klasik dan praktis untuk penggunaan sehari-hari. Memiliki tampilan simpel dengan detail strap berbahan kulit yang memberi",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/PIN_356_ASTON_BLCK_OUT.jpg?v=1797473399",
+        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/PIN_356_ASTON_DETAIL_BLCK.jpg?v=1797473399",
+        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/PIN_356_ASTON_BLCK_OUT2.jpg?v=1797473399"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "EVA / Phylon",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 599.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://pakalolo.id/products/pakalolo-sandal-aston01-leather-original",
+      "sources": [
+        {
+          "title": "PAKALOLO Sandal ASTON01 Leather Original",
+          "publisher": "pakalolo.id",
+          "url": "https://pakalolo.id/products/pakalolo-sandal-aston01-leather-original",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "PAKALOLO Sandal ASTON03 Leather Original",
+          "publisher": "pakalolo.id",
+          "url": "https://pakalolo.id/products/pakalolo-sandal-aston03-leather-original",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T00:52:43Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          599900
         ]
       ]
     },
@@ -5184,6 +4966,73 @@
       ]
     },
     {
+      "id": "rubtrack-mahera-wm-2026",
+      "brand_id": "rubtrack",
+      "brand_name": "Rubtrack",
+      "brand_rank": 73,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Outdoor & Mountain",
+      "model_name": "Rubtrack MAHERA WM",
+      "headline": "Rubtrack Mahera WM",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "summary": "Melangkah lebih mantap di berbagai medan bersama sepatu outdoor andalan dari Rubtrack. Dirancang khusus untuk kamu yang punya mobilitas tinggi dan jiwa petualang, sepatu ini memadukan ketangguhan performa luar ruang dengan kenyamanan maksim",
+      "images": [
+        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-2.jpg",
+        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-3.jpg",
+        "https://wp.rubtrack.co.id/wp-content/uploads/2026/12/mahera-6.jpg"
+      ],
+      "materials": [],
+      "sizes_available": "EU 38 - 46",
+      "price_idr": "Rp 249.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://rubtrack.co.id/product/mahera-wm",
+      "sources": [
+        {
+          "title": "MAHERA WM",
+          "publisher": "rubtrack.co.id",
+          "url": "https://rubtrack.co.id/product/mahera-wm",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "MAHERA",
+          "publisher": "rubtrack.co.id",
+          "url": "https://rubtrack.co.id/product/mahera",
+          "published_at": "2026-12-17",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-16T18:32:56Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "size_guide",
+      "photo_check": "shoe"
+    },
+    {
       "id": "briselblack-the-hawk-rough-out-natural-cxl-horween-size-41-5-2026",
       "brand_id": "briselblack-bootmakers",
       "brand_name": "Briselblack Bootmakers",
@@ -5246,6 +5095,138 @@
       "photo_check": "shoe"
     },
     {
+      "id": "jim-joker-pure-1bg-coffee-2026",
+      "brand_id": "jim-joker",
+      "brand_name": "Jim Joker",
+      "brand_rank": 28,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Jim Joker Pure 1BG Coffee",
+      "headline": "Jim Joker Pure 1BG",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-12",
+      "discovered_at": "2027-01-01",
+      "summary": "• Sepatu boots warna solid dengan aksen stitching • Nubuck leather upper • Insole sintetis • Outsole sintetis • Tali depan • Round toe Sepatu Jim Joker Pure 1BG merupakan sepatu boots dengan nuansa warna earthy yang di desain untuk kenyaman",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/cea5332d412b4033945d643d72b86701_e5535748-6fb6-4f40-b6a7-5135c502d180.jpg?v=1794450680",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/526739eccbcf4dde9f222947061fe8c0_7496f85c-60ef-44df-9da2-3297ecbd4d46.jpg?v=1794450680",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/1608fc9895f94efab0c5fb1b263e571d_b6aee223-ec3e-408e-bd04-6789cacc1c95.jpg?v=1794450680"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 599.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jimjoker.co.id/products/jim-joker-pure-1bg-coffee",
+      "sources": [
+        {
+          "title": "Jim Joker Pure 1BG Coffee",
+          "publisher": "jimjoker.co.id",
+          "url": "https://jimjoker.co.id/products/jim-joker-pure-1bg-coffee",
+          "published_at": "2026-11-12",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T17:43:23Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          599000
+        ]
+      ]
+    },
+    {
+      "id": "jim-joker-pure-2cg-black-2026",
+      "brand_id": "jim-joker",
+      "brand_name": "Jim Joker",
+      "brand_rank": 28,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Jim Joker Pure 2CG Black",
+      "headline": "Jim Joker Pure 2CG",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-12",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-11-12",
+      "discovered_at": "2027-01-01",
+      "summary": "• Sneaker kulit detail sole kontras • Nubuck leather upper • Insole tekstil • Rubber outsole • Tali depan • Round toe Sepatu Jim Joker Pure 2CG merupakan sepatu casual dari material Nubuck Leather dengan detail stitching warna senada yang c",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/72693412358240638546ca8e7dbd47a5_7979b17b-b0fd-4bdc-814f-f6355f916c43.jpg?v=1794450988",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/16b8cdc982404e9ba2c7013661c6fe50_356227ff-1d6d-4466-a65b-290f5eed16d9.jpg?v=1794450988",
+        "https://cdn.shopify.com/s/files/1/0589/4943/5552/files/b057be26e18d4827a3c9beed4590564b_a628509e-fd63-4654-8f24-e71fc4ec8e39.jpg?v=1794450988"
+      ],
+      "materials": [
+        "Suede / Nubuck"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 489.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 21.0,
+        "article_count_score": 0.0,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jimjoker.co.id/products/jim-joker-pure-2cg-black",
+      "sources": [
+        {
+          "title": "Jim Joker Pure 2CG Black",
+          "publisher": "jimjoker.co.id",
+          "url": "https://jimjoker.co.id/products/jim-joker-pure-2cg-black",
+          "published_at": "2026-11-12",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T17:43:23Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          489000
+        ]
+      ]
+    },
+    {
       "id": "junkard-chelsea-zipper-2026",
       "brand_id": "junkard-company",
       "brand_name": "Junkard Company",
@@ -5302,7 +5283,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5364,7 +5345,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5433,7 +5414,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5495,7 +5476,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5557,7 +5538,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T08:56:40Z",
+      "last_updated": "2026-12-31T17:43:23Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
