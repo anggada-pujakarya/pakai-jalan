@@ -1,162 +1,88 @@
 {
   "schema_version": "1.1.0",
   "crawl_count_date": "2027-01-01",
-  "crawl_count_today": 1,
+  "crawl_count_today": 2,
   "crawl_daily_limit": 12,
   "crawler_version": "1.1.0",
-  "last_crawl_at": "2026-12-31T17:45:21Z",
+  "last_crawl_at": "2026-12-31T23:14:07Z",
   "last_crawl_date_local": "2027-01-01",
-  "duration_seconds": 306.3,
-  "degraded_run": false,
+  "duration_seconds": 683.3,
+  "degraded_run": true,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 59,
-    "rss_items": 513,
-    "brand_site_candidates": 171,
-    "news_candidates": 7,
-    "feed_items": 81,
+    "rss_items": 0,
+    "brand_site_candidates": 153,
+    "news_candidates": 0,
+    "feed_items": 79,
     "other_local_items": 31,
     "events": 1,
     "deals": 0,
     "confidence": {
-      "SINGLE_SOURCE": 5,
-      "CONFIRMED": 154
+      "SINGLE_SOURCE": 3,
+      "CONFIRMED": 149
     },
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 49,
-    "pending_review": 2,
+    "carried_over": 60,
+    "pending_review": 0,
     "rejections": {
-      "no footwear context": 135,
-      "festival without local footwear brands": 35,
-      "sports news": 21,
-      "blocklisted primary brand": 14,
-      "no identifiable brand": 13,
-      "no shoe model named": 8,
-      "foreign-language source": 7,
-      "listicle / roundup": 4,
       "duplicate colourway / no model name": 4,
       "store item is not footwear": 4,
       "card without any photo": 2,
       "blocklisted brand in product title": 1,
-      "brand not in headline": 1,
       "not footwear (S/M/L sizes)": 1,
-      "not footwear (title)": 1,
-      "photos can't be checked (site blocks the crawler)": 1,
-      "no shoe in the photos": 1
+      "not footwear (title)": 1
     },
     "validation_errors": []
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 144,
-      "article_extractor.errors": 23,
-      "article_extractor.ok": 17,
-      "article_extractor.requests": 56,
-      "article_extractor.title_mismatch": 3,
-      "article_extractor_retry.errors": 22,
-      "article_extractor_retry.requests": 38,
-      "brand_crawler.candidates": 172,
-      "brand_crawler.non_footwear": 971,
+      "brand_crawler.candidates": 154,
+      "brand_crawler.non_footwear": 974,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 113,
-      "brand_page.requests": 108,
-      "brand_shopify.errors": 27,
-      "brand_shopify.not_json": 6,
-      "brand_shopify.probe_miss": 28,
+      "brand_page.requests": 95,
+      "brand_shopify.errors": 17,
+      "brand_shopify.not_json": 18,
+      "brand_shopify.probe_miss": 30,
       "brand_shopify.products": 4447,
-      "brand_shopify.requests": 61,
+      "brand_shopify.requests": 64,
       "brand_shopify_new.requests": 16,
-      "brand_sitemap.errors": 28,
-      "brand_sitemap.new_urls": 75,
-      "brand_sitemap.rechecked": 80,
-      "brand_sitemap.requests": 84,
-      "brand_size_guide.errors": 2,
-      "brand_size_guide.requests": 6,
-      "brand_woo.products": 127,
-      "brand_woo.requests": 18,
-      "brand_wp.errors": 4,
+      "brand_sitemap.errors": 23,
+      "brand_sitemap.new_urls": 58,
+      "brand_sitemap.rechecked": 72,
+      "brand_sitemap.requests": 78,
+      "brand_woo.not_json": 2,
+      "brand_woo.products": 105,
+      "brand_woo.requests": 16,
+      "brand_wp.errors": 2,
+      "brand_wp.not_json": 7,
       "brand_wp.posts": 0,
-      "brand_wp.requests": 11,
-      "enrich.queries": 2,
-      "gnews_decoder.cache_hit": 446,
-      "gnews_decoder.library_ok": 53,
-      "google_news_rss.dropped_duplicate": 29,
-      "google_news_rss.dropped_old": 1055,
-      "google_news_rss.errors": 1,
-      "google_news_rss.items": 1610,
+      "brand_wp.requests": 12,
+      "enrich.queries": 0,
+      "google_news_rss.errors": 26,
+      "google_news_rss.items": 0,
       "google_news_rss.queries": 79,
-      "google_news_rss.requests": 82,
-      "news.deals": 1,
-      "pipeline.clusters": 124,
+      "google_news_rss.requests": 26,
+      "google_news_rss.skipped_deadline": 1,
+      "pipeline.clusters": 104,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 2,
-      "suggest.requests": 146,
-      "vision.checked_new": 48,
-      "vision_fetch.requests": 48
+      "suggest.requests": 115,
+      "vision.checked_new": 12,
+      "vision_fetch.requests": 12
     },
     "top_errors": {
-      "article_extractor": [
-        {
-          "message": "HTTP 403 www.genpi.co",
-          "count": 5
-        },
-        {
-          "message": "HTTP 403 okinews.disway.id",
-          "count": 4
-        },
-        {
-          "message": "HTTP 403 www.inilahkoran.id",
-          "count": 3
-        },
-        {
-          "message": "HTTP 403 ekraf.go.id",
-          "count": 2
-        },
-        {
-          "message": "HTTP 403 lifestyle.bisnis.com",
-          "count": 2
-        },
-        {
-          "message": "HTTP 403 www.askara.co",
-          "count": 1
-        }
-      ],
-      "article_extractor_retry": [
-        {
-          "message": "HTTP 403 www.genpi.co",
-          "count": 5
-        },
-        {
-          "message": "HTTP 403 okinews.disway.id",
-          "count": 4
-        },
-        {
-          "message": "HTTP 403 www.inilahkoran.id",
-          "count": 3
-        },
-        {
-          "message": "HTTP 403 ekraf.go.id",
-          "count": 2
-        },
-        {
-          "message": "HTTP 403 lifestyle.bisnis.com",
-          "count": 2
-        },
-        {
-          "message": "HTTP 403 www.askara.co",
-          "count": 1
-        }
-      ],
       "brand_shopify": [
         {
-          "message": "HTTP 404 www.ortuseight.com",
+          "message": "HTTP 404 www.eigeradventure.com",
           "count": 1
         },
         {
-          "message": "HTTP 404 www.eigeradventure.com",
+          "message": "HTTP 404 www.ortuseight.com",
           "count": 1
         },
         {
@@ -202,34 +128,24 @@
           "count": 1
         }
       ],
-      "brand_size_guide": [
-        {
-          "message": "HTTP 404 www.dianableofficial.com",
-          "count": 2
-        }
-      ],
       "brand_wp": [
         {
           "message": "HTTP 401 www.carvil.co.id",
           "count": 1
         },
         {
-          "message": "HTTP 401 cheetahsafety.com",
-          "count": 1
-        },
-        {
           "message": "HTTP 404 petrova.co.id",
-          "count": 1
-        },
-        {
-          "message": "ConnectionError yumeida.co.id",
           "count": 1
         }
       ],
       "google_news_rss": [
         {
+          "message": "HTTP 503 news.google.com",
+          "count": 24
+        },
+        {
           "message": "HTTP 429 news.google.com",
-          "count": 1
+          "count": 2
         }
       ]
     }
