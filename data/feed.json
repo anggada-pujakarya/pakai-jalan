@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-31T00:53:58Z",
-  "count": 80,
+  "generated_at": "2026-12-31T08:58:32Z",
+  "count": 81,
   "items": [
     {
       "id": "eiger-kw-2026",
@@ -116,7 +116,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -677,6 +677,200 @@
       ]
     },
     {
+      "id": "lavio-gibson-2026",
+      "brand_id": "lavio-footwear",
+      "brand_name": "Lavio Footwear",
+      "brand_rank": 93,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Safety Shoes",
+      "model_name": "Lavio Gibson",
+      "headline": "Lavio Gibson",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-31",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-31",
+      "discovered_at": "2026-12-31",
+      "summary": ". . . . LAVIO GIBSON. Outdoor Safety Boots. Built to Protect. Designed to Explore. Perlindungan tambahan. Konstruksi tangguh. Karakter petualangan dalam setiap langkah. LAVIO Gibson memadukan fungsi perlindungan sepatu safety dengan",
+      "images": [
+        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/LwJLgsVd60pDf9GLwJkazYKcKLHUfRWyA9N1BD3c5fQ.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 315.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.lavio.id/product/lavio-gibson",
+      "sources": [
+        {
+          "title": "Lavio Gibson",
+          "publisher": "lavio.id",
+          "url": "https://www.lavio.id/product/lavio-gibson",
+          "published_at": "2026-12-31",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T08:56:40Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-31",
+          315000
+        ]
+      ]
+    },
+    {
+      "id": "lavio-shinji-2026",
+      "brand_id": "lavio-footwear",
+      "brand_name": "Lavio Footwear",
+      "brand_rank": 93,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Safety Shoes",
+      "model_name": "Lavio Shinji",
+      "headline": "Lavio Shinji",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-31",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-31",
+      "discovered_at": "2026-12-31",
+      "summary": ". . LAVIO SHINJI. Outdoor & Adventure Shoes. Built to Explore. Designed to Move. Ketangguhan untuk menjelajah. Kenyamanan untuk bergerak. Kebebasan dalam setiap petualangan. LAVIO Shinji memadukan kenyamanan, mobilitas, ketahanan",
+      "images": [
+        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/LPHWqBN0JNa7f0uLPHBBay1T3qIVitTQO838gdvlLVg.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 315.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.lavio.id/product/lavio-shinji",
+      "sources": [
+        {
+          "title": "Lavio Shinji",
+          "publisher": "lavio.id",
+          "url": "https://www.lavio.id/product/lavio-shinji",
+          "published_at": "2026-12-31",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T08:56:40Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-31",
+          315000
+        ]
+      ]
+    },
+    {
+      "id": "lavio-speedline-2026",
+      "brand_id": "lavio-footwear",
+      "brand_name": "Lavio Footwear",
+      "brand_rank": 93,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Safety Shoes",
+      "model_name": "Lavio Speedline",
+      "headline": "Lavio Speedline",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-31",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-31",
+      "discovered_at": "2026-12-31",
+      "summary": ". . . LAVIO SPEEDLINE. Sport Outdoor & Adventure Shoes. Move Freely. Explore Further. Kebebasan dalam bergerak. Kenyamanan dalam menjelajah. Kepercayaan diri dalam setiap langkah. LAVIO Speedline memadukan kenyamanan, mobilitas,",
+      "images": [
+        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/LPHJRH1QHSoaPNLPHar7j0S0xtLESHCZTQYZIQAfaA.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 315.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 60.0,
+        "hot_score": 33.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.lavio.id/product/lavio-speedline",
+      "sources": [
+        {
+          "title": "Lavio Speedline",
+          "publisher": "lavio.id",
+          "url": "https://www.lavio.id/product/lavio-speedline",
+          "published_at": "2026-12-31",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Lavio Speedline",
+          "publisher": "lavio.id",
+          "url": "https://www.lavio.id/product/lavio-speedline-48681",
+          "published_at": "2026-12-31",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T08:56:40Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-31",
+          315000
+        ]
+      ]
+    },
+    {
       "id": "portee-goods-derby-boots-leather-2026",
       "brand_id": "portee-goods",
       "brand_name": "Portee Goods",
@@ -1193,7 +1387,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -1253,7 +1447,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -1321,7 +1515,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1394,7 +1588,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1461,7 +1655,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1473,6 +1667,70 @@
         [
           "2026-12-29",
           349930
+        ]
+      ]
+    },
+    {
+      "id": "ardiles-drive-revounce-2026",
+      "brand_id": "ardiles",
+      "brand_name": "Ardiles",
+      "brand_rank": 8,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Ardiles Drive Revounce",
+      "headline": "Ardiles Drive Revounce",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-31",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-31",
+      "discovered_at": "2026-12-31",
+      "summary": "Ardiles Drive Revounce, sepatu lari daily run dengan midsole NFBOOM+ bouncy, upper MetaSkin breathable, dan outsole UltraGrip anti-slip.",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/ginee_20261229094305414_9948423157_7863efc5_1798536335533.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/ginee_20261229094306560_2373792451_f30be6b6_1798536335518.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/13178/product/ginee_20261229094307718_0860456615_def28012_1798536335494.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 699.800",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ardiles.co.id/products/949985/ardiles-drive-revounce-%7C-sepatu-lari-daily-run-bouncy-breathable",
+      "sources": [
+        {
+          "title": "Ardiles Drive Revounce | Sepatu Lari Daily Run Bouncy Breathable",
+          "publisher": "ardiles.co.id",
+          "url": "https://www.ardiles.co.id/products/949985/ardiles-drive-revounce-%7C-sepatu-lari-daily-run-bouncy-breathable",
+          "published_at": "2026-12-31",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T08:56:40Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-31",
+          699800
         ]
       ]
     },
@@ -1542,7 +1800,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1618,7 +1876,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1697,7 +1955,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1832,7 +2090,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -2035,204 +2293,9 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
-    },
-    {
-      "id": "lavio-axel-size-besar-2026",
-      "brand_id": "lavio-footwear",
-      "brand_name": "Lavio Footwear",
-      "brand_rank": 93,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Safety Shoes",
-      "model_name": "Lavio Axel Size Besar",
-      "headline": "Lavio Axel Besar",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-22",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-22",
-      "discovered_at": "2026-12-22",
-      "summary": ". . . . LAVIO AXEL SAFETY BOOTS. Sepatu boots safety dengan perpaduan desain stylish, sporty, dan modern. Dirancang untuk menunjang aktivitas kerja maupun penggunaan sehari-hari tanpa mengesampingkan penampilan dan kenyamanan.",
-      "images": [
-        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/Lw4LB6wZUREt0LpLw4dEMWkWVNgOWPSNyhuAQo3eHw.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 315.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.lavio.id/product/lavio-axel-sizebesar-79042",
-      "sources": [
-        {
-          "title": "Lavio Axel Size Besar",
-          "publisher": "lavio.id",
-          "url": "https://www.lavio.id/product/lavio-axel-sizebesar-79042",
-          "published_at": "2026-12-22",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-27T11:01:08Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-22",
-          315000
-        ]
-      ]
-    },
-    {
-      "id": "lavio-cladico-griper-low-2026",
-      "brand_id": "lavio-footwear",
-      "brand_name": "Lavio Footwear",
-      "brand_rank": 93,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Safety Shoes",
-      "model_name": "Lavio Cladico Griper Low",
-      "headline": "Lavio Cladico Griper Low",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-30",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-30",
-      "discovered_at": "2026-12-30",
-      "summary": ". . . . . CLADICO GRIPER LOW. Outdoor & Hiking Shoes. Every Step, A New Adventure. Kebebasan dalam bergerak. Keberanian dalam bereksplorasi. Karakter dinamis dalam setiap langkah. CLADICO Griper Low memadukan desain outdoor modern",
-      "images": [
-        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/LPfeMAj0hXbH0fjtLPhKbZVQU9VIxURGSPoCksBvfg.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 315.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.lavio.id/product/cladico-griper-low",
-      "sources": [
-        {
-          "title": "Cladico Griper Low",
-          "publisher": "lavio.id",
-          "url": "https://www.lavio.id/product/cladico-griper-low",
-          "published_at": "2026-12-30",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-30T11:34:03Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-30",
-          315000
-        ]
-      ]
-    },
-    {
-      "id": "lavio-leon-pink-2026",
-      "brand_id": "lavio-footwear",
-      "brand_name": "Lavio Footwear",
-      "brand_rank": 93,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Safety Shoes",
-      "model_name": "Lavio Leon Pink",
-      "headline": "Lavio Leon",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-30",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-30",
-      "discovered_at": "2026-12-30",
-      "summary": ". . . LAVIO LEON — PINK EDITION. Outdoor & Adventure Boots. Built for the Outdoors. Kebebasan dalam menjelajah. Kenyamanan dalam bergerak. Ekspresi dalam setiap langkah. LAVIO Leon Pink Edition memadukan konstruksi outdoor yang tangguh,",
-      "images": [
-        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/LPfTLR9GWDQwhg0LPf4pdz0CjaO5ORh2aIqeXoIY6g.jpg",
-        "https://brdsg.com/img/1200/bi9wvnllbi0zqvbsk7/LPfTiSNe6RhVLtzLPfR8boVsnLqYESThyusKy3Ot2SA.jpg"
-      ],
-      "materials": [],
-      "sizes_available": null,
-      "price_idr": "Rp 315.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.lavio.id/product/lavio-leon-pink",
-      "sources": [
-        {
-          "title": "Lavio Leon Pink",
-          "publisher": "lavio.id",
-          "url": "https://www.lavio.id/product/lavio-leon-pink",
-          "published_at": "2026-12-30",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "Lavio Leon Orange",
-          "publisher": "lavio.id",
-          "url": "https://www.lavio.id/product/lavio-leon-orange",
-          "published_at": "2026-12-30",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-30T11:34:03Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-30",
-          315000
-        ]
-      ]
     },
     {
       "id": "league-austin-suede-sepatu-lifestyle-unisex-2026",
@@ -2290,7 +2353,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2358,7 +2421,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2573,7 +2636,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2649,7 +2712,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2725,7 +2788,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2792,7 +2855,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2865,7 +2928,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2947,7 +3010,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3023,7 +3086,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3158,7 +3221,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3438,7 +3501,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3505,7 +3568,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3581,7 +3644,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3658,7 +3721,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3725,7 +3788,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3868,7 +3931,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3944,7 +4007,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4146,7 +4209,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4278,7 +4341,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4424,7 +4487,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4432,6 +4495,83 @@
         [
           "2026-12-24",
           1749900
+        ]
+      ]
+    },
+    {
+      "id": "pakalolo-rayya-leather-original-2026",
+      "brand_id": "pakalolo-boots",
+      "brand_name": "Pakalolo Boots",
+      "brand_rank": 73,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Pakalolo RAYYA Leather Original",
+      "headline": "Pakalolo Rayya",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-17",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-31",
+      "discovered_at": "2026-12-31",
+      "summary": "PAKALOLO Sepatu Sneaker Casual RAYYA Leather Original Tampil elegan dan modern dengan PAKALOLO Sepatu Sneaker Casual RAYYA Leather Original. Mengusung desain sporty yang stylish dengan material Genuine Leather berkualitas, sepatu ini member",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/ginee_20261231105307824_8851639513.jpg?v=1798685963",
+        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/ginee_20261231105307805_9896983797.jpg?v=1798685967",
+        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/ginee_20261231105307748_5844816973.jpg?v=1798685970"
+      ],
+      "materials": [
+        "Full-Grain Leather",
+        "TPR / PVC",
+        "EVA / Phylon"
+      ],
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 1.299.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://pakalolo.id/products/pakalolo-sepatu-sneaker-casual-rayya-leather-original",
+      "sources": [
+        {
+          "title": "PAKALOLO Sepatu Sneaker Casual RAYYA Leather Original",
+          "publisher": "pakalolo.id",
+          "url": "https://pakalolo.id/products/pakalolo-sepatu-sneaker-casual-rayya-leather-original",
+          "published_at": "2026-12-31",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "PAKALOLO Sepatu Sneaker Casual LUWIS Leather Original",
+          "publisher": "pakalolo.id",
+          "url": "https://pakalolo.id/products/pakalolo-sepatu-sneaker-casual-luwis-leather-original",
+          "published_at": "2026-12-31",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2026-12-31T08:56:40Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-31",
+          1299900
         ]
       ]
     },
@@ -4558,7 +4698,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4695,7 +4835,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4757,7 +4897,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4959,7 +5099,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4967,83 +5107,6 @@
         [
           "2026-12-18",
           789000
-        ]
-      ]
-    },
-    {
-      "id": "pakalolo-fisherman-aru-leather-original-2026",
-      "brand_id": "pakalolo-boots",
-      "brand_name": "Pakalolo Boots",
-      "brand_rank": 82,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Pakalolo Fisherman ARU Leather Original",
-      "headline": "Pakalolo Fisherman ARU",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 199.900 (was Rp 329.900, −39%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": true,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-05",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-11",
-      "discovered_at": "2026-12-11",
-      "summary": "PAKALOLO Sepatu Fisherman ARU Leather Original Timeless Style. Everyday Confidence. Hadir dengan desain klasik yang terinspirasi dari sandal fisherman, PAKALOLO Sepatu Fisherman ARU Leather Original memadukan karakter heritage dengan sentuh",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/ginee_20261211121918579_2673097436.jpg?v=1796963293",
-        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/ginee_20261211121918594_5247923259.jpg?v=1796963298",
-        "https://cdn.shopify.com/s/files/1/0301/5337/5882/files/ginee_20261211121918585_1879666574.jpg?v=1796963300"
-      ],
-      "materials": [
-        "Full-Grain Leather",
-        "EVA / Phylon",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 39 - 44",
-      "price_idr": "Rp 799.900",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 21.3,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://pakalolo.id/products/pakalolo-sepatu-fisherman-aru-leather-original",
-      "sources": [
-        {
-          "title": "PAKALOLO Sepatu Fisherman ARU Leather Original",
-          "publisher": "pakalolo.id",
-          "url": "https://pakalolo.id/products/pakalolo-sepatu-fisherman-aru-leather-original",
-          "published_at": "2026-12-11",
-          "kind": "official",
-          "tier": "normal"
-        },
-        {
-          "title": "PAKALOLO Sandal CABRIO05 Leather Original",
-          "publisher": "pakalolo.id",
-          "url": "https://pakalolo.id/products/pakalolo-sandal-cabrio05-leather-original",
-          "published_at": "2026-12-10",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-17T00:36:40Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          799900
         ]
       ]
     },
@@ -5239,7 +5302,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5301,7 +5364,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5370,7 +5433,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5432,7 +5495,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5494,7 +5557,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T00:52:43Z",
+      "last_updated": "2026-12-31T08:56:40Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"

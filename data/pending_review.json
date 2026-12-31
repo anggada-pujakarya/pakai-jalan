@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-31T00:53:58Z",
+  "generated_at": "2026-12-31T08:58:32Z",
   "note": "Quarantined brands with ambiguous ownership. NOT shown in the app. Review and add verified Indonesian brands to crawler/config/brands_verified_extra.json.",
-  "count": 3,
+  "count": 2,
   "items": [
     {
       "name": "Sejauh Mata Memandang",
@@ -11,16 +11,6 @@
       "title": "Yunita Siregar kenakan jenama lokal untuk dua hari konser BTS Jakarta",
       "publisher": "ANTARA News",
       "url": "https://www.antaranews.com/berita/5940626/yunita-siregar-kenakan-jenama-lokal-untuk-dua-hari-konser-bts-jakarta",
-      "published_at": "2026-12-29",
-      "spotted_at": "2026-12-31"
-    },
-    {
-      "name": "Activation Kahf",
-      "reason": "ownership not stated explicitly",
-      "evidence": "Gemas~ Saat ditemui IDN Times, Nikko selaku Brand Activation Kahf menceritakan awal mula inisiatif ini.",
-      "title": "Keseruan Suami-Pacar ARMY Nungguin Nonton BTS Day 3, Ucapin Ultah V!",
-      "publisher": "IDN Times",
-      "url": "https://www.idntimes.com/hype/entertainment/keseruan-suami-pacar-army-nungguin-nonton-bts-day-3-00-syg99-njsfsn",
       "published_at": "2026-12-29",
       "spotted_at": "2026-12-31"
     },
