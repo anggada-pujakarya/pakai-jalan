@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-31T23:14:07Z",
-  "count": 79,
+  "generated_at": "2027-01-01T05:01:44Z",
+  "count": 81,
   "items": [
     {
       "id": "eiger-kw-2026",
@@ -57,7 +57,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-31T17:43:23Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "size_guide",
       "photo_check": "shoe"
@@ -116,7 +116,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2026-12-31T17:43:23Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -792,7 +792,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T17:43:23Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -1126,6 +1126,127 @@
       "photo_check": "shoe"
     },
     {
+      "id": "ortuseight-hyperblast-2026",
+      "brand_id": "ortuseight",
+      "brand_name": "Ortuseight",
+      "brand_rank": 7,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Ortuseight Hyperblast",
+      "headline": "Ortuseight Hyperblast",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-02",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-11-02",
+      "discovered_at": "2027-01-01",
+      "summary": "Pilih sepatu lari lokal Ortuseight Hyperblast 3.0 (Rp749rb) yang responsif dan berteknologi lengkap, atau Specs Airglide (Rp359rb) yang lebih ekonomis sesuai kebutuhan.",
+      "images": [
+        "https://media.suara.com/pictures/1200x675/2026/11/02/17589-sepatu-lari-ortuseight-vs-specs.webp",
+        "https://media.suara.com/pictures/653x366/2026/09/30/48241-ortuseight-hyperblast-30.jpg",
+        "https://media.suara.com/pictures/653x366/2026/06/30/22908-specs-airglide.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 749.000",
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 22.5,
+        "searchability_score": 73.3,
+        "hot_score": 31.8,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ortuseight.com",
+      "sources": [
+        {
+          "title": "Perbandingan Sepatu Lari Ortuseight Hyperblast vs Specs Airglide, Mana Lebih Nyaman untuk Jogging?",
+          "publisher": "Suara.com",
+          "url": "https://www.suara.com/lifestyle/2026/11/02/141319/perbandingan-sepatu-lari-ortuseight-hyperblast-vs-specs-airglide-mana-lebih-nyaman-untuk-jogging",
+          "published_at": "2026-11-02",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2027-01-01T05:00:31Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "ortuseight-hypersonic-2-1-pikachu-2026",
+      "brand_id": "ortuseight",
+      "brand_name": "Ortuseight",
+      "brand_rank": 7,
+      "brand_city": "Tangerang",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Ortuseight Hypersonic 2.1 Pikachu",
+      "headline": "Ortuseight Hypersonic 2.1 Pikachu",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-11-03",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-11-03",
+      "discovered_at": "2027-01-01",
+      "summary": "Ortuseight Hypersonic 2.1 Pikachu hadir dengan carbon plate dan desain khas Pokémon. Simak spesifikasi dan harganya.",
+      "images": [
+        "https://ceritapelari.com/wp-content/uploads/2026/11/Untitled-design-26.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "Carbon Plate",
+        "Super Critical Foam / PEBA"
+      ],
+      "sizes_available": null,
+      "price_idr": null,
+      "metrics": {
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 22.5,
+        "searchability_score": 73.3,
+        "hot_score": 31.8,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.ortuseight.com",
+      "sources": [
+        {
+          "title": "Ortuseight Hypersonic 2.1 Pikachu Hadir dengan Carbon Plate",
+          "publisher": "Cerita Pelari",
+          "url": "https://ceritapelari.com/ortuseight-hypersonic-2-1-pikachu-hadir-dengan-carbon-plate/",
+          "published_at": "2026-11-03",
+          "kind": "news",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2027-01-01T05:00:31Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
       "id": "910-haze-fluterra-feme-putih-merah-muda-navy-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
@@ -1189,7 +1310,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1262,7 +1383,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1474,7 +1595,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1550,7 +1671,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1629,7 +1750,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1764,7 +1885,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -1897,7 +2018,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1964,7 +2085,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2031,7 +2152,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2099,7 +2220,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2314,7 +2435,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2390,7 +2511,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2466,7 +2587,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2533,7 +2654,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2606,7 +2727,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2688,7 +2809,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T17:43:23Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2821,7 +2942,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2888,7 +3009,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3167,7 +3288,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3234,7 +3355,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3311,7 +3432,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3521,7 +3642,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3597,7 +3718,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3798,7 +3919,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3865,7 +3986,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3932,7 +4053,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4001,7 +4122,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4078,7 +4199,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4145,7 +4266,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4284,7 +4405,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4342,7 +4463,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4404,7 +4525,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T17:43:23Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4541,7 +4662,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4682,7 +4803,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5028,7 +5149,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -5094,7 +5215,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -5161,7 +5282,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5223,7 +5344,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T17:43:23Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5292,7 +5413,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T17:43:23Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5354,7 +5475,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T23:12:54Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5416,7 +5537,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-31T17:43:23Z",
+      "last_updated": "2027-01-01T05:00:31Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
