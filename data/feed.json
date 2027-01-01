@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2027-01-01T14:28:29Z",
-  "count": 81,
+  "generated_at": "2027-01-01T21:59:51Z",
+  "count": 80,
   "items": [
     {
       "id": "eiger-kw-2026",
@@ -57,7 +57,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "size_guide",
       "photo_check": "shoe"
@@ -116,7 +116,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -193,7 +193,7 @@
       ]
     },
     {
-      "id": "ballerbro-bb-grafiti-2026",
+      "id": "ballerbro-bb-grafiti-2027",
       "brand_id": "ballerbro",
       "brand_name": "Ballerbro",
       "brand_rank": 33,
@@ -212,8 +212,8 @@
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2026-12-24",
-      "discovered_at": "2026-12-24",
+      "sort_date": "2027-01-02",
+      "discovered_at": "2027-01-02",
       "summary": "Sepatu Basket BALLERBRO BB GRAFITI | READY STOK! SEPATU BASKET KEREN BALLERBRO CUMA 409KPerkenalkan, Ballerbro BB GRAFITI! Sepatu basket berkualitas dengan harga sesuai kantong pelajar 400 ribuan aja!. Sepatu basket ini memiliki desain supe",
       "images": [
         "https://d2kchovjbwl1tk.cloudfront.net/vendor/14378/product/indy_gold_1_1_1785810983433.jpg",
@@ -246,7 +246,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2026-12-30T02:36:34Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -396,77 +396,6 @@
         [
           "2026-12-22",
           555000
-        ]
-      ]
-    },
-    {
-      "id": "kanky-flow-2026",
-      "brand_id": "kanky",
-      "brand_name": "Kanky",
-      "brand_rank": 16,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Kanky Flow",
-      "headline": "Kanky Flow",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Price changed: Rp 308.800 → Rp 338.800",
-      "promo_kind": "PRICE_UP",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-18",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "Sepatu Kanky - Flow | “GOOD SHOES TAKE YOU TO GOOD PLACES”Kanky Flow adalah pilihan ideal bagi Anda yang mencari kenyamanan dan gaya untuk aktivitas sehari-hari. Didesain khusus dengan bahan upper knitting premium, sepatu ini menawarkan fle",
-      "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_a_1796723814784.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_b_1796723814998.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_c_1796723815194.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 338.800",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 33.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.kanky.com/products/945412/sepatu-kanky--__-flow",
-      "sources": [
-        {
-          "title": "Sepatu Kanky - Flow",
-          "publisher": "kanky.com",
-          "url": "https://www.kanky.com/products/945412/sepatu-kanky--__-flow",
-          "published_at": "2026-12-18",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2027-01-01T14:27:18Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          308800
-        ],
-        [
-          "2027-01-01",
-          338800
         ]
       ]
     },
@@ -737,7 +666,7 @@
       ]
     },
     {
-      "id": "portee-goods-derby-boots-leather-2027",
+      "id": "portee-goods-derby-boots-2027",
       "brand_id": "portee-goods",
       "brand_name": "Portee Goods",
       "brand_rank": 53,
@@ -745,31 +674,31 @@
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Formal/Dress",
-      "model_name": "Portee Goods Derby Boots Leather",
+      "model_name": "Portee Goods Derby Boots",
       "headline": "Portee Goods Derby Boots",
       "tag": "PROMO",
       "rules": 2,
-      "promo_note": "Price dropped: Rp 686.125 → Rp 656.569 (−4%)",
+      "promo_note": "Price dropped: Rp 422.500 → Rp 399.000 (−6%)",
       "promo_kind": "PRICE_DROP",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
       "release_date": null,
       "release_source": null,
       "rumor_date": null,
-      "sort_date": "2027-01-01",
-      "discovered_at": "2027-01-01",
-      "summary": "Original Derby Boots Leather | Sepatu Boots Kulit Asli, Tampil Rapi & Gagah – Buat Kerja, Kuliah, Acara Resmi, atau Santai Kalau lo lagi cari sepatu formal yang tampilannya rapi tapi tetap nyaman, Portee Original Derby bisa jadi pilihan and",
+      "sort_date": "2027-01-02",
+      "discovered_at": "2027-01-02",
+      "summary": "Original Derby Boots | Satu pasang sepatu yang bisa dipakai ke kantor, dipadukan dengan celana kasual, atau dibawa jalan santai tanpa kehilangan gaya. Original Derby dirancang untuk kamu yang butuh sepatu praktis, nyaman, dan tetap terlihat",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/MP_ORIGINAL_DERBY_LEATHER_BOOTS_BLACK_1_1753342309273.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/Derby_Leather_Non_Tasseled_Black__1792395168842.webp",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/MP_ORIGINAL_DERBY_LEATHER_BOOTS_BLACK_2_1753342309413.jpg"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/Copy_of_original_derby_boots_1_1753342419969.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/MP_ORIGINAL_DERBY_BOOTS_BLACK_2_1753342420055.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11421/product/original_derby_boots_2_1753342420137.jpg"
       ],
       "materials": [
         "Full-Grain Leather",
-        "TPR / PVC"
+        "Synthetic / Vegan Leather"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 656.569",
+      "price_idr": "Rp 399.000",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
@@ -782,28 +711,28 @@
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.porteegoods.com/products/734406/original-derby-boots-leather",
+      "official_url": "https://www.porteegoods.com/products/734404/original-derby-boots",
       "sources": [
         {
-          "title": "Original Derby Boots Leather",
+          "title": "Original Derby Boots",
           "publisher": "porteegoods.com",
-          "url": "https://www.porteegoods.com/products/734406/original-derby-boots-leather",
+          "url": "https://www.porteegoods.com/products/734404/original-derby-boots",
           "published_at": null,
           "kind": "official",
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
         [
-          "2026-12-18",
-          686125
+          "2026-12-20",
+          422500
         ],
         [
           "2026-12-23",
-          651569
+          394000
         ]
       ]
     },
@@ -1197,67 +1126,6 @@
       "photo_check": "shoe"
     },
     {
-      "id": "ortuseight-hyperblast-2026",
-      "brand_id": "ortuseight",
-      "brand_name": "Ortuseight",
-      "brand_rank": 7,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Ortuseight Hyperblast",
-      "headline": "Ortuseight Hyperblast",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-02",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-11-02",
-      "discovered_at": "2027-01-01",
-      "summary": "Pilih sepatu lari lokal Ortuseight Hyperblast 3.0 (Rp749rb) yang responsif dan berteknologi lengkap, atau Specs Airglide (Rp359rb) yang lebih ekonomis sesuai kebutuhan.",
-      "images": [
-        "https://media.suara.com/pictures/1200x675/2026/11/02/17589-sepatu-lari-ortuseight-vs-specs.webp",
-        "https://media.suara.com/pictures/653x366/2026/09/30/48241-ortuseight-hyperblast-30.jpg",
-        "https://media.suara.com/pictures/653x366/2026/06/30/22908-specs-airglide.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "EVA / Phylon"
-      ],
-      "sizes_available": null,
-      "price_idr": "Rp 749.000",
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 22.5,
-        "searchability_score": 73.3,
-        "hot_score": 31.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ortuseight.com",
-      "sources": [
-        {
-          "title": "Perbandingan Sepatu Lari Ortuseight Hyperblast vs Specs Airglide, Mana Lebih Nyaman untuk Jogging?",
-          "publisher": "Suara.com",
-          "url": "https://www.suara.com/lifestyle/2026/11/02/141319/perbandingan-sepatu-lari-ortuseight-hyperblast-vs-specs-airglide-mana-lebih-nyaman-untuk-jogging",
-          "published_at": "2026-11-02",
-          "kind": "news",
-          "tier": "trusted"
-        }
-      ],
-      "last_updated": "2027-01-01T14:27:18Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
-    },
-    {
       "id": "ortuseight-hypersonic-2-1-pikachu-2026",
       "brand_id": "ortuseight",
       "brand_name": "Ortuseight",
@@ -1313,7 +1181,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "SINGLE_SOURCE",
       "photo_check": "shoe"
     },
@@ -1348,7 +1216,7 @@
       "materials": [
         "Super Critical Foam / PEBA"
       ],
-      "sizes_available": "EU 36 - 41",
+      "sizes_available": "EU 36 - 39",
       "price_idr": "Rp 579.900",
       "metrics": {
         "article_count": 0,
@@ -1381,7 +1249,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1454,7 +1322,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1742,7 +1610,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1821,77 +1689,10 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
-    },
-    {
-      "id": "carvil-origin-low-ct-2026",
-      "brand_id": "carvil",
-      "brand_name": "Carvil",
-      "brand_rank": 1,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "Carvil Origin Low-CT",
-      "headline": "Carvil Origin Low-CT",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 99.000 (was Rp 275.000, −64%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "Carvil Sepatu Pria – Ringan, Trendy & Nyaman Dipakai Seharian! Ingin tampil keren dan kasual tanpa mengorbankan kenyamanan ? Sneakers Low Cut Carvil adalah pilihan terbaik buat kamu yang aktif dan ingin tetap fashionable di setiap kesempata",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ORIGINCM-CTBLACKWHITE2.jpg?v=1782275778",
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ORIGINCM-CTBLACKWHITE3.jpg?v=1782275758",
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ORIGINCM-CTBLACKWHITE6.jpg?v=1782275758"
-      ],
-      "materials": [
-        "Canvas"
-      ],
-      "sizes_available": "EU 36",
-      "price_idr": "Rp 99.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://carvilshop.com/products/carvil-sepatu-pria-origin-low-ct",
-      "sources": [
-        {
-          "title": "Carvil Sepatu Pria Origin Low-CT",
-          "publisher": "carvilshop.com",
-          "url": "https://carvilshop.com/products/carvil-sepatu-pria-origin-low-ct",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-30T11:34:03Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          99000
-        ]
-      ]
     },
     {
       "id": "elizabeth-brooch-bros-2026",
@@ -1956,82 +1757,13 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
         [
           "2026-12-30",
           50000
-        ]
-      ]
-    },
-    {
-      "id": "jackson-ask-2cn-sandal-sanrio-edition-2026",
-      "brand_id": "jackson-shoes",
-      "brand_name": "Jackson Shoes",
-      "brand_rank": 42,
-      "brand_city": "Surabaya",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "Jackson Ask 2CN - Sandal Sanrio Edition",
-      "headline": "Jackson Ask 2CN",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 229.000 (was Rp 279.000, −18%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "Comfort in Every Step, Cuteness in Every Look. ASK 2CN, sandal slip-on kolaborasi dengan Sanrio yang ini dibuat untuk pecinta karakter Cinnamoroll dan penggemar warna biru. Memiliki desain yang super simple dengan detail karakter Cinnamorol",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/ASK2CNBLUE-3.jpg?v=1758861336",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/ASK2CNBLUE-1.jpg?v=1758861336",
-        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/ASK2CNBLUE-2.jpg?v=1758861336"
-      ],
-      "materials": [
-        "Waterproof Membrane",
-        "EVA / Phylon",
-        "TPR / PVC"
-      ],
-      "sizes_available": "EU 34 - 37",
-      "price_idr": "Rp 229.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://jacksonshoes.id/products/ask-2cn-sandal-sanrio-edition",
-      "sources": [
-        {
-          "title": "Ask 2CN - Sandal Sanrio Edition",
-          "publisher": "jacksonshoes.id",
-          "url": "https://jacksonshoes.id/products/ask-2cn-sandal-sanrio-edition",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-30T11:34:03Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          229000
         ]
       ]
     },
@@ -2089,7 +1821,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2156,7 +1888,72 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-21",
+          469000
+        ]
+      ]
+    },
+    {
+      "id": "jackson-rash-2ja-2026",
+      "brand_id": "jackson-shoes",
+      "brand_name": "Jackson Shoes",
+      "brand_rank": 42,
+      "brand_city": "Surabaya",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Jackson Rash 2JA",
+      "headline": "Jackson Rash 2JA",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price dropped: Rp 569.000 → Rp 469.000 (−18%)",
+      "promo_kind": "PRICE_DROP",
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-21",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-21",
+      "discovered_at": "2027-01-02",
+      "summary": "RASH 2JA – Classic Touch, Modern Statement RASH 2JA hadir dengan desain mule loafer berwarna full black yang memberikan kesan elegan dan versatile. Menggunakan material PU dengan detail embossed geometric pattern pada bagian upper, sepatu i",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/RASH_2JA_FULL_BLACK_-_5.jpg?v=1797823363",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/RASH_2JA_FULL_BLACK_-_1.jpg?v=1797823363",
+        "https://cdn.shopify.com/s/files/1/0534/4729/5151/files/RASH_2JA_FULL_BLACK_-_2.jpg?v=1797823363"
+      ],
+      "materials": [],
+      "sizes_available": "EU 39 - 44",
+      "price_idr": "Rp 469.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 30.0,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://jacksonshoes.id/products/jackson-rash-2ja-slip-on",
+      "sources": [
+        {
+          "title": "Rash 2JA",
+          "publisher": "jacksonshoes.id",
+          "url": "https://jacksonshoes.id/products/jackson-rash-2ja-slip-on",
+          "published_at": "2026-12-21",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2223,7 +2020,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2291,7 +2088,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2506,7 +2303,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2582,7 +2379,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2658,7 +2455,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2725,7 +2522,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2798,7 +2595,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2880,7 +2677,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T05:00:31Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3013,7 +2810,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3021,73 +2818,6 @@
         [
           "2026-12-18",
           749000
-        ]
-      ]
-    },
-    {
-      "id": "sagara-x-nbdn-yardmaster-2026",
-      "brand_id": "sagara-bootmaker",
-      "brand_name": "Sagara Bootmaker",
-      "brand_rank": 11,
-      "brand_city": "Bandung",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Formal/Dress",
-      "model_name": "Sagara X NBDN - Yardmaster",
-      "headline": "Sagara X NBDN Yardmaster",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-18",
-      "release_source": "official_store",
-      "rumor_date": null,
-      "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "I’ve known Hamzah for quite some time now. What started as a simple introduction eventually grew into a good friendship. We’ve shared plenty of conversations, stories, and probably a few crazy ideas along the way. At some point, we thought ",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_1_74327361-5193-4a6e-8e73-b0724396fa04.jpg?v=1797536993",
-        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_2_68e02c60-7f54-484d-9d8f-7f402625f897.jpg?v=1797536993",
-        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_10_befde63b-d055-4994-b9d7-b7658d0e6879.jpg?v=1797536993"
-      ],
-      "materials": [
-        "Artisan Textiles / Beads"
-      ],
-      "sizes_available": "EU 40 - 45",
-      "price_idr": "Rp 6.875.000",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://sagarabootmaker.com/products/sagara-x-nbdn-yardmaster",
-      "sources": [
-        {
-          "title": "Sagara X NBDN - Yardmaster",
-          "publisher": "sagarabootmaker.com",
-          "url": "https://sagarabootmaker.com/products/sagara-x-nbdn-yardmaster",
-          "published_at": "2026-12-18",
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2027-01-01T14:27:18Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          6875000
         ]
       ]
     },
@@ -3371,56 +3101,57 @@
       ]
     },
     {
-      "id": "shop-at-blow-blow-nora-sandals-yxbl-0006-2026",
-      "brand_id": "shop-at-blow",
-      "brand_name": "Shop at Blow",
-      "brand_rank": 46,
-      "brand_city": "Multi-Kota",
+      "id": "kanky-flow-2026",
+      "brand_id": "kanky",
+      "brand_name": "Kanky",
+      "brand_rank": 16,
+      "brand_city": "Bandung",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "BLOW Nora Sandals YXBL 0006",
-      "headline": "BLOW Nora",
-      "tag": "RELEASED",
+      "category": "Sneakers & Running",
+      "model_name": "Kanky Flow",
+      "headline": "Kanky Flow",
+      "tag": "PROMO",
       "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
+      "promo_note": "Price changed: Rp 308.800 → Rp 338.800",
+      "promo_kind": "PRICE_UP",
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
       "release_date": "2026-12-18",
       "release_source": "official_store",
       "rumor_date": null,
       "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-25",
-      "summary": "YXBL 0006 NORA SANDALS Details Color Family : Black, White Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole : Rubber Size &",
+      "discovered_at": "2026-12-18",
+      "summary": "Sepatu Kanky - Flow | “GOOD SHOES TAKE YOU TO GOOD PLACES”Kanky Flow adalah pilihan ideal bagi Anda yang mencari kenyamanan dan gaya untuk aktivitas sehari-hari. Didesain khusus dengan bahan upper knitting premium, sepatu ini menawarkan fle",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06982.jpg?v=1797583976",
-        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06995.jpg?v=1797584097",
-        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD06998.jpg?v=1797584010"
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_a_1796723814784.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_b_1796723814998.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_c_1796723815194.jpg"
       ],
       "materials": [
-        "TPR / PVC"
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
       ],
-      "sizes_available": "EU 37 - 39",
-      "price_idr": "Rp 369.000",
+      "sizes_available": null,
+      "price_idr": "Rp 338.800",
       "metrics": {
         "article_count": 0,
         "unique_publishers": 0,
         "share_of_voice_score": 20.0,
-        "searchability_score": 45.0,
-        "hot_score": 30.0,
+        "searchability_score": 60.0,
+        "hot_score": 28.5,
         "article_count_score": 0.0,
-        "recency_factor": 1.0,
+        "recency_factor": 0.7,
         "brand_site_confirmed": true,
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://shopatblow.com/products/blow-nora-sandal-wanita-yxbl-0006",
+      "official_url": "https://www.kanky.com/products/945412/sepatu-kanky--__-flow",
       "sources": [
         {
-          "title": "Blow Nora Sandals YXBL 0006",
-          "publisher": "shopatblow.com",
-          "url": "https://shopatblow.com/products/blow-nora-sandal-wanita-yxbl-0006",
+          "title": "Sepatu Kanky - Flow",
+          "publisher": "kanky.com",
+          "url": "https://www.kanky.com/products/945412/sepatu-kanky--__-flow",
           "published_at": "2026-12-18",
           "kind": "official",
           "tier": "normal"
@@ -3428,12 +3159,15 @@
       ],
       "last_updated": "2027-01-01T14:27:18Z",
       "confidence": "CONFIRMED",
-      "sizes_source": "official",
       "photo_check": "shoe",
       "price_history": [
         [
           "2026-12-18",
-          369000
+          308800
+        ],
+        [
+          "2027-01-01",
+          338800
         ]
       ]
     },
@@ -3503,7 +3237,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T05:00:31Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3511,73 +3245,6 @@
         [
           "2026-12-22",
           455000
-        ]
-      ]
-    },
-    {
-      "id": "carvil-callista-02-2026",
-      "brand_id": "carvil",
-      "brand_name": "Carvil",
-      "brand_rank": 1,
-      "brand_city": "Jakarta",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sandal",
-      "model_name": "Carvil Callista-02",
-      "headline": "Carvil Callista-02",
-      "tag": "PROMO",
-      "rules": 2,
-      "promo_note": "Sale: Rp 198.450 (was Rp 255.000, −22%)",
-      "promo_kind": "DISCOUNT",
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": null,
-      "release_source": null,
-      "rumor_date": null,
-      "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "Details - Dibuat dinegara : Indonesia - Material Uper : Elastis Webbing - Material Outsole : Eva Rubber - Tinggi Heels : +- 2cm Estimasi Insole : Size Chart: 36 = 23.8CM 37 = 24.4CM 38 = 25.0CM 39 = 25.6CM 40 = 26.2CM Cara Ukur: Cara menguk",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/CALLISTA-02LMOCCAIVORY_1.jpg?v=1782782491",
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/CALLISTA-02LTANBEIGE_1.jpg?v=1782782491",
-        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/CALLISTA-02LBROWNMOCCA_4.jpg?v=1782782491"
-      ],
-      "materials": [
-        "EVA / Phylon"
-      ],
-      "sizes_available": "EU 37 - 40",
-      "price_idr": "Rp 198.450",
-      "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 24.0,
-        "hot_score": 25.8,
-        "article_count_score": 0.0,
-        "recency_factor": 1.0,
-        "brand_site_confirmed": true,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://carvilshop.com/products/carvil-sandal-wanita-callista-02",
-      "sources": [
-        {
-          "title": "Carvil Sandal Wanita Callista-02",
-          "publisher": "carvilshop.com",
-          "url": "https://carvilshop.com/products/carvil-sandal-wanita-callista-02",
-          "published_at": null,
-          "kind": "official",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2026-12-31T08:56:40Z",
-      "confidence": "CONFIRMED",
-      "sizes_source": "official",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          198450
         ]
       ]
     },
@@ -3638,6 +3305,73 @@
         }
       ],
       "last_updated": "2026-12-31T00:52:43Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          99000
+        ]
+      ]
+    },
+    {
+      "id": "carvil-saga-low-ct-2027",
+      "brand_id": "carvil",
+      "brand_name": "Carvil",
+      "brand_rank": 1,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sandal",
+      "model_name": "Carvil Saga Low-CT",
+      "headline": "Carvil Saga Low-CT",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 99.000 (was Rp 275.000, −64%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2027-01-02",
+      "discovered_at": "2027-01-02",
+      "summary": "Carvil Sepatu Pria – Ringan, Trendy & Nyaman Dipakai Seharian! Ingin tampil keren dan kasual tanpa mengorbankan kenyamanan ? Sneakers Low Cut Carvil adalah pilihan terbaik buat kamu yang aktif dan ingin tetap fashionable di setiap kesempata",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/SAGALOW-BLACKWHITE2.jpg?v=1782284791",
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/SAGALOW-BLACKWHITE5.jpg?v=1782284792",
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/SAGALOW-BLACKWHITE3.jpg?v=1782284791"
+      ],
+      "materials": [
+        "Canvas"
+      ],
+      "sizes_available": "EU 37",
+      "price_idr": "Rp 99.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://carvilshop.com/products/carvil-sepatu-pria-saga-low-ct",
+      "sources": [
+        {
+          "title": "Carvil Sepatu Pria Saga Low-CT",
+          "publisher": "carvilshop.com",
+          "url": "https://carvilshop.com/products/carvil-sepatu-pria-saga-low-ct",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3713,7 +3447,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3789,7 +3523,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3923,7 +3657,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3990,7 +3724,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4057,7 +3791,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4126,7 +3860,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4203,7 +3937,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4270,7 +4004,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4278,6 +4012,76 @@
         [
           "2026-12-18",
           199000
+        ],
+        [
+          "2026-12-29",
+          209900
+        ]
+      ]
+    },
+    {
+      "id": "shop-at-blow-blow-ruven-flat-mules-minnik-0033-2027",
+      "brand_id": "shop-at-blow",
+      "brand_name": "Shop at Blow",
+      "brand_rank": 46,
+      "brand_city": "Multi-Kota",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "BLOW Ruven Flat Mules MINNIK 0033",
+      "headline": "BLOW Ruven Flat Mules",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 189.000 → Rp 209.900",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": null,
+      "release_source": null,
+      "rumor_date": null,
+      "sort_date": "2027-01-02",
+      "discovered_at": "2027-01-02",
+      "summary": "MINNIK 0033 RUVEN FLAT MULES Details Color Family : Black, Ivory, Choco Material : Natural PU Insole : PU (Polyurethane) Premium lightweight inserts with superior cushioning for all-day comfort, flexibility, and shock absorption. Outsole : ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD00195.jpg?v=1790846400",
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD00196.jpg?v=1790847026",
+        "https://cdn.shopify.com/s/files/1/0526/4572/4322/files/BLD00197.jpg?v=1790845972"
+      ],
+      "materials": [
+        "TPR / PVC"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 209.900",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 25.8,
+        "article_count_score": 0.0,
+        "recency_factor": 1.0,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://shopatblow.com/products/blow-minnik-0033-ruven-ballet-flat-mules-wanita-premium-slip-on-sepatu-kerja-kuliah-warna-hitam-ivory-choco-size-36-41",
+      "sources": [
+        {
+          "title": "Blow Ruven Flat Mules MINNIK 0033",
+          "publisher": "shopatblow.com",
+          "url": "https://shopatblow.com/products/blow-minnik-0033-ruven-ballet-flat-mules-wanita-premium-slip-on-sepatu-kerja-kuliah-warna-hitam-ivory-choco-size-36-41",
+          "published_at": null,
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2027-01-01T21:58:44Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          189000
         ],
         [
           "2026-12-29",
@@ -4354,6 +4158,82 @@
       "photo_check": "shoe"
     },
     {
+      "id": "carvil-sekolah-anak-isac-02-st-2026",
+      "brand_id": "carvil",
+      "brand_name": "Carvil",
+      "brand_rank": 1,
+      "brand_city": "Jakarta",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sandal",
+      "model_name": "Carvil Sekolah Anak Isac-02 ST",
+      "headline": "Carvil Sekolah Isac-02 ST",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Sale: Rp 227.400 (was Rp 329.000, −31%)",
+      "promo_kind": "DISCOUNT",
+      "new_arrival": true,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-04",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-04",
+      "discovered_at": "2027-01-02",
+      "summary": "👟 Carvil Sepatu Anak – Nyaman, Ringan, dan Stylish untuk Si Kecil! Temani setiap langkah si kecil ke sekolah dan saat bermain dengan Carvil Sepatu Anak . Didesain khusus dengan teknologi terkini dan bahan berkualitas tinggi, sepatu ini memb",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ISAC-02STBLACKBLACK_0.jpg?v=1796369499",
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ISAC-02STBLACKBLACK_5.jpg?v=1796369499",
+        "https://cdn.shopify.com/s/files/1/0531/1171/8078/files/ISAC-02STBLACKBLACK_1.jpg?v=1796369498"
+      ],
+      "materials": [
+        "EVA / Phylon",
+        "TPR / PVC"
+      ],
+      "sizes_available": "EU 35 - 38",
+      "price_idr": "Rp 227.400",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 25.5,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://carvilshop.com/products/carvil-sepatu-sekolah-anak-isac-02-st",
+      "sources": [
+        {
+          "title": "Carvil Sepatu Sekolah Anak Isac-02 ST",
+          "publisher": "carvilshop.com",
+          "url": "https://carvilshop.com/products/carvil-sepatu-sekolah-anak-isac-02-st",
+          "published_at": "2026-12-04",
+          "kind": "official",
+          "tier": "normal"
+        },
+        {
+          "title": "Carvil Sepatu Sekolah Anak Isac-01",
+          "publisher": "carvilshop.com",
+          "url": "https://carvilshop.com/products/carvil-sepatu-sekolah-anak-isac-01",
+          "published_at": "2026-12-04",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2027-01-01T21:58:44Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          227400
+        ]
+      ]
+    },
+    {
       "id": "junkard-derby-navvy-plain-toe-2026",
       "brand_id": "junkard-company",
       "brand_name": "Junkard Company",
@@ -4409,9 +4289,76 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
+    },
+    {
+      "id": "sagara-x-nbdn-yardmaster-2026",
+      "brand_id": "sagara-bootmaker",
+      "brand_name": "Sagara Bootmaker",
+      "brand_rank": 11,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Formal/Dress",
+      "model_name": "Sagara X NBDN - Yardmaster",
+      "headline": "Sagara X NBDN Yardmaster",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "I’ve known Hamzah for quite some time now. What started as a simple introduction eventually grew into a good friendship. We’ve shared plenty of conversations, stories, and probably a few crazy ideas along the way. At some point, we thought ",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_1_74327361-5193-4a6e-8e73-b0724396fa04.jpg?v=1797536993",
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_2_68e02c60-7f54-484d-9d8f-7f402625f897.jpg?v=1797536993",
+        "https://cdn.shopify.com/s/files/1/0676/7132/7023/files/Artboard_10_befde63b-d055-4994-b9d7-b7658d0e6879.jpg?v=1797536993"
+      ],
+      "materials": [
+        "Artisan Textiles / Beads"
+      ],
+      "sizes_available": "EU 40 - 45",
+      "price_idr": "Rp 6.875.000",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 45.0,
+        "hot_score": 25.5,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://sagarabootmaker.com/products/sagara-x-nbdn-yardmaster",
+      "sources": [
+        {
+          "title": "Sagara X NBDN - Yardmaster",
+          "publisher": "sagarabootmaker.com",
+          "url": "https://sagarabootmaker.com/products/sagara-x-nbdn-yardmaster",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2027-01-01T21:58:44Z",
+      "confidence": "CONFIRMED",
+      "sizes_source": "official",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          6875000
+        ]
+      ]
     },
     {
       "id": "briselblack-the-keeper-type-3-black-pull-up-cowhide-size-42-s-s-2026",
@@ -4467,7 +4414,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4529,7 +4476,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T05:00:31Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4666,7 +4613,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T05:00:31Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4807,7 +4754,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -5153,7 +5100,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -5219,7 +5166,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -5286,7 +5233,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5348,7 +5295,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T05:00:31Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5417,7 +5364,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T05:00:31Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5479,7 +5426,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5541,7 +5488,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T05:00:31Z",
+      "last_updated": "2027-01-01T21:58:44Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
