@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2027-01-01T21:59:51Z",
-  "count": 80,
+  "generated_at": "2027-01-02T02:27:27Z",
+  "count": 81,
   "items": [
     {
       "id": "eiger-kw-2026",
@@ -37,9 +37,9 @@
       "metrics": {
         "article_count": 1,
         "unique_publishers": 1,
-        "share_of_voice_score": 42.5,
+        "share_of_voice_score": 35.0,
         "searchability_score": 73.3,
-        "hot_score": 46.8,
+        "hot_score": 44.5,
         "article_count_score": 4.4,
         "recency_factor": 1.0,
         "brand_site_confirmed": false,
@@ -57,7 +57,7 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "SINGLE_SOURCE",
       "sizes_source": "size_guide",
       "photo_check": "shoe"
@@ -96,9 +96,9 @@
       "metrics": {
         "article_count": 1,
         "unique_publishers": 1,
-        "share_of_voice_score": 42.5,
+        "share_of_voice_score": 35.0,
         "searchability_score": 58.3,
-        "hot_score": 43.8,
+        "hot_score": 41.5,
         "article_count_score": 4.4,
         "recency_factor": 1.0,
         "brand_site_confirmed": false,
@@ -116,8 +116,72 @@
           "tier": "trusted"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
+    },
+    {
+      "id": "swallow-haraku-ramen-2026",
+      "brand_id": "swallow",
+      "brand_name": "Swallow",
+      "brand_rank": 15,
+      "brand_city": "Medan",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sandal",
+      "model_name": "Swallow Haraku Ramen",
+      "headline": "Swallow Haraku Ramen",
+      "tag": "RELEASED",
+      "rules": 2,
+      "promo_note": null,
+      "promo_kind": null,
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-12",
+      "release_source": "first_coverage",
+      "rumor_date": null,
+      "sort_date": "2026-12-12",
+      "discovered_at": "2027-01-02",
+      "summary": "RADARBANDUNG.id – Dua merek lokal, Haraku Ramen dan Swallow, menghadirkan kolaborasi unik melalui peluncuran koleksi sandal jepit edisi khusus. Mengusung...",
+      "images": [
+        "https://cloud.jpnn.com/photo/jatim/news/normal/2026/12/12/kolaborasi-haraku-ramen-dan-swallow-menghasilkan-sandal-eksk-he2w.jpg"
+      ],
+      "materials": [],
+      "sizes_available": null,
+      "price_idr": "Rp 49.000",
+      "metrics": {
+        "article_count": 2,
+        "unique_publishers": 2,
+        "share_of_voice_score": 30.0,
+        "searchability_score": 50.7,
+        "hot_score": 38.4,
+        "article_count_score": 8.8,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": false,
+        "mentions_7d": 0,
+        "mentions_30d": 2
+      },
+      "official_url": "https://www.swallowfootwear.com",
+      "sources": [
+        {
+          "title": "Haraku Ramen x Swallow Kolaborasi, Luncurkan Sandal Jepit dengan Desain Karakter Lucu",
+          "publisher": "RadarBandung",
+          "url": "https://www.radarbandung.id/2026/12/12/haraku-ramen-x-swallow-kolaborasi-luncurkan-sandal-jepit-dengan-desain-karakter-lucu/",
+          "published_at": "2026-12-12",
+          "kind": "news",
+          "tier": "normal"
+        },
+        {
+          "title": "Dari Semangkuk Ramen Jadi Sandal, Begini Kolaborasi Unik Haraku Ramen dan Swallow",
+          "publisher": "JPNN.com",
+          "url": "https://jabar.jpnn.com/jabar-terkini/34847/dari-semangkuk-ramen-jadi-sandal-begini-kolaborasi-unik-haraku-ramen-dan-swallow",
+          "published_at": "2026-12-12",
+          "kind": "news",
+          "tier": "trusted"
+        }
+      ],
+      "last_updated": "2027-01-02T02:26:12Z",
+      "confidence": "REPORTED",
       "photo_check": "shoe"
     },
     {
@@ -246,7 +310,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1126,66 +1190,6 @@
       "photo_check": "shoe"
     },
     {
-      "id": "ortuseight-hypersonic-2-1-pikachu-2026",
-      "brand_id": "ortuseight",
-      "brand_name": "Ortuseight",
-      "brand_rank": 7,
-      "brand_city": "Tangerang",
-      "is_top_100": true,
-      "verified_origin": "top_100_verified",
-      "category": "Sneakers & Running",
-      "model_name": "Ortuseight Hypersonic 2.1 Pikachu",
-      "headline": "Ortuseight Hypersonic 2.1 Pikachu",
-      "tag": "RELEASED",
-      "rules": 2,
-      "promo_note": null,
-      "promo_kind": null,
-      "new_arrival": false,
-      "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-11-03",
-      "release_source": "first_coverage",
-      "rumor_date": null,
-      "sort_date": "2026-11-03",
-      "discovered_at": "2027-01-01",
-      "summary": "Ortuseight Hypersonic 2.1 Pikachu hadir dengan carbon plate dan desain khas Pokémon. Simak spesifikasi dan harganya.",
-      "images": [
-        "https://ceritapelari.com/wp-content/uploads/2026/11/Untitled-design-26.jpg"
-      ],
-      "materials": [
-        "Engineered Mesh / Knit",
-        "Carbon Plate",
-        "Super Critical Foam / PEBA"
-      ],
-      "sizes_available": null,
-      "price_idr": null,
-      "metrics": {
-        "article_count": 1,
-        "unique_publishers": 1,
-        "share_of_voice_score": 22.5,
-        "searchability_score": 73.3,
-        "hot_score": 31.8,
-        "article_count_score": 4.4,
-        "recency_factor": 0.4,
-        "brand_site_confirmed": false,
-        "mentions_7d": 0,
-        "mentions_30d": 0
-      },
-      "official_url": "https://www.ortuseight.com",
-      "sources": [
-        {
-          "title": "Ortuseight Hypersonic 2.1 Pikachu Hadir dengan Carbon Plate",
-          "publisher": "Cerita Pelari",
-          "url": "https://ceritapelari.com/ortuseight-hypersonic-2-1-pikachu-hadir-dengan-carbon-plate/",
-          "published_at": "2026-11-03",
-          "kind": "news",
-          "tier": "normal"
-        }
-      ],
-      "last_updated": "2027-01-01T21:58:44Z",
-      "confidence": "SINGLE_SOURCE",
-      "photo_check": "shoe"
-    },
-    {
       "id": "910-haze-fluterra-feme-putih-merah-muda-navy-2026",
       "brand_id": "910-nineten",
       "brand_name": "910 Nineten",
@@ -1249,7 +1253,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1322,7 +1326,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1610,7 +1614,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1689,7 +1693,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -1757,7 +1761,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -1821,7 +1825,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1888,7 +1892,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -1953,7 +1957,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2020,7 +2024,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2088,7 +2092,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2303,7 +2307,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2379,7 +2383,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2455,7 +2459,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2522,7 +2526,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2595,7 +2599,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2677,7 +2681,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -2810,7 +2814,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3101,75 +3105,64 @@
       ]
     },
     {
-      "id": "kanky-flow-2026",
-      "brand_id": "kanky",
-      "brand_name": "Kanky",
-      "brand_rank": 16,
-      "brand_city": "Bandung",
+      "id": "ortuseight-hypersonic-2-1-pikachu-2026",
+      "brand_id": "ortuseight",
+      "brand_name": "Ortuseight",
+      "brand_rank": 7,
+      "brand_city": "Tangerang",
       "is_top_100": true,
       "verified_origin": "top_100_verified",
       "category": "Sneakers & Running",
-      "model_name": "Kanky Flow",
-      "headline": "Kanky Flow",
-      "tag": "PROMO",
+      "model_name": "Ortuseight Hypersonic 2.1 Pikachu",
+      "headline": "Ortuseight Hypersonic 2.1 Pikachu",
+      "tag": "RELEASED",
       "rules": 2,
-      "promo_note": "Price changed: Rp 308.800 → Rp 338.800",
-      "promo_kind": "PRICE_UP",
+      "promo_note": null,
+      "promo_kind": null,
       "new_arrival": false,
       "status": "CONFIRMED_RELEASE",
-      "release_date": "2026-12-18",
-      "release_source": "official_store",
+      "release_date": "2026-11-03",
+      "release_source": "first_coverage",
       "rumor_date": null,
-      "sort_date": "2026-12-18",
-      "discovered_at": "2026-12-18",
-      "summary": "Sepatu Kanky - Flow | “GOOD SHOES TAKE YOU TO GOOD PLACES”Kanky Flow adalah pilihan ideal bagi Anda yang mencari kenyamanan dan gaya untuk aktivitas sehari-hari. Didesain khusus dengan bahan upper knitting premium, sepatu ini menawarkan fle",
+      "sort_date": "2026-11-03",
+      "discovered_at": "2027-01-01",
+      "summary": "Ortuseight Hypersonic 2.1 Pikachu hadir dengan carbon plate dan desain khas Pokémon. Simak spesifikasi dan harganya.",
       "images": [
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_a_1796723814784.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_b_1796723814998.jpg",
-        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_c_1796723815194.jpg"
+        "https://ceritapelari.com/wp-content/uploads/2026/11/Untitled-design-26.jpg"
       ],
       "materials": [
         "Engineered Mesh / Knit",
-        "EVA / Phylon"
+        "Carbon Plate",
+        "Super Critical Foam / PEBA"
       ],
       "sizes_available": null,
-      "price_idr": "Rp 338.800",
+      "price_idr": null,
       "metrics": {
-        "article_count": 0,
-        "unique_publishers": 0,
-        "share_of_voice_score": 20.0,
-        "searchability_score": 60.0,
-        "hot_score": 28.5,
-        "article_count_score": 0.0,
-        "recency_factor": 0.7,
-        "brand_site_confirmed": true,
+        "article_count": 1,
+        "unique_publishers": 1,
+        "share_of_voice_score": 15.0,
+        "searchability_score": 73.3,
+        "hot_score": 29.5,
+        "article_count_score": 4.4,
+        "recency_factor": 0.4,
+        "brand_site_confirmed": false,
         "mentions_7d": 0,
         "mentions_30d": 0
       },
-      "official_url": "https://www.kanky.com/products/945412/sepatu-kanky--__-flow",
+      "official_url": "https://www.ortuseight.com",
       "sources": [
         {
-          "title": "Sepatu Kanky - Flow",
-          "publisher": "kanky.com",
-          "url": "https://www.kanky.com/products/945412/sepatu-kanky--__-flow",
-          "published_at": "2026-12-18",
-          "kind": "official",
+          "title": "Ortuseight Hypersonic 2.1 Pikachu Hadir dengan Carbon Plate",
+          "publisher": "Cerita Pelari",
+          "url": "https://ceritapelari.com/ortuseight-hypersonic-2-1-pikachu-hadir-dengan-carbon-plate/",
+          "published_at": "2026-11-03",
+          "kind": "news",
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T14:27:18Z",
-      "confidence": "CONFIRMED",
-      "photo_check": "shoe",
-      "price_history": [
-        [
-          "2026-12-18",
-          308800
-        ],
-        [
-          "2027-01-01",
-          338800
-        ]
-      ]
+      "last_updated": "2027-01-02T02:26:12Z",
+      "confidence": "SINGLE_SOURCE",
+      "photo_check": "shoe"
     },
     {
       "id": "adorable-projects-vireta-heels-genuine-leather-red-2026",
@@ -3237,7 +3230,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3371,7 +3364,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3447,7 +3440,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3523,7 +3516,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3657,7 +3650,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3724,7 +3717,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3791,7 +3784,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3860,7 +3853,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -3937,7 +3930,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4004,7 +3997,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4075,7 +4068,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -4222,7 +4215,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4289,7 +4282,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -4349,7 +4342,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4414,7 +4407,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4476,7 +4469,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -4613,7 +4606,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4754,7 +4747,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe",
@@ -4762,6 +4755,77 @@
         [
           "2026-12-18",
           789000
+        ]
+      ]
+    },
+    {
+      "id": "kanky-flow-2026",
+      "brand_id": "kanky",
+      "brand_name": "Kanky",
+      "brand_rank": 16,
+      "brand_city": "Bandung",
+      "is_top_100": true,
+      "verified_origin": "top_100_verified",
+      "category": "Sneakers & Running",
+      "model_name": "Kanky Flow",
+      "headline": "Kanky Flow",
+      "tag": "PROMO",
+      "rules": 2,
+      "promo_note": "Price changed: Rp 308.800 → Rp 338.800",
+      "promo_kind": "PRICE_UP",
+      "new_arrival": false,
+      "status": "CONFIRMED_RELEASE",
+      "release_date": "2026-12-18",
+      "release_source": "official_store",
+      "rumor_date": null,
+      "sort_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "summary": "Sepatu Kanky - Flow | “GOOD SHOES TAKE YOU TO GOOD PLACES”Kanky Flow adalah pilihan ideal bagi Anda yang mencari kenyamanan dan gaya untuk aktivitas sehari-hari. Didesain khusus dengan bahan upper knitting premium, sepatu ini menawarkan fle",
+      "images": [
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_a_1796723814784.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_b_1796723814998.jpg",
+        "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/FLOW_WEB___White_Pink_c_1796723815194.jpg"
+      ],
+      "materials": [
+        "Engineered Mesh / Knit",
+        "EVA / Phylon"
+      ],
+      "sizes_available": null,
+      "price_idr": "Rp 338.800",
+      "metrics": {
+        "article_count": 0,
+        "unique_publishers": 0,
+        "share_of_voice_score": 20.0,
+        "searchability_score": 24.0,
+        "hot_score": 21.3,
+        "article_count_score": 0.0,
+        "recency_factor": 0.7,
+        "brand_site_confirmed": true,
+        "mentions_7d": 0,
+        "mentions_30d": 0
+      },
+      "official_url": "https://www.kanky.com/products/945412/sepatu-kanky--__-flow",
+      "sources": [
+        {
+          "title": "Sepatu Kanky - Flow",
+          "publisher": "kanky.com",
+          "url": "https://www.kanky.com/products/945412/sepatu-kanky--__-flow",
+          "published_at": "2026-12-18",
+          "kind": "official",
+          "tier": "normal"
+        }
+      ],
+      "last_updated": "2027-01-02T02:26:12Z",
+      "confidence": "CONFIRMED",
+      "photo_check": "shoe",
+      "price_history": [
+        [
+          "2026-12-18",
+          308800
+        ],
+        [
+          "2027-01-01",
+          338800
         ]
       ]
     },
@@ -5100,7 +5164,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -5166,7 +5230,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe",
       "price_history": [
@@ -5233,7 +5297,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5295,7 +5359,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5364,7 +5428,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
@@ -5426,7 +5490,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "photo_check": "shoe"
     },
@@ -5488,7 +5552,7 @@
           "tier": "normal"
         }
       ],
-      "last_updated": "2027-01-01T21:58:44Z",
+      "last_updated": "2027-01-02T02:26:12Z",
       "confidence": "CONFIRMED",
       "sizes_source": "official",
       "photo_check": "shoe"
