@@ -1,100 +1,97 @@
 {
   "schema_version": "1.1.0",
-  "crawl_count_date": "2027-01-02",
-  "crawl_count_today": 3,
+  "crawl_count_date": "2027-01-03",
+  "crawl_count_today": 1,
   "crawl_daily_limit": 12,
   "crawler_version": "1.1.0",
-  "last_crawl_at": "2027-01-02T11:07:05Z",
-  "last_crawl_date_local": "2027-01-02",
-  "duration_seconds": 289.2,
+  "last_crawl_at": "2027-01-02T17:53:04Z",
+  "last_crawl_date_local": "2027-01-03",
+  "duration_seconds": 273.2,
   "degraded_run": false,
   "stats": {
     "brands_tracked": 100,
     "verified_watchlist_brands": 59,
     "rss_items": 529,
-    "brand_site_candidates": 156,
-    "news_candidates": 6,
-    "feed_items": 81,
+    "brand_site_candidates": 157,
+    "news_candidates": 5,
+    "feed_items": 80,
     "other_local_items": 32,
     "events": 1,
     "deals": 0,
     "confidence": {
-      "SINGLE_SOURCE": 4,
+      "SINGLE_SOURCE": 3,
       "REPORTED": 1,
-      "CONFIRMED": 149
+      "CONFIRMED": 142
     },
     "other_local_recent": 3,
     "other_local_anticipated": 5,
-    "carried_over": 58,
+    "carried_over": 51,
     "pending_review": 1,
     "rejections": {
-      "no footwear context": 129,
-      "festival without local footwear brands": 37,
+      "no footwear context": 130,
+      "festival without local footwear brands": 38,
       "sports news": 26,
-      "no identifiable brand": 11,
+      "no shoe model named": 10,
       "foreign-language source": 10,
+      "no identifiable brand": 10,
       "blocklisted primary brand": 9,
-      "no shoe model named": 9,
       "listicle / roundup": 6,
       "duplicate colourway / no model name": 4,
       "store item is not footwear": 4,
-      "card without any photo": 2,
       "blocklisted brand in product title": 1,
       "not footwear (S/M/L sizes)": 1,
       "not footwear (title)": 1,
-      "photos can't be checked (site blocks the crawler)": 1
+      "photos can't be checked (site blocks the crawler)": 1,
+      "card without any photo": 1
     },
     "validation_errors": []
   },
   "health": {
     "counters": {
-      "article_extractor.cache_hit": 125,
+      "article_extractor.cache_hit": 148,
       "article_extractor.errors": 25,
-      "article_extractor.ok": 50,
-      "article_extractor.requests": 75,
+      "article_extractor.ok": 27,
+      "article_extractor.requests": 52,
       "article_extractor.title_mismatch": 3,
       "article_extractor_retry.errors": 24,
       "article_extractor_retry.requests": 24,
-      "brand_crawler.candidates": 157,
-      "brand_crawler.non_footwear": 971,
+      "brand_crawler.candidates": 158,
+      "brand_crawler.non_footwear": 974,
       "brand_feed.requests": 4,
       "brand_listing.requests": 18,
       "brand_logo.found": 113,
-      "brand_page.requests": 93,
-      "brand_shopify.errors": 18,
-      "brand_shopify.not_json": 18,
-      "brand_shopify.probe_miss": 31,
+      "brand_page.requests": 95,
+      "brand_shopify.errors": 26,
+      "brand_shopify.not_json": 6,
+      "brand_shopify.probe_miss": 27,
       "brand_shopify.products": 4445,
-      "brand_shopify.requests": 63,
+      "brand_shopify.requests": 61,
       "brand_shopify_new.requests": 16,
-      "brand_sitemap.errors": 22,
-      "brand_sitemap.new_urls": 57,
-      "brand_sitemap.rechecked": 71,
-      "brand_sitemap.requests": 78,
-      "brand_woo.errors": 1,
-      "brand_woo.not_json": 2,
-      "brand_woo.products": 90,
-      "brand_woo.requests": 14,
+      "brand_sitemap.errors": 27,
+      "brand_sitemap.new_urls": 60,
+      "brand_sitemap.rechecked": 79,
+      "brand_sitemap.requests": 86,
+      "brand_woo.products": 127,
+      "brand_woo.requests": 18,
       "brand_wp.errors": 3,
-      "brand_wp.not_json": 7,
       "brand_wp.posts": 0,
-      "brand_wp.requests": 11,
-      "enrich.queries": 3,
-      "gnews_decoder.cache_hit": 441,
-      "gnews_decoder.library_ok": 79,
-      "google_news_rss.dropped_duplicate": 35,
-      "google_news_rss.dropped_old": 1050,
-      "google_news_rss.items": 1629,
+      "brand_wp.requests": 12,
+      "enrich.queries": 2,
+      "gnews_decoder.cache_hit": 476,
+      "gnews_decoder.library_ok": 44,
+      "google_news_rss.dropped_duplicate": 36,
+      "google_news_rss.dropped_old": 1052,
+      "google_news_rss.items": 1623,
       "google_news_rss.queries": 79,
       "google_news_rss.requests": 82,
       "news.deals": 1,
-      "pipeline.clusters": 109,
+      "pipeline.clusters": 107,
       "size_sheet.requests": 1,
       "size_sheet.rows": 1,
       "sizes.filled_fallback": 2,
-      "suggest.requests": 125,
-      "vision.checked_new": 15,
-      "vision_fetch.requests": 15
+      "suggest.requests": 124,
+      "vision.checked_new": 9,
+      "vision_fetch.requests": 9
     },
     "top_errors": {
       "article_extractor": [
@@ -104,14 +101,14 @@
         },
         {
           "message": "HTTP 403 www.genpi.co",
-          "count": 5
+          "count": 4
         },
         {
           "message": "HTTP 403 www.inilahkoran.id",
           "count": 3
         },
         {
-          "message": "HTTP 403 ekraf.go.id",
+          "message": "HTTP 403 www.suaralandak.co.id",
           "count": 2
         },
         {
@@ -119,7 +116,7 @@
           "count": 2
         },
         {
-          "message": "HTTP 403 www.askara.co",
+          "message": "HTTP 403 ekraf.go.id",
           "count": 1
         }
       ],
@@ -130,14 +127,14 @@
         },
         {
           "message": "HTTP 403 www.genpi.co",
-          "count": 5
+          "count": 4
         },
         {
           "message": "HTTP 403 www.inilahkoran.id",
           "count": 3
         },
         {
-          "message": "HTTP 403 ekraf.go.id",
+          "message": "HTTP 403 www.suaralandak.co.id",
           "count": 2
         },
         {
@@ -145,11 +142,15 @@
           "count": 2
         },
         {
-          "message": "HTTP 403 www.askara.co",
+          "message": "HTTP 403 ekraf.go.id",
           "count": 1
         }
       ],
       "brand_shopify": [
+        {
+          "message": "HTTP 404 www.eigeradventure.com",
+          "count": 1
+        },
         {
           "message": "HTTP 404 www.ortuseight.com",
           "count": 1
@@ -159,15 +160,11 @@
           "count": 1
         },
         {
-          "message": "HTTP 404 www.eigeradventure.com",
+          "message": "HTTP 404 sepatucompass.com",
           "count": 1
         },
         {
           "message": "HTTP 404 bro.do",
-          "count": 1
-        },
-        {
-          "message": "HTTP 404 sepatucompass.com",
           "count": 1
         },
         {
@@ -201,23 +198,17 @@
           "count": 1
         }
       ],
-      "brand_woo": [
-        {
-          "message": "ConnectTimeout junkardcompany.com",
-          "count": 1
-        }
-      ],
       "brand_wp": [
         {
           "message": "HTTP 401 www.carvil.co.id",
           "count": 1
         },
         {
-          "message": "HTTP 404 petrova.co.id",
+          "message": "HTTP 401 cheetahsafety.com",
           "count": 1
         },
         {
-          "message": "ConnectTimeout junkardcompany.com",
+          "message": "HTTP 404 petrova.co.id",
           "count": 1
         }
       ]
